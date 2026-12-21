@@ -1,0 +1,229 @@
+/* census-drawer.css — right-docked, sortable, stackable prosopography drawer.
+   Extracted from map_census.html at part-61 so the Institutions map
+   (js/geography.js, hosted inside index.html) can share the same
+   .census-drawer chrome + sort headers + cyan click-highlight surface as
+   the census map.
+
+   Consumers:
+     - map_census.html                (loaded in the census subtab iframe)
+     - index.html + js/geography.js   (institutions subtab, hosted in the
+                                       Geography tab layout — see the
+                                       .institution-drawer subclass at
+                                       the bottom of this file)
+
+   Palette tokens are scoped to .census-drawer so this file can be linked
+   without polluting the host document's :root — index.html does not
+   otherwise define --tt-* variables, and map_census.html's own :root
+   definitions still apply to its filter/legend/tooltip surfaces. */
+
+.census-drawer {
+  --tt-jhu:            #002D72;
+  --tt-jhu-mid:        #003D9C;
+  --tt-txt:            #1A1A1A;
+  --tt-txt-mid:        #3A3A3A;
+  --tt-txt-mut:        #6B6B6B;
+  --tt-border:         #D8D4CC;
+  --tt-border-lt:      #ECEAE6;
+  --tt-strat-i-bd:     #002D72;
+  --tt-strat-ii-bd:    #B58820;
+  --tt-strat-iii-bd:   #4A6741;
+  --tt-strat-i-bg:     #EAF0F7;
+  --tt-font-head:      Georgia, "Times New Roman", serif;
+  --tt-font-body:      "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --tt-font-mono:      ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+}
+
+/* Right-docked 380 px panel. Multiple drawers stack right-aligned,
+   newest rightmost; the host container squeezes the map's right edge
+   to make room. */
+.census-drawer {
+  position: absolute; top: 0; bottom: 0; width: 380px;
+  box-sizing: border-box;
+  background: #FFFFFF;
+  border-left: 1px solid var(--tt-border);
+  box-shadow: -4px 0 14px rgba(0,0,0,0.08);
+  display: flex; flex-direction: column;
+  font-family: var(--tt-font-body); color: var(--tt-txt);
+  z-index: 650;
+  line-height: 1.35;
+}
+.census-drawer * { box-sizing: border-box; }
+.census-drawer .dw-header {
+  padding: 14px 16px; border-bottom: 1px solid var(--tt-border-lt);
+  display: flex; align-items: flex-start; gap: 10px;
+  background: linear-gradient(180deg, var(--tt-strat-i-bg) 0%, #FFFFFF 100%);
+}
+.census-drawer .dw-header .title-block { flex: 1; min-width: 0; }
+.census-drawer .dw-header .place {
+  font-family: var(--tt-font-head); font-size: 18px; font-weight: 500;
+  color: var(--tt-jhu); line-height: 1.15;
+}
+.census-drawer .dw-header .subtitle {
+  font-size: 11px; color: var(--tt-txt-mut); text-transform: uppercase;
+  letter-spacing: 0.06em; margin-top: 3px;
+}
+.census-drawer .dw-header .stats {
+  margin-top: 8px; display: flex; gap: 14px;
+  font-family: var(--tt-font-mono); font-size: 11px; color: var(--tt-txt-mid);
+}
+.census-drawer .dw-header .stats .n {
+  color: var(--tt-jhu); font-weight: 600; font-size: 13px; display: block;
+}
+.census-drawer .dw-header .stats .k {
+  display: block; color: var(--tt-txt-mut); font-size: 9.5px;
+  letter-spacing: 0.04em; text-transform: uppercase;
+  font-family: var(--tt-font-body); margin-top: 1px;
+}
+.census-drawer .dw-header .dw-series-line {
+  margin-top: 6px; display: flex; flex-wrap: wrap;
+  gap: 4px 10px; font-family: var(--tt-font-mono); font-size: 11px;
+  color: var(--tt-txt-mid);
+}
+.census-drawer .dw-header .dw-series-line .ps-cell {
+  display: inline-flex; align-items: center;
+}
+.census-drawer .dw-header .dw-series-line .ps-cell::before {
+  content: ''; display: inline-block; width: 8px; height: 8px;
+  border-radius: 50%; margin-right: 5px;
+}
+.census-drawer .dw-header .dw-series-line .ps-cell.s-i::before   { background: var(--tt-strat-i-bd); }
+.census-drawer .dw-header .dw-series-line .ps-cell.s-ii::before  { background: var(--tt-strat-ii-bd); }
+.census-drawer .dw-header .dw-series-line .ps-cell.s-iii::before { background: var(--tt-strat-iii-bd); }
+.census-drawer .dw-header .dw-filter-note {
+  margin-top: 6px; font-family: var(--tt-font-body); font-size: 10.5px;
+  color: var(--tt-txt-mut); font-style: italic;
+}
+.census-drawer .dw-close {
+  background: transparent; border: 1px solid var(--tt-border);
+  border-radius: 3px;
+  width: 24px; height: 24px; color: var(--tt-txt-mid); cursor: pointer;
+  font-size: 16px; line-height: 1; padding: 0;
+  display: inline-flex; align-items: center; justify-content: center;
+}
+.census-drawer .dw-close:hover {
+  color: var(--tt-jhu); border-color: var(--tt-jhu);
+  background: var(--tt-strat-i-bg);
+}
+
+.census-drawer .dw-table-wrap {
+  flex: 1 1 auto;
+  overflow-y: auto; overflow-x: hidden;
+  min-width: 0;
+}
+.census-drawer .dw-table {
+  width: 100%; border-collapse: collapse;
+  font-size: 12px;
+  table-layout: fixed;
+}
+.census-drawer .dw-table col.c-name    { width: auto; }
+.census-drawer .dw-table col.c-years   { width: 66px; }
+.census-drawer .dw-table col.c-folders { width: 76px; }
+.census-drawer .dw-table col.c-series  { width: 42px; }
+.census-drawer .dw-table col.c-trace   { width: 30px; }
+.census-drawer .dw-table thead th {
+  position: sticky; top: 0; z-index: 2;
+  background: #FFFFFF; border-bottom: 1px solid var(--tt-border);
+  padding: 8px 10px; text-align: left;
+  font-family: var(--tt-font-body); font-size: 10px; font-weight: 600;
+  text-transform: uppercase; letter-spacing: 0.06em; color: var(--tt-txt-mut);
+  cursor: pointer; user-select: none; white-space: nowrap;
+}
+.census-drawer .dw-table thead th:hover      { color: var(--tt-jhu); }
+.census-drawer .dw-table thead th.sort-active{ color: var(--tt-jhu); }
+.census-drawer .dw-table thead th .arrow     { font-size: 8px; margin-left: 4px; opacity: 0.6; }
+.census-drawer .dw-table thead th.trace-cell { cursor: default; text-align: center; width: 28px; }
+.census-drawer .dw-table thead th.trace-cell:hover { color: var(--tt-txt-mut); }
+.census-drawer .dw-table tbody td {
+  padding: 8px 10px; border-bottom: 1px solid var(--tt-border-lt);
+  vertical-align: middle;
+}
+.census-drawer .dw-table tbody tr:hover { background: var(--tt-strat-i-bg); }
+
+.census-drawer .dw-name    {
+  font-size: 12px; color: var(--tt-txt);
+  overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
+}
+.census-drawer .dw-name[data-unit]        { cursor: pointer; color: var(--tt-jhu-mid); }
+.census-drawer .dw-name[data-unit]:hover  {
+  text-decoration: underline;
+  text-decoration-color: var(--tt-jhu);
+}
+.census-drawer .dw-name-highlighted {
+  background: #E6F7FB;
+  color: var(--tt-jhu);
+  font-weight: 600;
+  box-shadow: inset 3px 0 0 #00B4D8;
+}
+.census-drawer .dw-years   {
+  font-family: var(--tt-font-mono); font-size: 11px;
+  color: var(--tt-txt); white-space: nowrap;
+}
+.census-drawer .dw-folder  {
+  font-family: var(--tt-font-mono); font-size: 11px; color: var(--tt-txt-mid);
+  overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
+}
+.census-drawer .dw-folder .code { color: var(--tt-txt-mut); margin-left: 6px; }
+.census-drawer .dw-series {
+  display: inline-flex; align-items: center; gap: 6px;
+  font-size: 11px; color: var(--tt-txt-mid);
+}
+.census-drawer .dw-series::before {
+  content: ''; display: inline-block; width: 8px; height: 8px; border-radius: 50%;
+}
+.census-drawer .dw-series.s-i::before   { background: var(--tt-strat-i-bd); }
+.census-drawer .dw-series.s-ii::before  { background: var(--tt-strat-ii-bd); }
+.census-drawer .dw-series.s-iii::before { background: var(--tt-strat-iii-bd); }
+.census-drawer .dw-table .trace-cell { text-align: center; padding: 0 6px; width: 28px; }
+.census-drawer .dw-trace-btn {
+  background: transparent; border: none; padding: 4px; cursor: pointer;
+  color: var(--tt-txt-mut); border-radius: 3px;
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 22px; height: 22px;
+}
+.census-drawer .dw-trace-btn:hover      { color: #8F001A; background: #F8E4E6; }
+.census-drawer .dw-trace-btn.stub       { color: transparent; cursor: default; }
+.census-drawer .dw-trace-btn.stub::after{ content: '·'; color: var(--tt-border); }
+.census-drawer .dw-trace-btn.is-active,
+#map-tooltip .tt-trace-btn.is-active {
+  background: #8F001A;
+  color: #FFFFFF;
+  border-radius: 3px;
+}
+
+.census-drawer .dw-footer {
+  border-top: 1px solid var(--tt-border-lt);
+  padding: 10px 14px;
+  display: flex; align-items: center; justify-content: space-between;
+  background: #FFFFFF;
+  font-size: 11px; color: var(--tt-txt-mut);
+  gap: 8px;
+}
+.census-drawer .dw-footer .range { flex: 1; }
+
+/* Institutions-map subclass — same chrome, different column mix.
+   Overrides the census column widths for the Institutions drawer's
+   4-column layout (Name, Role, Series, Folders). */
+.census-drawer.institution-drawer .dw-table col.c-name    { width: auto; }
+.census-drawer.institution-drawer .dw-table col.c-role    { width: 130px; }
+.census-drawer.institution-drawer .dw-table col.c-series  { width: 42px; }
+.census-drawer.institution-drawer .dw-table col.c-folders { width: 58px; }
+.census-drawer.institution-drawer .dw-role {
+  font-family: var(--tt-font-body); font-size: 11px; color: var(--tt-txt-mid);
+  overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
+}
+
+/* Drawer stack host + squeezed-map plumbing.
+   .geo-map-cell is a positioned wrapper introduced at part-61 so the
+   Institutions map can dock drawers on its right side without breaking
+   the grid layout. .geo-map-mount fills the cell; each drawer sits
+   inside the cell (position: absolute) with an inline right offset. */
+.geo-map-cell {
+  position: relative;
+  min-width: 0;
+}
+.geo-map-cell > .geo-map-mount {
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+  width: auto; height: auto;
+  min-height: 0;
+}

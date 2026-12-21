@@ -1,0 +1,1005 @@
+city,state,country,lat,lon,geocoder_used,confidence
+,,,,,nominatim,unresolved
+,,England,,,nominatim,unresolved
+,,USA,,,nominatim,unresolved
+,California,USA,,,nominatim,unresolved
+,Florida,USA,,,nominatim,unresolved
+,Hawaii,USA,,,nominatim,unresolved
+,Illinois,USA,,,nominatim,unresolved
+,Indiana,USA,,,nominatim,unresolved
+,Louisiana,USA,,,nominatim,unresolved
+,Maryland,USA,,,nominatim,unresolved
+,Massachusetts,USA,,,nominatim,unresolved
+,New York,USA,,,nominatim,unresolved
+,North Dakota,USA,,,nominatim,unresolved
+,Ohio,USA,,,nominatim,unresolved
+,Ontario,Canada,,,nominatim,unresolved
+,Pennsylvania,USA,,,nominatim,unresolved
+Abilene,Texas,USA,32.446450,-99.747591,nominatim,precise
+Akron,Ohio,USA,41.083064,-81.518485,nominatim,precise
+Alagoas,,Brazil,-9.661166,-36.650243,nominatim,precise
+Albany,New York,USA,42.651167,-73.754968,nominatim,precise
+Albuquerque,New Mexico,USA,35.084103,-106.650985,nominatim,precise
+Allentown,Pennsylvania,USA,40.602255,-75.471611,nominatim,precise
+Almeda,Texas,USA,29.604122,-95.417162,nominatim,precise
+Ames,Iowa,USA,42.026757,-93.617045,nominatim,precise
+Amherst,Massachusetts,USA,42.373195,-72.519876,nominatim,precise
+Amityville,New York,USA,40.678989,-73.417067,nominatim,precise
+Ann Arbor,Michigan,USA,42.281372,-83.748462,nominatim,precise
+Annapolis,MAryland,USA,38.978640,-76.492786,nominatim,precise
+Annapolis,Maryland,USA,38.978640,-76.492786,nominatim,precise
+Arezzo,,Italy,43.517144,11.763928,nominatim,precise
+Asheville,North Carolina,USA,35.595363,-82.550841,nominatim,precise
+Athens,Ohio,USA,39.357562,-82.060956,nominatim,precise
+Atlanta,Georgia,USA,33.754466,-84.389815,nominatim,precise
+Augusta,Georgia,USA,33.470971,-81.974843,nominatim,precise
+Augusta,Maine,USA,44.314803,-69.774394,nominatim,precise
+Austin,Texas,USA,30.271129,-97.743700,nominatim,precise
+Avon,Connecticut,USA,41.809821,-72.830654,nominatim,precise
+Baltimore,,USA,39.290882,-76.610759,nominatim,precise
+Baltimore,Maryland,USA,39.290882,-76.610759,nominatim,precise
+Bangor,Maine,USA,44.801626,-68.771329,nominatim,precise
+Basel,,Switzerland,47.558108,7.587826,nominatim,precise
+Baton Rouge,Louisiana,USA,30.449416,-91.186966,nominatim,precise
+Battle Creek,Michigan,USA,42.319255,-85.182427,nominatim,precise
+Beacon,New York,USA,41.504840,-73.969541,nominatim,precise
+Beaver Falls,Pennsylvania,USA,40.752010,-80.319230,nominatim,precise
+Beckley,West Virginia,USA,37.778170,-81.188156,nominatim,precise
+Bedford Hills,New York,USA,41.235126,-73.686300,nominatim,precise
+Belfast,,Ireland,54.596391,-5.930183,nominatim,approximate
+Belle Meade,New Jersey,USA,36.095892,-86.856945,nominatim,precise
+Bellevue,Pennsylvania,USA,40.495936,-80.056354,nominatim,precise
+Belmont,Massachusetts,USA,42.395930,-71.178665,nominatim,precise
+Beltona,Alabama,USA,33.798435,-86.848607,nominatim,precise
+Bennington,Vermont,USA,42.878867,-73.196821,nominatim,precise
+Berkeley,California,USA,37.870839,-122.272863,nominatim,precise
+Berlin,,Germany,52.517389,13.395131,nominatim,precise
+Bern,,Switzerland,46.948474,7.452175,nominatim,precise
+Berwyn,Pennsylvania,USA,40.044831,-75.438805,nominatim,precise
+Bethlehem,Pennsylvania,USA,40.617891,-75.378652,nominatim,precise
+Binghampton,New York,USA,35.150090,-89.969534,nominatim,precise
+Binghamton,New York,USA,42.098698,-75.912519,nominatim,precise
+Birmingham,,England,52.494899,-1.851844,nominatim,approximate
+Birmingham,Alabama,USA,33.520682,-86.802433,nominatim,precise
+Bismarck,North Dakota,USA,46.808327,-100.783739,nominatim,precise
+Blackwell's Island,New York,USA,41.505528,-71.305331,nominatim,precise
+Bloomfield,New Jersey,USA,40.793479,-74.197928,nominatim,precise
+Bloomington,Indiana,USA,39.167040,-86.534288,nominatim,precise
+Boaz,Alabama,USA,34.198328,-86.164942,nominatim,precise
+Bogota,,Colombia,4.653382,-74.083633,nominatim,precise
+Bologna,,Italy,44.493820,11.342633,nominatim,precise
+Bonn,,Germany,50.735262,7.102463,nominatim,precise
+Boston,Massachusetts,USA,42.358834,-71.057830,nominatim,precise
+Brandon,Manitoba,Canada,49.851114,-99.960892,nominatim,precise
+Brattleboro,Vermont,USA,42.850759,-72.557291,nominatim,precise
+"Bridgent, Glamorganshire",,Wales,51.504986,-3.575667,nominatim_corrected,precise
+Brisbane,,Australia,-27.365991,152.948963,nominatim,precise
+British Columbia,British Columbia,Canada,49.257891,-123.242976,nominatim,precise
+Bronx,New York,USA,40.846651,-73.878594,nominatim,precise
+Bronxville,New York,USA,40.938154,-73.832078,nominatim,precise
+Brooklyn,New York,USA,40.652601,-73.949721,nominatim,precise
+Brussels,,Belgium,50.846737,4.352493,nominatim,precise
+Bryn Mawr,Pennsylvania,USA,40.023825,-75.317341,nominatim,precise
+Buckeye,Arizone,USA,42.417498,-93.375059,nominatim,precise
+Buckingamshire,,England,51.840894,-0.899807,nominatim_corrected,precise
+Buckley,Washington,USA,47.162248,-122.027746,nominatim,precise
+Budapest,,Hungary,47.497879,19.040238,nominatim,precise
+Buenos Aires,,Argentina,-34.609558,-58.388790,nominatim,precise
+Buffalo,New York,USA,42.886416,-78.878149,nominatim,precise
+Burlington,New Hampshire,USA,43.205000,-71.533443,nominatim,precise
+Burlington,Vermont,USA,44.476160,-73.212906,nominatim,precise
+Calcutta,,India,22.572646,88.363895,nominatim,precise
+Cambridge,,England,52.205531,0.118664,nominatim,approximate
+Cambridge,Massachusetts,USA,42.365635,-71.104002,nominatim,precise
+Camden,New Jersey,USA,39.944840,-75.119891,nominatim,precise
+Camerino,,Italy,43.135764,13.068309,nominatim,precise
+Camp Lee,Virginia,USA,36.571486,-79.871900,nominatim,precise
+Camp Upton,New York,USA,40.801744,-72.869955,nominatim,precise
+Canaan,New York,USA,42.411843,-73.449609,nominatim,precise
+Canandaigua,New York,USA,42.850682,-77.319145,nominatim,precise
+Canton,,China,23.128845,113.259006,nominatim,precise
+Cardiff,,Wales,51.481655,-3.179193,nominatim,precise
+Catonsville,Maryland,USA,39.272050,-76.731846,nominatim,precise
+Cedar Grove,New Jersey,USA,40.851766,-74.229035,nominatim,precise
+Cedar Rapids,Iowa,USA,41.975887,-91.670405,nominatim,precise
+Central Islip,New York,USA,40.780727,-73.192822,nominatim,precise
+Central Valley,New York,USA,41.331761,-74.120978,nominatim,precise
+Centreville,Maryland,USA,39.042059,-76.067434,nominatim,precise
+Chapel Hill,North Carolina,USA,35.913154,-79.055780,nominatim,precise
+Charleston,West Virginia,USA,38.350600,-81.633281,nominatim,precise
+Charlottesville,Virginia,USA,38.029306,-78.476678,nominatim,precise
+Chatanooga,Tennessee,USA,41.933892,-88.166967,nominatim,precise
+Cheltenham,Maryland,USA,38.735671,-76.826359,nominatim,precise
+Chestnut Hill,Pennsylvania,USA,40.077055,-75.207400,nominatim,precise
+Chibakeu,,Japan,35.610000,140.120000,manual,precise
+Chicago,Illinois,USA,41.875562,-87.624421,nominatim,precise
+Cincinnati,Ohio,USA,39.101454,-84.512460,nominatim,precise
+Claremont,California,USA,34.096676,-117.719779,nominatim,precise
+Cleveland,Ohio,USA,41.499657,-81.693677,nominatim,precise
+Cleveland,Tennessee,USA,35.159518,-84.876611,nominatim,precise
+Clifton Springs,New York,USA,42.961730,-77.139976,nominatim,precise
+Cold Spring Harbor,New York,USA,40.860107,-73.452902,nominatim,precise
+Cold Springs Harbor,New York,USA,33.982047,-87.032226,nominatim,precise
+College Park,Maryland,USA,38.980666,-76.936919,nominatim,precise
+College Township,Pennsylvania,USA,40.808342,-77.828950,nominatim,precise
+Colorado Springs,Colorado,USA,38.833958,-104.825348,nominatim,precise
+Columbia,Missouri,USA,38.951883,-92.333737,nominatim,precise
+Columbia,South Carolina,USA,34.000754,-81.035231,nominatim,precise
+Columbus,Ohio,USA,39.962260,-83.000707,nominatim,precise
+Corvallis,Oregon,USA,44.564566,-123.262044,nominatim,precise
+Covington,Louisiana,USA,30.475352,-90.101047,nominatim,precise
+Covington,Virginia,USA,37.793453,-79.993948,nominatim,precise
+Cragmont,Indiana,USA,39.674622,-86.141244,nominatim,precise
+Cranston,Rhode Island,USA,41.779588,-71.436681,nominatim,precise
+Cromwell,Connecticut,USA,41.594994,-72.645567,nominatim,precise
+Crownsville,Maryland,USA,39.028444,-76.601354,nominatim,precise
+Culver,Indiana,USA,41.218931,-86.423063,nominatim,precise
+Culver City,California,USA,34.021122,-118.396466,nominatim,precise
+Cummington,Massachusetts,USA,42.460750,-72.893776,nominatim,precise
+Cuyahoga Falls,Ohio,USA,41.136273,-81.482812,nominatim,precise
+Dallas,Texas,USA,32.776272,-96.796856,nominatim,precise
+Dannemora,New York,USA,44.721613,-73.723755,nominatim,precise
+Dansville,New York,USA,42.561126,-77.696182,nominatim,precise
+Danvers,Massachusetts,USA,42.566498,-70.936296,nominatim,precise
+Danville,Pennsylvania,USA,40.966481,-76.613147,nominatim,precise
+Dartmouth,Nova Scotia,Canada,44.679971,-63.572023,nominatim,precise
+Dayton,Ohio,USA,39.758948,-84.191607,nominatim,precise
+Decatur,Georgia,USA,30.873661,-84.574095,nominatim,precise
+Delhi,,India,28.613895,77.209006,nominatim,precise
+Denver,Colorado,USA,39.739236,-104.984862,nominatim,precise
+Des Moines,Iowa,USA,41.586865,-93.624949,nominatim,precise
+Detroit,Michigan,USA,42.331551,-83.046640,nominatim,precise
+Dobbs-Ferry-on-Hudson,New York,USA,41.014542,-73.872635,nominatim_corrected,precise
+Dresden,,Germany,51.049329,13.738144,nominatim,precise
+Dubuque,Iowa,USA,42.500624,-90.664799,nominatim,precise
+Dumfries,,Scotland,55.069183,-3.610686,nominatim,precise
+Dunedin,,New Zealand,-45.874098,170.503576,nominatim,precise
+Durham,North Carolina,USA,35.996653,-78.901805,nominatim,precise
+East Brunswick,New Jersey,USA,40.427884,-74.415984,nominatim,precise
+East Gardner,Massachusetts,USA,42.577866,-71.952299,nominatim,precise
+East Orange,New Jersey,USA,40.764240,-74.215011,nominatim,precise
+Easton,Pennsylvania,USA,40.691608,-75.209987,nominatim,precise
+Eau Claire,Wisconsin,USA,44.811349,-91.498494,nominatim,precise
+Edmonton,Alberta,Canada,53.546205,-113.491241,nominatim,precise
+Eldridge Park,New York,USA,42.115421,-76.817768,nominatim,precise
+Elgin,Illinois,USA,42.037260,-88.281099,nominatim,precise
+Ellicot City,Maryland,USA,39.275736,-76.831742,nominatim_corrected,precise
+Elmira,New York,USA,42.089796,-76.807734,nominatim,precise
+Eloise,Michigan,USA,42.285871,-83.338820,nominatim,precise
+Elwyn,Pennsylvania,USA,39.907865,-75.411253,nominatim,precise
+Emmitsburg,Maryland,USA,39.704542,-77.326931,nominatim,precise
+Emporia,Kansas,USA,38.404005,-96.181623,nominatim,precise
+Englewood,New Jersey,USA,40.892933,-73.972651,nominatim,precise
+Esopus,New York,USA,41.827804,-73.965047,nominatim,precise
+Essex,,England,51.770468,0.464670,nominatim,precise
+Evanston,Illinois,USA,42.047004,-87.684605,nominatim,precise
+Evansville,Indiana,USA,37.970495,-87.571564,nominatim,precise
+Fairfield,Alabama,USA,33.491684,-86.915028,nominatim,precise
+Farmington,Missouri,USA,37.780304,-90.422637,nominatim,precise
+Fayetteville,Alabama,USA,33.167459,-86.451629,nominatim,precise
+Flint,Michigan,USA,43.016169,-83.690021,nominatim,precise
+Florence,,Italy,43.769796,11.255640,nominatim,precise
+Fontainebleau,,France,48.404938,2.701587,nominatim,precise
+Fordham,New York,USA,40.861475,-73.890544,nominatim,precise
+Fort Collins,Colorado,USA,40.587178,-105.077011,nominatim,precise
+Fort Steilacoom,Washington,USA,47.172291,-122.571619,nominatim,precise
+Fort Wayne,Indiana,USA,41.079990,-85.138601,nominatim,precise
+Foxborough,Massachusetts,USA,42.065377,-71.247831,nominatim,precise
+Framingham,Massachusetts,USA,42.277318,-71.416590,nominatim,precise
+Frankfurt,,Germany,50.110644,8.682092,nominatim,precise
+Frederick,Maryland,USA,39.415779,-77.412756,nominatim,precise
+Freiburg,,Germany,47.996090,7.849400,nominatim,precise
+Freiburg,Not Listed,Germany,47.996090,7.849400,nominatim,precise
+Fullerton,California,USA,33.870821,-117.929416,nominatim,precise
+Fulton,Missouri,USA,38.846708,-91.947959,nominatim,precise
+Gallapolis,Ohio,USA,38.809803,-82.202369,nominatim_corrected,precise
+Galveston,Texas,USA,29.387225,-94.992736,nominatim,precise
+Gambier,Ohio,USA,40.375643,-82.397099,nominatim,precise
+Geneseo,New York,USA,42.795896,-77.816947,nominatim,precise
+Geneva,,Switzerland,46.201756,6.146601,nominatim,precise
+Glasgow,,Scotland,55.861155,-4.250169,nominatim,precise
+Glencoe,Illinois,USA,42.135027,-87.758119,nominatim,precise
+Gowanda,New York,USA,42.462971,-78.935366,nominatim,precise
+Grand Rapids,Michigan,USA,42.963242,-85.667864,nominatim,precise
+Granville,Ohio,USA,40.068119,-82.519604,nominatim,precise
+Great Lakes,Illinois,USA,42.309324,-87.849655,nominatim,precise
+Greencastle,Indiana,USA,39.644490,-86.864732,nominatim,precise
+Greenwich,Connecticut,USA,41.026486,-73.628460,nominatim,precise
+Guelph,Ontario,Canada,43.546052,-80.249328,nominatim,precise
+Haddonfield,New Jersey,USA,39.891502,-75.037671,nominatim,precise
+Hagerstown,Maryland,USA,39.643045,-77.719108,nominatim,precise
+Halifax,Nova Scotia,Canada,44.648618,-63.585949,nominatim,precise
+Halle,,Germany,51.482435,11.971298,nominatim,precise
+Hamburg,,Germany,53.550172,10.001316,nominatim,precise
+Hanover,New Hampshire,USA,43.702354,-72.289216,nominatim,precise
+Harmon-on-Hudson,New York,USA,41.201552,-73.879054,nominatim,precise
+Harrisburg,Pennsylvania,USA,40.266311,-76.886112,nominatim,precise
+Harrison,New York,USA,40.968987,-73.712630,nominatim,precise
+Harrisonburg,Virginia,USA,38.449331,-78.868883,nominatim,precise
+Hartford,Connecticut,USA,41.764582,-72.690855,nominatim,precise
+Haverford,Pennsylvania,USA,40.013191,-75.296258,nominatim,precise
+Hollidaysburg,Pennsylvania,USA,40.430774,-78.390083,nominatim,precise
+Honolulu,Hawaii,USA,21.304547,-157.855676,nominatim,precise
+Hope,Arkansas,USA,33.667062,-93.591566,nominatim,precise
+Hot Springs National Park,Arkansas,USA,34.529071,-93.030140,nominatim,precise
+Houston,Texas,USA,29.758938,-95.367697,nominatim,precise
+Howard,Rhode Island,USA,41.760377,-71.716457,nominatim,precise
+Huntington,West Virginia,USA,38.419250,-82.445154,nominatim,precise
+Independence,Iowa,USA,42.468566,-91.889119,nominatim,precise
+Independence,Missouri,USA,39.092479,-94.413792,nominatim,precise
+Indianapolis,Indiana,USA,39.768333,-86.158350,nominatim,precise
+Ingelside,Nebraska,USA,41.715993,-72.779192,nominatim,precise
+Innsbruck,,Austria,47.265430,11.392769,nominatim,precise
+Iowa City,Iowa,USA,41.661256,-91.529911,nominatim,precise
+Ithaca,New York,USA,42.437418,-76.548372,nominatim,precise
+Jackson,Louisiana,USA,32.293269,-92.562844,nominatim,precise
+Jackson,Mississippi,USA,32.299869,-90.183041,nominatim,precise
+Jacksonville,Florida,USA,30.326225,-81.657918,nominatim,precise
+Jacksonville,Illinois,USA,39.734370,-90.228782,nominatim,precise
+Jamaica Plain,Massachusetts,USA,42.311605,-71.114384,nominatim,precise
+Jamestown,North Dakota,USA,46.910544,-98.708436,nominatim,precise
+Jefferson City,Missouri,USA,38.577359,-92.172427,nominatim,precise
+Jersey City,New Jersey,USA,40.721568,-74.047455,nominatim,precise
+Jerusalem,,Palestine,31.778847,35.225786,nominatim_corrected,precise
+Kalamazoo,Michigan,USA,42.291707,-85.587229,nominatim,precise
+Kankakee,Illinois,USA,41.125390,-87.848682,nominatim,precise
+Kansas City,Missouri,USA,39.100105,-94.578142,nominatim,precise
+Kharkiv,,U.S.S.R.,49.992318,36.231015,nominatim_corrected,precise
+Kharkov,,U.S.S.R.,49.989796,36.203512,nominatim,approximate
+Kiangsu,,China,22.388599,114.193951,nominatim,precise
+King's Park,New York,USA,40.719943,-73.248990,nominatim,precise
+Kingston,North Carolina,USA,35.049877,-80.819946,nominatim,precise
+Kingston,Ontario,Canada,44.305415,-76.428378,nominatim,precise
+Knoxville,Tennessee,USA,35.960395,-83.921026,nominatim,precise
+La Jolla,California,USA,32.845853,-117.257570,nominatim,precise
+Ladson,North Carolina,USA,35.279488,-80.745977,nominatim,precise
+Lake Geneva,Wisconsin,USA,42.591804,-88.434537,nominatim,precise
+Lakeside,Florida,USA,30.122316,-81.780361,nominatim,precise
+Lame Deer,Montana,USA,45.623048,-106.666698,nominatim,precise
+Langhorne,Pennsylvania,USA,40.176181,-74.920248,nominatim,precise
+Lapeer,Michigan,USA,43.090476,-83.233371,nominatim,precise
+Laramie,Wyoming,USA,41.311644,-105.591788,nominatim,precise
+Laurel,Maryland,USA,39.098432,-76.848509,nominatim,precise
+Lausanne,,Switzerland,46.521827,6.632702,nominatim,precise
+Lava Hot Springs,Idaho,USA,42.619363,-112.011071,nominatim,precise
+Lawrence,Kansas,USA,38.971914,-95.235940,nominatim,precise
+Leningrad,,U.S.S.R.,59.960674,30.158655,nominatim_corrected,precise
+Lexington,Kentucky,USA,38.046407,-84.497039,nominatim,precise
+Lincoln,Illinois,USA,40.148135,-89.363657,nominatim,precise
+Lincoln,Nebraska,USA,40.808886,-96.707775,nominatim,precise
+Linwood,Massachusetts,USA,42.097319,-71.644789,nominatim,precise
+Little Rock,Arkansas,USA,34.746507,-92.289627,nominatim,precise
+Livermore,California,USA,37.682058,-121.768053,nominatim,precise
+Liverpool,,England,53.393341,-2.916639,nominatim,precise
+London,,England,51.507446,-0.127765,nominatim,approximate
+London,Ontario,Canada,42.983675,-81.249607,nominatim,precise
+Long Island,New York,USA,40.851497,-73.099430,nominatim,precise
+Longansport,Indiana,USA,40.754238,-86.362519,nominatim_corrected,precise
+Los Angeles,California,USA,34.053691,-118.242766,nominatim,precise
+Louisville,Kentucky,USA,38.254238,-85.759407,nominatim,precise
+Lynchburg,Virginia,USA,37.413754,-79.142246,nominatim,precise
+Macerata,,Italy,43.152978,13.150882,nominatim,precise
+Madison,Wisconsin,USA,43.074690,-89.384166,nominatim,precise
+Madison Heights,Virginia,USA,37.446311,-79.093565,nominatim,precise
+Madrid,,Spain,40.416782,-3.703507,nominatim,precise
+Manchester,,England,53.442462,-2.232455,nominatim,approximate
+Manhattan,Kansas,USA,39.183608,-96.571669,nominatim,precise
+Manila,,Philippines,14.590449,120.980362,nominatim,precise
+Mansfield Depot,Connecticut,USA,41.799650,-72.308697,nominatim,precise
+Marquette,Michigan,USA,46.448152,-87.630590,nominatim,precise
+Medical Lake,Washington,USA,47.572710,-117.682391,nominatim,precise
+Melbourne,,Australia,-37.814245,144.963173,nominatim,precise
+Memphis,Tennessee,USA,35.146025,-90.051764,nominatim,precise
+Menasha,Wisconsin,USA,44.202229,-88.446536,nominatim,precise
+Mendota,Wisconsin,USA,43.140828,-89.391229,nominatim,precise
+Meridian,Mississippi,USA,32.364310,-88.703656,nominatim,precise
+Michigan City,Indiana,USA,41.707539,-86.895030,nominatim,precise
+Middletown,Connecticut,USA,41.562318,-72.650906,nominatim,precise
+Middletown,New York,USA,41.450110,-74.416481,nominatim,precise
+Milledgeville,Georgia,USA,33.080143,-83.232099,nominatim,precise
+Milwaukee,Wisconsin,USA,43.038648,-87.909075,nominatim,precise
+Minneapolis,Minnesota,USA,44.977300,-93.265469,nominatim,precise
+Montpellier,,France,43.611242,3.876734,nominatim,precise
+Montreal,Quebec,Canada,45.503182,-73.569806,nominatim,precise
+Morganton,North Carolina,USA,35.745429,-81.687084,nominatim,precise
+Morgantown,West Virginia,USA,39.629681,-79.955944,nominatim,precise
+Morristown,New Jersey,USA,40.797038,-74.480987,nominatim,precise
+Moscow,,U.S.S.R.,55.625578,37.606392,nominatim_corrected,precise
+Mount Pleasant,Michigan,USA,43.597646,-84.766850,nominatim,precise
+Münster,,Germany,51.962510,7.625188,nominatim,precise
+Napa,California,USA,38.489868,-122.321841,nominatim,precise
+Naperville,Illinois,USA,41.772870,-88.147928,nominatim,precise
+Nashville,Tennessee,USA,36.162277,-86.774298,nominatim,precise
+Neuilly-sur-Seine,,France,48.884683,2.269566,nominatim,precise
+Nevada,Missouri,USA,37.838111,-94.359618,nominatim,precise
+New Brunswick,New Jersey,USA,40.495137,-74.443925,nominatim,precise
+New Castle,Delaware,USA,39.615985,-75.662956,nominatim,precise
+New Haven,Connecticut,USA,41.308214,-72.925052,nominatim,precise
+New Orleans,Louisiana,USA,29.956142,-90.073393,nominatim,precise
+New York,New York,USA,40.712728,-74.006015,nominatim,precise
+Newark,New Jersey,USA,40.735657,-74.172367,nominatim,precise
+Newberry,South Carolina,USA,34.326688,-81.583009,nominatim,precise
+Newport,Rhode Island,USA,41.489983,-71.313771,nominatim,precise
+Newtown,Connecticut,USA,41.413476,-73.308644,nominatim,precise
+Normal,Illinois,USA,40.509296,-88.984394,nominatim,precise
+Norman,Oklahoma,USA,35.222572,-97.439482,nominatim,precise
+Normandy,Missouri,USA,38.705485,-90.301408,nominatim,precise
+Norristown,Pennsylvania,USA,40.114602,-75.344646,nominatim,precise
+Northampton,,England,52.234330,-0.902804,nominatim,precise
+Northampton,Massachusetts,USA,42.317899,-72.631101,nominatim,precise
+Northville,Michigan,USA,42.431082,-83.483234,nominatim,precise
+Norwich,,England,52.628558,1.292395,nominatim,precise
+Not Listed,,Belgium,,,sentinel,unresolved
+Not Listed,,England,,,sentinel,unresolved
+Not Listed,,France,,,sentinel,unresolved
+Not Listed,,Germany,,,sentinel,unresolved
+Not Listed,,Not Listed,,,sentinel,unresolved
+Not Listed,,Switzerland,,,sentinel,unresolved
+Not Listed,,USA,,,sentinel,unresolved
+Not Listed,,Uruguay,,,sentinel,unresolved
+Not Listed,Florida,USA,,,sentinel,unresolved
+Not Listed,Kansas,USA,,,sentinel,unresolved
+Not Listed,Massachusetts,USA,,,sentinel,unresolved
+Not Listed,Michigan,USA,,,sentinel,unresolved
+Not Listed,Minnesota,USA,,,sentinel,unresolved
+Not Listed,New Jersey,USA,,,sentinel,unresolved
+Not Listed,New Mexico,USA,,,sentinel,unresolved
+Not Listed,New York,USA,,,sentinel,unresolved
+Not Listed,North Carolina,USA,,,sentinel,unresolved
+Not Listed,Not Listed,USA,,,sentinel,unresolved
+Not Listed,Texas,USA,,,sentinel,unresolved
+Nyon,,Switzerland,46.382058,6.240279,nominatim,precise
+Oakland,California,USA,37.804456,-122.271356,nominatim,precise
+Oberlin,Ohio,USA,41.293939,-82.217379,nominatim,precise
+Ocala,Florida,USA,29.187199,-82.140092,nominatim,precise
+Ogdensburg,New York,USA,44.697526,-75.492494,nominatim,precise
+Oklahoma City,Oklahoma,USA,35.472989,-97.517054,nominatim,precise
+Orange,New Jersey,USA,40.770950,-74.226460,nominatim,precise
+Osawatomie,Kansas,USA,38.501605,-94.952188,nominatim,precise
+Oslo,,Norway,59.913330,10.738970,nominatim,precise
+Ossining,New York,USA,41.161317,-73.862037,nominatim,precise
+Ottawa,Ontario,Canada,45.420878,-75.690111,nominatim,precise
+Overlea,Maryland,USA,39.357055,-76.528015,nominatim,precise
+Ovid,New York,USA,42.676459,-76.823011,nominatim,precise
+Owings Mills,Maryland,USA,39.404197,-76.795675,nominatim,precise
+Oxford,,England,51.752013,-1.257850,nominatim,precise
+Palmer,Massachusetts,USA,42.157449,-72.329978,nominatim,precise
+Palmerton,Pennsylvania,USA,40.801483,-75.610187,nominatim,precise
+Paris,,France,48.853495,2.348391,nominatim,precise
+Parsons,Kansas,USA,37.340784,-95.259630,nominatim,precise
+Pasadena,California,USA,34.147651,-118.144155,nominatim,precise
+Peekskill-on-Hudson,New York,USA,41.289811,-73.920492,nominatim_corrected,precise
+Peking,,China,39.905714,116.391297,nominatim,precise
+Pendelton,Indiana,USA,33.718593,-117.767967,nominatim,precise
+Pendleton,Oregon,USA,45.672075,-118.788597,nominatim,precise
+Peoria,Illinois,USA,40.693861,-89.589101,nominatim,precise
+Perry Point,Maryland,USA,39.554280,-76.071894,nominatim,precise
+Perth,,Scotland,56.395876,-3.430310,nominatim,approximate
+Perthshire,,Scotland,56.766155,-3.339110,nominatim,precise
+Philadelphia,Pennsylvania,USA,39.952724,-75.163526,nominatim,precise
+Phoenix,Arizona,USA,33.448437,-112.074141,nominatim,precise
+Pinebluff,North Carolina,USA,35.109879,-79.472259,nominatim,precise
+Pineville,Louisiana,USA,31.322404,-92.434303,nominatim,precise
+Pittsburgh,Pennsylvania,USA,40.440697,-80.002567,nominatim,precise
+Pittsfield,Massachusetts,USA,42.448478,-73.254107,nominatim,precise
+Plainfield,New Jersey,USA,40.620141,-74.422242,nominatim,precise
+Pleasantville,New Jersey,USA,39.389839,-74.524042,nominatim,precise
+Pocatello,Idaho,USA,42.862029,-112.450627,nominatim,precise
+Pompton Lakes,New Jersey,USA,41.005341,-74.290571,nominatim,precise
+Portland,Maine,USA,43.657361,-70.258662,nominatim,precise
+Portland,Oregon,USA,45.520247,-122.674194,nominatim,precise
+Portsmouth,New Hampshire,USA,43.075131,-70.760183,nominatim,precise
+Poughkeepsie,New York,USA,41.706554,-73.928367,nominatim,precise
+Prague,,Czechoslovakia,50.091874,14.408923,nominatim,approximate
+Pretoria,,South Africa,-25.745928,28.187910,nominatim,precise
+Princeton,New Jersey,USA,40.349695,-74.659738,nominatim,precise
+Providence,Rhode Island,USA,41.823989,-71.412834,nominatim,precise
+Pueblo,Colorado,USA,38.263995,-104.614187,nominatim,precise
+Raleigh,North Carolina,USA,35.780398,-78.639099,nominatim,precise
+Ranchi,,India,23.370050,85.325039,nominatim,precise
+Randolph Field,Texas,USA,29.529992,-98.296772,nominatim,precise
+Red Oaks,New York,USA,42.569347,-73.673757,nominatim,precise
+Redlands,California,USA,34.055033,-117.182744,nominatim,precise
+Regina,Saskatchewan,Canada,50.447973,-104.615876,nominatim,precise
+Reisterstown,Maryland,USA,39.469549,-76.829421,nominatim,precise
+Richmond,Indiana,USA,39.828690,-84.889852,nominatim,precise
+Richmond,Virginia,USA,37.538509,-77.434280,nominatim,precise
+Rio de Janeiro,,Brazil,-22.911014,-43.209373,nominatim,precise
+Rochester,Minnesota,USA,44.023439,-92.463018,nominatim,precise
+Rochester,New York,USA,43.157285,-77.615214,nominatim,precise
+Rockford,Illinois,USA,42.271394,-89.093966,nominatim,precise
+Rockville,Maryland,USA,39.081798,-77.151684,nominatim,precise
+Rome,New York,USA,43.210220,-75.458396,nominatim,precise
+Sacramento,California,USA,38.581061,-121.493895,nominatim,precise
+Salem,Oregon,USA,44.939157,-123.033121,nominatim,precise
+Salem,Virginia,USA,37.293198,-80.055677,nominatim,precise
+Salt Lake City,Utah,USA,40.759620,-111.886797,nominatim,precise
+San Antonio,Texas,USA,29.424600,-98.495141,nominatim,precise
+San Francisco,California,USA,37.787936,-122.407520,nominatim,precise
+San José,,Costa Rica,9.932771,-84.079614,nominatim,precise
+San Quentin,California,USA,37.938348,-122.467075,nominatim,precise
+Santa Barbara,California,USA,34.422132,-119.702667,nominatim,precise
+Santa Clara,California,USA,37.354113,-121.955174,nominatim,precise
+Sao Paolo,,Brazil,-23.550651,-46.633382,nominatim,precise
+Sao Paulo,,Brazil,-23.550651,-46.633382,nominatim,precise
+Saratoga Springs,New York,USA,43.082179,-73.785392,nominatim,precise
+Saxtons River,Vermont,USA,43.138799,-72.507379,nominatim,precise
+Schaffhausen,,Switzerland,47.696049,8.634513,nominatim,precise
+Schuylkill Haven,Pennsylvania,USA,40.630646,-76.171054,nominatim,precise
+Scranton,Pennsylvania,USA,41.408687,-75.662129,nominatim,precise
+Seattle,Washington,USA,47.603832,-122.330062,nominatim,precise
+Secaucus,New Jersey,USA,40.789929,-74.056674,nominatim,precise
+Seine,,France,48.734070,2.444815,nominatim,precise
+Sendai,,Japan,38.267755,140.869150,nominatim,precise
+Sewanee,Tennessee,USA,35.200644,-85.919524,nominatim,precise
+Skillman,New Jersey,USA,40.423414,-74.707788,nominatim,precise
+Sonyea,New York,USA,42.678941,-77.827049,nominatim,precise
+South Bend,Indiana,USA,41.683381,-86.250007,nominatim,precise
+South Hadley,Massachusetts,USA,42.259139,-72.575134,nominatim,precise
+South Harpswell,Massachusetts,USA,43.741750,-70.014492,nominatim,precise
+South Windham,Connecticut,USA,41.682721,-72.182668,nominatim,precise
+Spartanburg,South Carolina,USA,34.949801,-81.932016,nominatim,precise
+Springfield,Illinois,USA,39.799017,-89.643957,nominatim,precise
+Springfield,Massachusetts,USA,42.101876,-72.588673,nominatim,precise
+St. Cloud,Minnesota,USA,45.574643,-94.120581,nominatim,precise
+St. Joseph,Missouri,USA,39.768605,-94.846632,nominatim,precise
+St. Louis,Missouri,USA,38.625406,-90.190009,nominatim,precise
+St. Paul,Minnesota,USA,44.949749,-93.093103,nominatim,precise
+St. Peter,Minnesota,USA,44.323838,-93.958529,nominatim,precise
+St. Petersburg,,U.S.S.R.,59.960674,30.158655,nominatim_corrected,precise
+Staffordshire,,England,52.824694,-2.007455,nominatim,precise
+Stamford,Connecticut,USA,41.053430,-73.538734,nominatim,precise
+Stanford,California,USA,37.426541,-122.170305,nominatim,precise
+Staunton,Virginia,USA,38.149595,-79.072557,nominatim,precise
+Stockbridge,Massachusetts,USA,42.282398,-73.312368,nominatim,precise
+Stockholm,,Sweden,59.325117,18.071093,nominatim,precise
+Stockton,California,USA,37.957702,-121.290779,nominatim,precise
+Suffolk,Mississippi,USA,31.461281,-90.966213,nominatim,precise
+Surrey,,England,51.271532,-0.341452,nominatim,precise
+Swarthmore,Pennsylvania,USA,39.902057,-75.349912,nominatim,precise
+Sweet Briar,Virginia,USA,38.135080,-79.062529,nominatim,precise
+Sydney,,Australia,-33.869844,151.208285,nominatim,precise
+Sykesville,Maryland,USA,39.365992,-76.968874,nominatim,precise
+Syracuse,New York,USA,43.048122,-76.147424,nominatim,precise
+Szeged,,Hungary,46.254631,20.148602,nominatim,precise
+Tallahassee,Florida,USA,30.438083,-84.280933,nominatim,precise
+Talmage,California,USA,39.133227,-123.167782,nominatim,precise
+Tarrytown,New York,USA,41.076208,-73.858746,nominatim,precise
+Taunton,Massachusetts,USA,41.901926,-71.093148,nominatim,precise
+Temple,Texas,USA,31.098375,-97.342956,nominatim,precise
+Terminal Island,California,USA,33.745681,-118.262892,nominatim,precise
+Terre Haute,Indiana,USA,39.466702,-87.413912,nominatim,precise
+Tewksbury,Massachusetts,USA,42.610648,-71.234225,nominatim,precise
+The Hague,,Netherlands,52.079984,4.311346,nominatim,precise
+Thiells,New York,USA,41.206764,-74.012620,nominatim,precise
+Timberville,Virginia,USA,38.639007,-78.773911,nominatim,precise
+Tokyo,,Japan,35.676860,139.763895,nominatim,precise
+Toledo,Ohio,USA,41.652914,-83.537817,nominatim,precise
+Topeka,Kansas,USA,39.049011,-95.677556,nominatim,precise
+Toronto,Ontario,Canada,43.653482,-79.383935,nominatim,precise
+Towson,Maryland,USA,39.396459,-76.614815,nominatim,precise
+Traverse City,Michigan,USA,44.760648,-85.616598,nominatim,precise
+Trenton,New Jersey,USA,40.220307,-74.765900,nominatim,precise
+Trudeau,New York,USA,44.342273,-74.121266,nominatim,precise
+Tucson,Arizona,USA,32.222876,-110.974847,nominatim,precise
+Turin,,Italy,45.067755,7.682489,nominatim,precise
+Tuscaloosa,Alabama,USA,33.209561,-87.567526,nominatim,precise
+Twillingate,Newfoundland,Newfoundland,49.648931,-54.764172,nominatim,approximate
+Uniontown,Pennsylvania,USA,39.900937,-79.725931,nominatim,precise
+Unionville,Virginia,USA,38.265107,-77.956344,nominatim,precise
+University of Chattanooga,Tennessee,USA,35.047090,-85.298257,nominatim,precise
+Upland,Indiana,USA,40.475597,-85.494417,nominatim,precise
+Urbana,Illinois,USA,40.111717,-88.207301,nominatim,precise
+Utica,New York,USA,43.100903,-75.232664,nominatim,precise
+Utrecht,,Netherlands,52.090701,5.121563,nominatim,precise
+Valhalla,New York,USA,41.075213,-73.775006,nominatim,precise
+Vermillion,South Dakota,USA,42.779527,-96.929101,nominatim,precise
+Vineland,New Jersey,USA,39.486278,-75.025426,nominatim,precise
+Waco,Texas,USA,31.549190,-97.147463,nominatim,precise
+Wake Forest,North Carolina,USA,35.980314,-78.510373,nominatim,precise
+Waltham,Massachusetts,USA,42.376238,-71.235564,nominatim,precise
+Ward's Island,New York,USA,43.072853,-76.175529,nominatim,precise
+Warren,Pennsylvania,USA,41.811960,-79.265445,nominatim,precise
+Warud (Berar),,India,21.471406,78.282880,nominatim_corrected,precise
+Warwick,,England,52.282138,-1.590559,nominatim,precise
+Washington,District of Columbia,USA,38.895098,-77.036385,nominatim,precise
+"Washington, D.C.",,USA,38.895098,-77.036385,nominatim,precise
+"Washington, D.C.",District of Columbia,USA,38.895098,-77.036385,nominatim,precise
+Waterbury,Vermont,USA,44.337921,-72.756380,nominatim,precise
+Watertown,Massachusetts,USA,42.365258,-71.184323,nominatim,precise
+Watkins Glen,New York,USA,42.381056,-76.870578,nominatim,precise
+Wauwatosa,Wisconsin,USA,43.049412,-88.007927,nominatim,precise
+Waverly,Iowa,USA,42.725845,-92.474603,nominatim,precise
+Wellesley,Massachusetts,USA,42.296486,-71.292557,nominatim,precise
+West Concord,Massachusetts,USA,42.456686,-71.394232,nominatim,precise
+West Coxsackie,New York,USA,42.360640,-73.816792,nominatim,precise
+Westchester County,New York,USA,41.176314,-73.790755,nominatim,precise
+Westerville,Ohio,USA,40.126139,-82.929529,nominatim,precise
+Weston,West Virginia,USA,39.038427,-80.467313,nominatim,precise
+Westport,Connecticut,USA,41.141486,-73.357895,nominatim,precise
+Westwood,Massachusetts,USA,42.218691,-71.223383,nominatim,precise
+White Plains,New York,USA,41.033986,-73.762910,nominatim,precise
+Williamsburg,Virginia,USA,37.270879,-76.707404,nominatim,precise
+Wilmington,Delaware,USA,39.745947,-75.546589,nominatim,precise
+Wingdale,New York,USA,41.637366,-73.566565,nominatim,precise
+Winnipeg,Manitoba,Canada,49.895537,-97.138458,nominatim,precise
+Woods Hole,Massachusetts,USA,41.523875,-70.669402,nominatim,precise
+Worcester,Massachusetts,USA,42.262562,-71.801888,nominatim,precise
+Worthington,Ohio,USA,40.093094,-83.017959,nominatim,precise
+Wrentham,Massachusetts,USA,42.066765,-71.328111,nominatim,precise
+Wuhan,,China,30.578891,114.292120,nominatim,precise
+Würzburg,,Germany,49.778036,9.943477,nominatim,precise
+Yankton,South Dakota,USA,42.871294,-97.396701,nominatim,precise
+Yellow Springs,Ohio,USA,39.804543,-83.892523,nominatim,precise
+York,,England,53.965658,-1.074305,nominatim,approximate
+Youngstown,Ohio,USA,41.103579,-80.652016,nominatim,precise
+Zurich,,Switzerland,47.374449,8.541042,nominatim,precise
+Omaha,Nebraska,USA,41.2587459,-95.9383758,nominatim,precise
+San Diego,California,USA,32.7174202,-117.1627720,nominatim,precise
+Brookline,Massachusetts,USA,42.3329180,-71.1187829,nominatim,precise
+Champaign,Illinois,USA,40.1164841,-88.2430932,nominatim,precise
+Lakeland,Kentucky,USA,38.2703483,-85.5541270,nominatim,precise
+Palm Beach,Florida,USA,26.6279798,-80.4494174,nominatim,approximate
+Copenhagen,,Denmark,55.6867243,12.5700724,nominatim,precise
+Oswego,New York,USA,43.4112973,-76.1279841,nominatim,approximate
+Atlantic City,New Jersey,USA,39.3642852,-74.4229351,nominatim,precise
+Fort Worth,Texas,USA,32.7531770,-97.3327459,nominatim,precise
+Lyon,,France,45.7578137,4.8320114,nominatim,precise
+Norfolk,Virginia,USA,36.8493695,-76.2899539,nominatim,precise
+Butte,Montana,USA,46.0131505,-112.5365080,nominatim,precise
+Bel Air,Maryland,USA,39.5797515,-78.8531894,nominatim,approximate
+Lancaster,Pennsylvania,USA,40.0379958,-76.3056707,nominatim,precise
+Winnetka,Illinois,USA,42.1080703,-87.7365286,nominatim,precise
+Montgomery,Alabama,USA,32.3777111,-86.3090775,nominatim,precise
+Walla Walla,Washington,USA,46.2055155,-118.5174284,nominatim,approximate
+Boulder,Colorado,USA,40.0149856,-105.2705450,nominatim,precise
+Winston-Salem,North Carolina,USA,36.0998131,-80.2440518,nominatim,precise
+Alexandria,Virginia,USA,38.8051095,-77.0470229,nominatim,precise
+Rome,,Italy,41.8933203,12.4829321,nominatim,precise
+El Paso,Texas,USA,31.7601001,-106.4870476,nominatim,precise
+Elyria,Ohio,USA,41.3673191,-82.1073583,nominatim,precise
+Hamilton,Ontario,Canada,43.2560802,-79.8728583,nominatim,precise
+Martinsburg,West Virginia,USA,39.4562528,-77.9639604,nominatim,precise
+Greensboro,North Carolina,USA,36.0726355,-79.7919754,nominatim,precise
+Shanghai,,China,31.2312707,121.4700152,nominatim,approximate
+Breslau,,Germany,52.5127572,13.3304368,nominatim,approximate
+Fairfax,Virginia,USA,38.8462236,-77.3063733,nominatim,precise
+Peekskill,New York,USA,41.2898110,-73.9204922,nominatim,precise
+La Salle,Illinois,USA,41.3333679,-89.0917497,nominatim,precise
+Breslau,,Poland,51.1089776,17.0326689,nominatim,precise
+Bala-Cynwyd,Pennsylvania,USA,40.0086075,-75.2355680,nominatim,precise
+Havana,,Cuba,23.1353050,-82.3589631,nominatim,precise
+West Palm Beach,Florida,USA,26.7153640,-80.0532942,nominatim,precise
+Waukesha,Wisconsin,USA,43.0622536,-88.3123889,nominatim,approximate
+Compton,California,USA,33.8949270,-118.2266240,nominatim,precise
+New Rochelle,New York,USA,40.9115386,-73.7826363,nominatim,precise
+Charlotte,North Carolina,USA,35.2272086,-80.8430827,nominatim,precise
+Petersburg,Virginia,USA,37.2279280,-77.4019268,nominatim,precise
+Hampstead,New York,USA,42.8365956,-73.7595965,nominatim,approximate
+Nancy,,France,48.6937223,6.1834097,nominatim,precise
+South Pasadena,California,USA,34.1133062,-118.1478291,nominatim,precise
+Kinston,North Carolina,USA,35.2626635,-77.5816353,nominatim,precise
+Sassari,,Italy,40.7234746,8.5612674,nominatim,precise
+Mount Vernon,New York,USA,40.9125085,-73.8386504,nominatim,precise
+Lucerne,,Switzerland,47.0521440,8.3058123,nominatim,precise
+Saint John,New Brunswick,Canada,45.2727640,-66.0627914,nominatim,precise
+Saranac Lake,New York,USA,44.3296606,-74.1311198,nominatim,precise
+Santa Monica,California,USA,34.0194704,-118.4912270,nominatim,precise
+Lima,,Peru,-12.0459808,-77.0305912,nominatim,precise
+Great Barrington,Massachusetts,USA,42.1939364,-73.3627730,nominatim,precise
+Kansas City,Kansas,USA,39.1134562,-94.6264970,nominatim,precise
+Port Deposit,Maryland,USA,39.6029087,-76.1132172,nominatim,precise
+Hopkinsville,Kentucky,USA,36.8657852,-87.4894120,nominatim,precise
+Ridgewood,New Jersey,USA,40.9796683,-74.1194403,nominatim,precise
+Chestertown,Maryland,USA,39.2089986,-76.0666126,nominatim,precise
+Spencer,Iowa,USA,43.1415519,-95.1477536,nominatim,precise
+Cape Codd,Massachusetts,USA,,,nominatim,unresolved
+Gstaad,,Switzerland,46.4721619,7.2887480,nominatim,precise
+Bengal,,India,22.9964948,87.6855882,nominatim,approximate
+Santa Paula,California,USA,34.3541659,-119.0592705,nominatim,precise
+Paris,Kentucky,USA,38.2132087,-84.2492072,nominatim,precise
+El Cerrito,California,USA,37.9154056,-122.3014110,nominatim,precise
+San Gabriel,California,USA,34.0990995,-118.1085554,nominatim,precise
+Park Ridge,Illinois,USA,42.0112329,-87.8406031,nominatim,precise
+Oakland,Maryland,USA,39.4099097,-79.4062658,nominatim,precise
+Conway,South Carolina,USA,33.8360035,-79.0478143,nominatim,precise
+Harrodsburg,Kentucky,USA,37.7622980,-84.8432852,nominatim,precise
+Marion,Ohio,USA,40.5885271,-83.1895249,nominatim,approximate
+Abington,Pennsylvania,USA,40.1143540,-75.1216878,nominatim,precise
+Kassel,,Germany,51.3157833,9.4978479,nominatim,precise
+Sioux City,Iowa,USA,42.4966815,-96.4058782,nominatim,precise
+Ellicott City,Maryland,USA,39.2757359,-76.8317417,nominatim,approximate
+Douglaston,New York,USA,40.7683580,-73.7492477,nominatim,approximate
+Ciudad Trujillo,,Dominican Republic,18.4713858,-69.8918436,nominatim_2026-10-19_ruled,precise
+Ironwood,Michigan,USA,46.4555673,-90.1684371,nominatim,precise
+Miami,Florida,USA,25.7741566,-80.1935973,nominatim,precise
+Seguin,Texas,USA,29.5688411,-97.9647269,nominatim,precise
+Jacksonville,Indiana,USA,40.5649125,-79.2990380,nominatim,approximate
+Croton-on-Hudson,New York,USA,41.2088215,-73.8905175,nominatim,precise
+Silver Lane,Connecticut,USA,41.7625541,-72.6283284,nominatim,approximate
+Saint Paul,Minnesota,USA,44.9497487,-93.0931028,nominatim,precise
+Loiret,,France,47.9138725,2.3075036,nominatim,approximate
+Kensett,Iowa,USA,43.3545702,-93.2100129,nominatim,precise
+Pooler,Georgia,USA,32.1158983,-81.2495131,nominatim,precise
+Herisau,,Switzerland,47.3855500,9.2787571,nominatim,precise
+Danville,Virginia,USA,36.5879877,-79.3916713,nominatim,precise
+Roanoke,Virginia,USA,37.2709730,-79.9414313,nominatim,precise
+York,Pennsylvania,USA,39.9624930,-76.7276989,nominatim,precise
+Cheraw,South Carolina,USA,34.6976564,-79.8833971,nominatim,precise
+Lenox,Massachusetts,USA,42.3568223,-73.2850851,nominatim,precise
+Concord,New Hampshire,USA,43.2071780,-71.5374760,nominatim,precise
+Toronto,,Canada,43.6534817,-79.3839347,nominatim,precise
+Parkersburg,West Virginia,USA,39.2667309,-81.5620755,nominatim,precise
+Saarbrücken,,Germany,49.2343620,6.9963790,nominatim,precise
+Staatsburg,New York,USA,41.8528601,-73.9196072,nominatim,approximate
+Ruschlikon,,Switzerland,47.3074650,8.5546421,nominatim,precise
+Huron,South Dakota,USA,44.3630800,-98.2143880,nominatim,precise
+Rotterdam,,Netherlands,51.9244424,4.4777500,nominatim,precise
+Jacks Mountain,Pennsylvania,USA,40.7971660,-77.2745062,nominatim,approximate
+Black Lake,Pennsylvania,USA,41.8196095,-76.4329671,nominatim,approximate
+Indiana,Iowa,USA,41.2044445,-93.0252027,nominatim,precise
+Norfolk,Nebraska,USA,42.0283379,-97.4169964,nominatim,precise
+Milan,,Italy,45.4641943,9.1896346,nominatim,precise
+Gheel,,Belgium,51.1610826,4.9903187,nominatim_2026-10-19_ruled,precise
+Hadlyne Ferry,Connecticut,USA,41.4203766,-72.4064743,nominatim_2026-10-19_ruled,precise
+Little Silver,New Jersey,USA,40.3367769,-74.0470837,nominatim,precise
+Chambersburg,Pennsylvania,USA,39.9375112,-77.6612586,nominatim,precise
+Malone,Florida,USA,30.9576862,-85.1621527,nominatim,precise
+Falls View,Ontario,Canada,43.6594108,-79.5033618,nominatim,approximate
+North Little Rock,Arkansas,USA,34.7695360,-92.2670941,nominatim,precise
+Montclair,New Jersey,USA,40.8164458,-74.2210643,nominatim,precise
+Shelby,North Carolina,USA,35.2923513,-81.5356463,nominatim,precise
+March Field,California,USA,33.9000176,-117.2550396,nominatim,precise
+Kearny,New Jersey,USA,40.7684342,-74.1454214,nominatim,precise
+Fairbault,Minnesota,USA,44.2949637,-93.268827,nominatim_2026-10-19_ruled,precise
+Davidsville,Pennsylvania,USA,40.2345115,-78.9346424,nominatim,approximate
+Burlington,Indiana,USA,40.4803144,-86.3947188,nominatim,precise
+Pottsville,Pennsylvania,USA,40.6851324,-76.1953701,nominatim,precise
+Palm Springs,California,USA,33.8246269,-116.5403030,nominatim,precise
+Elkridge,Maryland,USA,39.1938632,-76.7420903,nominatim,approximate
+Fremont,Ohio,USA,41.3473413,-83.1134972,nominatim,precise
+New Milford,New Hampshire,USA,42.8251373,-71.6203461,nominatim,approximate
+Colman,South Dakota,USA,43.9824720,-96.8144970,nominatim,precise
+Helsinki,,Finland,60.1666204,24.9435408,nominatim,precise
+Bridgewater,New Hampshire,USA,43.6385600,-71.7366030,nominatim,precise
+Paoli,Indiana,USA,38.5561663,-86.4683210,nominatim,precise
+Pendelton,Oregon,USA,45.4822858,-122.7367797,nominatim,approximate
+Ryswyk,,Netherlands,,,nominatim,unresolved
+New Sharon,Iowa,USA,41.4697362,-92.6514305,nominatim,precise
+Tahlweil,,Switzerland,,,nominatim,unresolved
+Mount Ayr,Iowa,USA,40.7145873,-94.2381367,nominatim,precise
+Potsdam,,Germany,52.4009309,13.0591397,nominatim,precise
+Tulsa,Oklahoma,USA,36.1563122,-95.9927516,nominatim,precise
+Wellsville,New York,USA,42.1217938,-77.9480013,nominatim,precise
+Whitby,Ontario,Canada,43.8798200,-78.9421751,nominatim,precise
+New Windsor,Maryland,USA,39.5420455,-77.1080376,nominatim,precise
+Montefiore,Not Listed,USA,,,nominatim,unresolved
+Sewickley,Pennsylvania,USA,40.5403417,-80.1805269,nominatim,precise
+Gersan,,Switzerland,,,nominatim,unresolved
+Newburg,New York,USA,42.6931172,-78.1197318,nominatim,precise
+Lufkin,Texas,USA,31.3386242,-94.7288558,nominatim,precise
+Leonia,New Jersey,USA,40.8617353,-73.9880495,nominatim,precise
+Sabillasville,Maryland,USA,39.6967915,-77.4518741,nominatim,approximate
+Warren,Rhode Island,USA,41.7303794,-71.2825494,nominatim,precise
+Chelsea,Massachusetts,USA,42.3912241,-71.0369301,nominatim,precise
+Port Huron,Michigan,USA,42.9760854,-82.4333742,nominatim,precise
+Königsberg,Prussia,Germany,54.7046485,20.4565666,nominatim_2026-10-19_ruled,precise
+New Athens,Ohio,USA,40.1848122,-80.9956714,nominatim,precise
+Pinehurst,North Carolina,USA,35.1951981,-79.4692796,nominatim,precise
+Monterey,California,USA,36.2231079,-121.3877420,nominatim,approximate
+Yancey Mills,Virginia,USA,38.0468638,-78.7250796,nominatim,precise
+Huntsville,Alabama,USA,34.7298470,-86.5859011,nominatim,precise
+Beach Haven,New Jersey,USA,39.5629516,-74.2405522,nominatim,precise
+Hunedoara,,Romania,45.7954068,22.9452430,nominatim,approximate
+Dorchester,Massachusetts,USA,42.2973205,-71.0744952,nominatim,precise
+Lund,,Sweden,55.7029296,13.1929449,nominatim,precise
+Philomath,Oregon,USA,44.5400013,-123.3676130,nominatim,precise
+Monrovia,California,USA,34.1483499,-118.0014517,nominatim,precise
+Columbia,North Carolina,USA,35.9176633,-76.2521521,nominatim,precise
+Lewiston,Maryland,USA,39.0287206,-76.9599754,nominatim,precise
+Arcola,Virginia,USA,38.9441265,-77.5379082,nominatim,approximate
+Bay Head,New Jersey,USA,40.0717828,-74.0543036,nominatim,precise
+Blackshear,Georgia,USA,31.3042798,-82.2404922,nominatim,precise
+Meadows of Dan,Virginia,USA,36.7392585,-80.3979573,nominatim,approximate
+Sumter,South Carolina,USA,33.9204354,-80.3414693,nominatim,precise
+Govans,Maryland,USA,39.3594835,-76.6099581,nominatim,precise
+Huntington Beach,California,USA,33.6783336,-118.0000160,nominatim,precise
+Street,Maryland,USA,39.6689941,-76.3794052,nominatim,precise
+Intervale,New Hampshire,USA,44.0744212,-71.1399508,nominatim,precise
+"Hagley, Worcestershire",,England,52.4229627,-2.1416743,nominatim,precise
+Ontario,Virginia,USA,36.9896600,-78.4842923,nominatim,precise
+East Providence,Rhode Island,USA,41.8194081,-71.3762570,nominatim,precise
+Chevy Chase,Maryland,USA,38.9813699,-77.0849245,nominatim,precise
+Hastings,Minnesota,USA,44.7426933,-92.8518697,nominatim,precise
+Piedmont,West Virginia,USA,39.4803706,-79.0478073,nominatim,precise
+Moscow,Idaho,USA,46.7323875,-117.0001650,nominatim,precise
+Burnley,,England,53.7907262,-2.2439196,nominatim,precise
+Easley,South Carolina,USA,34.8269276,-82.5817053,nominatim,precise
+Spencer,Massachusetts,USA,42.2436316,-71.9934879,nominatim,precise
+Columbus,Georgia,USA,32.4610708,-84.9880449,nominatim,precise
+Davidson,North Carolina,USA,35.7902384,-80.2115053,nominatim,approximate
+Flushing,New York,USA,40.7654301,-73.8174291,nominatim,approximate
+Springfield,New Jersey,USA,40.7109107,-74.3099398,nominatim,precise
+Oldenburg,,Germany,53.1389753,8.2146017,nominatim,precise
+Santa Ana,California,USA,33.7494951,-117.8732210,nominatim,precise
+Rheinau,,Germany,48.6610699,7.9383334,nominatim,precise
+Zumbrota,Minnesota,USA,44.2939669,-92.6689143,nominatim,precise
+Drexel Hill,Pennsylvania,USA,39.9483282,-75.3068878,nominatim,approximate
+Bernardsville,New Jersey,USA,40.7186805,-74.5692273,nominatim,precise
+Coatsville,Pennsylvania,USA,39.9831616,-75.8238355,nominatim_2026-10-19_ruled,precise
+Oxford,North Carolina,USA,36.3107004,-78.5908345,nominatim,precise
+Enterprise,Oregon,USA,45.4258114,-117.2780120,nominatim,precise
+Chiba,,Japan,35.5493990,140.2647303,nominatim,approximate
+Cumberland,Maryland,USA,39.6526498,-78.7623830,nominatim,precise
+Florence,South Carolina,USA,34.1984435,-79.7671658,nominatim,precise
+Red Springs,North Carolina,USA,34.8151580,-79.1837649,nominatim,precise
+Hoboken,New Jersey,USA,40.7433066,-74.0323752,nominatim,precise
+Quakertown,Pennsylvania,USA,40.4417682,-75.3415667,nominatim,precise
+Hot Springs,Arkansas,USA,34.5038393,-93.0552437,nominatim,precise
+Athol,Massachusetts,USA,42.5940010,-72.2268141,nominatim,precise
+Santiago,,Chile,-33.4376995,-70.6510671,nominatim,precise
+Gary,Indiana,USA,41.6045061,-87.3373495,nominatim,approximate
+Heidelberg,,Germany,49.4093582,8.6947240,nominatim,precise
+Randall's Island,New York,USA,40.7942317,-73.9243418,nominatim,approximate
+Hastings-on-Hudson,New York,USA,40.9946622,-73.8785922,nominatim,precise
+Decatur,Illinois,USA,39.8454163,-88.9524151,nominatim,precise
+Fargo,North Dakota,USA,46.8772290,-96.7898210,nominatim,precise
+Ellis Island,New York,USA,40.6985936,-74.0420135,nominatim,approximate
+Martinsville,Indiana,USA,39.4278253,-86.4283280,nominatim,precise
+Düsseldorf,,Germany,51.2254018,6.7763137,nominatim,precise
+Elkins,West Virginia,USA,38.9259270,-79.8466552,nominatim,precise
+Norton,Maryland,USA,39.0285455,-77.2158104,nominatim,approximate
+Conroe,Texas,USA,30.3118769,-95.4560512,nominatim,precise
+Gladwyne Colony,Pennsylvania,USA,,,nominatim,unresolved
+Tuskagee,Alabama,USA,,,nominatim,unresolved
+Demarest,New Jersey,USA,40.9573205,-73.9634708,nominatim,precise
+Spring Valley,Ohio,USA,39.6098717,-84.0081543,nominatim,precise
+Jackson,Michigan,USA,42.2416466,-84.4255890,nominatim,approximate
+Tyringham,Massachusetts,USA,42.2457687,-73.2040211,nominatim,precise
+Griesalp,,Switzerland,46.5474943,7.7620596,nominatim,precise
+Altoona,Pennsylvania,USA,40.5193586,-78.3968299,nominatim,precise
+Germantown,Pennsylvania,USA,40.0358445,-75.1746799,nominatim,approximate
+Keyser,West Virginia,USA,39.4409277,-78.9739156,nominatim,precise
+Coconut Grove,Florida,USA,25.7126013,-80.2569947,nominatim,approximate
+Shenandoah,Virginia,USA,38.8565590,-78.5890893,nominatim,approximate
+Morris Plains,New Jersey,USA,40.8221007,-74.4811234,nominatim,precise
+South Hope,Maine,USA,44.2145226,-69.1917086,nominatim,approximate
+Chickamanga,Georgia,USA,,,nominatim,unresolved
+Reading,Pennsylvania,USA,40.3353450,-75.9279495,nominatim,precise
+Lincoln Park,Michigan,USA,42.2505943,-83.1785361,nominatim,precise
+Blois,,France,47.5876861,1.3337639,nominatim,precise
+Barcelona,,Spain,41.3825802,2.1770730,nominatim,precise
+Middletown,Maryland,USA,39.4437567,-77.5454038,nominatim,precise
+Greenup,Illinois,USA,39.2478159,-88.1633719,nominatim,precise
+Scituate Harbor,Maine,USA,42.1924492,-70.7261966,nominatim_2026-10-19_ruled,precise
+Rumlang,,Switzerland,47.4507163,8.5299122,nominatim,precise
+Georgetown,Illinois,USA,39.9753144,-87.6358546,nominatim,precise
+"Germantown, Philadelphia",Pennsylvania,USA,40.0358445,-75.1746799,nominatim,approximate
+Orange Park,Florida,USA,30.1654707,-81.7016346,nominatim,precise
+Riverdale,New York,USA,40.9005600,-73.9063900,nominatim,approximate
+St. Andrew's,,Scotland,56.8186838,-5.1087899,nominatim,approximate
+Afton,Oklahoma,USA,36.6939077,-94.9628672,nominatim,precise
+Selinsgrove,Pennsylvania,USA,40.7993524,-76.8619072,nominatim,precise
+Minden,Nebraska,USA,40.4985164,-98.9476854,nominatim,precise
+Shelbyville,Indiana,USA,39.5214373,-85.7769238,nominatim,precise
+Hartland,Connecticut,USA,41.9962060,-72.9795488,nominatim,precise
+Marcus Hook,Pennsylvania,USA,39.8194467,-75.4186608,nominatim,precise
+Iola,Kansas,USA,37.9244799,-95.3999814,nominatim,precise
+Ilderton,Ontario,Canada,43.0812001,-81.3751432,nominatim,precise
+Chaflin,Kansas,USA,38.525011,-98.5336841,nominatim_2026-10-19_ruled,precise
+Bristol,Pennsylvania,USA,40.1229002,-74.8644706,nominatim,precise
+Smyrna,Georgia,USA,33.8838870,-84.5147454,nominatim,precise
+Marion,Massachusetts,USA,41.7001043,-70.7628129,nominatim,precise
+Scarsdale,New York,USA,40.9885221,-73.8085608,nominatim,precise
+Helsingfors,,Sweden,64.5565021,18.6944505,nominatim,approximate
+Chatham,Ontario,Canada,42.4057219,-82.1853837,nominatim,precise
+Lansdowne,Pennsylvania,USA,39.9381682,-75.2718507,nominatim,precise
+Woodstock,Vermont,USA,43.6247646,-72.5189791,nominatim,precise
+Southern Pines,North Carolina,USA,35.1740471,-79.3922539,nominatim,precise
+Savannah,Georgia,USA,32.0790074,-81.0921335,nominatim,precise
+Alton,Illinois,USA,38.8908583,-90.1843091,nominatim,precise
+Anna,Illinois,USA,37.4603274,-89.2470282,nominatim,precise
+Maben,West Virginia,USA,37.6387248,-81.3939921,nominatim,precise
+Wiesbaden,,Germany,50.0820384,8.2416556,nominatim,precise
+South India,,India,17.3615965,78.4276746,nominatim,approximate
+Pittsburg,Kansas,USA,37.4108841,-94.7049600,nominatim,precise
+Pantano,Arizona,USA,31.9995262,-110.5800789,nominatim,precise
+Ramona,California,USA,33.0472806,-116.8776005,nominatim,approximate
+Beverly Hills,California,USA,34.0696501,-118.3963062,nominatim,precise
+Hiram,Ohio,USA,41.3125550,-81.1437100,nominatim,precise
+Huntington,New York,USA,40.8681540,-73.4256760,nominatim,precise
+"Soncy, Pembroke",,Bermuda,32.3016221,-64.7900055,nominatim_2026-10-19,approximate
+Spokane,Washington,USA,47.6571934,-117.4235100,nominatim,precise
+Fluentern,,Switzerland,47.3767769,8.5587745,nominatim_2026-10-19_ruled,precise
+Winn,Michigan,USA,43.5233638,-84.9016854,nominatim,precise
+Plymouth,,England,50.3714122,-4.1424451,nominatim,precise
+"Homewood Nursing Home, Catonsville",Maryland,USA,39.272050,-76.731846,nominatim_2026-10-19,precise
+Karlsruhe,,Germany,49.0068705,8.4034195,nominatim,precise
+Woodbrook,Maryland,USA,39.3791603,-76.6262491,nominatim,approximate
+Clifton,Illinois,USA,40.9353109,-87.9344851,nominatim,precise
+Solothurn,,Switzerland,47.3187400,7.6698284,nominatim,approximate
+Lyons,Iowa,USA,41.8881875,-90.1695292,nominatim,approximate
+Lake City,Florida,USA,30.1894252,-82.6394803,nominatim,precise
+Fort Plain,New York,USA,42.9314616,-74.6226425,nominatim,precise
+Wingate,North Carolina,USA,34.9843176,-80.4492319,nominatim,precise
+North Madison,Indiana,USA,38.7678370,-85.3966250,nominatim,precise
+Wadhams,New York,USA,44.2299356,-73.4605328,nominatim,precise
+Wien,,Germany,47.7767011,12.7225516,nominatim,precise
+Dundee,,Scotland,56.4605938,-2.9701900,nominatim,precise
+Willard,New York,USA,42.6821671,-76.8686780,nominatim,precise
+Lewiston,Maine,USA,44.0990717,-70.2177099,nominatim,precise
+Greensville,South Carolina,USA,34.851354,-82.3984882,nominatim_2026-10-19_ruled,precise
+Winnebago,Wisconsin,USA,44.0697014,-88.6516527,nominatim,approximate
+Constantinople/Istanbul,,Turkey,41.0122147,28.9781940,nominatim,approximate
+Tarrytown-on-Hudson,New York,USA,41.0497745,-73.8579229,nominatim,approximate
+Hollywood,Florida,USA,26.0112014,-80.1494901,nominatim,precise
+Carlinville,Illinois,USA,39.2797699,-89.8817662,nominatim,precise
+Katonah,New York,USA,41.2558715,-73.6847453,nominatim,approximate
+Dundalk,Maryland,USA,39.2624351,-76.4870585,nominatim,approximate
+Hamburg,New York,USA,42.7162930,-78.8287170,nominatim,precise
+Rosemont,Pennsylvania,USA,40.0281330,-75.3274099,nominatim,approximate
+DeLand,Florida,USA,29.0281051,-81.3034183,nominatim,precise
+San Juan,,Puerto Rico,18.3842390,-66.0534400,nominatim,approximate
+Salem,Massachusetts,USA,42.5195292,-70.8967226,nominatim,precise
+Logan,Utah,USA,41.7313063,-111.8349140,nominatim,precise
+Valdese,North Carolina,USA,35.7431562,-81.5633738,nominatim,precise
+Ingleside,Nebraska,USA,40.5800138,-98.4442284,nominatim,precise
+Atchinson,Kansas,USA,39.6372887,-95.4592482,nominatim,approximate
+Ghent,,Belgium,51.0538286,3.7250121,nominatim,precise
+Dearborn,Michigan,USA,42.3222599,-83.1763145,nominatim,precise
+Herscher,Illinois,USA,41.0495316,-88.0962100,nominatim,precise
+Narberth,Pennsylvania,USA,40.0072600,-75.2624168,nominatim,precise
+East Aurora,New York,USA,42.7689141,-78.6177611,nominatim,precise
+Palo Alto,California,USA,37.4443293,-122.1598465,nominatim,precise
+Riverside,California,USA,33.9824949,-117.3742380,nominatim,precise
+Montecito,California,USA,34.4366626,-119.6320753,nominatim,precise
+Gadsden,Alabama,USA,34.0128323,-86.0030251,nominatim,precise
+New Freedom,Pennsylvania,USA,39.7378811,-76.7013609,nominatim,precise
+Wirttenberg,,Germany,,,nominatim,unresolved
+Monkton,Maryland,USA,39.5787164,-76.6155252,nominatim,precise
+Haifa,,Palestine,32.8184911,34.9988504,nominatim,approximate
+Baldwinsville,Massachusetts,USA,42.6609455,-72.0414837,nominatim,approximate
+Banning,California,USA,33.9255685,-116.8752890,nominatim,precise
+Bromley,,England,51.4028046,0.0148142,nominatim,precise
+Mendota,Illinois,USA,41.5472547,-89.1175852,nominatim,precise
+Marion,South Carolina,USA,34.0572007,-79.3987578,nominatim,approximate
+Haddonsfield,New Jersey,USA,39.891502,-75.037671,nominatim_2026-10-19_ruled,precise
+Somerset,Virginia,USA,38.2076332,-78.2180594,nominatim,precise
+Silver Spring,Maryland,USA,38.9997621,-77.0240371,nominatim,approximate
+Troy,New York,USA,42.7284117,-73.6917878,nominatim,precise
+Moundsville,West Virginia,USA,39.9204250,-80.7432124,nominatim,precise
+Hampton,Pennsylvania,USA,39.9279215,-77.0593951,nominatim,approximate
+Cape May,New Jersey,USA,39.1765386,-74.8012119,nominatim,approximate
+Bristol,Virginia,USA,36.5959685,-82.1885009,nominatim,precise
+Newcastle,California,USA,38.8670665,-121.1306947,nominatim,approximate
+Bainbridge,New York,USA,42.2935152,-75.4792592,nominatim,precise
+Fredericksburg,Virginia,USA,38.3001159,-77.4571472,nominatim,precise
+Davenport,Iowa,USA,41.5224692,-90.5756401,nominatim,precise
+Perth Amboy,New Jersey,USA,40.5133218,-74.2724241,nominatim,precise
+Mount Kisco,New York,USA,41.2042616,-73.7270761,nominatim,precise
+Shelburne,Ontario,Canada,44.0784730,-80.2034310,nominatim,precise
+Cos Cob,Connecticut,USA,41.0510193,-73.5919491,nominatim,approximate
+Milledgeville,Georgia,Malta,,,nominatim,unresolved
+Glenwood Springs,Colorado,USA,39.5466381,-107.3246941,nominatim,precise
+Relay,Maryland,USA,39.2278849,-76.7030255,nominatim,precise
+Ipswich,,England,52.0579324,1.1528095,nominatim,precise
+Rostov-on-Don,,U.S.S.R.,47.2610441,39.7249086,nominatim,approximate
+White Sulfur Springs,Virginia,USA,37.7965149,-80.2975734,nominatim_2026-10-19_ruled,precise
+Thurgau,,Switzerland,47.5859649,9.1428769,nominatim,approximate
+Duluth,Minnesota,USA,46.7838287,-92.1052679,nominatim,precise
+Taihoku,,Formosa,25.1274223,121.4717407,nominatim,approximate
+Callender,Ontario,Canada,44.5632407,-78.0931173,nominatim,approximate
+Schnectady,New York,USA,40.6630235,-73.9346149,nominatim,approximate
+Lewisburg,Pennsylvania,USA,40.9645337,-76.8847639,nominatim,precise
+Epping,North Dakota,USA,48.2791887,-103.3571326,nominatim,precise
+Clearwater,Florida,USA,27.9658533,-82.8001026,nominatim,precise
+Furman,Alabama,USA,32.0068132,-86.9669280,nominatim,precise
+Paradox,New York,USA,43.8914481,-73.6456827,nominatim,precise
+Saginaw,Michigan,USA,43.4200387,-83.9490365,nominatim,precise
+Orlando,Florida,USA,28.5421218,-81.3790450,nominatim,precise
+Covington,North Carolina,USA,35.1362586,-79.8475505,nominatim,precise
+Hico,Texas,USA,31.9814482,-98.0308515,nominatim,precise
+Muskogee,Oklahoma,USA,35.6630196,-95.3927706,nominatim,approximate
+Jamaica,New York,USA,40.6998350,-73.8077023,nominatim,approximate
+South Norwalk,Connecticut,USA,41.0956718,-73.4219246,nominatim,approximate
+Carney,Maryland,USA,39.4061009,-76.5285034,nominatim,approximate
+Waban,Massachusetts,USA,42.3258563,-71.2306431,nominatim,approximate
+"Clifton, Staten Island",New York,USA,40.6201041,-74.0770857,nominatim,approximate
+Zumikon,,Switzerland,47.3324061,8.6238228,nominatim,precise
+"Slough, Buckingamshire",,England,51.5111014,-0.5940682,nominatim_2026-10-19,precise
+Highland Park,Michigan,USA,42.4055981,-83.0965829,nominatim,precise
+Wetzlar,,Germany,50.5705610,8.5312450,nominatim,precise
+Baden,,Germany,53.0023496,9.0820955,nominatim,precise
+Leipzig,,Germany,51.3406321,12.3747329,nominatim,precise
+Brookwood,New York,USA,42.8275683,-73.7058273,nominatim,approximate
+Glenwood,Illinois,USA,41.5424867,-87.6022765,nominatim,precise
+Istanbul,,Turkey,41.0063810,28.9758715,nominatim,precise
+Longveau,,France,,,nominatim,unresolved
+Olivet,Michigan,USA,42.4414273,-84.9241542,nominatim,precise
+Dover,Delaware,USA,39.1581680,-75.5243682,nominatim,precise
+Grantsville,Maryland,USA,39.6991282,-79.1577212,nominatim,precise
+Vicksburg,Mississippi,USA,32.3528055,-90.8777342,nominatim,precise
+Nice,,France,43.7009358,7.2683912,nominatim,precise
+Vienna,,Austria,48.2083537,16.3725042,nominatim,precise
+Munster,,Germany,51.9625101,7.6251879,nominatim,precise
+Munich,,Germany,48.1371079,11.5753822,nominatim,precise
+Amsterdam,,Netherlands,52.3730796,4.8924534,nominatim,precise
+Edinburgh,,Scotland,55.9533456,-3.1883749,nominatim,precise
+Cologne,,Germany,50.9383610,6.9599740,nominatim,precise
+Bristol,,England,51.4430141,-2.5816622,nominatim,approximate
+Sydney,New South Wales,Australia,-33.8698439,151.2082848,nominatim,precise
+Prangins,Vaud,Switzerland,46.3947976,6.2487871,nominatim,precise
+Chickamauga,Georgia,USA,34.8711497,-85.2902472,nominatim,precise
+Thalwil,Zurich,Switzerland,47.2944325,8.5635762,nominatim,precise
+Rijswijk,South Holland,Netherlands,52.0446265,4.3188215,nominatim,precise
+Cape Cod,Massachusetts,USA,41.7987588,-69.9960655,nominatim,precise
+Gladwyne,Pennsylvania,USA,40.0397304,-75.2791788,nominatim,precise
+Bass River,Massachusetts,USA,41.6528893,-70.2036305,nominatim,precise
+Gallipolis,Ohio,USA,38.809803,-82.202369,nominatim_corrected,precise
+Tuskegee,Alabama,USA,32.4240535,-85.6908715,nominatim_2026-09-30,precise
+Göttingen,,Germany,51.532833,9.935181,nominatim_2026-10-06,precise
+Kanazawa,,Japan,36.561627,136.6568822,nominatim_2026-10-19,precise
+Fayetteville,Arkansas,USA,36.0625843,-94.1574328,nominatim_2026-10-19,precise
+Norfolk,,England,52.666667,1.0,nominatim_2026-10-19,approximate
+St. Gallen,,Switzerland,47.425618,9.3762397,nominatim_2026-10-19,precise
+Peiping,,China,39.9057136,116.3912972,nominatim_2026-10-19,precise
+Tel Aviv,,Israel,32.0852997,34.7818064,nominatim_2026-10-19,precise
+"Farnham Common, Buckinghamshire",,England,51.5591604,-0.6128141,nominatim_2026-10-19,precise
+Columbus,,USA,39.962260,-83.000707,nominatim_2026-10-19,precise
+Richmond,,USA,37.538509,-77.434280,nominatim_2026-10-19,precise
+Cooperstown,New York,USA,42.7006303,-74.924321,nominatim_2026-10-19,precise
+Cooperstown,,USA,42.7006303,-74.924321,nominatim_2026-10-19,precise
+Danville,Kentucky,USA,37.6456488,-84.7721823,nominatim_2026-10-19,precise
+Danville,,USA,37.6456488,-84.7721823,nominatim_2026-10-19,precise
+Harrington,Maine,USA,44.61931,-67.810364,nominatim_2026-10-19,precise
+Harrington,,USA,44.61931,-67.810364,nominatim_2026-10-19,precise
+Cleveland,,USA,41.499657,-81.693677,nominatim_2026-10-19,precise
+San Jose,California,USA,37.3361663,-121.890591,nominatim_2026-10-19,precise
+San Jose,,USA,37.3361663,-121.890591,nominatim_2026-10-19,precise
+Gainesville,Florida,USA,29.6519684,-82.3249846,nominatim_2026-10-19,precise
+Gainesville,,USA,29.6519684,-82.3249846,nominatim_2026-10-19,precise
+Middletown,,USA,41.562318,-72.650906,nominatim_2026-10-19,precise
+Coronado,California,USA,32.6915199,-117.1766947,nominatim_2026-10-19,precise
+Coronado,,USA,32.6915199,-117.1766947,nominatim_2026-10-19,precise
+Blue Ridge Summit,Pennsylvania,USA,39.7242616,-77.4713782,nominatim_2026-10-19,precise
+Blue Ridge Summit,,USA,39.7242616,-77.4713782,nominatim_2026-10-19,precise
+Laguna Beach,California,USA,33.5426975,-117.785366,nominatim_2026-10-19,precise
+Laguna Beach,,USA,33.5426975,-117.785366,nominatim_2026-10-19,precise
+Quincy,Illinois,USA,39.9356016,-91.4098727,nominatim_2026-10-19,precise
+Quincy,,USA,39.9356016,-91.4098727,nominatim_2026-10-19,precise
+Huntington,,USA,38.419250,-82.445154,nominatim_2026-10-19,precise
+Dresden,Ohio,USA,40.1214579,-82.0106918,nominatim_2026-10-19,precise
+Dresden,,USA,40.1214579,-82.0106918,nominatim_2026-10-19,precise
+Burlington,,USA,44.476160,-73.212906,nominatim_2026-10-19,precise
+Jasper,Indiana,USA,38.3914228,-86.9308719,nominatim_2026-10-19,precise
+Jasper,,USA,38.3914228,-86.9308719,nominatim_2026-10-19,precise
+Springfield,Ohio,USA,39.9234046,-83.810138,nominatim_2026-10-19,precise
+Springfield,,USA,39.9234046,-83.810138,nominatim_2026-10-19,precise
+Leavenworth,Kansas,USA,39.3113257,-94.922759,nominatim_2026-10-19,precise
+Leavenworth,,USA,39.3113257,-94.922759,nominatim_2026-10-19,precise
+Holyoke,Massachusetts,USA,42.2071184,-72.6075851,nominatim_2026-10-19,precise
+Holyoke,,USA,42.2071184,-72.6075851,nominatim_2026-10-19,precise
+Winesap,Washington,USA,47.7595762,-120.2000792,nominatim_2026-10-19,precise
+Winesap,,USA,47.7595762,-120.2000792,nominatim_2026-10-19,precise
+Augusta,,USA,44.314803,-69.774394,nominatim_2026-10-19,precise
+Ashville,North Carolina,USA,35.595363,-82.550841,nominatim_2026-10-19_ruled,precise
+Ashville,,USA,35.595363,-82.550841,nominatim_2026-10-19_ruled,precise
+Glen Falls,New York,USA,43.309941,-73.644447,nominatim_2026-10-19_ruled,precise
+Glen Falls,,USA,43.309941,-73.644447,nominatim_2026-10-19_ruled,precise
+Wood's Hole,Massachusetts,USA,41.523875,-70.669402,nominatim_2026-10-19_ruled,precise
+Wood's Hole,,USA,41.523875,-70.669402,nominatim_2026-10-19_ruled,precise
+Gatesburg,Illinois,USA,40.9475652,-90.3712169,nominatim_2026-10-19_ruled,precise
+Gatesburg,,USA,40.9475652,-90.3712169,nominatim_2026-10-19_ruled,precise
+Wuchan,,China,30.5566998,114.3109847,nominatim_2026-10-19_ruled,precise
+Burgholzli,,Switzerland,47.35317,8.5703856,nominatim_2026-10-19_ruled,precise
+Rizal,,Philippines,14.5774392,121.0338973,nominatim_2026-10-19_ruled,precise
+Marlboro,New Jersey,USA,40.3153877,-74.2462564,nominatim_2026-10-23_ruled,precise
+University,Mississippi,USA,34.3646125,-89.5396349,nominatim_2026-10-23_ruled,precise
+Davis,California,USA,38.5435526,-121.7390050,nominatim_2026-10-23_ruled,precise
+Clarinda,Iowa,USA,40.7389796,-95.0371027,nominatim_2026-10-23_ruled,precise
+Cambridge,Maryland,USA,38.5700533,-76.0772680,nominatim_2026-10-23_ruled,precise
+Hamilton,Ohio,USA,39.3995067,-84.5613428,nominatim_2026-10-23_ruled,precise
+Newark,New York,USA,43.0467301,-77.0952516,nominatim_2026-10-23_ruled,precise
+Santa Clara,New York,USA,44.6337270,-74.4574360,nominatim_2026-10-23_ruled,precise
+Medford,Massachusetts,USA,42.4184296,-71.1061639,nominatim_2026-10-24_ruled,precise
+Wien,,Austria,48.2083537,16.3725042,nominatim_2026-10-24_ruled,precise

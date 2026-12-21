@@ -1,0 +1,13 @@
+{
+  "_meta": {
+    "purpose": "PART 158 (Task 10) — cluster keys in tags.clusters that differ from a canonical key only by separator, case or plural, renamed at load time (js/app.js, right after v5_field_overrides; scripts/v5_loader.py for the Python builders). The v5 source files are not edited. A record left carrying both forms keeps one.",
+    "rule": "Each alias maps a key to its canonical key. people_only: true renames the key only on people (records with no node_type, i.e. extended correspondents and key contacts, or node_type INDIVIDUAL); a Series II/III institution row keeps the alias key and so stays out of the cluster.",
+    "provenance": "Researcher's ruling, 2026-10-05: Progressive Reform takes the 18 people tagged only progressive-reform (62 -> 80); the 25 Series II institution rows tagged progressive-reform keep their tag (a later question, DRIFT_WATCH section N). The other three groups add no record to any cluster the dashboard reads (every refugee-scholar and mental-hygiene-movement record already carries the canonical key; nyc-psychoanalysis is read by no surface). meyer_network_nodes.json (cluster_array) is not loaded by the dashboard and is left as it is."
+  },
+  "aliases": {
+    "progressive-reform": { "to": "progressive_reform", "people_only": true },
+    "refugee-scholar": { "to": "refugee_scholars" },
+    "mental-hygiene-movement": { "to": "mental_hygiene_movement" },
+    "NYC-psychoanalysis": { "to": "nyc-psychoanalysis" }
+  }
+}

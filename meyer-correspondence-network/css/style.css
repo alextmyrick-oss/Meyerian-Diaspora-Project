@@ -1,0 +1,4494 @@
+/* =========================================================================
+   The Meyer Correspondence Network — stylesheet
+   Aesthetic family: aligned with the Phipps Roster + Staff Conferences
+   companion dashboards (JHU navy + gold + garnet, Georgia headings, Inter
+   body, white cards on warm-grey background).
+   ========================================================================= */
+
+:root {
+  /* ---- Color palette (JHU family) ----------------------------------- */
+  --jhu:        #002D72;
+  --jhu-mid:    #003D9C;
+  --jhu-lt:     #1A4A8A;
+  --gold:       #F0B323;
+  --gold-dk:    #C8930A;
+  --gold-lt:    #FDD068;
+  --gold-bg:    #FEF6E0;
+  --garnet:     #8F001A;
+  --garnet-lt:  #B83040;
+  --garnet-bg:  #F8E4E6;
+  --sage:       #4A6741;
+  --sage-lt:    #6A9463;
+  --sage-bg:    #EBF2E8;
+  --slate:      #3D5A73;
+  --slate-lt:   #5A7E99;
+  --slate-bg:   #E8EFF4;
+  --bg:         #F2F2F0;
+  --card:       #FFFFFF;
+  --border:     #D8D4CC;
+  --border-lt:  #ECEAE6;
+  --txt:        #1A1A1A;
+  --txt-mid:    #3A3A3A;
+  --txt-muted:  #6B6B6B;
+
+  /* ---- Typography --------------------------------------------------- */
+  --font-head:  Georgia, "Times New Roman", serif;
+  --font-body:  "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-mono:  ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+
+  --shadow:     0 1px 3px rgba(0,0,0,0.06);
+  --shadow-sm:  0 1px 2px rgba(0,0,0,0.05);
+
+  --max-w:      1400px;
+  --gutter:     28px;
+
+  /* Stratum colors used in series-label badges */
+  --strat-i-bg:        #EAF0F7;  --strat-i-bd:   #002D72;  --strat-i-fg:   #002D72;
+  --strat-ii-bg:       #F1ECE0;  --strat-ii-bd:  #B58820;  --strat-ii-fg:  #7A5A14;
+  --strat-iii-bg:      #EBF2E8;  --strat-iii-bd: #4A6741;  --strat-iii-fg: #2E4530;
+  --strat-inferred-bg: #EFE6F4;  --strat-inferred-bd: #5E4E8A; --strat-inferred-fg: #3A2E5A;
+  --strat-trainee-bg:  #F8E4D9;  --strat-trainee-bd: #A05A3A; --strat-trainee-fg: #6A3A26;
+  --strat-extracted-bg:#EFEAE0;  --strat-extracted-bd:#9A958C; --strat-extracted-fg: #4A4640;
+  --strat-central-bg:  #FEF6E0;  --strat-central-bd: #F0B323; --strat-central-fg: #7A5A14;
+}
+
+/* ---- Reset ---------------------------------------------------------- */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { font-size: 15px; }
+body {
+  font-family: var(--font-body);
+  font-size: 15px;
+  line-height: 1.6;
+  color: var(--txt);
+  background: var(--bg);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  min-height: 100vh;
+}
+img { max-width: 100%; }
+a {
+  color: var(--jhu);
+  text-decoration: underline;
+  text-decoration-color: rgba(0,45,114,0.35);
+  text-underline-offset: 2px;
+}
+a:hover { text-decoration-color: var(--jhu); }
+button, input, select { font-family: var(--font-body); font-size: 14px; color: var(--txt); }
+
+/* ---- Header (3-zone JHU pattern) ------------------------------------ */
+.header-topbar {
+  background: var(--garnet);
+  padding: 6px 0;
+}
+.header-topbar-inner {
+  max-width: var(--max-w);
+  margin: 0 auto;
+  padding: 0 var(--gutter);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.header-topbar-inner span {
+  font-size: 0.68rem;
+  font-weight: 400;
+  color: rgba(255,255,255,0.85);
+  letter-spacing: 0.04em;
+}
+
+.header-identity {
+  background: var(--jhu);
+  padding: 14px 0 12px;
+  border-bottom: 3px solid var(--gold);
+}
+.header-identity-inner {
+  max-width: var(--max-w);
+  margin: 0 auto;
+  padding: 0 var(--gutter);
+}
+.header-identity-title {
+  font-family: var(--font-head);
+  font-size: 1.3rem;
+  font-style: italic;
+  color: var(--gold);
+  line-height: 1.2;
+  margin-bottom: 2px;
+}
+.header-identity-sub {
+  font-size: 0.62rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--gold);
+}
+
+.header-hero {
+  background: var(--jhu);
+  border-bottom: 3px solid var(--gold);
+}
+.header-hero-inner {
+  max-width: var(--max-w);
+  margin: 0 auto;
+  padding: 28px var(--gutter) 24px;
+}
+.header-hero h1 {
+  font-family: var(--font-head);
+  font-size: clamp(1.7rem, 3vw, 2.6rem);
+  font-weight: normal;
+  font-style: italic;
+  color: var(--gold);
+  line-height: 1.2;
+  margin-bottom: 8px;
+}
+.header-hero h1 em { color: var(--gold-lt); font-style: italic; }
+.header-hero .header-sub {
+  font-size: 0.88rem;
+  color: rgba(255,255,255,0.7);
+  max-width: 680px;
+  line-height: 1.6;
+}
+.header-hero-meta {
+  margin-top: 16px;
+  font-size: 0.7rem;
+  font-weight: 500;
+  color: rgba(255,255,255,0.55);
+  letter-spacing: 0.04em;
+}
+
+/* ---- Sticky top nav ------------------------------------------------- */
+.tabs {
+  background: var(--card);
+  border-bottom: 1px solid var(--border);
+  box-shadow: var(--shadow-sm);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+.tabs-inner {
+  max-width: var(--max-w);
+  margin: 0 auto;
+  padding: 0 var(--gutter);
+  display: flex;
+  gap: 0;
+}
+.tab-link {
+  font-family: var(--font-body);
+  font-size: 0.82rem;
+  font-weight: 400;
+  color: var(--txt-mid);
+  padding: 14px 22px;
+  border: none;
+  border-bottom: 3px solid transparent;
+  background: transparent;
+  cursor: pointer;
+  transition: color 0.15s, border-color 0.15s;
+  text-decoration: none;
+  letter-spacing: 0.01em;
+}
+.tab-link:hover { color: var(--jhu); }
+.tab-link.is-active {
+  color: var(--jhu);
+  border-bottom-color: var(--gold);
+  font-weight: 600;
+}
+/* J-2 (D3) — the bar needs about 880 px. Narrower, it stays one line at its own height and
+   scrolls sideways (snapping to the links, scroll bar hidden); js/app.js syncTabBar keeps the
+   current tab in view and fades whichever edge has more tabs beyond it. */
+@media (max-width: 900px) {
+  .tabs-inner {
+    overflow-x: auto;
+    overscroll-behavior-x: contain;
+    scroll-snap-type: x proximity;
+    scroll-padding-inline: var(--gutter);
+    scrollbar-width: none;
+  }
+  .tabs-inner::-webkit-scrollbar { display: none; }
+  .tab-link { flex: 0 0 auto; white-space: nowrap; scroll-snap-align: start; }
+  .tab-link:focus-visible { outline: 2px solid var(--jhu); outline-offset: -3px; }
+  .tabs-inner.fade-end {
+    -webkit-mask-image: linear-gradient(to left, transparent 0, #000 48px);
+            mask-image: linear-gradient(to left, transparent 0, #000 48px);
+  }
+  .tabs-inner.fade-start {
+    -webkit-mask-image: linear-gradient(to right, transparent 0, #000 48px);
+            mask-image: linear-gradient(to right, transparent 0, #000 48px);
+  }
+  .tabs-inner.fade-start.fade-end {
+    -webkit-mask-image: linear-gradient(to right, transparent 0, #000 48px, #000 calc(100% - 48px), transparent 100%);
+            mask-image: linear-gradient(to right, transparent 0, #000 48px, #000 calc(100% - 48px), transparent 100%);
+  }
+}
+
+/* Accessibility: text for screen readers only (J-6 / D18) */
+.visually-hidden {
+  position: absolute !important;
+  width: 1px; height: 1px;
+  margin: -1px; padding: 0; border: 0;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+/* J-9 (D5) — a filter section's head: its chevron, title and count are one toggle <button>
+   (aria-expanded) that looks as the head did; the info button sits beside it. */
+.section-head > .section-toggle {
+  display: flex; align-items: center; gap: 6px;
+  flex: 1 1 auto; min-width: 0;
+  margin: 0; padding: 0; border: 0; background: none;
+  font: inherit; color: inherit; text-align: left; cursor: pointer;
+}
+.section-head > .section-toggle:focus-visible { outline: 2px solid var(--jhu); outline-offset: 2px; border-radius: 2px; }
+/* J-9 (D17) — a skip button, seen only while it has focus */
+.skip-link:not(:focus) {
+  position: absolute !important; width: 1px; height: 1px; margin: -1px; padding: 0; border: 0;
+  overflow: hidden; clip: rect(0 0 0 0); clip-path: inset(50%); white-space: nowrap;
+}
+.skip-link:focus {
+  position: absolute; z-index: 50; top: 6px; left: 6px;
+  padding: 6px 10px; border: 2px solid var(--jhu); border-radius: 4px;
+  background: #fff; color: var(--jhu); font-weight: 600; font-size: 0.82rem;
+}
+
+/* ---- Main + sections ------------------------------------------------ */
+main {
+  max-width: var(--max-w);
+  margin: 0 auto;
+  padding: 28px var(--gutter) 60px;
+}
+.tab-section { display: none; }
+.tab-section.is-active { display: block; }
+
+/* ---- Loading state ------------------------------------------------- */
+.loading-state {
+  max-width: var(--max-w);
+  margin: 0 auto;
+  padding: 80px var(--gutter);
+  color: var(--txt-muted);
+  font-style: italic;
+}
+
+/* ---- Page heading + prose ------------------------------------------ */
+.tab-page-title {
+  font-family: var(--font-head);
+  font-size: clamp(1.7rem, 3vw, 2.4rem);
+  font-weight: normal;
+  font-style: italic;
+  color: var(--jhu);
+  line-height: 1.2;
+  margin: 0 0 16px;
+}
+.prose-block { max-width: 820px; }
+.prose-block h2 {
+  font-family: var(--font-head);
+  font-size: clamp(1.7rem, 3vw, 2.4rem);
+  font-weight: normal;
+  font-style: italic;
+  color: var(--jhu);
+  line-height: 1.2;
+  margin: 0 0 16px;
+}
+.prose-block h3 {
+  font-family: var(--font-head);
+  font-size: 1.15rem;
+  font-weight: bold;
+  color: var(--jhu);
+  margin: 28px 0 8px;
+}
+.prose-block p { margin: 0 0 14px; line-height: 1.7; color: var(--txt-mid); }
+.prose-block .lede { font-size: 1.05rem; line-height: 1.65; color: var(--txt); }
+.prose-block ul { margin: 0 0 16px 22px; }
+.prose-block ul li { margin-bottom: 6px; line-height: 1.65; color: var(--txt-mid); }
+.prose-block code {
+  font-family: var(--font-mono);
+  font-size: 0.85em;
+  background: var(--bg);
+  padding: 1px 5px;
+  border-radius: 3px;
+}
+.placeholder-text { color: var(--txt-muted); font-style: italic; }
+.small-note { font-size: 0.9rem; color: var(--txt-mid); }
+.citation-block {
+  font-family: var(--font-head);
+  background: var(--gold-bg);
+  padding: 14px 18px;
+  border-left: 3px solid var(--gold);
+  border-radius: 0 4px 4px 0;
+  margin: 4px 0 8px;
+  color: var(--txt);
+}
+.data-links { font-size: 0.9rem; }
+.data-links li { margin-bottom: 4px; }
+
+/* ---- Blurb-style explainer (matches Phipps Roster pattern) ---------- */
+.tab-explainer {
+  margin: 0 0 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.tab-explainer .blurb {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-left: 4px solid var(--jhu);
+  border-radius: 0 6px 6px 0;
+  padding: 14px 20px;
+  box-shadow: var(--shadow-sm);
+}
+.tab-explainer .blurb.b-gold { border-left-color: var(--gold); }
+.tab-explainer .blurb-label {
+  font-size: 0.65rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--jhu);
+  margin-bottom: 4px;
+}
+.tab-explainer .blurb.b-gold .blurb-label { color: var(--strat-ii-fg); }   /* J-7 (D10): #7A5A14, 4.5:1+ on white (gold-dk was 2.75:1) */
+.tab-explainer .blurb-text {
+  font-size: 0.9rem;
+  color: var(--txt-mid);
+  line-height: 1.65;
+}
+.tab-explainer .blurb-text strong { color: var(--txt); font-weight: 600; }
+.tab-explainer .blurb-text em { font-style: italic; color: var(--txt); }
+
+/* ---- Stat cards (Overview) ----------------------------------------- */
+.overview-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 14px;
+  margin: 0 0 28px;
+}
+.stat {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-top: 3px solid var(--jhu);
+  border-radius: 6px;
+  padding: 16px 18px;
+  text-align: center;
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-height: 100px;
+}
+.stat .stat-num {
+  font-family: var(--font-head);
+  font-size: 1.85rem;
+  font-weight: bold;
+  color: var(--jhu);
+  line-height: 1.05;
+  display: block;
+}
+.stat .stat-num.stat-num-range { font-size: 1.4rem; }
+.stat .stat-label {
+  font-size: 0.62rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--txt-muted);
+  margin-top: 6px;
+  display: block;
+  line-height: 1.3;
+}
+
+/* ---- Chart cards --------------------------------------------------- */
+/* PART 66 — .overview-charts grid wrapper deleted with the vertical stack.
+   The three Overview charts now live as slides inside .chart-carousel-*
+   further down the file. .chart-card / .chart-card-wide classes retained
+   for any other consumer (search for `.chart-card` in the codebase to
+   confirm scope); Overview no longer uses them.
+   PART 73 — .overview-charts wrapper restored. The three charts moved
+   OUT of the Homepage carousel and BACK to a stacked layout on the new
+   Overview tab, so the wrapper is reused as a vertical flex column.
+   The 900-px-wide + 1200-px-wide media-query rule the pre-PART-66
+   version had (2-column grid falling back to 1-column at 900 px) is
+   no longer needed because every card is chart-card-wide and the
+   stack is inherently single-column. */
+.overview-charts {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  margin-top: 18px;
+}
+.chart-card-wide { /* single-column stack, no grid-column override needed */ }
+.chart-card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 18px 22px 22px;
+  box-shadow: var(--shadow-sm);
+}
+.chart-card h3 {
+  font-family: var(--font-head);
+  font-size: 1.1rem;
+  font-weight: bold;
+  color: var(--jhu);
+  margin: 0 0 4px;
+}
+.chart-card .chart-caption {
+  font-size: 0.8rem;
+  color: var(--txt-muted);
+  margin: 0 0 14px;
+  line-height: 1.6;
+  border-top: 1px solid var(--border-lt);
+  padding-top: 10px;
+}
+.chart-card .chart-caption strong { color: var(--txt); font-weight: 600; }
+.chart-frame { width: 100%; }
+
+/* ---- PART 7.15.f — donut card CSS grid split + custom HTML legend ---- */
+/* Replaces Plotly's built-in legend (whose pie/legend layout math failed to
+   scale the donut circle predictably in 7.15.d and 7.15.e). CSS grid
+   explicitly reserves a 30% column for a hand-generated <div> legend;
+   Plotly renders the pie into a plain <div> container that fills the 70%
+   column, with `showlegend: false`. Applied only inside the donut card via
+   the new .donut-legend-split wrapper (no side effect on Correspondence or
+   Top Ten cards). */
+.donut-legend-split {
+  display: grid;
+  /* PART 7.15.f Substep 3.a-polish v4 — split 70:30 → 75:25 to widen the
+     donut column so the circle can absorb the extra width naturally. See
+     the polish-history comment below. */
+  grid-template-columns: 75% 25%;
+  gap: 16px;
+  align-items: center;
+}
+/* PART 7.15.h — 7.15.g's viewport-relative rule (`height: 55vh` → bumped
+   to 70vh at v2) is REMOVED. The viewport approach caused the donut to
+   scale with browser ZOOM as well as window resize; researcher wanted stable
+   size regardless of zoom. Reverted to a fixed `layout.height: 720` in
+   js/charts.js (which does NOT respond to zoom — zoom scales the whole page
+   uniformly). The v5 Plotly.Plots.resize hook and the 7.15.g debounced window
+   resize listener in js/app.js are BOTH preserved (harmless at fixed height;
+   useful for the display:none boot race and any future viewport-relative
+   charts we may add). */
+/* PART 7.15.f Substep 3.a-polish — full history (none of the first three
+   attempts produced the intended visible effect):
+     v2: `justify-self: end` + `gap: 12px`         → no visible effect.
+     v3: `padding-left: 5%` on donut container     → subtle right-shift, but
+                                                    researcher wanted bigger
+                                                    circle instead.
+     v4 (current): split 70:30 → 75:25             → widens donut column so
+                                                    the circle grows naturally.
+                                                    Padding-left rule removed
+                                                    entirely (0 shift; donut
+                                                    fills column edge-to-edge).
+   Dimensional math at desktop 1400 px viewport (v4):
+     Card content ~1272 px after padding; gap 16 px; column budget 1256 px.
+     Nominal split: donut 75% ≈ 942 px, legend 25% ≈ 314 px.
+     Legend `min-width: 320 px` acts as a floor if the track drops below —
+     in practice at 1400 px it barely matters (6 px difference).
+     Predicted donut circle diameter ≈ 936–942 px (up from ~879 px at 70:30).
+   Reactive-adjustment plan (if this v4 also feels wrong at visual pass):
+     78:22 → donut column ≈ 980 px, legend column ≈ 289 px (tightest legend).
+     72:28 → donut column ≈ 904 px, legend column ≈ 351 px (more legend room).
+     Full rollback to 7.15.c stable state if none of these lands. */
+.custom-legend {
+  /* PART 67.a fix 2 — min-width was 320 px, which forced the legend
+     wider than its 25% grid column at some viewport sizes and clipped
+     the trailing ")" in count labels like "(305)". After PART 67.a fix 1
+     (wrapper padding removed) the 25% column at desktop is 321 px,
+     which comfortably clears counts up to five characters plus the
+     closing bracket without needing the min-width floor. Reduced to
+     300 px so the legend still has a sensible minimum but no longer
+     overflows its column at desktop widths. */
+  min-width: 300px;
+  /* PART 7.15.h — matches the donut's fixed pixel height. 31 rows × ~22
+     px ≈ 682 px fits within 720 px without scroll. If donut height
+     changes, keep this matched.
+     PART 70 fix 2 — donut layout.height dropped 720 → 520; matched
+     here.
+     PART 73 — donut layout.height restored 520 → 720 when the chart
+     moved back to a vertical stack on the new Overview tab; matched
+     here so the 31 legend rows fit without an internal scrollbar
+     again. */
+  max-height: 720px;
+  overflow-y: auto;
+  font-size: 13px;
+  /* PART 67.a fix 2 — 6 px → 44 px. Two jobs at once: (a) leaves
+     breathing room for the closing ")" of counts like "(305)"; (b)
+     keeps the count column clear of the chart-carousel next-arrow that
+     PART 67.a fix 1 moved inside the viewport at right: 8 px. The
+     right arrow is 36 px wide + 8 px inset = 44 px of viewport-right
+     corner it occupies, so the same 44 px on padding-right prevents
+     the arrow from covering the trailing ")" on rows near vertical
+     centre where the arrow sits. */
+  padding-right: 44px;
+}
+.custom-legend-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 3px 6px;
+  border-radius: 3px;
+  cursor: pointer;
+  line-height: 1.4;
+  min-height: 22px;
+}
+.custom-legend-row:hover { background: rgba(0, 0, 0, 0.04); }
+/* J-9 (D13) — narrow layouts: under 900 px the donut's legend goes under the donut; under 600 px the
+   Overview's Plotly charts keep a 480 px minimum and scroll sideways in their card */
+@media (max-width: 900px) {
+  .donut-legend-split { grid-template-columns: 1fr; }
+  .custom-legend { min-width: 0; max-height: 360px; padding-right: 0; }
+}
+@media (max-width: 600px) {
+  #overview .chart-card, #overview .chart-carousel-slide { overflow-x: auto; }
+  #overview .chart-frame { min-width: 480px; }
+}
+/* J-8 (D11) — a drillable legend row is a <button>; it looks as the row did */
+button.custom-legend-row {
+  width: 100%; margin: 0; border: 0; background: none;
+  font: inherit; color: inherit; text-align: left;
+}
+button.custom-legend-row:focus-visible { outline: 2px solid var(--jhu); outline-offset: -2px; }
+/* J-8 (D11) — "View data" under the key Overview charts: a closed <details> holding the chart's figures */
+.chart-data { margin: 10px 0 0; font-size: 0.82rem; }
+.chart-data > summary {
+  display: inline-block; cursor: pointer; padding: 4px 0;
+  color: var(--jhu); font-weight: 600; font-size: 0.78rem;
+}
+.chart-data > summary:focus-visible { outline: 2px solid var(--jhu); outline-offset: 2px; }
+.chart-data-table { border-collapse: collapse; margin: 6px 0 0; min-width: 320px; }
+.chart-data-table th, .chart-data-table td { padding: 3px 12px 3px 0; border-bottom: 1px solid var(--border-lt); text-align: left; font-weight: 400; }
+.chart-data-table thead th { font-weight: 600; color: var(--txt-muted); font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.06em; }
+.chart-data-table .num { text-align: right; font-variant-numeric: tabular-nums; }
+.custom-legend-row.is-other { cursor: default; }
+.custom-legend-row.is-other:hover { background: transparent; }
+.legend-swatch {
+  width: 14px;
+  height: 14px;
+  border-radius: 2px;
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  flex-shrink: 0;
+}
+.legend-label {
+  flex: 1;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.legend-count {
+  color: var(--txt-muted);
+  font-variant-numeric: tabular-nums;
+  flex-shrink: 0;
+}
+
+/* ---- Tables (Institutions legacy + virtual-scroll shared bits) ------ */
+/* PART 7.9 — overflow-x lets the widened 13-column Individuals table
+   (3 Corresponding-Location columns) scroll horizontally on narrower
+   desktops; header + rows share the parent scroll so they stay aligned. */
+.table-app { width: 100%; overflow-x: auto; }
+.table-toolbar {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  flex-wrap: wrap;
+  margin: 0 0 14px;
+}
+.table-search {
+  font-size: 0.88rem;
+  padding: 8px 12px;
+  border: 1px solid var(--border);
+  background: var(--card);
+  border-radius: 4px;
+  width: 280px;
+  box-shadow: var(--shadow-sm);
+}
+.table-search:focus {
+  outline: none;
+  border-color: var(--jhu);
+}
+/* The three search boxes' own border rules (Individuals, Institutions, Correspondents) outrank the border-colour
+   change above, so a focused search box looked exactly like an unfocused one. Same outline as .vc-line / .cw-wall. */
+.table-tools-bar .table-search:focus-visible,
+.star-search .table-search:focus-visible {
+  outline: 2px solid var(--jhu);
+  outline-offset: 1px;
+}
+.filter-chip {
+  font-size: 0.75rem;
+  padding: 5px 12px;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: var(--card);
+  cursor: pointer;
+  color: var(--txt-mid);
+  user-select: none;
+  letter-spacing: 0.02em;
+  font-weight: 500;
+  transition: all 0.15s;
+}
+.filter-chip:hover { border-color: var(--jhu); color: var(--jhu); }
+.filter-chip.is-active {
+  background: var(--jhu);
+  border-color: var(--jhu);
+  color: white;
+}
+.filter-chip.is-canadian.is-active {
+  background: var(--garnet);
+  border-color: var(--garnet);
+}
+.table-meta { font-size: 0.78rem; color: var(--txt-muted); margin-left: auto; }
+.dl-button {
+  font-size: 0.75rem;
+  padding: 6px 12px;
+  border: 1px solid var(--border);
+  background: var(--card);
+  border-radius: 4px;
+  cursor: pointer;
+  color: var(--txt-mid);
+  font-weight: 500;
+}
+.dl-button:hover { background: var(--jhu); border-color: var(--jhu); color: white; }
+
+/* ---- Virtual-scroll table (Individuals + Institutions) -------------- */
+.vt-header {
+  display: grid;
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 4px 4px 0 0;
+  font-size: 0.65rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--txt-muted);
+  /* PART 86 — header lives inside .vt-scroller, sticky at top so the
+     column labels stay visible on vertical scroll AND move together
+     with the row cells on horizontal scroll. */
+  position: sticky;
+  top: 0;
+  z-index: 5;
+}
+.vt-th {
+  padding: 10px 12px;
+  cursor: pointer;
+  user-select: none;
+  white-space: nowrap;
+  border-bottom: 2px solid var(--border);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+  justify-content: center;
+}
+.vt-th:hover { color: var(--jhu); }
+.vt-th.is-sorted { color: var(--jhu); }
+.vt-th.col-num { text-align: right; align-items: flex-end; }
+.vt-th .sort-arrow { color: var(--strat-ii-fg); font-size: 9px; }   /* J-7 (D10): #7A5A14 (gold-dk was 2.4:1) */
+/* J-3 (D4) — the header's sort control and each row's name are real buttons; they look as the
+   text did (the cell and the row keep their own click handlers, which the buttons' clicks reach). */
+.vt-th .vt-sort-btn {
+  background: none; border: 0; padding: 0; margin: 0;
+  font: inherit; color: inherit; letter-spacing: inherit; text-transform: inherit;
+  text-align: inherit; cursor: pointer;
+  white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+}
+.vt-th .vt-sort-btn:focus-visible { outline: 2px solid var(--jhu); outline-offset: 2px; }
+.vt-td .vt-open {
+  background: none; border: 0; padding: 0; margin: 0;
+  font: inherit; color: inherit; text-align: left; cursor: pointer;
+  min-width: 0; flex: 0 1 auto;
+  white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+}
+.vt-td .vt-open:focus-visible { outline: 2px solid var(--jhu); outline-offset: -2px; border-radius: 2px; }
+.vt-row:focus-within { background: var(--bg); }
+.vt-th .vt-th-sub {
+  font-size: 9px;
+  font-weight: 500;
+  text-transform: none;
+  letter-spacing: 0.02em;
+  color: var(--txt-muted);
+}
+
+.vt-scroller {
+  /* PART 86 — single scroll context for the header + rows so they
+     always move together horizontally. Vertical scroll still works
+     via the sticky header + spacer sized to filtered rows * ROW_HEIGHT. */
+  overflow: auto;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  position: relative;
+  scroll-padding-top: 56px;   /* J-3: a row focused by Tab is not left under the sticky header */
+}
+.vt-content {
+  /* PART 86 — sizes to the grid's widest computed content so the
+     header and rows share a common width even when the grid overflows
+     the scroller's viewport. Horizontal scroll on .vt-scroller then
+     moves both header and rows as one. */
+  min-width: max-content;
+  display: block;
+}
+.vt-spacer { position: relative; width: 100%; }
+.vt-rows { position: relative; width: 100%; }
+.vt-row {
+  display: grid;
+  height: 38px;
+  position: absolute;
+  left: 0;
+  right: 0;
+  border-bottom: 1px solid var(--border-lt);
+  cursor: pointer;
+  font-size: 0.83rem;
+  align-items: center;
+}
+.vt-row:hover { background: var(--bg); }
+.vt-row.row-inferred .col-folders { font-style: italic; color: var(--txt-muted); }
+/* PART 3.x spot-check-4 (2026-05-15): cohort-only row shading + cell muting.
+   Cohort-only rows are figures in the Phipps Cohort/Roster but absent from
+   v5 finding-aid correspondence (Curt P. Richter, Robert O. Jones, Justin
+   Adler, etc.). Faint shading distinguishes them from v5 rows without
+   creating visual clutter. Empty-value cells render with muted color. */
+.vt-row.row-cohort-only {
+  /* PART 3.x spot-check-7 (2026-05-15): increased amber opacity
+     0.04 → 0.10 so cohort-only rows are clearly differentiated from
+     v5 rows. Earlier value rendered as near-imperceptible beige. */
+  background: rgba(140, 100, 60, 0.10);
+}
+.vt-row.row-cohort-only:hover { background: rgba(140, 100, 60, 0.18); }
+.vt-row.row-cohort-only .vt-td { color: var(--txt-muted); }
+.vt-row.row-cohort-only .col-folders { font-style: italic; }
+/* PART 4.1 Phase 2 (2026-05-15) — Extended-correspondent row + badge styling.
+   Distinct amber-rose accent from cohort-only's amber. Indicates figures
+   extracted from RTF encl. blocks (Series I) or multi-correspondent
+   folder descriptions (Series II/III). Searchable + filterable from day 1. */
+.vt-row.row-extended {
+  background: rgba(195, 110, 130, 0.08);
+}
+.vt-row.row-extended:hover { background: rgba(195, 110, 130, 0.16); }
+.vt-row.row-extended .vt-td { color: var(--txt-muted); }
+.vt-row.row-extended .col-folders { font-style: italic; }
+.inferred-badge.extended-badge {
+  background: rgba(195, 110, 130, 0.10);
+  border-color: rgba(195, 110, 130, 0.40);
+  color: #a14060;
+  flex-shrink: 0;
+  white-space: nowrap;
+}
+
+.inferred-badge.cohort-only-badge {
+  background: rgba(140, 100, 60, 0.08);
+  border-color: rgba(140, 100, 60, 0.35);
+  color: #8a5a2e;
+  /* PART 3.x spot-check-6 (2026-05-15): prevent the source-identification
+     pill ("APA" / "JHUSM AR") from shrinking under flex layout. The
+     parent .vt-td is `display: flex` with `overflow: hidden` — without
+     `flex-shrink: 0` the badge gets squeezed to ~1 character when the
+     series cell width is tight (e.g., "APA" collapses to "A"). Setting
+     flex-shrink: 0 keeps the badge at its natural width; the longer
+     adjacent .series-label pill can elide instead if cell-width is
+     constrained. */
+  flex-shrink: 0;
+  white-space: nowrap;
+}
+/* Apply same flex-shrink protection to the primary series-label pill so
+   both pills render in full. Standard ellipsis on the surrounding cell
+   text-content remains intact for any overflow. */
+.series-label { flex-shrink: 0; }
+.vt-td {
+  padding: 0 12px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--txt-mid);
+}
+.vt-td.col-num { justify-content: flex-end; font-variant-numeric: tabular-nums; }
+
+/* ---- Series-label badges (consistent across all strata) ------------- */
+.series-label {
+  display: inline-block;
+  padding: 2px 8px;
+  border-radius: 999px;
+  font-size: 0.65rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  background: var(--bg);
+  border: 1px solid var(--border);
+  color: var(--txt-mid);
+  white-space: nowrap;
+  cursor: default;
+}
+.series-label.s-i        { background: var(--strat-i-bg);        border-color: var(--strat-i-bd);        color: var(--strat-i-fg); }
+.series-label.s-ii       { background: var(--strat-ii-bg);       border-color: var(--strat-ii-bd);       color: var(--strat-ii-fg); }
+.series-label.s-iii      { background: var(--strat-iii-bg);      border-color: var(--strat-iii-bd);      color: var(--strat-iii-fg); }
+.series-label.s-inferred { background: var(--strat-inferred-bg); border-color: var(--strat-inferred-bd); color: var(--strat-inferred-fg); }
+.series-label.s-trainee  { background: var(--strat-trainee-bg);  border-color: var(--strat-trainee-bd);  color: var(--strat-trainee-fg); }
+.series-label.s-extracted{ background: var(--strat-extracted-bg);border-color: var(--strat-extracted-bd);color: var(--strat-extracted-fg); }
+.series-label.s-central  { background: var(--strat-central-bg);  border-color: var(--strat-central-bd);  color: var(--strat-central-fg); }
+
+.inferred-badge {
+  display: inline-block;
+  font-size: 0.6rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  padding: 1px 7px;
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  color: var(--txt-muted);
+  white-space: nowrap;
+  cursor: default;
+}
+.inferred-badge-inline {
+  font-size: 0.85em;
+  padding: 1px 6px;
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  color: var(--txt-muted);
+}
+.canadian-badge {
+  display: inline-block;
+  font-size: 0.6rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding: 1px 7px;
+  background: var(--garnet-bg);
+  border: 1px solid var(--garnet);
+  border-radius: 999px;
+  color: var(--garnet);
+  cursor: default;
+}
+.wiki-gap-flag {
+  display: inline-block;
+  font-size: 11px;
+  color: var(--gold-dk);
+  cursor: help;
+}
+
+/* ---- Filter banner (donut drill-in) -------------------------------- */
+.filter-banner {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 14px;
+  margin-bottom: 14px;
+  background: var(--gold-bg);
+  border: 1px solid var(--gold);
+  border-radius: 4px;
+  font-size: 0.85rem;
+  color: var(--txt);
+}
+.filter-banner .swatch-dot {
+  width: 11px; height: 11px; border-radius: 50%; flex-shrink: 0;
+}
+.filter-banner .banner-close {
+  margin-left: auto;
+  background: transparent;
+  border: 1px solid var(--gold-dk);
+  border-radius: 3px;
+  padding: 3px 10px;
+  cursor: pointer;
+  color: var(--gold-dk);
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+}
+.filter-banner .banner-close:hover { background: var(--gold); color: var(--jhu); }
+
+/* ---- Inline tooltip system ----------------------------------------- */
+.md-tooltip {
+  position: fixed;
+  pointer-events: none;
+  background: var(--jhu);
+  color: white;
+  padding: 9px 13px;
+  font-family: var(--font-body);
+  font-size: 0.78rem;
+  line-height: 1.5;
+  border-radius: 4px;
+  max-width: 380px;
+  z-index: 9999;
+  box-shadow: 0 4px 16px rgba(0,45,114,0.25);
+  opacity: 0;
+  visibility: hidden;   /* J-9 (D9): hidden from assistive technology too while not shown */
+  transition: opacity 0.1s, visibility 0s linear 0.1s;
+  white-space: pre-wrap;
+}
+.md-tooltip.is-visible { opacity: 1; visibility: visible; transition: opacity 0.1s, visibility 0s; }
+.md-tooltip strong { color: var(--gold-lt); font-weight: 600; }
+
+/* The help cursor itself is the affordance for tooltip-bearing
+   elements — no underline styling on top of it. */
+[data-tooltip] { cursor: help; }
+
+/* ---- Detail drawer ------------------------------------------------- */
+.detail-drawer {
+  position: fixed;
+  top: 0;
+  right: 0;
+  width: 380px;
+  height: 100vh;
+  background: var(--card);
+  border-left: 1px solid var(--border);
+  box-shadow: -2px 0 12px rgba(0,0,0,0.12);
+  padding: 24px 24px 40px;
+  overflow-y: auto;
+  font-family: var(--font-body);
+  font-size: 0.9rem;
+  /* Above the sticky tab nav (z:100) and the filter banner (z:1) so
+     drawer content is never occluded by either when both are open. */
+  z-index: 200;
+  transform: translateX(100%);
+  /* J-4 (D6): hidden once it has slid out, so a closed drawer leaves the Tab order */
+  visibility: hidden;
+  transition: transform 0.18s ease-out, visibility 0s linear 0.18s;
+}
+.detail-drawer.is-open { transform: translateX(0); visibility: visible; transition: transform 0.18s ease-out, visibility 0s; }
+.detail-drawer .close-btn {
+  position: absolute;
+  top: 12px;
+  right: 14px;
+  background: none;
+  border: none;
+  font-size: 22px;
+  color: var(--txt-muted);
+  cursor: pointer;
+  line-height: 1;
+}
+.detail-drawer .close-btn:hover { color: var(--jhu); }
+.detail-drawer h3 {
+  font-family: var(--font-head);
+  font-size: 1.3rem;
+  font-weight: bold;
+  color: var(--jhu);
+  margin: 0 0 4px;
+  padding-right: 28px;
+}
+.detail-drawer .detail-sub {
+  font-size: 0.72rem;
+  color: var(--txt-muted);
+  margin: 0 0 14px;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  font-weight: 600;
+}
+.detail-drawer dl { margin: 0 0 14px; }
+.detail-drawer dt {
+  font-size: 0.65rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--txt-muted);
+  margin-top: 12px;
+}
+.detail-drawer dd {
+  margin: 2px 0 0;
+  font-size: 0.92rem;
+  color: var(--txt);
+}
+.detail-drawer ul { margin: 4px 0 0 18px; padding: 0; font-size: 0.85rem; color: var(--txt-mid); }
+.detail-drawer .section-title {
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--jhu);
+  margin: 18px 0 6px;
+  border-top: 2px solid var(--gold);
+  padding-top: 12px;
+}
+.detail-drawer .drawer-subtitle {
+  font-size: 0.78rem;
+  font-style: italic;
+  color: var(--txt-muted);
+  margin: 0 0 8px;
+  line-height: 1.5;
+}
+/* PART 196 — the shared person drawer (js/person_drawer.js; task 19 preview) */
+.detail-drawer .pd-p { margin: 4px 0; line-height: 1.5; }
+.detail-drawer .pd-context { margin: 0 0 10px; font-size: 0.78rem; font-style: italic; color: var(--txt-muted); }
+.detail-drawer .pd-warning { margin: 0 0 12px; padding: 8px 12px; border-left: 3px solid #8f001a; background: #fbf1f2; font-size: 0.85rem; }
+.detail-drawer .pd-warning p { margin: 4px 0 0; }
+.detail-drawer .pd-top { display: flex; gap: 12px; align-items: flex-start; }
+.detail-drawer .pd-portrait { margin: 0; flex: 0 0 96px; }
+.detail-drawer .pd-portrait img { width: 96px; height: auto; display: block; border: 1px solid var(--border); }
+.detail-drawer .pd-portrait figcaption { font-size: 0.62rem; line-height: 1.3; color: var(--txt-muted); margin-top: 3px; overflow-wrap: anywhere; }
+.detail-drawer .pd-top-text { flex: 1; min-width: 0; }
+.detail-drawer .pd-life { margin: 0 0 6px; font-family: var(--font-head); font-size: 1.05rem; color: var(--txt); }
+.detail-drawer .pd-chips { display: flex; flex-wrap: wrap; gap: 4px; }
+.detail-drawer .pd-chip { font: 600 0.72rem var(--font-body); padding: 2px 8px; border-radius: 10px; border: 1px solid var(--jhu); background: #fff; color: var(--jhu); cursor: pointer; }
+.detail-drawer .pd-chip:hover, .detail-drawer .pd-chip:focus-visible { background: var(--jhu); color: #fff; }
+.detail-drawer .pd-h { margin: 14px 0 4px; font-size: 0.7rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--txt-muted); }
+.detail-drawer .pd-corr { margin: 0 0 2px; font-weight: 600; }
+.detail-drawer .pd-muted { margin: 2px 0 8px; font-size: 0.8rem; color: var(--txt-muted); }
+.detail-drawer .pd-folders { margin: 4px 0 8px; padding-left: 0; list-style: none; }
+.detail-drawer .pd-folders li { padding: 6px 0; border-top: 1px solid var(--border-lt, #eee); }
+.detail-drawer .pd-folder-head { font-size: 0.72rem; font-weight: 700; color: var(--txt-muted); }
+.detail-drawer .pd-folder-text { font-size: 0.86rem; line-height: 1.45; }
+.detail-drawer .pd-named { font-size: 0.8rem; margin-top: 2px; color: var(--txt-mid); }
+.detail-drawer .pd-flag { font-size: 0.78rem; color: #8a5a00; }
+.detail-drawer .pd-reason { margin: 0 0 10px; }
+.detail-drawer .pd-reason .pd-chip { margin-bottom: 2px; }
+.detail-drawer .pd-small { font-size: 0.78rem; line-height: 1.4; margin-bottom: 4px; }
+/* PART 198 — the approved narrative note: its source numbers ("1, 2"), its sources, the note as recorded one click away */
+.detail-drawer .pd-story p { margin: 0 0 10px; font-size: 0.92rem; line-height: 1.6; }
+.detail-drawer .pd-sup { font-size: 0.62rem; font-weight: 700; color: var(--jhu); margin-left: 1px; vertical-align: super; line-height: 0; }
+.detail-drawer .pd-note-src { margin: 2px 0 12px 18px; padding: 0; font-size: 0.74rem; line-height: 1.4; color: var(--txt-mid); }
+.detail-drawer .pd-note-src li { margin: 2px 0; }
+.detail-drawer .pd-original { margin: 10px 0 4px; font-size: 0.85rem; }
+.detail-drawer .pd-original summary { cursor: pointer; font-size: 0.72rem; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: var(--txt-muted); }
+.pd-link { background: none; border: 0; padding: 0; font: inherit; color: var(--jhu); text-decoration: underline; cursor: pointer; text-align: left; }
+.pd-details { margin-left: 4px; padding: 0 5px; font: 600 10px/16px system-ui, sans-serif; border: 1px solid #002d72; border-radius: 8px; background: #fff; color: #002d72; cursor: pointer; vertical-align: 1px; }
+
+/* ---- Details-panel definition list (Correspondents: Volume & Timing drawer) ---- */
+.drawer-dl {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 3px 14px;
+  margin: 0;
+  font-size: 0.82rem;
+}
+.drawer-dl dt { color: var(--txt-muted); font-weight: 600; }
+.drawer-dl dd { margin: 0; color: var(--txt); }
+
+/* PART 7.8 — MEYER_HUB curated drawer template */
+.meyer-hub-bio {
+  font-size: 0.85rem;
+  line-height: 1.55;
+  color: var(--txt);
+  margin: 0;
+  text-align: justify;
+}
+.meyer-hub-chief-dates {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 4px 14px;
+  margin: 0;
+  font-size: 0.8rem;
+  line-height: 1.45;
+}
+.meyer-hub-chief-dates dt {
+  font-weight: 700;
+  color: var(--jhu);
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+.meyer-hub-chief-dates dd {
+  margin: 0;
+  color: var(--txt);
+}
+.meyer-hub-references {
+  font-size: 0.82rem;
+  line-height: 1.7;
+}
+.meyer-hub-references a {
+  display: inline-block;
+  margin: 1px 0;
+}
+.meyer-hub-source {
+  font-size: 0.72rem;
+  color: var(--txt-muted);
+  font-style: italic;
+  line-height: 1.4;
+  margin: 0;
+}
+
+/* ---- Map ----------------------------------------------------------- */
+/* PART 7.8 — removed orphan .map-app rule (dead-letter selector after
+ * the PART 7.8-pre geo-fix removed class="map-app" from #geography-app).
+ * Grep across .js/.css/.html confirmed zero remaining consumers. */
+.map-controls {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 14px 16px;
+  font-size: 0.8rem;
+  overflow-y: auto;
+  box-shadow: var(--shadow-sm);
+}
+.map-frame {
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+}
+.mini-map {
+  width: 100%;
+  height: 360px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  margin: 14px 0;
+  box-shadow: var(--shadow-sm);
+}
+.leaflet-container { font-family: var(--font-body); font-size: 0.78rem; }
+
+.placeholder-frame {
+  border: 1px dashed var(--border);
+  padding: 60px;
+  text-align: center;
+  color: var(--txt-muted);
+  font-size: 0.85rem;
+  background: var(--card);
+  border-radius: 6px;
+}
+
+/* ---- Footer -------------------------------------------------------- */
+.site-footer {
+  max-width: var(--max-w);
+  margin: 40px auto 0;
+  padding: 24px var(--gutter) 40px;
+  border-top: 1px solid var(--border);
+  font-size: 0.78rem;
+  color: var(--txt-muted);
+  background: var(--card);
+}
+
+/* ---- Narrow-screen advisory --------------------------------------- */
+.narrow-banner {
+  display: none;
+  background: var(--garnet);
+  color: white;
+  font-size: 0.78rem;
+  padding: 8px 16px;
+  text-align: center;
+}
+@media (max-width: 900px) {
+  .narrow-banner { display: block; }
+  .detail-drawer { width: 100%; }
+}
+/* J-1 (D1) — set from script on a small or coarse-pointer screen (index.html) */
+.narrow-banner.is-shown { display: block; }
+
+/* ---- Stage 2.5: Demographics section in drawer ---- */
+.demographics-section {
+  background: #faf7f2;
+  border-left: 3px solid #6b8e6b;
+  padding: 8px 10px;
+  border-radius: 0 3px 3px 0;
+  margin-top: 2px;
+}
+.demographics-dl {
+  margin: 0;
+}
+.demographics-dl dt {
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: #6a5a3a;
+  margin-top: 4px;
+}
+.demographics-dl dt:first-child { margin-top: 0; }
+.demographics-dl dd {
+  margin: 0 0 4px;
+  font-size: 0.86rem;
+  color: #2e3a4a;
+}
+.demographics-source {
+  font-size: 0.72rem;
+  color: #6a6660;
+  font-style: italic;
+  margin-top: 6px;
+  padding-top: 6px;
+  border-top: 1px dashed #d9d0bc;
+}
+
+/* ---- Stage C-V-2: tier-graduated content-warning treatment ---- */
+.tier-badge {
+  display: inline-block;
+  font-family: Inter, sans-serif;
+  font-size: 0.66rem;
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: 0.04em;
+  padding: 2px 5px;
+  border-radius: 3px;
+  margin-left: 6px;
+  vertical-align: middle;
+  color: #fff;
+}
+.tier-badge-A { background: #a83232; }    /* deep red — Tier A */
+.tier-badge-B { background: #c87f3a; }    /* orange — Tier B */
+.tier-badge-C { background: #b8893a; }    /* amber — Tier C */
+.tier-badge-D { background: #6a6660; }    /* gray — Tier D */
+.tier-badge-E { background: #4a6b8a; }    /* slate-blue — Tier E */
+
+/* 3.q — .cluster-card-tier-breakdown, .cluster-tier-badge, .cluster-tier-A/B/C/D/E
+   removed after tier chip render was replaced by the PF legend card
+   (charts.js line ~1403 render dropped; tierCounts computation preserved). */
+
+.drawer-tier-banner {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 10px 12px;
+  border-left: 4px solid #a83232;
+  background: #fbeaea;
+  border-radius: 0 4px 4px 0;
+  margin-top: 2px;
+}
+.tier-banner-A { border-left-color: #a83232; background: #fbeaea; }
+.tier-banner-B { border-left-color: #c87f3a; background: #fbf3e9; }
+.tier-banner-C { border-left-color: #b8893a; background: #faf7f0; }
+.tier-banner-D { border-left-color: #6a6660; background: #f3f1ee; }
+.tier-banner-E { border-left-color: #4a6b8a; background: #eef3f8; }
+.drawer-tier-label {
+  font-family: Inter, sans-serif;
+  font-size: 0.86rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #2e3a4a;
+}
+.drawer-tier-desc {
+  font-size: 0.82rem;
+  color: #3a3a3a;
+  font-style: italic;
+}
+.drawer-tier-category {
+  font-size: 0.78rem;
+  color: #6a6660;
+  font-family: 'Inter', monospace;
+}
+
+/* ---- Stage B.1: Overview Analytical Clusters grid ---- */
+.clusters-section {
+  margin-top: 24px;
+}
+.clusters-section h3 {
+  font-family: Georgia, serif;
+  font-size: 1.15rem;
+  color: #2e3a4a;
+  margin: 0 0 6px;
+}
+.clusters-blurb {
+  font-size: 0.86rem;
+  color: #4a4640;
+  line-height: 1.5;
+  margin: 0 0 14px;
+  max-width: 84ch;
+}
+.clusters-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+  gap: 14px;
+}
+.cluster-card {
+  background: #fff;
+  border: 1px solid #ece8e1;
+  border-left: 4px solid #b8893a;
+  border-radius: 4px;
+  padding: 14px 16px 12px;
+  display: flex; flex-direction: column;
+}
+.cluster-card[data-cluster-key="phipps_cohort"] { border-left-color: #0e6b6b; }
+.cluster-card[data-cluster-key="g2_lineage"] { border-left-color: #2c7a7a; }
+.cluster-card[data-cluster-key="pre_hopkins"] { border-left-color: #2f6b44; }   /* PART 256: its stamp's bottle green, lighter */
+.cluster-card[data-cluster-key="problematic"] { border-left-color: #8a3a52; }
+.cluster-card[data-cluster-key="top_communications"] { border-left-color: #4a6b8a; }
+.cluster-card[data-cluster-key="top_significance"] { border-left-color: #b88080; }
+.cluster-card-head {
+  display: flex; align-items: baseline; justify-content: space-between;
+  margin-bottom: 6px;
+  gap: 10px;
+}
+.cluster-card-title {
+  font-family: Georgia, serif;
+  font-size: 1.0rem;
+  color: #2e3a4a;
+  margin: 0;
+  font-weight: 600;
+}
+.cluster-card-count {
+  font-family: Inter, sans-serif;
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #b8893a;
+  font-variant-numeric: tabular-nums;
+  flex-shrink: 0;
+}
+.cluster-card-desc {
+  font-size: 0.82rem;
+  color: #4a4640;
+  line-height: 1.45;
+  margin: 0 0 10px;
+  flex-grow: 1;
+}
+.cluster-card-samples {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 10px;
+  font-size: 0.85rem;
+}
+.cluster-card-samples li { padding: 2px 0; }
+.cluster-sample-link {
+  color: #2e3a4a;
+  text-decoration: none;
+  border-bottom: 1px dotted #b8893a;
+}
+.cluster-sample-link:hover { color: #0e6b6b; border-bottom-color: #0e6b6b; }
+.cluster-view-all {
+  align-self: flex-start;
+  font-family: Inter, sans-serif;
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: #0e6b6b;
+  background: transparent;
+  border: 1px solid #0e6b6b;
+  padding: 4px 10px;
+  border-radius: 3px;
+  cursor: pointer;
+}
+.cluster-view-all:hover { background: #0e6b6b; color: #fff; }
+.cluster-banner {
+  background: #e6f0f0;
+  border-color: #2c7a7a;
+}
+
+/* ---- Stage B: Geography tab (Leaflet + legend) ---- */
+.geo-grid {
+  display: grid;
+  grid-template-columns: 320px 1fr;
+  gap: 16px;
+  align-items: stretch;
+  min-height: 640px;
+}
+.geo-sidebar {
+  background: #fff;
+  border: 1px solid #ece8e1;
+  border-radius: 4px;
+  padding: 16px 18px;
+  font-family: Inter, sans-serif;
+  font-size: 0.86rem;
+  line-height: 1.45;
+}
+.geo-sidebar-title {
+  margin: 0 0 8px;
+  font-family: Georgia, serif;
+  font-size: 1.1rem;
+  color: #2e3a4a;
+}
+.geo-sidebar-blurb {
+  color: #4a4640;
+  font-size: 0.82rem;
+  margin: 0 0 14px;
+}
+.geo-toggle {
+  display: flex; align-items: center; gap: 8px;
+  font-size: 0.86rem; color: #2e3a4a;
+  padding: 6px 0 4px;
+  cursor: pointer;
+}
+.geo-stats {
+  font-size: 0.78rem;
+  color: #6a6660;
+  font-style: italic;
+  margin: 4px 0 14px;
+}
+/* .geo-legend is retained as the header's containing block (border-top
+   + padding-top). The 39 rows now live in .geo-legend-list underneath —
+   that's the scroller. Header outside the scroller means it can never
+   overlap the first row (the previous position:sticky+padded-scroller
+   arrangement painted the header over row 1). */
+.geo-legend {
+  border-top: 1px solid #ece8e1;
+  padding-top: 10px;
+}
+.geo-legend-title {
+  font-size: 0.72rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #8a3a52;
+  margin: 10px 0 6px;
+  padding-top: 10px;
+  border-top: 1px solid #ece8e1;
+  font-weight: 700;
+}
+.geo-legend-list {
+  /* 39-row list must not run off the sidebar. max-height matches the
+     map area minus room for the sidebar's title/blurbs/stats/summary/
+     header; scrolls within itself so the sidebar stays compact. */
+  max-height: 380px;
+  overflow-y: auto;
+  padding-right: 4px;   /* keeps text off the scrollbar rail */
+}
+.geo-legend-row {
+  display: grid;
+  grid-template-columns: 14px 1fr auto;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+  margin-bottom: 2px;
+  padding: 3px 6px 3px 4px;
+  font-size: 0.78rem;
+  color: #3a3a3a;
+  background: transparent;
+  border: 1px solid transparent;
+  border-radius: 4px;
+  font-family: inherit;
+  text-align: left;
+  cursor: pointer;
+  transition: background 0.08s ease-out, border-color 0.08s ease-out,
+              opacity 0.08s ease-out;
+}
+.geo-legend-row:hover {
+  background: rgba(0, 45, 114, 0.05);
+  border-color: rgba(0, 45, 114, 0.15);
+}
+.geo-legend-row.is-active {
+  background: rgba(0, 45, 114, 0.10);
+  border-color: rgba(0, 45, 114, 0.35);
+  color: #002D72;
+  font-weight: 600;
+}
+.geo-legend-row.is-dim {
+  opacity: 0.45;
+}
+.geo-legend-row.is-dim:hover {
+  opacity: 0.85;
+}
+.geo-legend-swatch {
+  display: inline-block;
+  width: 12px; height: 12px;
+  border-radius: 50%;
+  flex-shrink: 0;
+  border: 0.5px solid rgba(0, 0, 0, 0.18);
+}
+.geo-legend-label { line-height: 1.3; }
+.geo-legend-count {
+  font-variant-numeric: tabular-nums;
+  font-size: 0.72rem;
+  color: #6a6660;
+  padding-left: 4px;
+}
+.geo-legend-row.is-active .geo-legend-count { color: #002D72; }
+
+/* Filter summary — chip row + Show-all clear, above the legend. Hidden
+   via inline display:none when no type is active, so the default view
+   still reads as the plain map + legend. */
+.geo-filter-summary {
+  margin: 4px 0 10px;
+  padding: 8px 10px;
+  background: rgba(0, 45, 114, 0.05);
+  border: 1px solid rgba(0, 45, 114, 0.18);
+  border-radius: 5px;
+  font-size: 0.78rem;
+}
+.geo-filter-summary-head {
+  display: flex; align-items: center; justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 6px;
+}
+.geo-filter-summary-count {
+  color: #002D72;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+.geo-filter-summary-clear {
+  background: transparent;
+  border: 1px solid rgba(0, 45, 114, 0.35);
+  border-radius: 4px;
+  color: #002D72;
+  font-family: inherit;
+  font-size: 0.72rem;
+  padding: 3px 8px;
+  cursor: pointer;
+}
+.geo-filter-summary-clear:hover {
+  background: #002D72;
+  color: #fff;
+}
+.geo-filter-summary-chips {
+  display: flex; flex-wrap: wrap; gap: 4px;
+}
+.geo-filter-chip {
+  display: inline-flex; align-items: center; gap: 5px;
+  padding: 2px 6px 2px 4px;
+  background: #fff;
+  border: 1px solid rgba(0, 45, 114, 0.25);
+  border-radius: 999px;
+  font-family: inherit;
+  font-size: 0.72rem;
+  color: #3a3a3a;
+  cursor: pointer;
+}
+.geo-filter-chip:hover {
+  border-color: rgba(139, 42, 26, 0.6);
+  color: #8b2a1a;
+}
+.geo-filter-chip-swatch {
+  display: inline-block;
+  width: 8px; height: 8px;
+  border-radius: 50%;
+}
+.geo-filter-chip-x {
+  font-size: 0.85rem;
+  line-height: 1;
+  color: #8a8a86;
+  padding-left: 2px;
+}
+.geo-map-mount {
+  width: 100%;
+  height: 640px;
+  border-radius: 4px;
+  border: 1px solid #ece8e1;
+  background: #f8f6f1;
+}
+
+/* ---- Stage B: analytical chip row + origin dropdown ---- */
+.table-toolbar-analytical {
+  background: #f3eee5;
+  border-top: 1px solid #d9d0bc;
+  border-radius: 0 0 4px 4px;
+  margin-top: -1px;
+  padding: 8px 12px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  align-items: center;
+}
+.analytical-group-label {
+  font-family: Inter, sans-serif;
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: #8a3a52;
+  margin-right: 8px;
+}
+.filter-chip-analytical { border-color: #b8893a; }
+.filter-chip-analytical.is-active { background: #b8893a; color: #fff; border-color: #b8893a; }
+.filter-chip-analytical.chip-cotton.is-active { background: #a05a3a; border-color: #a05a3a; }
+.filter-chip-analytical.chip-diaspora.is-active { background: #5e4e8a; border-color: #5e4e8a; }
+.filter-chip-analytical.chip-g2.is-active { background: #2c7a7a; border-color: #2c7a7a; }
+.filter-chip-analytical.chip-warning.is-active { background: #8a3a52; border-color: #8a3a52; }
+.origin-select {
+  font-family: Inter, sans-serif;
+  font-size: 0.85rem;
+  border: 1px solid #d9d0bc;
+  background: #fff;
+  border-radius: 4px;
+}
+
+/* ---- Stage A v5: tag pills + historical-significance prose ---- */
+.tag-line { line-height: 2; margin: 0; }
+.tag {
+  display: inline-block;
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  padding: 2px 8px;
+  border-radius: 10px;
+  margin-right: 4px;
+  vertical-align: middle;
+}
+.tag-cotton { background: #b88080; color: #fff; }
+.tag-diaspora { background: #6b5a8a; color: #fff; }
+.tag-warning {
+  background: #fbe6cc;
+  color: #7a4a18;
+  border: 1px solid #b8893a;
+}
+.hist-note-prose {
+  font-size: 0.86rem;
+  line-height: 1.55;
+  color: #4a4640;
+  background: #faf7f2;
+  padding: 10px 12px;
+  border-left: 3px solid #b8893a;
+  white-space: pre-wrap;
+}
+
+/* ================= PART 66 — Overview chart carousel ================= */
+/* Same translateX-based mechanics as .cluster-carousel-* below; the
+   overview tab now shows the three Plotly charts + a diffusion-map still
+   as slides in this carousel instead of the pre-part-66 vertical stack.
+   Visually distinct so it never reads as the same control as the passport
+   carousel further down the page:
+     - Chart carousel: single cream card frame around the viewport
+       (chart-card look), circular arrows with GOLD hover fill, and a
+       dot-indicator + counter under the frame.
+     - Cluster carousel: no outer frame, circular arrows with NAVY hover
+       fill, and no indicator (index is implicit in the visible card).
+   Chart divs (chart-frame) render into slides; Plotly.Plots.resize is
+   called on slide change (see initChartCarousel in js/charts.js) because
+   Plotly measured 0 width while a slide sits at translateX(-N*100%). */
+
+.chart-carousel-wrapper {
+  position: relative;
+  /* PART 67.a fix 1 — padding: 0 56px removed so the outer viewport
+     card sits FLUSH with .overview-stats above at both left and right
+     edges. Arrows now overlay the viewport corners (see .chart-carousel-
+     arrow-prev/next below) instead of living in a side gutter. */
+  padding: 0;
+  margin-top: 18px;
+  margin-bottom: 10px;
+}
+.chart-carousel-viewport {
+  overflow: hidden;
+  width: 100%;
+  /* Frame the four data slides as ONE cream card so the section still
+     reads as chart content (the pre-part-66 stack was three separate
+     .chart-card frames — this replaces the frame at the section level). */
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  box-shadow: var(--shadow-sm);
+  /* PART 70 fix 2 — height is set imperatively by initChartCarousel's
+     onChange to match the currently visible slide (see js/charts.js).
+     A CSS height transition was tried but did not survive the initial
+     auto → specific handoff reliably in this browser (viewport rendered
+     at the tallest slide's height even after inline style.height took a
+     smaller value). Instant height change is stable and the translateX
+     transition on the track alone reads as a slide change without the
+     card visibly resizing mid-animation. */
+}
+.chart-carousel-track {
+  display: flex;
+  /* PART 70 fix 2 — was `align-items: stretch`, which forced every slide
+     to match the tallest one (the image slide). Chart slides at their
+     reduced layout.height (520 / 480 / 500) sat inside a stretched slide
+     with a 134-150 px trailing band below the chart. Setting flex-start
+     lets each slide take its natural content height, so the outer viewport
+     card shrinks/grows on slide change by ~50 px — small enough to read
+     as the same control while eliminating the trailing band the
+     researcher flagged. */
+  align-items: flex-start;
+  transition: transform 220ms cubic-bezier(0.4, 0, 0.2, 1);
+  will-change: transform;
+}
+.chart-carousel-track > .chart-carousel-slide {
+  flex: 0 0 100%;
+  width: 100%;
+  min-width: 0;                 /* so the flex item cannot exceed its
+                                    100% and give the pie chart bogus
+                                    room, which broke width measurement
+                                    on the pre-carousel .chart-card */
+  box-sizing: border-box;
+  padding: 18px 22px 22px;
+  /* PART 67.a fix 3 — contain each slide's content within its box so
+     the donut slide's legend (which forces min-width: 320 and would
+     otherwise overflow its 25% column) never bleeds into the neighbouring
+     "Correspondence by decade" slide. The viewport's own overflow:hidden
+     clips at the outer edges of the current slide; without this rule
+     the "(305)" tail of a legend row on slide 1 could still extend into
+     slide 2's start position and read as a column of ")" characters
+     down the left edge of the decade chart. */
+  overflow: hidden;
+}
+.chart-carousel-slide h3 {
+  font-family: var(--font-head);
+  font-size: 1.1rem;
+  font-weight: bold;
+  color: var(--jhu);
+  margin: 0 0 4px;
+}
+.chart-carousel-slide .chart-caption {
+  font-size: 0.8rem;
+  color: var(--txt-muted);
+  margin: 0 0 14px;
+  line-height: 1.6;
+  border-top: 1px solid var(--border-lt);
+  padding-top: 10px;
+}
+.chart-carousel-slide .chart-caption strong { color: var(--txt); font-weight: 600; }
+
+/* Diffusion-map still slide. Image is the 2800x1800 asset scaled to fit;
+   click through to #geography/diffusion opens the live map sub-view. */
+.chart-carousel-slide-image {
+  display: flex;
+  flex-direction: column;
+}
+.chart-carousel-image-link {
+  display: block;
+  width: 100%;
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  overflow: hidden;
+  text-decoration: none;
+  background: #fae9d3;   /* parchment ocean — matches the map's own background */
+  transition: box-shadow 150ms, transform 150ms;
+}
+.chart-carousel-image-link:hover {
+  box-shadow: 0 4px 18px rgba(0, 45, 114, 0.18);
+  transform: translateY(-1px);
+}
+.chart-carousel-image-link:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 2px;
+}
+.chart-carousel-image-link img {
+  display: block;
+  width: 100%;
+  height: auto;
+  /* PART 67.a fix 5 — the previous `max-height: 720px; object-fit:
+     contain` capped the image height at 720 while width was still 100%
+     of the card. With the 2800x1800 source (aspect 14:9), width:100%
+     at desktop wants ~830 px tall; contain-fitting into 720 shrank the
+     image to a narrower rectangle inside the card, leaving cream
+     side-bands. Letting the image size to its natural 14:9 ratio at
+     width:100% makes it fill the card edge-to-edge. */
+}
+
+/* PART 302 (task 15) — the Meyer slide, in the other slides' caption type (0.8rem, never shrunk to fit).
+   PART 307 (task 25) — laid out as an open passport, the researcher's pick M1 (homepage_variants.html, PART 306): the text
+   on the left page, the photograph on the right in old paper photo corners, on the Clusters passports' aged paper, which
+   js/meyer_passport.js draws at the spread's size (with its frayed outline as a mask). The filmstrip sits under the card,
+   so the slide keeps 22 px at its sides; below 960 px the pages stack, the photograph's page first, the fold between them,
+   and the text keeps 48 px from the card's sides. */
+.chart-carousel-track > .chart-carousel-slide.meyer-slide { padding: 22px 22px 26px; }
+.meyer-passport-shadow { max-width: 1160px; margin: 0 auto;
+  filter: drop-shadow(0 2px 3px rgba(40, 28, 12, 0.28)) drop-shadow(0 8px 18px rgba(40, 28, 12, 0.16)); }
+.meyer-passport { position: relative; display: grid; grid-template-columns: 1fr 1fr; background-color: #ecdcbb;
+  background-size: 100% 100%; background-repeat: no-repeat; -webkit-mask-size: 100% 100%; mask-size: 100% 100%; }
+.meyer-passport-page { position: relative; min-width: 0; }
+.meyer-passport-page::before { content: ""; position: absolute; inset: 14px; border: 1px solid rgba(69, 48, 10, 0.26); pointer-events: none; }
+.meyer-passport-text-page { padding: 40px 46px 36px 50px; }
+.meyer-passport-photo-page { order: 2; padding: 40px 44px 30px; display: flex; flex-direction: column; align-items: center; justify-content: center; }
+.meyer-slide .meyer-passport h3 { font-family: var(--font-head); font-style: italic; font-weight: normal; font-size: 1.55rem; color: var(--jhu);
+  margin: 0; padding-bottom: 8px; border-bottom: 1px solid rgba(69, 48, 10, 0.32); }
+.meyer-passport-text { margin-top: 14px; font-size: 0.8rem; line-height: 1.6; color: #2c261c; }
+.meyer-passport-text p { margin: 0 0 10px; }
+.meyer-passport-text .meyer-passport-credit { margin: 14px 0 0; font-size: 0.72rem; color: #45300a; }
+.meyer-passport-photo { position: relative; display: inline-block; line-height: 0; }
+.meyer-passport-photo img { display: block; height: auto; width: auto; max-height: 600px; max-width: 100%;
+  box-shadow: 0 1px 2px rgba(40, 28, 12, 0.35); }
+.meyer-passport-photo-page figcaption { margin-top: 12px; font-size: 0.8rem; line-height: 1.6; color: #45300a; text-align: center; }
+.meyer-passport-corner { position: absolute; width: 30px; height: 30px; pointer-events: none; background-size: 100% 100%;
+  filter: drop-shadow(0.6px 0.9px 0.8px rgba(40, 28, 12, 0.5)); }
+.meyer-passport-corner-tl { left: -3px; top: -3px; }
+.meyer-passport-corner-tr { right: -3px; top: -3px; }
+.meyer-passport-corner-bl { left: -3px; bottom: -3px; }
+.meyer-passport-corner-br { right: -3px; bottom: -3px; }
+@media (max-width: 960px) {
+  .chart-carousel-track > .chart-carousel-slide.meyer-slide { padding: 18px 12px 22px; }
+  .meyer-passport { grid-template-columns: 1fr; }
+  .meyer-passport-photo-page { order: 0; padding: 34px 36px 26px; }
+  .meyer-passport-text-page { order: 1; padding: 30px 36px 32px; }
+  .meyer-passport-photo img { max-height: 520px; }
+  .meyer-passport-corner { width: 24px; height: 24px; }
+}
+
+/* PART 307 (task 25) — the new slides' captions end in a link to the tab (the picture above it is the mouse's way in) */
+.chart-carousel-slide .chart-caption .chart-carousel-open { color: var(--jhu); font-weight: 600; text-underline-offset: 2px; white-space: nowrap; }
+
+/* Chart-carousel arrows — GOLD hover treatment sets them apart from the
+   cluster-carousel arrows below (which fill navy on hover). Positioned
+   INSIDE the viewport (PART 67.a fix 1 removed the wrapper side padding
+   they previously sat in) with a slightly translucent card background
+   so any underlying chart content reads faintly through. Sized 36 px so
+   they take as little chart real estate as possible near the edges. */
+.chart-carousel-arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border: 1px solid var(--border);
+  background: rgba(255, 255, 255, 0.94);
+  color: var(--jhu);
+  font-size: 20px;
+  line-height: 1;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 150ms, border-color 150ms, transform 100ms, color 150ms;
+  z-index: 3;
+  padding: 0;
+  font-family: var(--font-head);
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+}
+.chart-carousel-arrow:hover {
+  background: var(--gold);
+  border-color: var(--gold-dk);
+  color: var(--jhu);
+}
+.chart-carousel-arrow:active { transform: translateY(-50%) scale(0.94); }
+.chart-carousel-arrow:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 2px;
+}
+/* Overlay the viewport corners with a small inset so the arrow circles
+   sit just inside the cream card's border-radius, not on top of it. */
+.chart-carousel-arrow-prev { left: 8px; }
+.chart-carousel-arrow-next { right: 8px; }
+
+/* Slide indicator (dot navigation + "N / M" counter) under the frame.
+   The cluster carousel has no such indicator — this alone visually
+   marks the chart carousel as a separate control. */
+.chart-carousel-indicator {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  margin-top: 10px;
+  font-family: var(--font-head);
+  color: var(--txt-muted);
+  font-size: 0.78rem;
+}
+.chart-carousel-dots {
+  display: flex;
+  gap: 0;
+}
+/* J-9 (D14): a 24 x 24 px target round the 9 px dot (padding, the background clipped to the dot) */
+.chart-carousel-dot {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: var(--border);
+  background-clip: content-box;
+  border: none;
+  padding: 7.5px;
+  cursor: pointer;
+  transition: background 120ms, transform 100ms;
+}
+/* PART 307 — background-color, not the shorthand: `background` reset the clip above, so the current dot drew as a 24 px
+   disc (28 px scaled) instead of the 9 px dot */
+.chart-carousel-dot[aria-current="true"] {
+  background-color: var(--jhu);
+  transform: scale(1.15);
+}
+.chart-carousel-dot:hover { background-color: var(--jhu-lt); }
+.chart-carousel-dot:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 2px;
+}
+.chart-carousel-counter {
+  min-width: 3.2em;
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+/* PART 307 (task 25) — the Homepage carousel's filmstrip, the researcher's pick B4 (homepage_variants.html, PART 306): a
+   thumbnail per slide under the card (the slide's own picture and name, the one shown outlined in navy), with previous and
+   next at the strip's ends. js/charts.js builds the thumbnails and keeps the one shown in view when the strip scrolls (on a
+   phone). Every target is at least 24 px, previous and next 44 px. A sideways swipe on the card changes the slide; vertical
+   scrolling stays with the page (pan-y). */
+.chart-carousel-filmstrip .chart-carousel-viewport { touch-action: pan-y; }
+.chart-carousel-nav { display: flex; align-items: stretch; justify-content: center; gap: 8px; margin-top: 12px; }
+.chart-carousel-step { flex: 0 0 auto; width: 44px; min-height: 44px; padding: 0; border: 1px solid var(--border); border-radius: 4px;
+  background: #fff; color: var(--jhu); cursor: pointer; display: flex; align-items: center; justify-content: center; transition: background 120ms; }
+.chart-carousel-step:hover { background: var(--gold-bg); }
+.chart-carousel-step svg { display: block; overflow: visible; }
+.chart-carousel-step polyline { fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.chart-carousel-strip { position: relative; flex: 0 1 auto; min-width: 0; display: flex; gap: 8px; overflow-x: auto; padding: 3px;
+  justify-content: safe center; scrollbar-width: thin; scroll-snap-type: x proximity; }
+.chart-carousel-thumb { flex: 0 0 auto; width: 120px; padding: 0; border: 1px solid var(--border); border-radius: 4px; background: #fff;
+  cursor: pointer; overflow: hidden; text-align: left; font-family: var(--font-body); scroll-snap-align: center;
+  transition: box-shadow 120ms, border-color 120ms; }
+.chart-carousel-thumb img { display: block; width: 100%; height: auto; aspect-ratio: 20 / 11; object-fit: cover; opacity: 0.7; transition: opacity 120ms; }
+.chart-carousel-thumb.is-portrait img { object-position: 50% 16%; }
+.chart-carousel-thumb span { display: block; padding: 4px 6px 5px; font-size: 0.72rem; font-weight: 500; line-height: 1.25; color: var(--txt-mid);
+  white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.chart-carousel-thumb:hover img { opacity: 1; }
+.chart-carousel-thumb[aria-current="true"] { border-color: var(--jhu); box-shadow: 0 0 0 2px var(--jhu); }
+.chart-carousel-thumb[aria-current="true"] img { opacity: 1; }
+.chart-carousel-thumb[aria-current="true"] span { color: var(--jhu); font-weight: 700; background: var(--gold-bg); }
+.chart-carousel-step:focus-visible, .chart-carousel-thumb:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
+@media (max-width: 600px) { .chart-carousel-thumb { width: 92px; } }
+@media (prefers-reduced-motion: reduce) {
+  .chart-carousel-filmstrip .chart-carousel-track, .chart-carousel-step, .chart-carousel-thumb, .chart-carousel-thumb img { transition: none; }
+}
+
+/* ================= PART 7.15.n — Analytical Clusters carousel ================= */
+/* Substep 3.a: wrapper + viewport + track + arrow scaffolding. Cards inside
+   the track override the base .cluster-card grid-item behavior to fill 100%
+   of the viewport with a fixed 600px height and internal scroll + fade. */
+
+.cluster-carousel-wrapper {
+  position: relative;
+  padding: 0 56px;              /* space for arrow buttons */
+  margin-top: 18px;
+}
+.cluster-carousel-viewport {
+  overflow: hidden;
+  width: 100%;
+}
+.cluster-carousel-track {
+  display: flex;
+  align-items: flex-start;   /* 3.a-v5: prevent flexbox from stretching every
+                                cluster card to match the tallest (Osler card
+                                cluster ~1245px). Each card sizes to its own
+                                content; chip-grid clusters stay near 600-700px. */
+  transition: transform 220ms cubic-bezier(0.4, 0, 0.2, 1);
+  will-change: transform;
+}
+.cluster-carousel-track > .cluster-card {
+  flex: 0 0 100%;
+  width: 100%;
+  min-height: 600px;   /* PART 8 3.a-v5: auto-fit height; chip-grid clusters ~600px,
+                          member-card clusters grow with bio-list content. */
+  height: auto;
+  box-sizing: border-box;
+  position: relative;
+  /* PART 7.15.n Substep 3.b — full-width card padding (grid was 14 16 12). */
+  padding: 24px 32px 22px;
+}
+/* PART 7.15.n Substep 3.b — font + spacing upsize scoped to carousel context;
+   legacy grid usage (if any) unaffected. */
+.cluster-carousel-track > .cluster-card > .cluster-card-head {
+  margin-bottom: 12px;
+}
+.cluster-carousel-track > .cluster-card > .cluster-card-head > .cluster-card-title {
+  font-size: 1.5rem;
+  line-height: 1.25;
+}
+.cluster-carousel-track > .cluster-card > .cluster-card-head > .cluster-card-count {
+  font-size: 1.4rem;
+}
+.cluster-carousel-track > .cluster-card > .cluster-card-desc {
+  font-size: 1.0rem;
+  line-height: 1.55;
+  margin: 0 0 18px;
+  flex-grow: 0;      /* 3.a-v3 fix: override base .cluster-card-desc { flex-grow: 1 };
+                        prevents description from stretching to fill 1050px card
+                        height and creating a gap before the methodology callout.
+                        Content flows top-to-bottom; excess space accumulates at
+                        bottom of card. */
+}
+.cluster-carousel-track > .cluster-card > .cluster-card-methodology-callout {
+  font-size: 0.95rem;
+  line-height: 1.5;
+  margin: 0 0 22px;
+  padding: 12px 16px;
+}
+.cluster-carousel-track > .cluster-card > .cluster-card-methodology-callout::before {
+  font-size: 12px;
+  margin-bottom: 6px;
+}
+/* PART 7.15.q Substep 3.b — chip/pill grid for cluster member samples.
+   CSS-only conversion of the existing <ul><li><a> render into a wrap-flex
+   grid of gold chips. Applies corpus-wide to all 16 cluster cards. Zero JS
+   changes (preserves Phipps tooltip logic + openSampleDrawer click handler). */
+.cluster-carousel-track > .cluster-card > .cluster-card-samples {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 0;                    /* v9 tune: 7px 10px → 0 0 (chips touching) */
+  list-style: none;
+  padding: 0;
+  margin: 0 0 22px;
+  font-size: 18px;             /* v9 tune: 16px → 18px (~15% bigger vs v8) */
+}
+.cluster-carousel-track > .cluster-card > .cluster-card-samples li {
+  padding: 0;
+  list-style: none;
+}
+.cluster-carousel-track > .cluster-card > .cluster-card-samples .cluster-sample-link {
+  display: flex;                /* v9: fixed dimensions + centered content */
+  align-items: center;
+  justify-content: center;
+  width: 180px;                 /* v9 tune: fixed-width chips per Option A */
+  min-height: 46px;             /* v9 tune: 40px → 46px (a11y target at larger font) */
+  padding: 8px 16px;            /* v9 tune: 7px 14px → 8px 16px (proportional scale-up) */
+  background: var(--jhu);       /* v9 tune: #E8D080 gold → --jhu navy (color inversion) */
+  color: var(--gold);           /* v9 tune: navy text → --gold gold (color inversion) */
+  border: none;
+  border-bottom: none;          /* override base .cluster-sample-link dotted underline */
+  border-radius: 4px;           /* rectangular w/ subtle rounded corners (v8 preserved) */
+  text-decoration: none;
+  text-align: center;           /* v9: center long-name wrap within fixed width */
+  cursor: pointer;
+  white-space: normal;          /* full-word wrap within fixed width */
+  overflow-wrap: break-word;    /* v9: break long single names if needed */
+  word-wrap: break-word;        /* legacy alias for older browsers */
+  line-height: 1.3;
+  box-sizing: border-box;
+  transition: background 120ms;
+}
+.cluster-carousel-track > .cluster-card > .cluster-card-samples .cluster-sample-link:hover {
+  background: var(--jhu-mid);   /* v9 tune: lighter navy on hover (#003D9C) */
+  color: var(--gold);
+  text-decoration: underline;
+  border-bottom: none;          /* override base :hover dotted underline */
+}
+.cluster-carousel-track > .cluster-card > .cluster-card-samples .cluster-sample-link:focus-visible {
+  outline: 2px solid var(--jhu);
+  outline-offset: 2px;
+}
+/* 3.a-v4 — fade gradient removed. Was designed for the pre-1050px cluster-card
+   internal-scroll pattern (Substep 3.a of 7.15.n). With card height at 1050
+   and content fitting without overflow, the fade only obscures the VIEW ALL
+   button. Native scrollbar handles rare cases where content still overflows. */
+
+/* Methodology callout inside each card — subtle placement between the
+   description and the samples list; content from content.json tooltipBlurbs. */
+.cluster-card-methodology-callout {
+  margin: 10px 0 14px;
+  padding: 10px 14px;
+  background: var(--border-lt);
+  border-left: 3px solid var(--jhu-lt);
+  font-size: 12.5px;
+  color: var(--txt-mid);
+  line-height: 1.5;
+  border-radius: 3px;
+}
+.cluster-card-methodology-callout::before {
+  content: "How this cluster is defined";
+  display: block;
+  font-weight: 600;
+  color: var(--txt);
+  font-size: 11px;
+  margin-bottom: 4px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+/* ================= PART 8 Substep 3.c — FIFA-style rolodex ================= */
+/* Three-card horizontal display: center dominant + scaled/faded/cropped
+   side cards on a dark navy backdrop. Non-interactive at 3.c; navigation
+   wired at 3.d. Full-corpus population deferred to 3.e.
+
+   Layout: `.member-rolodex` is the backdrop container (overflow:hidden).
+   `.member-rolodex-track` centers the three positioned cards via flex; each
+   card is absolute-positioned inside so scale/translate transforms compose
+   independent of flex-flow. Container height auto-sizes to the tallest card. */
+.member-rolodex {
+  position: relative;
+  background: var(--jhu);
+  border-radius: 8px;
+  padding: 32px 0;
+  margin: 0 0 22px;
+  overflow: hidden;
+  /* PART 167: the passport is 638 tall (was 495); 638 + 32 above and below it = 702, inside
+     32 px of padding: the stage is 766 px (was 623). */
+  min-height: 702px;
+}
+.member-rolodex-track {
+  position: relative;
+  height: 100%;
+  min-height: inherit;
+}
+.member-card.member-rolodex-card {
+  position: absolute;
+  top: 32px;
+  margin: 0;
+  /* 3.f / PART 167 — the passport in the carousel; matches base .member-card 900×638. */
+  width: 900px;
+  height: 638px;
+  min-height: 638px;
+  transition: left 300ms ease-out, opacity 300ms ease-out;
+  filter: drop-shadow(0 8px 24px rgba(0, 0, 0, 0.35));
+  cursor: pointer;
+}
+/* 3.f — landscape card (720w × 500h) needs new rolodex geometry. Peek
+   reduced to ~30% (216px) so 3 wide cards fit inside the ~1163px cluster
+   body: 216 + 720 + 216 = 1152.
+     center left edge = 50% - 360px
+     left  left edge = 50% - 576px   (216px peeks left of center; 504 under)
+     right left edge = 50% + 144px   (216px peeks right of center; 504 under) */
+.member-card.member-rolodex-card.rolodex-center {
+  left: calc(50% - 450px);   /* 3.f-r2 — recentered for 900px card (was 360 for 720). */
+  z-index: 3;
+}
+.member-card.member-rolodex-card.rolodex-left {
+  left: calc(50% - 720px);   /* 3.f-r2 — 30% peek (270px) left of center; 900-270=630 under. */
+  z-index: 1;
+  opacity: 0.72;
+}
+.member-card.member-rolodex-card.rolodex-right {
+  left: calc(50% - 180px);   /* 3.f-r2 — 30% peek (270px) right of center's right edge (900px card). */
+  z-index: 1;
+  opacity: 0.72;
+}
+.member-card.member-rolodex-card.rolodex-far-left {
+  left: calc(50% - 1400px);
+  z-index: 0;
+  opacity: 0;
+}
+.member-card.member-rolodex-card.rolodex-far-right {
+  left: calc(50% + 700px);
+  z-index: 0;
+  opacity: 0;
+}
+/* PART 192 — the passport's place in its cluster ("3 of 63"), on the stage under it (the passport ends 64 px above the
+   stage's foot). Kept in the stage's lower half: the homepage still (assets/passport_pavlov_nobel_laureates.webp) takes
+   30 px below the passport. */
+.member-rolodex .rolodex-pos {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 12px;
+  margin: 0;
+  text-align: center;
+  font-size: 13px;
+  line-height: 18px;
+  letter-spacing: 0.04em;
+  font-variant-numeric: tabular-nums;
+  color: rgba(255, 255, 255, 0.86);
+  pointer-events: none;
+  z-index: 4;                /* over the passports' drop shadow */
+}
+
+/* ================= PART 8 Substep 3.f — Passport spread ================= */
+/* Landscape two-page card. Left page carries typeset biographical fields
+   on aged-paper; right page carries the framed inset portrait (natural
+   aspect, no cover-crop) + optional signature underneath. Center binding
+   is a thin gutter with subtle inner shadow to read as a page seam. */
+.passport-page {
+  padding: 20px 22px 16px;
+  overflow: hidden;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;   /* let flex children shrink so long strings ellipsize */
+  isolation: isolate;   /* 3.r — local stacking context so the printed frame
+                           pseudo-elements sit BELOW real bio content lifted
+                           to z-index 2 via `.passport-page > *` below. */
+}
+
+/* 3.r — printed passport frame, both pages.
+   Three-layer inset in muted ink burgundy (#7a2020 @ ~0.5α — matches the
+   passport-stamp-pf border colour) so it reads as a printed document
+   artifact, not a UI border:
+     - outer hairline at 8px inset (via ::before border)
+     - repeating dot band inside the outer hairline (via ::before background)
+     - inner hairline at 14px inset (via ::after border)
+   The card's existing gold border and outline (style.css:1941-1943) stay
+   at the very card edge; this frame lives inside them. */
+.passport-page::before {
+  content: "";
+  position: absolute;
+  inset: 8px;
+  border: 1px solid rgba(122, 32, 32, 0.5);
+  background-image:
+    radial-gradient(circle at center, rgba(122, 32, 32, 0.62) 0 1.2px, transparent 1.4px),
+    radial-gradient(circle at center, rgba(122, 32, 32, 0.62) 0 1.2px, transparent 1.4px),
+    radial-gradient(circle at center, rgba(122, 32, 32, 0.62) 0 1.2px, transparent 1.4px),
+    radial-gradient(circle at center, rgba(122, 32, 32, 0.62) 0 1.2px, transparent 1.4px);
+  background-repeat: repeat-x, repeat-x, repeat-y, repeat-y;
+  background-position: 0 0, 0 100%, 0 0, 100% 0;
+  background-size: 6px 3px, 6px 3px, 3px 6px, 3px 6px;
+  background-origin: padding-box;
+  background-clip: padding-box;
+  pointer-events: none;
+  z-index: 1;
+}
+.passport-page::after {
+  content: "";
+  position: absolute;
+  inset: 14px;
+  border: 1px solid rgba(122, 32, 32, 0.5);
+  pointer-events: none;
+  z-index: 1;
+}
+/* 3.r — lift real content above the frame pseudos. position:relative alone
+   is layout-neutral for flex/block children; z-index takes effect inside
+   the parent's isolation stacking context. */
+.passport-page > * {
+  position: relative;
+  z-index: 2;
+}
+
+/* 3.q — PF cluster legend card. Presentational; not a member record.
+   Uses a distinct .legend-card-image class to stay clear of the width:100%
+   rule on .passport-photo-frame img (style.css:1846). */
+.member-card.legend-card {
+  grid-template-columns: 1fr;   /* single-fill; overrides two-page split */
+  isolation: isolate;
+}
+.legend-card-inner {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  z-index: 2;
+}
+.legend-card-image {
+  max-width: 100%;
+  max-height: 100%;
+  width: auto;
+  height: auto;
+  display: block;
+  object-fit: contain;
+}
+/* Variant (i) WITH frame — replicate .passport-page::before + ::after
+   at the card level rather than per-page. Only fires when the element
+   carries .legend-with-frame. */
+.legend-card.legend-with-frame::before {
+  content: "";
+  position: absolute;
+  inset: 8px;
+  border: 1px solid rgba(122, 32, 32, 0.5);
+  background-image:
+    radial-gradient(circle at center, rgba(122, 32, 32, 0.62) 0 1.2px, transparent 1.4px),
+    radial-gradient(circle at center, rgba(122, 32, 32, 0.62) 0 1.2px, transparent 1.4px),
+    radial-gradient(circle at center, rgba(122, 32, 32, 0.62) 0 1.2px, transparent 1.4px),
+    radial-gradient(circle at center, rgba(122, 32, 32, 0.62) 0 1.2px, transparent 1.4px);
+  background-repeat: repeat-x, repeat-x, repeat-y, repeat-y;
+  background-position: 0 0, 0 100%, 0 0, 100% 0;
+  background-size: 6px 3px, 6px 3px, 3px 6px, 3px 6px;
+  background-origin: padding-box;
+  background-clip: padding-box;
+  pointer-events: none;
+  z-index: 1;
+}
+.legend-card.legend-with-frame::after {
+  content: "";
+  position: absolute;
+  inset: 14px;
+  border: 1px solid rgba(122, 32, 32, 0.5);
+  pointer-events: none;
+  z-index: 1;
+}
+/* Variant (ii) WITHOUT frame is the default state (no ornamental band
+   or hairlines fire). Card silhouette, gold keyline, outline, drop
+   shadow, and radius carry over from the base .member-card rule. */
+
+/* 3.r-r2 — right-page portrait sits fully inside the frame's inner
+   hairline (at 14px inset) with visible cream between hairline and
+   image edge, mounted-in-frame rather than overlapping-frame. Bottom
+   stays clear of the caption strip. EXCLUDES .low-res-inset (23
+   records — that rule is modified separately below to reveal the same
+   frame beneath). */
+.passport-page-right .passport-photo-frame:not(.low-res-inset) {
+  position: absolute;
+  /* PART 182 — 75% of the page's width, 338 × 433 (a passport photo's 0.78 aspect), centred, its foot at the top of a plain
+     paper band, the bottom quarter of the right page (478.5 px down), where the cluster stamps go (js/passport_stamps.js);
+     its credit sits in the margin above it. Was 22 px in from the top and sides, 53 px from the foot (PART 171) */
+  top: 45px;
+  left: 56px;
+  right: 56px;
+  bottom: auto;
+  /* 3.r-r3 — override width:100%/height:100% from base rule
+     .passport-photo-frame (style.css:1846) so the four insets above
+     actually drive the box size. Without these two lines the base's
+     width:100% pins the frame to full page-right width and the
+     right:22px offset shifts it 22px past the right edge (bleed).
+     PART 182: the height is set, 433 px (it was auto between the top and bottom insets) */
+  width: auto;
+  height: 433px;
+  z-index: 2;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.28);
+}
+.passport-page-right .passport-photo-frame:not(.low-res-inset) .passport-photo {
+  /* Inherit existing object-fit: cover + sepia filter from .passport-photo
+     (style.css:1791-1800). This just ensures the img fills its now-inset
+     frame rectangle rather than the whole page. */
+  width: 100%;
+  height: 100%;
+}
+.passport-page-left {
+  gap: 2px;
+  /* 3.j — reverted the 3.i +50 padding-top shift (was 70). The apparent
+     vertical-balance win of 3.i was actually pushing the bio content
+     into the footer at long bios (Einstein / Cajal / Carrel). Back to
+     the base 20 padding-top and fix the overlap directly via bio sizing. */
+}
+.passport-page-right {
+  /* 3.i — full-bleed photo. Right page becomes an unpadded frame for the
+     photo; badge overlays as passport stamp; signature + attribution
+     overlay the bottom edge. */
+  padding: 0;
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(180deg, #f4ecd8 0%, #e8d9b5 100%);
+}
+/* Center binding gutter — thin dark seam + inner shadow both pages */
+.passport-binding {
+  background:
+    linear-gradient(to right,
+      rgba(0, 0, 0, 0.12) 0%,
+      rgba(0, 0, 0, 0.28) 50%,
+      rgba(0, 0, 0, 0.12) 100%);
+  box-shadow:
+    -3px 0 6px -3px rgba(0, 0, 0, 0.25) inset,
+     3px 0 6px -3px rgba(0, 0, 0, 0.25) inset;
+}
+/* Passport photo frame — behaves as a physical pasted photo. Natural image
+   aspect (no cover-crop); if the source image is taller/wider than 3:4 the
+   letterbox inside the frame renders as a subtle sepia mat. */
+.passport-photo-frame {
+  /* 3.i — full-bleed photo container: no matte, no border, edge-to-edge.
+     Photo covers the entire right page; badge + signature overlay on top. */
+  width: 100%;
+  height: 100%;
+  padding: 0;
+  border: none;
+  box-shadow: none;
+  background: transparent;
+  display: block;
+  position: absolute;
+  top: 0; left: 0;
+  overflow: hidden;
+}
+.passport-photo {
+  /* 3.i — full-bleed cover-fit. PORTRAIT_FRAMING_OVERRIDES still drive
+     `object-position` via inline style set in renderMemberCard. */
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 20%;
+  display: block;
+  filter: sepia(0.35);
+}
+.passport-photo-frame.silhouette {
+  background: linear-gradient(180deg, #f4ecd8 0%, #e8d9b5 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+/* 3.l Task 2 — low-resolution portrait inset. Opts out of full-bleed cover-fit.
+   Photo renders as a centred inset at native pixel size (max 78% wide, 68% tall)
+   inside the aged-paper right page, framed by a thin sepia border. Category
+   stamp still sits top-right of the right page via its existing absolute
+   positioning, appearing over the background where it does not overlap the
+   photo. Use for records whose source portrait resolution is below the
+   full-bleed threshold and would upscale visibly. Flag lives in the portraits
+   manifest as `low_res_inset: true`. */
+.passport-photo-frame.low-res-inset {
+  /* 3.r-r2 — background made transparent so the printed page frame
+     (::before / ::after on .passport-page) shows through. The cream
+     ground is provided by .passport-page-right's own gradient at
+     style.css:1761. Padding bumped 18 -> 24 so the image + burgundy
+     border sit inside the inner hairline (14px inset from page edge)
+     with visible cream between the hairline and the image edge. */
+  background: transparent;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+}
+.passport-photo-frame.low-res-inset .passport-photo {
+  width: auto;
+  height: auto;
+  max-width: 78%;
+  max-height: 68%;
+  object-fit: contain;
+  border: 3px solid #7a2020;
+  outline: 1px solid rgba(0, 0, 0, 0.15);
+  outline-offset: 0;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.25);
+  background: #f4ecd8;
+  padding: 4px;
+  /* image-rendering: keep the native pixels crisp; do not blur under a
+     browser's default upscaler even though we are avoiding upscaling by
+     design. Belt and suspenders. */
+  image-rendering: -webkit-optimize-contrast;
+}
+.passport-silhouette-svg {
+  width: 68%;
+  height: 68%;
+  fill: rgba(0, 45, 114, 0.4);
+}
+/* 3.i — signature overlays lower edge of photo, semi-opaque cream panel
+   behind so signature ink stays legible over any photo region. */
+.passport-signature {
+  position: absolute;
+  bottom: 20px;
+  left: 12px;
+  right: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 4px 8px;
+  background: rgba(244, 236, 216, 0.78);
+  border-radius: 3px;
+  z-index: 3;
+  max-height: 60px;
+}
+.passport-signature-img {
+  max-width: 100%;
+  max-height: 46px;
+  object-fit: contain;
+  opacity: 0.95;
+  filter: none;
+  mix-blend-mode: multiply;
+}
+/* 3.i — attribution shifts to a tiny overlay strip at the very bottom
+   of the right page so the photo stays full-bleed. */
+.passport-page-right .member-card-attribution {
+  /* 3.r — moved from over-image (white-on-photo with dark shadow) to the
+     cream margin below the pasted-in portrait; no shadow needed now that
+     it sits on aged-paper ground. */
+  position: absolute;
+  bottom: 18px;
+  left: 22px;
+  right: 22px;
+  margin: 0;
+  font-size: 8px;
+  color: rgba(122, 32, 32, 0.75);
+  text-shadow: none;
+  text-align: center;
+  line-height: 1.2;
+  z-index: 3;
+  font-style: italic;
+}
+
+/* Passport spread — footer sits at bottom of left page (auto-margin lifts
+   away from bio). Attribution caption is tighter within the right page. */
+.passport-page-left .member-card-footer {
+  margin-top: auto;
+  padding-top: 8px;
+  border-top: 1px solid rgba(0, 45, 114, 0.15);
+  /* 3.k — keep the footer strip (W icon + cluster label) always visible when
+     long bios (Carrel, Smuts, Pound) overflow their box. Opaque cream matches
+     the passport-page background so overflowing bio text is masked at the
+     footer top edge without any text being truncated in the DOM. */
+  background-color: #f8f0de;
+  position: relative;
+  z-index: 2;
+}
+.passport-page-right .member-card-attribution {
+  margin: 2px 0 0;
+  font-size: 9.5px;   /* PART 171 (was 8) */
+  text-align: center;
+  line-height: 1.25;
+}
+
+/* Bio label size tuned smaller for the narrower left-page column */
+.member-passport-spread .member-card-bio {
+  gap: 8.25px;   /* PART 171: the researcher's pick, PART 170 step 3 (was 6) */
+  margin-top: 6px;
+  /* PART 155 — never shorter than its fields: a bio taller than the page's room pushes the
+     footer down into the page's bottom padding instead of sliding under it. Only Aleš
+     Hrdlička's card (9 fields, a two-line value) is that tall: its footer drops 4.9 px,
+     11 px clear of the page edge; every other passport is unchanged (962 measured). At 900 × 638
+     (PART 167) no passport's fields come near the footer: Hrdlička's clear it by 142 px. */
+  min-height: auto;
+}
+.member-passport-spread .member-card-bio-line {
+  gap: 1px;
+}
+.member-passport-spread .member-card-bio-label {
+  font-size: 11.25px;   /* PART 171 (was 9) */
+}
+.member-passport-spread .member-card-bio-value {
+  font-size: 16.25px;   /* PART 171: values 25% larger (was 13); the largest at which every passport
+                           clears its footer (PART 170) */
+  line-height: 1.3;
+}
+
+/* 3.q — CONTENT WARNING value in muted archival oxblood, matching the
+   passport-stamp-pf border/outline colour (#7a2020, "ink burgundy" at
+   style.css:2197). Label ("CONTENT WARNING") keeps its base small-caps
+   treatment; only the value string is recoloured. */
+.member-card-bio-line[data-bio-label="content-warning"] .member-card-bio-value {
+  color: #7a2020;
+}
+
+/* 3.q — Folder count receives visual weight so the archival anchor reads
+   first inside the Meyer Correspondence line. Larger + heavier than the
+   surrounding date range and unit ID; date range / unit stay unchanged. */
+.member-card-folder-count {
+  font-size: 1.18em;
+  font-weight: 700;
+  color: var(--jhu, #002D72);
+}
+.member-passport-spread .member-card-name {
+  font-size: 22.5px;   /* PART 171 (was 18) */
+  line-height: 1.15;
+  margin: 0 0 4px;
+}
+
+/* ================= PART 8 Substep 3.a — Passport/HUD member card ================= */
+/* Static exemplar with Osler (I/2963) rendered in place of first cluster's chip
+   grid. Design direction (c) hybrid: sepia portrait top + double-frame navy/gold
+   + monospace unit-ID + faux-institutional stamp + Wikimedia attribution. Click
+   behaviors NOT wired at 3.a (deferred to Substep 3.d). Rolodex layout deferred
+   to Substep 3.c. Full-corpus population deferred to Substep 3.e. */
+.member-card {
+  /* 3.f — LANDSCAPE passport spread, two pages side by side. PART 167: 900 × 638, ~1.41:1, a real
+     open passport's proportions (was 900 × 495, ~1.82:1). The aged sheet over it is
+     js/passport_wear.js (rules at the end of this file). */
+  width: 900px;
+  height: 638px;
+  min-height: 638px;
+  flex-shrink: 0;
+  border-radius: 6px;
+  background: #f4ecd8;   /* aged-paper base — subtle warm cream */
+  border: 1.5px solid #F0B323;   /* gold keyline (Task 4 — preserved) */
+  outline: 1px solid var(--gold-lt);
+  outline-offset: -3px;
+  box-shadow: 0 4px 20px rgba(0, 45, 114, 0.15);
+  overflow: hidden;
+  display: grid;
+  grid-template-columns: 1fr 1px 1fr;   /* left page | binding | right page */
+  position: relative;
+  font-family: "American Typewriter", "Courier New", Courier, serif;
+  margin: 20px auto 0;
+}
+/* 3.a-v9: override name's heading font so American Typewriter applies uniformly. */
+.member-card .member-card-name {
+  font-family: "American Typewriter", "Courier New", Courier, serif;
+}
+.member-card-portrait {
+  position: relative;
+  width: 100%;
+  height: 240px;
+  background: linear-gradient(180deg, #f4ecd8 0%, #e8d9b5 100%);
+  overflow: hidden;
+  flex-shrink: 0;
+}
+.member-card-portrait img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 20%;   /* 3.c-uniform: 5 → 20. Osler tuned to 5 was
+                                    fine for his portrait but cropped tighter
+                                    figures (Salmon lost bottom of face). 20
+                                    gives a less aggressive default that works
+                                    across the majority of infobox portraits.
+                                    Per-figure variance remains — accepted as
+                                    baseline given Wikipedia's mixed sources. */
+  filter: sepia(0.35);
+}
+.member-card-portrait.silhouette {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.member-card-portrait.silhouette svg {
+  width: 55%;
+  height: 55%;
+  fill: var(--jhu);
+  opacity: 0.4;
+}
+.member-card-unit-id {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  padding: 3px 8px;
+  background: rgba(0, 45, 114, 0.85);
+  color: var(--gold);
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.05em;
+  border-radius: 3px;
+  z-index: 2;
+}
+.member-card-info {
+  flex: 1;
+  padding: 18px 22px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-height: 0;   /* allows flex child to shrink */
+}
+.member-card-name {
+  font-family: var(--font-head);
+  font-size: 20px;
+  font-weight: 600;
+  color: var(--jhu);
+  margin: 0 0 2px;
+  line-height: 1.15;
+}
+.member-card-dates {
+  font-size: 12px;
+  color: var(--txt-muted);
+  font-variant-numeric: tabular-nums;
+  margin: 0;
+}
+.member-card-institution {
+  font-size: 13px;
+  color: var(--txt);
+  margin: 0;
+  font-style: italic;
+}
+/* 3.a-v4 — structured biographical fields (replaces prose hist_sig_note on card
+   face; hist_sig_note remains available in drawer for analytical prose). Skips
+   fields that are empty in v5 rather than rendering "—" placeholders. */
+.member-card-bio {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 10px;
+  flex: 1;
+  min-height: 0;
+}
+.member-card-bio-line {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+.member-card-bio-label {
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--gold-dk);
+}
+.member-card-bio-value {
+  font-size: 14px;
+  color: var(--jhu);
+  line-height: 1.35;
+}
+.member-card-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-top: 14px;    /* 3.a-v9: 22 → 14 (~35% shrink) to compact bottom row. */
+  padding-top: 6px;    /* 3.a-v9: 10 → 6 for tighter footer. */
+  border-top: 1px solid var(--border-lt);
+  flex-shrink: 0;
+}
+.member-card-wiki {
+  font-size: 12px;
+  color: var(--jhu);
+  text-decoration: none;
+  border-bottom: 1px dotted var(--jhu);
+}
+.member-card-wiki:hover {
+  color: var(--gold-dk);
+  border-bottom-color: var(--gold-dk);
+}
+/* 3.a-v9: Wikipedia W-icon + cluster-membership label. */
+.member-card-wiki-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 26px;
+  height: 26px;
+  color: var(--jhu);
+  text-decoration: none;
+  border-radius: 3px;
+  transition: color 120ms, background 120ms;
+  flex-shrink: 0;
+}
+.member-card-wiki-icon:hover {
+  color: var(--gold-dk);
+  background: rgba(0, 45, 114, 0.06);
+}
+.member-card-wiki-icon svg {
+  display: block;
+}
+.member-card-wiki-icon-spacer {
+  width: 26px;
+  height: 26px;
+  display: inline-block;
+  flex-shrink: 0;
+}
+/* 3.j-r5 — additive generic source icon (§) sits next to the W with
+   matching typographic treatment. Same 26×26 target, same burgundy
+   ink, same hover behavior. Container gap keeps them visually paired
+   without touching. */
+.member-card-source-icons {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  flex-shrink: 0;
+}
+.member-card-source-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 26px;
+  height: 26px;
+  color: var(--jhu);
+  text-decoration: none;
+  border-radius: 3px;
+  transition: color 120ms, background 120ms;
+  flex-shrink: 0;
+}
+.member-card-source-icon:hover {
+  color: var(--gold-dk);
+  background: rgba(0, 45, 114, 0.06);
+}
+.member-card-source-icon svg { display: block; }
+.member-card-clusters {
+  font-size: 10px;
+  font-family: "American Typewriter", "Courier New", Courier, serif;
+  color: var(--gold-dk);
+  letter-spacing: 0.03em;
+  text-align: right;
+  line-height: 1.25;
+  flex: 1 1 auto;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: normal;
+}
+.member-card-stamp {
+  font-family: var(--font-head);
+  font-style: italic;
+  font-size: 10px;
+  color: var(--gold-dk);
+  border: 1px solid var(--gold-dk);
+  padding: 2px 7px;
+  border-radius: 2px;
+  transform: rotate(-6deg);
+  transform-origin: center;
+  opacity: 0.75;
+  white-space: nowrap;
+}
+.member-card-attribution {
+  font-size: 8px;      /* 3.a-v9: 9 → 8 tighter */
+  color: var(--txt-muted);
+  margin: 3px 0 0;     /* 3.a-v9: 6 → 3 tighter */
+  text-align: right;
+  font-style: italic;
+  line-height: 1.2;
+}
+
+/* ================= 3.a-v2: contextual rating badge + nationality flag ================= */
+/* Corner rating badge (top-left of portrait; opposite of the unit-ID at top-right).
+   FIFA-large number + small caption. .rating-text variant for text-label metric (D). */
+.member-card-rating {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  z-index: 3;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  /* 3.h — shrunk ~15%: tighter padding hugs the text; smaller min-width. */
+  padding: 4px 7px 3px;
+  background: rgba(0, 45, 114, 0.9);
+  border-radius: 4px;
+  color: var(--gold);
+  font-family: var(--font-head);
+  min-width: 46px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.25);
+}
+/* 3.g Task 1 — passport spread relocates the folder badge to the TOP-RIGHT of
+   the right page (above photo frame). Overrides the top-left legacy position.
+   3.i — restyled as an inked passport stamp overlaid ON the full-bleed
+   photo: ink-toned burgundy double-rule border, semi-opaque cream fill
+   for legibility over both light and dark photo regions, subtle rotation
+   + drop-shadow so it reads as pressed onto the photo. */
+.member-passport-spread .member-card-rating {
+  left: auto;
+  right: 14px;
+  top: 14px;
+  padding: 5px 9px 4px;
+  background: rgba(248, 240, 222, 0.82);   /* semi-opaque cream */
+  border: 1.5px solid #7a2020;               /* ink burgundy */
+  outline: 1px solid #7a2020;
+  outline-offset: 2px;
+  color: #7a2020;                            /* replaces base --gold */
+  border-radius: 6px;
+  transform: rotate(-3deg);
+  transform-origin: right top;
+  box-shadow:
+    0 1px 3px rgba(0, 0, 0, 0.35),
+    inset 0 0 8px rgba(122, 32, 32, 0.08);
+}
+.member-passport-spread .member-card-rating .member-card-rating-value {
+  color: #7a2020;
+  font-weight: 700;
+}
+.member-passport-spread .member-card-rating .member-card-rating-caption {
+  color: rgba(122, 32, 32, 0.75);
+  letter-spacing: 0.1em;
+}
+.member-card-rating-value {
+  font-size: 32px;
+  font-weight: 700;
+  line-height: 1;
+  font-variant-numeric: tabular-nums;
+}
+.member-card-rating.rating-text .member-card-rating-value {
+  /* 3.h — 15% shrink: 14 → 12; tighter vertical padding. */
+  font-size: 12px;
+  padding: 3px 0 2px;
+  letter-spacing: 0.02em;
+  white-space: normal;
+  text-align: center;
+  line-height: 1.15;
+}
+.member-card-rating.rating-text {
+  max-width: 155px;   /* 3.h: 180 → 155 (~15% shrink) */
+}
+/* 3.j pre-work — Option 1 for long boundary labels (Jones' AFSC string).
+   Allow the stamp to widen up to 230px so the label wraps to only 2 lines
+   instead of blowing to 3-4 at the tighter 155px cap. */
+.member-card-rating.rating-text.rating-wide-label {
+  max-width: 230px;
+}
+
+.member-card-rating-caption {
+  font-size: 7px;   /* 3.h: 8 → 7 (~15% shrink) */
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--gold-lt);
+  margin-top: 3px;  /* 3.h: 4 → 3 (proportional tighten) */
+  white-space: nowrap;
+  text-align: center;
+}
+/* Nationality flag emoji (3.a-v2) — replaces the Meyer/JHU institutional stamp
+   in the card footer. Emoji rendering varies by platform font. Fallback for
+   unknown countries: 3-letter monospace text badge with gold-bg styling. */
+.member-card-flag {
+  font-size: 24px;
+  line-height: 1;
+  filter: drop-shadow(0 1px 1px rgba(0, 45, 114, 0.2));
+}
+.member-card-flag-fallback {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  padding: 3px 7px;
+  background: var(--gold-bg);
+  color: var(--jhu);
+  border-radius: 3px;
+  border: 1px solid var(--gold-lt);
+  letter-spacing: 0.05em;
+}
+
+/* ===================================================================
+   PART 82 — Individuals-tab sidebar filter panel.
+   Replaces the pre-PART-82 three-row `.table-toolbar` block. Layout is
+   a flex row: [.individuals-filters | .individuals-table-area]. When
+   collapsed, .individuals-filters hides and .individuals-filters-
+   collapsed (a 42-px strip) takes its place so the table reclaims
+   ~260 px of width.
+   =================================================================== */
+#individuals-app.individuals-layout {
+  display: flex;
+  gap: 14px;
+  align-items: flex-start;
+  padding: 0;
+  background: none;
+  border: none;
+  box-shadow: none;
+  /* PART 85 — Sidebar and table share the same top and bottom edges.
+     Container height is set by JS at boot (measured from the table
+     area's natural height); the fallback matches the PART 82
+     hard-coded default so no-JS renders still line up roughly.
+     Sidebar and table both fill this height. */
+  height: var(--individuals-h, 748px);
+  min-height: 620px;
+}
+.individuals-filters {
+  flex: 0 0 296px;
+  background: #fff;
+  border: 1px solid var(--border, #dfd8ca);
+  border-radius: 6px;
+  /* PART 85 — was position: sticky; top: 16px (a 16 px vertical offset
+     from the table card even at rest). Now aligns natural-flow. Full
+     container height + column-flex + a scrollable .panel-sections
+     inner region keeps long content in view without changing outer
+     dimensions. */
+  height: 100%;
+  overflow: hidden;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  font-size: 0.86rem;
+}
+.individuals-filters > .panel-head,
+.individuals-filters > .panel-hint { flex: 0 0 auto; }
+.individuals-filters > .panel-sections {
+  flex: 1 1 auto;
+  min-height: 0;
+  /* PART 89 — the panel-sections wrapper is now a column-flex so the
+     last section (Analytical clusters) can grow to fill the panel
+     height. Overflow-y is delegated to the child listboxes so the
+     panel head stays fixed at the top of the sidebar. */
+  display: flex;
+  flex-direction: column;
+  overflow-y: auto;
+}
+.individuals-filters .section[data-section="seriesStatus"] { flex: 0 0 auto; }
+.individuals-filters .section[data-section="clusters"] {
+  flex: 1 1 auto;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+}
+.individuals-filters .section[data-section="clusters"] .section-body {
+  flex: 1 1 auto;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+}
+.individuals-filters .section[data-section="clusters"] .listbox {
+  flex: 1 1 auto;
+  max-height: none;
+  min-height: 0;
+}
+.individuals-filters-collapsed {
+  flex: 0 0 42px;
+  display: none;
+  align-items: flex-start;
+  justify-content: center;
+  padding-top: 12px;
+}
+.individuals-filters-collapsed .panel-expand-btn {
+  border: 1px solid var(--border, #dfd8ca);
+  background: #fff;
+  border-radius: 4px;
+  padding: 8px 6px;
+  font: inherit;
+  font-size: 0.78rem;
+  color: var(--jhu, #002D72);
+  cursor: pointer;
+  writing-mode: vertical-rl;
+  transform: rotate(180deg);
+  letter-spacing: 0.05em;
+}
+#individuals-app.sidebar-collapsed .individuals-filters { display: none; }
+#individuals-app.sidebar-collapsed .individuals-filters-collapsed { display: flex; }
+.individuals-table-area {
+  flex: 1 1 auto;
+  min-width: 0;
+  background: #fff;
+  border: 1px solid var(--border, #dfd8ca);
+  border-radius: 6px;
+  padding: 12px;
+  /* PART 85 — match sidebar height so top/bottom edges align. */
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  position: relative;   /* fullscreen button anchor */
+}
+.individuals-table-area .vt-scroller {
+  flex: 1 1 auto;
+  min-height: 0;
+}
+.individuals-filters .panel-head {
+  display: flex; align-items: center; gap: 6px;
+  padding: 10px 12px;
+  background: linear-gradient(to bottom, #fbf7ec, #fff);
+  border-bottom: 1px solid var(--border, #dfd8ca);
+  border-radius: 6px 6px 0 0;
+  /* PART 87 — anchor for the combining-rule popover on the info-btn. */
+  position: relative;
+}
+.individuals-filters .panel-head .info-popover {
+  /* Popover on the panel head docks to the head's bottom-right so it
+     sits directly below the "i" button without overlapping the Reset
+     or collapse controls. */
+  top: 100%;
+  right: 8px;
+  z-index: 10;
+}
+.individuals-filters .panel-title {
+  font-weight: 600;
+  color: var(--jhu, #002D72);
+  font-size: 0.95rem;
+  flex: 0 0 auto;
+}
+.individuals-filters .panel-active-summary {
+  font-size: 0.78rem;
+  color: var(--txt-mid, #6a6660);
+  flex: 1 1 auto;
+  padding-left: 4px;
+}
+.individuals-filters .panel-reset {
+  background: none;
+  border: 1px solid transparent;
+  color: var(--jhu, #002D72);
+  font-size: 0.8rem;
+  cursor: pointer;
+  padding: 3px 8px;
+  border-radius: 3px;
+  font: inherit;
+  font-weight: 500;
+}
+.individuals-filters .panel-reset:hover {
+  background: var(--border-lt, #f4f0e6);
+  border-color: var(--border, #dfd8ca);
+}
+.individuals-filters .panel-reset:disabled {
+  opacity: 0.35;
+  cursor: default;
+}
+.individuals-filters .panel-collapse-btn {
+  background: none;
+  border: 1px solid var(--border, #dfd8ca);
+  color: var(--txt-mid, #6a6660);
+  font-size: 0.9rem;
+  cursor: pointer;
+  padding: 2px 8px 4px;
+  border-radius: 3px;
+  font: inherit;
+  line-height: 1;
+}
+.individuals-filters .panel-collapse-btn:hover {
+  background: var(--border-lt, #f4f0e6);
+  color: var(--jhu, #002D72);
+}
+.individuals-filters .panel-hint {
+  margin: 0;
+  padding: 8px 12px;
+  font-size: 0.76rem;
+  color: var(--txt-mid, #6a6660);
+  font-style: italic;
+  background: #fbf7ec;
+  border-bottom: 1px solid var(--border, #dfd8ca);
+  line-height: 1.5;
+}
+.individuals-filters .panel-hint strong {
+  color: var(--jhu, #002D72);
+  font-style: normal;
+  font-weight: 600;
+}
+.individuals-filters .section {
+  border-bottom: 1px solid var(--border, #dfd8ca);
+}
+.individuals-filters .section:last-child { border-bottom: none; }
+.individuals-filters .section-head {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 12px;
+  cursor: pointer;
+  user-select: none;
+  position: relative;
+}
+.individuals-filters .section-head:hover {
+  background: var(--border-lt, #f4f0e6);
+}
+.individuals-filters .section-head svg.chevron {
+  color: var(--txt-lt, #a09a90);
+  width: 10px;
+  height: 10px;
+  transition: transform 0.15s;
+  flex-shrink: 0;
+}
+.individuals-filters .section[data-open="true"] .section-head svg.chevron {
+  transform: rotate(90deg);
+}
+.individuals-filters .section-title {
+  flex: 1;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--txt, #1c1a15);
+}
+.individuals-filters .section-badge {
+  font-size: 0.72rem;
+  color: var(--txt-mid, #6a6660);
+  background: var(--border-lt, #f4f0e6);
+  padding: 1px 7px;
+  border-radius: 8px;
+  min-width: 22px;
+  text-align: center;
+}
+.individuals-filters .section-badge.on {
+  background: var(--jhu, #002D72);
+  color: #fff;
+}
+.individuals-filters .info-btn {
+  background: none;
+  border: 1px solid var(--border, #dfd8ca);
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  color: var(--txt-muted);   /* J-7 (D10): #6B6B6B (was #A09A90, 2.6:1) */
+  font-size: 0.7rem;
+  line-height: 16px;
+  font-weight: 600;
+  cursor: help;
+  padding: 0;
+  font-family: Georgia, serif;
+  font-style: italic;
+}
+.individuals-filters .info-btn:hover,
+.individuals-filters .info-btn.on {
+  border-color: var(--jhu, #002D72);
+  color: var(--jhu, #002D72);
+  background: #fff;
+}
+.individuals-filters .info-popover {
+  position: absolute;
+  top: 100%;
+  right: 8px;
+  z-index: 5;
+  background: #fffde8;
+  border: 1px solid var(--gold, #b8860b);
+  border-radius: 4px;
+  padding: 10px 12px;
+  width: 268px;
+  font-size: 0.78rem;
+  line-height: 1.5;
+  color: var(--txt, #1c1a15);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  font-weight: 400;
+}
+.individuals-filters .info-popover[hidden] { display: none; }
+.individuals-filters .info-popover b { color: var(--jhu, #002D72); }
+.individuals-filters .info-popover em { color: var(--txt-mid, #6a6660); }
+.individuals-filters .section[data-open="false"] .section-body {
+  display: none;
+}
+.individuals-filters .listbox {
+  padding: 2px 0 6px;
+  max-height: 260px;
+  overflow-y: auto;
+}
+.individuals-filters .listbox::-webkit-scrollbar { width: 6px; }
+.individuals-filters .listbox::-webkit-scrollbar-thumb {
+  background: var(--border, #dfd8ca);
+  border-radius: 3px;
+}
+.individuals-filters .listbox .row {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  gap: 8px;
+  padding: 5px 12px 5px 28px;
+  cursor: pointer;
+  font-size: 0.83rem;
+  color: var(--txt, #1c1a15);
+  background: transparent;
+  border: none;
+  text-align: left;
+  font: inherit;
+  position: relative;
+}
+.individuals-filters .listbox .row:hover {
+  background: var(--border-lt, #f4f0e6);
+}
+.individuals-filters .listbox .row.is-active {
+  color: var(--jhu, #002D72);
+  font-weight: 500;
+  background: var(--border-lt, #f4f0e6);
+}
+.individuals-filters .listbox .row.is-active::before {
+  content: "✓";
+  position: absolute;
+  left: 10px;
+  color: var(--jhu, #002D72);
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+.individuals-filters .listbox .row.is-dim {
+  color: var(--txt-lt, #a09a90);
+}
+.individuals-filters .listbox .row .row-label {
+  flex: 1;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.individuals-filters .listbox .row .row-count {
+  font-size: 0.75rem;
+  color: var(--txt-mid, #6a6660);
+  flex-shrink: 0;
+}
+.individuals-filters .listbox .row.is-active .row-count {
+  color: var(--jhu, #002D72);
+  font-weight: 500;
+}
+
+/* Table-area tools bar (replaces the pre-PART-82 .table-toolbar row).
+   Search + Download CSV + counter, kept above the table header. */
+.individuals-table-area .table-tools-bar {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 0 0 10px;
+}
+.individuals-table-area .table-tools-bar .table-search {
+  border: 1px solid var(--border, #dfd8ca);
+  border-radius: 4px;
+  padding: 6px 10px;
+  font: inherit;
+  font-size: 0.88rem;
+  min-width: 240px;
+}
+.individuals-table-area .table-tools-bar .dl-button {
+  border: 1px solid var(--gold, #b8860b);
+  background: #fff;
+  color: var(--strat-ii-fg);   /* J-7 (D10): #7A5A14 text, the gold border kept (gold text was 1.87:1) */
+  border-radius: 4px;
+  padding: 6px 12px;
+  font: inherit;
+  font-size: 0.85rem;
+  cursor: pointer;
+  font-weight: 500;
+}
+.individuals-table-area .table-tools-bar .dl-button:hover {
+  background: var(--gold, #b8860b);
+  color: #fff;
+}
+.individuals-table-area .table-tools-bar .table-meta {
+  margin-left: auto;
+  font-size: 0.85rem;
+  color: var(--txt-mid, #6a6660);
+}
+
+/* PART 83 — Sidebar option sub-line. Applied to filter options whose
+   label is a rename that deserves an in-place explanation rather than
+   being buried in the section info popover ("Individuals in
+   Institutions" today). .row.has-sub relaxes the pre-PART-82 nowrap
+   ellipsis on .row-label so the sub-line can wrap under the main label.
+   Row height grows to match. */
+.individuals-filters .listbox .row.has-sub {
+  align-items: flex-start;
+  padding-top: 8px;
+  padding-bottom: 8px;
+}
+.individuals-filters .listbox .row.has-sub .row-label {
+  display: flex;
+  flex-direction: column;
+  overflow: visible;
+  white-space: normal;
+  gap: 3px;
+}
+.individuals-filters .listbox .row.has-sub .row-label-main {
+  font-weight: inherit;
+}
+.individuals-filters .listbox .row .row-sub {
+  font-size: 0.72rem;
+  color: var(--txt-mid, #6a6660);
+  font-weight: 400;
+  line-height: 1.4;
+  white-space: normal;
+}
+.individuals-filters .listbox .row.is-active .row-sub {
+  color: var(--jhu, #002D72);
+  opacity: 0.85;
+}
+
+/* ===================================================================
+   PART 85 — Individuals-tab fullscreen control.
+   Same visual language as the maps' .md-fullscreen-btn on Leaflet's
+   top-left bar, styled as a stand-alone chip in the table-area's
+   top-right so it doesn't need the leaflet-bar plumbing.
+   =================================================================== */
+.individuals-table-area .md-fs-control {
+  border: 1px solid var(--border, #dfd8ca);
+  background: #fff;
+  border-radius: 4px;
+  overflow: hidden;
+  display: inline-flex;
+  align-items: stretch;
+  align-self: center;
+}
+.individuals-table-area .md-fullscreen-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 4px 8px;
+  color: var(--jhu, #002D72);
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  font: inherit;
+  gap: 4px;
+  font-size: 0.78rem;
+}
+.individuals-table-area .md-fullscreen-btn:hover {
+  background: var(--border-lt, #f4f0e6);
+}
+.individuals-table-area .md-fullscreen-btn .fs-enter,
+.individuals-table-area .md-fullscreen-btn .fs-exit { display: block; }
+.individuals-table-area .md-fullscreen-btn .fs-exit  { display: none; }
+.individuals-table-area .md-fs-control.is-fs .md-fullscreen-btn .fs-enter { display: none; }
+.individuals-table-area .md-fs-control.is-fs .md-fullscreen-btn .fs-exit  { display: block; }
+
+/* Fullscreen mode. #individuals-app is the target: sidebar + table
+   fill the viewport. Padding and page chrome disappear (browser
+   fullscreen already elides the OS chrome; we clear our own page
+   padding so the table gets every pixel).  */
+#individuals-app.individuals-layout:fullscreen {
+  background: var(--paper, #faf8f2);
+  padding: 12px;
+  width: 100vw;
+  height: 100vh !important;
+  max-width: none;
+  gap: 14px;
+}
+#individuals-app.individuals-layout:fullscreen .individuals-filters,
+#individuals-app.individuals-layout:fullscreen .individuals-table-area {
+  height: 100%;
+}
+#individuals-app.individuals-layout:fullscreen .vt-scroller {
+  flex: 1 1 auto;
+  min-height: 0;
+  height: auto !important;
+}
+/* Widen location columns in fullscreen so the three "CORRESPONDING
+   LOCATION n" headers stop truncating at 1400 px. Sums of minimums
+   exceed the available header width, so the vt-scroller keeps its
+   horizontal-scroll fallback for narrow viewports; on wider monitors
+   the fr weights distribute the extra space. !important is required
+   because JS sets grid-template-columns inline on both .vt-header and
+   .vt-row. */
+#individuals-app.individuals-layout:fullscreen .vt-header,
+#individuals-app.individuals-layout:fullscreen .vt-row {
+  grid-template-columns:
+    minmax(110px, 1.0fr)
+    minmax(110px, 0.9fr)
+    260px
+    minmax(220px, 1.6fr)
+    minmax(220px, 1.3fr)
+    minmax(220px, 1.3fr)
+    minmax(100px, 0.8fr)
+    100px
+    70px
+    70px
+    85px
+    70px
+    60px !important;
+}
+
+/* ===================================================================
+   PART 88 — Subgroup divider inside the Series & Status listbox.
+   Visually separates the OR-within series/status options from the
+   two AND-narrowing options (Wikipedia link present, Content warning
+   present) so the researcher can see at a glance which options add
+   and which options narrow.
+   =================================================================== */
+.individuals-filters .listbox .subgroup-divider {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 12px 4px;
+  color: var(--txt-mid, #6a6660);
+  font-size: 0.68rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  cursor: default;
+  user-select: none;
+}
+.individuals-filters .listbox .subgroup-divider .subgroup-line {
+  flex: 1 1 auto;
+  height: 1px;
+  background: var(--border, #dfd8ca);
+}
+.individuals-filters .listbox .subgroup-divider .subgroup-label {
+  flex: 0 0 auto;
+  font-style: italic;
+  font-weight: 500;
+  color: var(--gold, #b8860b);
+  text-transform: none;
+  letter-spacing: 0.02em;
+  font-size: 0.7rem;
+  white-space: nowrap;
+}
+
+/* ===================================================================
+   PART 90 — Institutions-tab sidebar filter panel.
+   Mirrors the PART 82-89 .individuals-filters layout: flex row
+   [.institutions-filters | .institutions-table-area], aligned
+   heights, sidebar collapse, panel head with Reset + info popover,
+   fullscreen control on the table-area tools bar. Adds a clickable
+   donut section at the top of the sidebar with a colour-swatch
+   legend below.
+   =================================================================== */
+#institutions-app.institutions-layout {
+  display: flex;
+  gap: 14px;
+  align-items: flex-start;
+  padding: 0;
+  background: none;
+  border: none;
+  box-shadow: none;
+  height: var(--institutions-h, 720px);
+  min-height: 620px;
+}
+.institutions-filters {
+  flex: 0 0 320px;
+  background: #fff;
+  border: 1px solid var(--border, #dfd8ca);
+  border-radius: 6px;
+  height: 100%;
+  overflow: hidden;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  font-size: 0.86rem;
+}
+.institutions-filters-collapsed {
+  flex: 0 0 42px;
+  display: none;
+  align-items: flex-start;
+  justify-content: center;
+  padding-top: 12px;
+}
+.institutions-filters-collapsed .panel-expand-btn {
+  border: 1px solid var(--border, #dfd8ca);
+  background: #fff;
+  border-radius: 4px;
+  padding: 8px 6px;
+  font: inherit;
+  font-size: 0.78rem;
+  color: var(--jhu, #002D72);
+  cursor: pointer;
+  writing-mode: vertical-rl;
+  transform: rotate(180deg);
+  letter-spacing: 0.05em;
+}
+#institutions-app.sidebar-collapsed .institutions-filters { display: none; }
+#institutions-app.sidebar-collapsed .institutions-filters-collapsed { display: flex; }
+.institutions-table-area {
+  flex: 1 1 auto;
+  min-width: 0;
+  background: #fff;
+  border: 1px solid var(--border, #dfd8ca);
+  border-radius: 6px;
+  padding: 12px;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+}
+.institutions-table-area .vt-scroller {
+  flex: 1 1 auto;
+  min-height: 0;
+}
+.institutions-filters .panel-head {
+  display: flex; align-items: center; gap: 6px;
+  padding: 10px 12px;
+  background: linear-gradient(to bottom, #fbf7ec, #fff);
+  border-bottom: 1px solid var(--border, #dfd8ca);
+  border-radius: 6px 6px 0 0;
+  position: relative;
+}
+.institutions-filters .panel-head .info-popover {
+  top: 100%;
+  right: 8px;
+  z-index: 10;
+}
+.institutions-filters .panel-title {
+  font-weight: 600;
+  color: var(--jhu, #002D72);
+  font-size: 0.95rem;
+  flex: 0 0 auto;
+}
+.institutions-filters .panel-active-summary {
+  font-size: 0.78rem;
+  color: var(--txt-mid, #6a6660);
+  flex: 1 1 auto;
+  padding-left: 4px;
+}
+.institutions-filters .panel-reset {
+  background: none;
+  border: 1px solid transparent;
+  color: var(--jhu, #002D72);
+  font-size: 0.8rem;
+  cursor: pointer;
+  padding: 3px 8px;
+  border-radius: 3px;
+  font: inherit;
+  font-weight: 500;
+}
+.institutions-filters .panel-reset:hover {
+  background: var(--border-lt, #f4f0e6);
+  border-color: var(--border, #dfd8ca);
+}
+.institutions-filters .panel-reset:disabled {
+  opacity: 0.35;
+  cursor: default;
+}
+.institutions-filters .panel-collapse-btn {
+  background: none;
+  border: 1px solid var(--border, #dfd8ca);
+  color: var(--txt-mid, #6a6660);
+  font-size: 0.9rem;
+  cursor: pointer;
+  padding: 2px 8px 4px;
+  border-radius: 3px;
+  font: inherit;
+  line-height: 1;
+}
+.institutions-filters .panel-collapse-btn:hover {
+  background: var(--border-lt, #f4f0e6);
+  color: var(--jhu, #002D72);
+}
+.institutions-filters > .panel-sections {
+  flex: 1 1 auto;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  overflow-y: auto;
+}
+.institutions-filters .section {
+  border-bottom: 1px solid var(--border, #dfd8ca);
+}
+.institutions-filters .section:last-child { border-bottom: none; }
+.institutions-filters .section-head {
+  display: flex; align-items: center; gap: 6px;
+  padding: 8px 12px;
+  cursor: pointer;
+  user-select: none;
+  position: relative;
+}
+.institutions-filters .section-head:hover {
+  background: var(--border-lt, #f4f0e6);
+}
+.institutions-filters .section-head svg.chevron {
+  color: var(--txt-lt, #a09a90);
+  width: 10px;
+  height: 10px;
+  transition: transform 0.15s;
+  flex-shrink: 0;
+}
+.institutions-filters .section[data-open="true"] .section-head svg.chevron {
+  transform: rotate(90deg);
+}
+.institutions-filters .section-title {
+  flex: 1;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--txt, #1c1a15);
+}
+.institutions-filters .section-badge {
+  font-size: 0.72rem;
+  color: var(--txt-mid, #6a6660);
+  background: var(--border-lt, #f4f0e6);
+  padding: 1px 7px;
+  border-radius: 8px;
+  min-width: 22px;
+  text-align: center;
+}
+.institutions-filters .section-badge.on {
+  background: var(--jhu, #002D72);
+  color: #fff;
+}
+.institutions-filters .info-btn {
+  background: none;
+  border: 1px solid var(--border, #dfd8ca);
+  width: 18px; height: 18px;
+  border-radius: 50%;
+  color: var(--txt-muted);   /* J-7 (D10): #6B6B6B (was #A09A90, 2.6:1) */
+  font-size: 0.7rem;
+  line-height: 16px;
+  font-weight: 600;
+  cursor: help;
+  padding: 0;
+  font-family: Georgia, serif;
+  font-style: italic;
+}
+.institutions-filters .info-btn:hover,
+.institutions-filters .info-btn.on {
+  border-color: var(--jhu, #002D72);
+  color: var(--jhu, #002D72);
+  background: #fff;
+}
+.institutions-filters .info-popover {
+  position: absolute;
+  top: 100%;
+  right: 8px;
+  z-index: 5;
+  background: #fffde8;
+  border: 1px solid var(--gold, #b8860b);
+  border-radius: 4px;
+  padding: 10px 12px;
+  width: 268px;
+  font-size: 0.78rem;
+  line-height: 1.5;
+  color: var(--txt, #1c1a15);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  font-weight: 400;
+}
+.institutions-filters .info-popover[hidden] { display: none; }
+.institutions-filters .info-popover b { color: var(--jhu, #002D72); }
+.institutions-filters .info-popover em { color: var(--txt-mid, #6a6660); }
+.institutions-filters .info-popover code {
+  background: var(--border-lt, #f4f0e6);
+  padding: 0 4px;
+  border-radius: 3px;
+  font-size: 0.9em;
+}
+.institutions-filters .section[data-open="false"] .section-body { display: none; }
+.institutions-filters .listbox {
+  padding: 2px 0 6px;
+}
+.institutions-filters .listbox .row {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  gap: 8px;
+  padding: 5px 12px 5px 28px;
+  cursor: pointer;
+  font-size: 0.83rem;
+  color: var(--txt, #1c1a15);
+  background: transparent;
+  border: none;
+  text-align: left;
+  font: inherit;
+  position: relative;
+}
+.institutions-filters .listbox .row:hover {
+  background: var(--border-lt, #f4f0e6);
+}
+.institutions-filters .listbox .row.is-active {
+  color: var(--jhu, #002D72);
+  font-weight: 500;
+  background: var(--border-lt, #f4f0e6);
+}
+.institutions-filters .listbox .row.is-active::before {
+  content: "✓";
+  position: absolute;
+  left: 10px;
+  color: var(--jhu, #002D72);
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+.institutions-filters .listbox .row.is-dim {
+  color: var(--txt-lt, #a09a90);
+}
+.institutions-filters .listbox .row .row-label {
+  flex: 1;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.institutions-filters .listbox .row .row-count {
+  font-size: 0.75rem;
+  color: var(--txt-mid, #6a6660);
+  flex-shrink: 0;
+}
+.institutions-filters .listbox .row.is-active .row-count {
+  color: var(--jhu, #002D72);
+  font-weight: 500;
+}
+
+/* Donut section — chart mount + legend list */
+.institutions-filters .inst-donut-mount {
+  width: 100%;
+  height: 260px;
+  padding: 4px 4px 0;
+  flex: 0 0 auto;
+}
+.institutions-filters .donut-legend {
+  display: flex;
+  flex-direction: column;
+  padding: 4px 0 8px;
+  /* PART 91 — with Series and Canadian Connections gone the donut is
+     the only section, so the legend fills the remaining panel height
+     (bounded by the section-body flex-fill below) and scrolls
+     internally when it overflows. */
+  flex: 1 1 auto;
+  min-height: 0;
+  overflow-y: auto;
+}
+/* PART 91 — grow the panel-sections wrapper's single section (donut)
+   to fill available height; grow the section-body + inst-donut-mount's
+   sibling legend accordingly. Mirrors the PART 89 Individuals-tab
+   Analytical-clusters fill pattern. */
+.institutions-filters > .panel-sections {
+  display: flex;
+  flex-direction: column;
+}
+.institutions-filters .section[data-section="donut"] {
+  flex: 1 1 auto;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+}
+.institutions-filters .section[data-section="donut"] .section-body {
+  flex: 1 1 auto;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+}
+.institutions-filters .donut-legend-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 4px 12px 4px 16px;
+  cursor: pointer;
+  border: none;
+  background: transparent;
+  font: inherit;
+  text-align: left;
+  font-size: 0.78rem;
+  color: var(--txt, #1c1a15);
+}
+.institutions-filters .donut-legend-item:hover {
+  background: var(--border-lt, #f4f0e6);
+}
+.institutions-filters .donut-legend-item.is-active {
+  background: var(--border-lt, #f4f0e6);
+  font-weight: 500;
+  color: var(--jhu, #002D72);
+}
+.institutions-filters .donut-legend-item.is-dim {
+  color: var(--txt-lt, #a09a90);
+}
+.institutions-filters .donut-legend-item .swatch {
+  width: 11px; height: 11px;
+  border-radius: 2px;
+  flex-shrink: 0;
+  border: 1px solid rgba(0,0,0,0.05);
+}
+.institutions-filters .donut-legend-item.is-active .swatch {
+  outline: 2px solid var(--jhu, #002D72);
+  outline-offset: 1px;
+}
+.institutions-filters .donut-legend-item .label {
+  flex: 1;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.institutions-filters .donut-legend-item .count {
+  font-size: 0.72rem;
+  color: var(--txt-mid, #6a6660);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Table-area tools bar mirrors PART 82 Individuals bar. */
+.institutions-table-area .table-tools-bar {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 0 0 10px;
+}
+.institutions-table-area .table-tools-bar .table-search {
+  border: 1px solid var(--border, #dfd8ca);
+  border-radius: 4px;
+  padding: 6px 10px;
+  font: inherit;
+  font-size: 0.88rem;
+  min-width: 240px;
+}
+.institutions-table-area .table-tools-bar .dl-button {
+  border: 1px solid var(--gold, #b8860b);
+  background: #fff;
+  color: var(--strat-ii-fg);   /* J-7 (D10): #7A5A14 text, the gold border kept (gold text was 1.87:1) */
+  border-radius: 4px;
+  padding: 6px 12px;
+  font: inherit;
+  font-size: 0.85rem;
+  cursor: pointer;
+  font-weight: 500;
+}
+.institutions-table-area .table-tools-bar .dl-button:hover {
+  background: var(--gold, #b8860b);
+  color: #fff;
+}
+.institutions-table-area .table-tools-bar .table-meta {
+  margin-left: auto;
+  font-size: 0.85rem;
+  color: var(--txt-mid, #6a6660);
+}
+
+/* Fullscreen control (matches PART 85 Individuals). */
+.institutions-table-area .md-fs-control {
+  border: 1px solid var(--border, #dfd8ca);
+  background: #fff;
+  border-radius: 4px;
+  overflow: hidden;
+  display: inline-flex;
+  align-items: stretch;
+  align-self: center;
+}
+.institutions-table-area .md-fullscreen-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 4px 8px;
+  color: var(--jhu, #002D72);
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  font: inherit;
+  gap: 4px;
+  font-size: 0.78rem;
+}
+.institutions-table-area .md-fullscreen-btn:hover {
+  background: var(--border-lt, #f4f0e6);
+}
+.institutions-table-area .md-fullscreen-btn .fs-enter,
+.institutions-table-area .md-fullscreen-btn .fs-exit { display: block; }
+.institutions-table-area .md-fullscreen-btn .fs-exit  { display: none; }
+.institutions-table-area .md-fs-control.is-fs .md-fullscreen-btn .fs-enter { display: none; }
+.institutions-table-area .md-fs-control.is-fs .md-fullscreen-btn .fs-exit  { display: block; }
+#institutions-app.institutions-layout:fullscreen {
+  background: var(--paper, #faf8f2);
+  padding: 12px;
+  width: 100vw;
+  height: 100vh !important;
+  max-width: none;
+  gap: 14px;
+}
+#institutions-app.institutions-layout:fullscreen .institutions-filters,
+#institutions-app.institutions-layout:fullscreen .institutions-table-area {
+  height: 100%;
+}
+#institutions-app.institutions-layout:fullscreen .vt-scroller {
+  flex: 1 1 auto;
+  min-height: 0;
+  height: auto !important;
+}
+
+/* ===================================================================
+   PART 99 — Correspondents: Volume & Timing tab (#network).
+   Replaces the PART 7.4 node-link graph. Layout mirrors the
+   Individuals / Institutions template: flex row [.star-filters |
+   .star-chart-area], aligned heights (--star-h set from the chart
+   area), sidebar collapse, panel head with Reset + info popover,
+   collapsible sections, fullscreen control on the tools bar.
+   =================================================================== */
+#network-app.star-layout {
+  display: flex;
+  gap: 14px;
+  align-items: flex-start;
+  height: var(--star-h, 980px);
+  min-height: 620px;
+}
+.star-filters {
+  flex: 0 0 320px;
+  background: #fff;
+  border: 1px solid var(--border, #dfd8ca);
+  border-radius: 6px;
+  height: 100%;
+  overflow: hidden;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  font-size: 0.86rem;
+}
+.star-filters-collapsed {
+  flex: 0 0 42px;
+  display: none;
+  align-items: flex-start;
+  justify-content: center;
+  padding-top: 12px;
+}
+.star-filters-collapsed .panel-expand-btn {
+  border: 1px solid var(--border, #dfd8ca);
+  background: #fff;
+  border-radius: 4px;
+  padding: 8px 6px;
+  font: inherit;
+  font-size: 0.78rem;
+  color: var(--jhu, #002D72);
+  cursor: pointer;
+  writing-mode: vertical-rl;
+  transform: rotate(180deg);
+  letter-spacing: 0.05em;
+}
+#network-app.sidebar-collapsed .star-filters { display: none; }
+#network-app.sidebar-collapsed .star-filters-collapsed { display: flex; }
+
+/* Panel head + sections: same rules as .institutions-filters. */
+.star-filters .panel-head {
+  display: flex; align-items: center; gap: 6px;
+  padding: 10px 12px;
+  background: linear-gradient(to bottom, #fbf7ec, #fff);
+  border-bottom: 1px solid var(--border, #dfd8ca);
+  border-radius: 6px 6px 0 0;
+  position: relative;
+}
+.star-filters .panel-head .info-popover { top: 100%; right: 8px; z-index: 10; }
+.star-filters .panel-title { font-weight: 600; color: var(--jhu, #002D72); font-size: 0.95rem; flex: 0 0 auto; }
+.star-filters .panel-active-summary { font-size: 0.78rem; color: var(--txt-mid, #6a6660); flex: 1 1 auto; padding-left: 4px; }
+.star-filters .panel-reset {
+  background: none; border: 1px solid transparent; color: var(--jhu, #002D72);
+  cursor: pointer; padding: 3px 8px; border-radius: 3px; font: inherit; font-size: 0.8rem; font-weight: 500;
+}
+.star-filters .panel-reset:hover { background: var(--border-lt, #f4f0e6); border-color: var(--border, #dfd8ca); }
+.star-filters .panel-reset:disabled { opacity: 0.35; cursor: default; }
+.star-filters .panel-collapse-btn {
+  background: none; border: 1px solid var(--border, #dfd8ca); color: var(--txt-mid, #6a6660);
+  cursor: pointer; padding: 2px 8px 4px; border-radius: 3px; font: inherit; font-size: 0.9rem; line-height: 1;
+}
+.star-filters .panel-collapse-btn:hover { background: var(--border-lt, #f4f0e6); color: var(--jhu, #002D72); }
+.star-filters > .panel-sections {
+  flex: 1 1 auto; min-height: 0; display: flex; flex-direction: column; overflow-y: auto;
+}
+.star-filters .section { border-bottom: 1px solid var(--border, #dfd8ca); }
+.star-filters .section:last-child { border-bottom: none; }
+.star-filters .section-head {
+  display: flex; align-items: center; gap: 6px; padding: 8px 12px;
+  cursor: pointer; user-select: none; position: relative;
+}
+.star-filters .section-head:hover { background: var(--border-lt, #f4f0e6); }
+.star-filters .section-head svg.chevron {
+  color: var(--txt-lt, #a09a90); width: 10px; height: 10px; transition: transform 0.15s; flex-shrink: 0;
+}
+.star-filters .section[data-open="true"] .section-head svg.chevron { transform: rotate(90deg); }
+.star-filters .section-title { flex: 1; font-size: 0.85rem; font-weight: 600; color: var(--txt, #1c1a15); }
+.star-filters .section-badge {
+  font-size: 0.72rem; color: var(--txt-mid, #6a6660); background: var(--border-lt, #f4f0e6);
+  padding: 1px 7px; border-radius: 8px; min-width: 22px; text-align: center;
+}
+.star-filters .section-badge.on { background: var(--jhu, #002D72); color: #fff; }
+.star-filters .info-btn {
+  background: none; border: 1px solid var(--border, #dfd8ca); width: 18px; height: 18px; border-radius: 50%;
+  color: var(--txt-muted);   /* J-7 (D10) */ font-size: 0.7rem; line-height: 16px; font-weight: 600; cursor: help;
+  padding: 0; font-family: Georgia, serif; font-style: italic;
+}
+.star-filters .info-btn:hover,
+.star-filters .info-btn.on { border-color: var(--jhu, #002D72); color: var(--jhu, #002D72); background: #fff; }
+.star-filters .info-popover {
+  position: absolute; top: 100%; right: 8px; z-index: 5;
+  background: #fffde8; border: 1px solid var(--gold, #b8860b); border-radius: 4px;
+  padding: 10px 12px; width: 268px; font-size: 0.78rem; line-height: 1.5;
+  color: var(--txt, #1c1a15); box-shadow: 0 4px 12px rgba(0,0,0,0.08); font-weight: 400; cursor: default;
+}
+.star-filters .info-popover[hidden] { display: none; }
+.star-filters .info-popover b { color: var(--jhu, #002D72); }
+.star-filters .section[data-open="false"] .section-body { display: none; }
+.star-filters .listbox { padding: 2px 0 6px; }
+.star-filters .listbox .row {
+  display: flex; align-items: center; width: 100%; gap: 8px; padding: 5px 12px 5px 28px;
+  cursor: pointer; font-size: 0.83rem; color: var(--txt, #1c1a15); background: transparent;
+  border: none; text-align: left; font: inherit; position: relative;
+}
+.star-filters .listbox .row:hover { background: var(--border-lt, #f4f0e6); }
+.star-filters .listbox .row.is-active { color: var(--jhu, #002D72); font-weight: 500; background: var(--border-lt, #f4f0e6); }
+.star-filters .listbox .row.is-active::before {
+  content: "✓"; position: absolute; left: 10px; color: var(--jhu, #002D72); font-size: 0.75rem; font-weight: 700;
+}
+.star-filters .listbox .row .row-label { flex: 1; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.star-filters .listbox .row .row-count { font-size: 0.75rem; color: var(--txt-mid, #6a6660); flex-shrink: 0; font-variant-numeric: tabular-nums; }
+.star-filters .listbox .row.is-active .row-count { color: var(--jhu, #002D72); font-weight: 500; }
+
+/* PART 100 / 120 — the Ranked list takes the sidebar's remaining height
+   (sharing it with an open Clusters or Types line) and scrolls inside. */
+.star-filters .section[data-section="list"] { flex: 1 1 0; min-height: 0; display: flex; flex-direction: column; }
+/* The list is the last section and has no divider; a transparent one gives
+   both sections the same 1px border so their boxes come out identical. */
+.star-filters .section[data-section="list"]:last-child { border-bottom: 1px solid transparent; }
+.star-filters .section[data-section="list"] > .section-body { flex: 1 1 auto; min-height: 0; overflow-y: auto; }
+.star-filters .section[data-section="list"][data-open="false"] { flex: 0 0 auto; }
+.star-filters .listbox .row.is-dim { color: var(--txt-lt, #a09a90); }
+.star-cluster-status { margin: 0 0 2px; }
+/* Bottom-edge fade while more rows sit below, so a part-shown row reads
+   as "scroll for more" rather than a clipped list. */
+.star-filters .section-body.has-more {
+  -webkit-mask-image: linear-gradient(to bottom, #000 calc(100% - 26px), transparent);
+          mask-image: linear-gradient(to bottom, #000 calc(100% - 26px), transparent);
+}
+.star-filters .star-colour-list .row-lead { border-bottom: 1px solid var(--border-lt, #f4f0e6); margin-bottom: 2px; }
+.star-filters .star-colour-list .row-none { border-top: 1px solid var(--border-lt, #f4f0e6); margin-top: 2px; }
+.star-colour-list .sw-trio { display: inline-flex; gap: 2px; flex: 0 0 auto; }
+.star-list-type { display: block; margin-left: 16px; font-size: 0.72rem; color: var(--txt-muted, #6B6B6B); line-height: 1.3; }
+.star-legend .lg-more { color: var(--txt-muted, #6B6B6B); font-style: italic; }
+.star-list table { width: 100%; border-collapse: collapse; font-size: 0.8rem; }
+.star-list td { padding: 4px 8px; border-bottom: 1px solid var(--border-lt, #f4f0e6); vertical-align: baseline; }
+.star-list td.r, .star-list td.f { width: 1%; white-space: nowrap; text-align: right; font-variant-numeric: tabular-nums; }
+.star-list td.r { color: var(--txt-muted, #6B6B6B); }
+.star-list tr { cursor: pointer; }
+.star-list tr:hover td { background: var(--border-lt, #f4f0e6); }
+.star-list tr.on td { background: var(--gold-bg, #FEF6E0); }
+/* One swatch style for the ranked list, the Colour section and the legend. */
+.star-list .sw, .star-legend .sw, .star-colour-list .sw, .star-tip .sw {
+  display: inline-block; box-sizing: border-box; width: 10px; height: 10px; border-radius: 50%;
+  margin-right: 6px; vertical-align: -1px; flex: 0 0 auto;
+}
+.star-colour-list .sw { margin-right: 0; }
+.star-list .sw.hollow, .star-legend .sw.hollow, .star-colour-list .sw.hollow, .star-tip .sw.hollow { border: 1.5px solid #52514e; background: #fff; }
+/* PART 105 — Series II/III band: the switch's box (styled in the sidebar
+   by .vb-toggle, PART 117), the diamond swatch (list, legend, tooltip), the
+   band's list heading, and the folder list in the details panel. */
+.star-band-box {
+  position: absolute; left: 9px; top: 7px; width: 12px; height: 12px; box-sizing: border-box;
+  border: 1.5px solid var(--txt-mid, #6a6660); border-radius: 2px; background: #fff;
+  display: flex; align-items: center; justify-content: center; font-size: 9px; font-weight: 700; color: #fff;
+}
+.star-band-sub { display: block; font-size: 0.72rem; color: var(--txt-muted, #6B6B6B); font-weight: 400; line-height: 1.3; }
+.sw-diamond {
+  display: inline-block; width: 7px; height: 7px; background: #6f6d66; transform: rotate(45deg);
+  margin: 0 7px 0 2px; flex: 0 0 auto;
+}
+.star-tip .sw-diamond { box-shadow: 0 0 0 1px rgba(255,255,255,0.55); }
+.star-list-head {
+  margin: 10px 0 0; padding: 6px 8px; font-size: 0.74rem; font-weight: 600; color: var(--txt-mid, #3A3A3A);
+  border-top: 1px solid var(--border, #dfd8ca); background: var(--bg, #F2F2F0);
+}
+.star-folders { display: flex; flex-direction: column; gap: 10px; }
+.star-folder-head { font-size: 0.8rem; color: var(--txt-mid, #3A3A3A); }
+.star-folder-text {
+  margin: 3px 0 0; padding: 6px 10px; border-left: 3px solid var(--border, #dfd8ca);
+  background: var(--bg, #F7F6F2); font-size: 0.82rem; line-height: 1.45; color: var(--txt, #1A1A1A);
+}
+.star-folder-flag { margin-top: 3px; font-size: 0.76rem; color: var(--gold-dk, #8a6508); }
+/* PART 106 — list rows dimmed like their marks while a highlight is on. */
+.star-list tr.is-dim td { opacity: 0.45; }
+
+/* Chart area */
+.star-chart-area {
+  flex: 1 1 auto; min-width: 0; background: #fff; border: 1px solid var(--border, #dfd8ca);
+  border-radius: 6px; padding: 12px; display: flex; flex-direction: column; position: relative;
+}
+.star-chart-area .table-tools-bar { display: flex; align-items: center; gap: 10px; padding: 0 0 8px; }
+.star-chart-area .table-tools-bar .table-meta { margin-left: auto; font-size: 0.85rem; color: var(--txt-mid, #6a6660); }
+.star-search { position: relative; }
+.star-search .table-search {
+  border: 1px solid var(--border, #dfd8ca); border-radius: 4px; padding: 6px 10px;
+  font: inherit; font-size: 0.88rem; min-width: 300px;
+}
+.star-hits {
+  position: absolute; top: 100%; left: 0; right: 0; z-index: 20; margin-top: 2px; background: #fff;
+  border: 1px solid var(--border, #dfd8ca); border-radius: 4px; box-shadow: 0 6px 20px rgba(0,0,0,0.12);
+  max-height: 300px; overflow-y: auto;
+}
+.star-hits[hidden] { display: none; }
+.star-hit {
+  display: flex; justify-content: space-between; gap: 10px; width: 100%; text-align: left; font: inherit;
+  font-size: 0.84rem; padding: 6px 10px; border: 0; border-bottom: 1px solid var(--border-lt, #f4f0e6);
+  background: transparent; color: var(--txt, #1A1A1A); cursor: pointer;
+}
+.star-hit:hover, .star-hit:focus { background: var(--border-lt, #f4f0e6); outline: none; }
+.star-hit .m { color: var(--txt-muted, #6B6B6B); font-size: 0.76rem; white-space: nowrap; }
+.star-hit-empty { font-size: 0.82rem; color: var(--txt-muted, #6B6B6B); padding: 8px 10px; }
+.star-chart-area .md-fs-control {
+  border: 1px solid var(--border, #dfd8ca); background: #fff; border-radius: 4px; overflow: hidden;
+  display: inline-flex; align-items: stretch; align-self: center;
+}
+.star-chart-area .md-fullscreen-btn {
+  display: flex; align-items: center; justify-content: center; padding: 4px 8px; color: var(--jhu, #002D72);
+  background: transparent; border: none; cursor: pointer; font: inherit; gap: 4px; font-size: 0.78rem;
+}
+.star-chart-area .md-fullscreen-btn:hover { background: var(--border-lt, #f4f0e6); }
+.star-chart-area .md-fullscreen-btn .fs-enter,
+.star-chart-area .md-fullscreen-btn .fs-exit { display: block; }
+.star-chart-area .md-fullscreen-btn .fs-exit { display: none; }
+.star-chart-area .md-fs-control.is-fs .md-fullscreen-btn .fs-enter { display: none; }
+.star-chart-area .md-fs-control.is-fs .md-fullscreen-btn .fs-exit { display: block; }
+.star-status { font-size: 0.84rem; color: var(--txt-mid, #3A3A3A); min-height: 1.4em; margin: 0 0 4px; }
+.star-status .muted { color: var(--txt-muted, #6B6B6B); }
+.star-status .note { color: #8a6508; font-weight: 500; }
+.star-status .star-clear {
+  font: inherit; font-size: 0.8rem; color: var(--jhu, #002D72); background: none; border: 1px solid var(--border, #dfd8ca);
+  border-radius: 3px; padding: 1px 8px; cursor: pointer;
+}
+.star-plot { flex: 1 1 auto; min-height: 0; }
+.star-plot svg { display: block; margin: 0 auto; font-family: var(--font-body); }
+.star-legend {
+  display: flex; flex-wrap: wrap; gap: 6px 16px; align-items: center; font-size: 0.8rem;
+  color: var(--txt-mid, #3A3A3A); padding: 10px 2px 0; border-top: 1px solid var(--border-lt, #ECEAE6); margin-top: 6px;
+}
+.star-legend .lg-label { font-size: 0.72rem; color: var(--txt-muted, #6B6B6B); text-transform: uppercase; letter-spacing: 0.06em; }
+.star-legend .li { display: inline-flex; align-items: center; }
+.star-legend .lg-lines { margin-left: auto; color: var(--txt-muted, #6B6B6B); }
+.star-tip {
+  position: fixed; pointer-events: none; z-index: 1000; background: #1c1a15; color: #fff; border-radius: 6px;
+  padding: 6px 9px; font-size: 0.8rem; line-height: 1.35; box-shadow: 0 4px 14px rgba(0,0,0,0.18); max-width: 300px;
+}
+.star-tip[hidden] { display: none; }
+.star-tip .n { font-weight: 600; }
+.star-tip .d { color: #c3c2b7; }
+.star-tip .t { color: #fff; }
+.star-tip .sw { box-shadow: 0 0 0 1px rgba(255,255,255,0.55); }
+.star-notes { font-size: 0.82rem; color: var(--txt-muted, #6B6B6B); margin: 12px 0 0; padding-left: 18px; max-width: 110ch; }
+.star-notes li { margin: 3px 0; line-height: 1.5; }
+
+/* Details-panel pieces */
+.star-rel { margin: 0 0 4px; font-size: 0.92rem; color: var(--txt, #1A1A1A); }
+.star-rank { margin: 0; font-size: 0.8rem; color: var(--txt-muted, #6B6B6B); }
+.star-absent {
+  margin: 0; font-size: 0.84rem; color: var(--txt-mid, #3A3A3A); background: var(--bg, #F2F2F0);
+  border-radius: 4px; padding: 8px 10px;
+}
+.star-drawer-note,
+.inst-kc-note {
+  margin: 0 0 12px; padding: 8px 12px; border-left: 3px solid var(--jhu-lt, #1A4A8A);
+  background: var(--border-lt, #ECEAE6); color: var(--txt-mid, #3A3A3A); font-size: 0.85rem; font-style: italic; line-height: 1.5;
+}
+.star-drawer-note-warn { border-left-color: var(--gold-dk, #C8930A); }
+
+/* Fullscreen */
+#network-app.star-layout:fullscreen {
+  background: var(--paper, #faf8f2); padding: 12px; width: 100vw; height: 100vh !important; max-width: none; gap: 14px;
+}
+#network-app.star-layout:fullscreen .star-filters,
+#network-app.star-layout:fullscreen .star-chart-area { height: 100%; }
+/* PART 308 — the chart is sized to the room the legend leaves (network.js fsPlotHeight), and
+   nothing in the area shrinks (the status line's text had run into the chart); a screen too
+   short for the chart's 480 px minimum scrolls the area instead. */
+#network-app.star-layout:fullscreen .star-chart-area { overflow-y: auto; }
+#network-app.star-layout:fullscreen .star-chart-area > * { flex-shrink: 0; }
+#network-app.star-layout:fullscreen .detail-drawer { position: fixed; }
+@media (max-width: 900px) {
+  #network-app.star-layout { flex-direction: column; height: auto; }
+  .star-filters { flex: none; width: 100%; height: 420px; }
+  /* PART 309 — full screen 900 px wide or less: the sidebar keeps its 420 px (the full-screen 100% had
+     filled the screen with it and left the chart out of reach) and the page scrolls down to the chart,
+     which then fills a screen. Collapsed (as full screen opens here, network.js), the chart takes the
+     room under the "View ›" strip. */
+  #network-app.star-layout:fullscreen { overflow-y: auto; }
+  #network-app.star-layout:fullscreen .star-filters { height: 420px; }
+  #network-app.star-layout:fullscreen .star-chart-area { flex-shrink: 0; }
+  #network-app.star-layout.sidebar-collapsed:fullscreen .star-chart-area { flex: 1 1 0; height: auto; min-height: 0; }
+}
+
+
+/* ===================================================================
+   PART 119 — Correspondents: Volume & Timing, from the institutions
+   variant (PARTs 108-118): layered chart, zoom controls, empty-view box,
+   Meyer hint, flagged units, Phipps ring, named people in unit panels,
+   and the one-line-per-choice sidebar (Variant C).
+   =================================================================== */
+.star-legend .sw.star-flag-sw { background: transparent; border: 1.4px dashed #a2410c; width: 12px; height: 12px; }
+.star-tip .star-tip-flag { color: #f4c59a; }
+.star-scale-line { color: var(--txt-mid, #3A3A3A); }
+/* PART 109 — layered chart: rings under, canvas marks, overlay on top. */
+.star-plot .star-stage { position: relative; margin: 0 auto; }
+.star-stage > svg, .star-stage > canvas { position: absolute; left: 0; top: 0; display: block; margin: 0; }
+.star-stage > svg.star-under { pointer-events: none; }
+.star-stage > svg.star-overlay { touch-action: none; }
+.star-zoom { position: absolute; top: 4px; right: 4px; display: flex; gap: 4px; align-items: center; z-index: 2; }
+.star-zoom button { min-width: 28px; height: 26px; border: 1px solid var(--border, #dfd8ca); background: #fff; border-radius: 4px;
+  font: inherit; font-size: 0.9rem; line-height: 1; color: var(--txt, #1c1a15); cursor: pointer; padding: 0 7px; }
+.star-zoom button:hover { background: var(--border-lt, #f4f0e6); }
+.star-zoom button.fit { font-size: 0.75rem; color: var(--txt-muted, #6B6B6B); }
+.star-zoom button.fit.on { color: var(--jhu, #002D72); border-color: var(--jhu, #002D72); }
+.star-zoom .lvl { font-size: 0.72rem; color: var(--txt-muted, #6B6B6B); min-width: 30px; text-align: right; }
+.star-empty { position: absolute; left: 50%; top: 42%; transform: translate(-50%, -50%); background: #fff; border: 1px solid var(--border, #dfd8ca);
+  border-radius: 6px; padding: 12px 16px; max-width: 360px; text-align: center; box-shadow: 0 2px 10px rgba(0,0,0,0.08); z-index: 3; }
+.star-empty p { margin: 0 0 8px; font-size: 0.86rem; color: var(--txt-mid, #3A3A3A); }
+.star-empty p:last-child { margin: 0; display: flex; gap: 6px; justify-content: center; flex-wrap: wrap; }
+.star-empty button, .star-list-more { border: 1px solid var(--jhu, #002D72); background: #fff; color: var(--jhu, #002D72); border-radius: 4px;
+  font: inherit; font-size: 0.78rem; padding: 3px 9px; cursor: pointer; }
+.star-list-more { display: block; margin: 8px auto; }
+.star-filters .listbox .row.is-empty { color: var(--txt-lt, #b3ada3); }
+.star-filters .listbox .row[disabled] { cursor: default; }
+.star-filters .listbox .row[disabled]:hover { background: transparent; }
+.star-zoom-hint { font-size: 0.72rem; color: var(--txt-muted, #6B6B6B); }
+/* PART 110 — the centre dot as reset, and the biography link. */
+.star-reset-hint { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; margin: 6px 0 2px; padding: 6px 10px;
+  font-size: 0.8rem; color: var(--txt-mid, #3A3A3A); background: var(--bg, #F7F6F2); border: 1px solid var(--border-lt, #ECEAE6); border-radius: 5px; }
+.star-reset-hint > span:not(.star-reset-dot) { flex: 1 1 320px; min-width: 0; }
+.star-reset-dot { width: 12px; height: 12px; border-radius: 50%; background: #1c1a15; box-shadow: 0 0 0 2px #fff, 0 0 0 3px #c3c2b7; flex: 0 0 auto; }
+/* PART 112 — Phipps Trainees and Staff, pinned first in Analytical clusters. */
+.star-filters .listbox .row.star-cluster-pinned { align-items: flex-start; border-bottom: 1px solid var(--border-lt, #f4f0e6); margin-bottom: 2px; }
+.star-filters .listbox .row.star-cluster-pinned .row-label { white-space: normal; }
+/* PART 113 — Phipps ring swatch, tooltip line and the people named in a unit's folders. */
+.star-legend .sw.star-phipps-sw { background: #bdbbb3; box-shadow: 0 0 0 1.3px #fff, 0 0 0 3px #002D72; margin-left: 3px; margin-right: 9px; }
+.star-tip .star-tip-phipps { color: #9cc3f5; }
+.star-named-row { font-size: 0.84rem; line-height: 1.45; padding: 3px 0; border-bottom: 1px solid var(--border-lt, #f4f0e6); }
+.star-named-mark { display: inline-block; width: 22px; color: var(--txt-muted, #6B6B6B); font-size: 0.75rem; letter-spacing: -1px; }
+.star-named-row.is-own .star-named-mark { color: var(--txt, #1c1a15); font-weight: 700; }
+.star-named-link { border: 0; background: none; padding: 0; font: inherit; font-weight: 600; color: var(--jhu, #002D72);
+  text-decoration: underline; text-underline-offset: 2px; cursor: pointer; }
+.star-named-meta { color: var(--txt-mid, #3A3A3A); }
+/* PART 117 — the sidebar as one line per choice (Variant C of PART 116). */
+.star-filters .vc-group { border-bottom: 1px solid var(--border, #dfd8ca); }
+.star-filters .vc-line { display: flex; align-items: flex-start; gap: 8px; padding: 7px 12px; cursor: pointer; position: relative; }
+.star-filters .vc-line:hover { background: var(--border-lt, #f4f0e6); }
+.star-filters .vc-line:focus-visible { outline: 2px solid var(--jhu, #002D72); outline-offset: -2px; }
+/* J-9 (D17) — the line's keyboard control (chevron + title); the line keeps its layout */
+.star-filters .vc-line .vc-toggle { display: flex; align-items: flex-start; gap: 8px; flex: 0 0 auto; }
+.star-filters .vc-line .vc-toggle:focus-visible { outline: 2px solid var(--jhu, #002D72); outline-offset: 2px; border-radius: 2px; }
+.star-filters .vc-line svg.chevron { color: var(--txt-lt, #a09a90); width: 10px; height: 10px; flex-shrink: 0; margin-top: 4px; transition: transform 0.15s; }
+.star-filters .vc-group[data-open="true"] > .vc-line svg.chevron { transform: rotate(90deg); }
+.star-filters .vc-line .t { flex: 0 0 60px; font-size: 0.82rem; font-weight: 600; color: var(--txt, #1c1a15); padding-top: 1px; }
+.star-filters .vc-line .v { flex: 1; display: flex; flex-wrap: wrap; gap: 4px; font-size: 0.78rem; color: var(--txt-mid, #6a6660); min-width: 0; padding-top: 1px; }
+.star-filters .vc-line .info-btn { flex: 0 0 auto; }
+.star-filters .vc-pill { display: inline-flex; align-items: center; gap: 5px; max-width: 100%; border-radius: 10px; padding: 1px 3px 1px 8px;
+  background: var(--jhu, #002D72); color: #fff; font-size: 0.74rem; line-height: 1.5; }
+.star-filters .vc-pill .n { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; min-width: 0; }
+.star-filters .vc-pill .c { opacity: 0.8; font-variant-numeric: tabular-nums; flex: 0 0 auto; }
+.star-filters .vc-pill .x { border: 0; background: rgba(255,255,255,0.18); color: #fff; border-radius: 50%; width: 16px; height: 16px;
+  line-height: 15px; padding: 0; font: inherit; font-size: 0.72rem; cursor: pointer; flex: 0 0 auto; }
+.star-filters .vc-pill .x:hover { background: rgba(255,255,255,0.4); }
+.star-filters .vc-pill .sw { display: inline-block; width: 8px; height: 8px; border-radius: 50%; box-shadow: 0 0 0 1px #fff; flex: 0 0 auto; }
+.star-filters .vc-group[data-open="false"] > .vc-body { display: none; }
+.star-filters .vc-group.grow[data-open="true"] { flex: 1 1 0; min-height: 0; display: flex; flex-direction: column; }
+.star-filters .vc-group.grow[data-open="true"] > .vc-body { flex: 1 1 auto; min-height: 0; overflow-y: auto; }
+.star-filters .vc-body .listbox { padding-top: 0; }
+.star-filters .vc-body.has-more {
+  -webkit-mask-image: linear-gradient(to bottom, #000 calc(100% - 26px), transparent);
+          mask-image: linear-gradient(to bottom, #000 calc(100% - 26px), transparent); }
+.star-filters .vb-cap { margin: 2px 12px 3px; font-size: 0.68rem; letter-spacing: 0.06em; text-transform: uppercase; color: var(--txt-muted, #6B6B6B); }
+.star-filters .vb-seg { display: grid; grid-template-columns: repeat(4, 1fr); margin: 0 12px; border: 1px solid var(--border, #dfd8ca); border-radius: 5px; overflow: hidden; }
+.star-filters .vb-seg button { border: 0; border-left: 1px solid var(--border, #dfd8ca); background: #fff; padding: 4px 2px 3px; font: inherit; cursor: pointer;
+  display: flex; flex-direction: column; align-items: center; line-height: 1.15; min-width: 0; }
+.star-filters .vb-seg button:first-child { border-left: 0; }
+.star-filters .vb-seg button:hover { background: var(--border-lt, #f4f0e6); }
+.star-filters .vb-seg .l { font-size: 0.78rem; color: var(--txt, #1c1a15); white-space: nowrap; }
+.star-filters .vb-seg .c { font-size: 0.68rem; color: var(--txt-mid, #6a6660); font-variant-numeric: tabular-nums; }
+.star-filters .vb-seg button.on { background: var(--jhu, #002D72); }
+.star-filters .vb-seg button.on .l, .star-filters .vb-seg button.on .c { color: #fff; }
+.star-filters .vb-seg button.is-empty:not(.on) .l, .star-filters .vb-seg button.is-empty:not(.on) .c { color: var(--txt-lt, #b3ada3); }
+.star-filters .vb-caption { margin: 3px 12px 8px; font-size: 0.72rem; color: var(--txt-muted, #6B6B6B); line-height: 1.3; }
+.star-filters .vb-toggle { display: flex; align-items: center; gap: 8px; width: calc(100% - 24px); margin: 8px 12px 0; padding: 4px 0; border: 0;
+  background: none; font: inherit; font-size: 0.82rem; color: var(--txt, #1c1a15); cursor: pointer; text-align: left; }
+.star-filters .vb-toggle .star-band-box { position: static; flex: 0 0 auto; }
+.star-filters .vb-toggle .row-label { flex: 1; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.star-filters .vb-toggle .row-count { font-size: 0.75rem; color: var(--txt-mid, #6a6660); font-variant-numeric: tabular-nums; }
+.star-filters .vb-toggle.is-active { color: var(--jhu, #002D72); font-weight: 500; }
+.star-filters .vb-toggle.is-active .star-band-box { background: var(--jhu, #002D72); border-color: var(--jhu, #002D72); }
+.star-filters .vb-toggle.is-active .star-band-box::after { content: "✓"; }
+.star-filters .vb-band-sub { margin-left: 32px; }
+.star-filters .vb-chips { display: grid; grid-template-columns: 1fr 1fr; gap: 4px; margin: 0 12px 10px; }
+.star-filters .vb-chip { display: flex; justify-content: space-between; gap: 6px; border: 1px solid var(--border, #dfd8ca); border-radius: 4px; padding: 3px 7px;
+  font: inherit; font-size: 0.76rem; background: #fff; color: var(--txt, #1c1a15); cursor: pointer; min-width: 0; }
+.star-filters .vb-chip:hover { background: var(--border-lt, #f4f0e6); }
+.star-filters .vb-chip .l { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.star-filters .vb-chip .c { color: var(--txt-mid, #6a6660); font-variant-numeric: tabular-nums; }
+.star-filters .vb-chip.on { border-color: var(--jhu, #002D72); background: var(--jhu, #002D72); color: #fff; }
+.star-filters .vb-chip.on .c { color: #fff; }
+.star-about-meyer { margin-left: auto; border: 1px solid var(--jhu, #002D72); background: #fff; color: var(--jhu, #002D72); border-radius: 4px;
+  font: inherit; font-size: 0.78rem; padding: 2px 9px; cursor: pointer; }
+
+
+/* ================= PART 121 — Overview carousels ================= */
+/* Same .chart-carousel-* chrome as the Homepage carousel. The slides get
+   side padding so the prev / next arrows, which overlay the viewport's
+   edges, sit over empty space rather than over an axis title. The
+   viewport's height is held at the tallest slide by initChartCarouselIn
+   (hold: 'tallest'), so the page below does not move between slides. */
+.overview-carousel { margin-top: 0; }
+.overview-carousel .chart-carousel-track > .chart-carousel-slide { padding: 18px 56px 22px; }
+
+/* PART 141–147 — cluster wall (js/cluster_wall.js), under each cluster's passport rolodex on
+   the Clusters tab: a constellation of dots on ring circles beside a ranked list (PART 147).
+   Ring labels and Meyer's marker are an overlay at a constant screen size; their widths are
+   set by the script, and scripts/check_cluster_wall.py measures them as rendered. */
+.cluster-wall-block { margin: 18px 0 22px; }
+.cluster-wall-title { font-family: var(--font-head); font-size: 1.15rem; font-weight: 600; color: var(--jhu); margin: 0 0 6px; }
+.cluster-wall-note { font-size: 0.9rem; line-height: 1.5; color: var(--txt-mid); margin: 0 0 10px; max-width: 120ch; }
+.cluster-wall-caption { font-size: 0.85rem; color: var(--txt-muted); margin: 6px 0 0; }
+.cluster-wall-hint { font-size: 0.82rem; color: var(--txt-muted); margin: 0 0 6px; max-width: 140ch; }
+.cluster-wall-legend { font-size: 0.85rem; color: var(--txt-mid); margin: 6px 0 0; display: flex; align-items: center; gap: 8px; }
+.cw-legend-swatch { display: inline-block; width: 14px; height: 14px; box-sizing: border-box; background: #fff;
+                    border: 1.4px dashed var(--slate); border-radius: 50%; flex: 0 0 auto; }
+.cluster-wall-row { display: grid; grid-template-columns: minmax(0, 3fr) minmax(300px, 2fr); gap: 12px; }
+@media (max-width: 900px) { .cluster-wall-row { grid-template-columns: 1fr; } }
+.cw-wall { position: relative; height: 640px; overflow: hidden; background: var(--bg); cursor: grab; touch-action: pan-y;
+           border: 1px solid var(--border); border-radius: 6px; }
+.cw-wall.cw-dragging { cursor: grabbing; }
+/* plain-scroll zoom is on (after a click on the chart, until the pointer leaves) */
+.cw-wall.cw-active { outline: 2px solid color-mix(in srgb, var(--jhu) 40%, transparent); outline-offset: -2px; }
+.cw-stage { position: absolute; left: 0; top: 0; transform-origin: 0 0; }
+.cw-rings { position: absolute; left: 0; top: 0; overflow: visible; }
+.cw-ring { fill: none; stroke: #AEB9C9; stroke-width: 1; vector-effect: non-scaling-stroke; pointer-events: none; }
+.cw-ctl { position: absolute; right: 10px; top: 10px; z-index: 5; display: flex; gap: 4px; }
+.cw-ctl button { font: inherit; font-size: 13px; min-width: 30px; height: 28px; border: 1px solid var(--border); background: var(--card);
+                 border-radius: 4px; cursor: pointer; color: var(--jhu); padding: 0 8px; }
+.cw-ctl button:hover { border-color: var(--jhu); }
+.cw-zoom { position: absolute; left: 10px; top: 10px; z-index: 5; font-size: 12px; color: var(--txt-muted); background: var(--card);
+           border: 1px solid var(--border-lt); border-radius: 4px; padding: 2px 6px; }
+/* the dots: sized by folders; grey = no folder of their own; dashed = placed by folders naming them;
+   gold while hovered or selected (selected also ringed) */
+.cwd-dot { fill: color-mix(in srgb, var(--jhu) 72%, white); stroke: #fff; stroke-width: 1; vector-effect: non-scaling-stroke; cursor: pointer; }
+.cwd-dot.cwd-zero { fill: #B9C0CB; }
+.cwd-dot.cwd-named { fill: #fff; stroke: var(--slate); stroke-width: 1.4; stroke-dasharray: 2.5 1.8; }
+.cwd-dot.cwd-hl { fill: var(--gold); stroke: var(--jhu); stroke-width: 2.5; stroke-dasharray: none; }
+.cwd-dot.cwd-sel { stroke-width: 3.5; }
+/* constant-size overlay: Meyer's marker and the ring labels */
+.cwd-over { position: absolute; left: 0; top: 0; right: 0; bottom: 0; pointer-events: none; z-index: 3; }
+.cwd-over > * { position: absolute; box-sizing: border-box; }
+.cwd-meyer { padding: 3px 8px; background: #fff; border: 2px solid var(--gold); border-radius: 4px; color: var(--jhu); text-align: center;
+             font-size: 12px; line-height: 14px; box-shadow: 0 1px 4px rgba(0,0,0,.10); }
+.cwd-rlabel { font-size: 11px; line-height: 16px; text-align: center; color: var(--jhu); font-weight: 600; background: var(--bg);
+              white-space: nowrap; overflow: hidden; border-radius: 3px; }
+/* the ranked list beside the chart, grouped by ring */
+.cwd-list { position: relative; height: 640px; overflow-y: auto; border: 1px solid var(--border); border-radius: 6px; background: var(--card); font-size: 13px; }
+.cwd-group h5 { font-size: 12.5px; margin: 0; padding: 6px 10px; position: sticky; top: 0; background: #f3f1ec; color: var(--jhu);
+                border-bottom: 1px solid var(--border-lt); z-index: 1; }
+.cwd-group ol { list-style: none; margin: 0; padding: 0; }
+.cwd-group li { padding: 5px 10px; border-bottom: 1px solid var(--border-lt); cursor: pointer; display: grid; grid-template-columns: 30px 1fr auto; gap: 0 6px; }
+.cwd-group li:hover, .cwd-group li:focus, .cwd-group li.cwd-row-hl { background: var(--gold-bg); outline: none; }
+.cwd-group li.cwd-row-sel { background: var(--gold-bg); box-shadow: inset 4px 0 0 var(--jhu); }
+.cwd-group .rk { color: var(--txt-muted); text-align: right; font-variant-numeric: tabular-nums; }
+.cwd-group .nm2 { font-weight: 600; color: var(--jhu); }
+.cwd-group .f2 { font-weight: 700; color: var(--jhu); border: 1px solid var(--gold-lt); background: var(--gold-bg); border-radius: 8px; padding: 0 6px;
+                 font-size: 11.5px; height: 18px; line-height: 16px; }
+.cwd-group .f2.cwd-f2-named { border-style: dashed; border-color: var(--slate); background: #fff; }
+.cwd-group .sub { grid-column: 2 / 4; color: var(--txt-muted); font-size: 12px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+/* the hover card */
+.cw-nt.cw-fb { font-style: italic; color: var(--txt-muted); }
+.cw-pop { position: fixed; z-index: 3000; width: 250px; background: #fff; border: 1px solid var(--jhu); border-radius: 5px; padding: 8px 10px;
+          box-shadow: 0 4px 14px rgba(0,0,0,.18); color: var(--jhu); font-size: 12px; line-height: 1.35; pointer-events: none; }
+.cw-pop[hidden] { display: none; }
+.cw-pop b { font-size: 13px; display: block; }
+.cw-pop .cw-ct { color: var(--txt-muted); }
+.cw-pop .cw-nt { color: var(--txt); margin-top: 3px; }
+.cw-pop .cw-fd { margin-top: 4px; font-weight: 700; }
+
+/* PART 148 / 152 — the Clusters tab: each cluster in two panels with the cluster's colour stripe. */
+.cluster-card.cc-split { background: transparent; border-width: 0; padding: 0; min-height: 0; box-shadow: none; }
+.cc-split .cc-panel { background: #fff; border: 1px solid #ece8e1; border-left: 6px solid; border-left-color: inherit;
+                      border-radius: 4px; padding: 24px 32px 22px; display: flex; flex-direction: column; }
+.cc-split .cc-panel-2 { margin-top: 18px; }
+.cc-split .cc-panel > .cluster-card-head { margin-bottom: 12px; }
+.cc-split .cc-panel > .cluster-card-head > .cluster-card-title { font-size: 1.5rem; line-height: 1.25; }
+.cc-split .cc-panel > .cluster-card-head > .cluster-card-count { font-size: 1.4rem; }
+.cc-split .cc-panel > .cluster-card-desc { font-size: 1.0rem; line-height: 1.55; margin: 0 0 18px; flex-grow: 0; }
+.cc-split .cc-panel > .cluster-card-methodology-callout { font-size: 0.95rem; line-height: 1.5; margin: 0 0 22px; padding: 12px 16px; }
+.cc-split .cc-panel > .cluster-card-methodology-callout::before { font-size: 12px; margin-bottom: 6px; }
+.cc-split .cc-panel-2 .cluster-wall-block { margin: 0; }
+.cc-panel-kicker { font-size: 12px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--txt-muted); margin: 0 0 2px; }
+.cc-split .cluster-wall-title.cc-panel-title { font-size: 1.35rem; margin: 0 0 10px; }
+/* one cluster at a time: the carousel's track becomes a stack showing only the current cluster */
+.cp-mode .cluster-carousel-wrapper { padding: 0; margin-top: 14px; }
+.cp-mode .cluster-carousel-viewport { overflow: visible; }
+.cp-mode .cluster-carousel-track { display: block; transform: none !important; transition: none; }
+.cp-mode .cluster-carousel-track > .cluster-card { display: none; width: auto; }
+.cp-mode .cluster-carousel-track > .cluster-card.cp-current { display: block; }
+/* PART 153 — "Choose a cluster" at the top of the cluster opens the 16 clusters as cards in an overlay */
+.cp-choose { font: inherit; font-size: 0.9rem; font-weight: 600; color: var(--jhu); background: #fff; border: 1px solid var(--jhu); border-radius: 4px;
+             padding: 6px 12px; margin: 0 0 14px; cursor: pointer; align-self: flex-start; display: inline-flex; align-items: center; gap: 8px;
+             transition: background 150ms, color 150ms; }
+.cp-choose svg { fill: currentColor; }
+.cp-choose:hover { background: var(--jhu); color: #fff; }
+.cp-choose:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
+.cp-dialog { width: min(1120px, calc(100vw - 32px)); max-width: none; max-height: calc(100vh - 64px); box-sizing: border-box; margin: auto; padding: 18px 22px 22px;
+             border: 0; border-radius: 6px; background: var(--bg); color: var(--txt); box-shadow: 0 16px 48px rgba(0, 0, 0, 0.3); }
+.cp-dialog::backdrop { background: rgba(0, 25, 64, 0.5); }
+.cp-dialog-head { display: flex; justify-content: space-between; align-items: center; margin: 0 0 12px; }
+.cp-dialog-head h3 { margin: 0; font-family: var(--font-head); font-size: 1.3rem; color: var(--jhu); }
+.cp-dialog-close { font: inherit; font-size: 26px; line-height: 1; color: var(--txt-muted); background: none; border: 0; border-radius: 4px; padding: 0 8px 3px; cursor: pointer; }
+.cp-dialog-close:hover { color: var(--jhu); background: #fff; }
+.cp-dialog-close:focus-visible { outline: 2px solid var(--gold); outline-offset: 1px; }
+.cp-index { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 12px; }
+.cp-icard { font: inherit; text-align: left; background: #fff; border: 1px solid #ece8e1; border-left: 5px solid #b8893a; border-radius: 4px;
+            padding: 12px 14px; cursor: pointer; display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 4px 10px; align-items: baseline; }
+.cp-icard:hover, .cp-icard:focus-visible { border-color: var(--jhu); box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08); outline: none; }
+.cp-icard[aria-current="true"] { background: var(--gold-bg); }
+.cp-iname { font-family: var(--font-head); font-size: 1.05rem; font-weight: 600; color: #2e3a4a; }
+.cp-icount { font-weight: 700; color: #b8893a; font-variant-numeric: tabular-nums; }
+.cp-iline { grid-column: 1 / -1; font-size: 0.85rem; color: var(--txt-muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+@media (prefers-reduced-motion: reduce) { .cp-choose { transition: none; } }
+
+/* PART 151 / 152 — the passport carousel's arrows (variant N1): notches cut into the centre passport's
+   left and right edges, a small chevron in each. In the stage (.member-rolodex, 32px padding, 766px
+   tall) the centre passport is 900 × 638 from 64px down; 383px is its vertical middle (PART 167). */
+.member-rolodex .ra-btn { position: absolute; z-index: 6; top: calc(383px - 24px); width: 24px; height: 48px; margin: 0; padding: 0;
+                          box-sizing: border-box; display: flex; align-items: center; line-height: 0; cursor: pointer;
+                          background: var(--jhu); color: var(--gold-lt); border: 1.5px solid #F0B323; transition: background 150ms, color 150ms; }
+.member-rolodex .ra-btn:hover { background: #0b3a86; color: #fff; }
+.member-rolodex .ra-btn:focus-visible { outline: 2px solid #fff; outline-offset: 2px; }
+.member-rolodex .ra-prev { left: calc(50% - 450px); border-left: 0; border-radius: 0 24px 24px 0; justify-content: flex-start; padding-left: 5px; }
+.member-rolodex .ra-next { left: calc(50% + 450px - 24px); border-right: 0; border-radius: 24px 0 0 24px; justify-content: flex-end; padding-right: 5px; }
+.ra-svg { display: block; overflow: visible; }
+.ra-svg polyline { fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+@media (prefers-reduced-motion: reduce) { .member-rolodex .ra-btn { transition: none; } }
+
+/* PART 166–167 — the aged passport sheet (js/passport_wear.js; the researcher's pick, PART 166's
+   heavy wear). The card becomes the paper itself: .pw-sheet holds the pages, masked to a frayed
+   outline (so the card's drop shadow follows it), and .pw-paper draws the paper, wear and marks
+   behind them. The fields' gold and burgundy inks are darkened so every line keeps at least 4.5:1
+   against the worn paper (the live gold labels were 2.34:1 on the clean paper). */
+.member-card.pw-dressed { background: transparent; border: 0; outline: 0; box-shadow: none; border-radius: 0; }
+.pw-sheet { position: absolute; inset: 0; display: grid; grid-template-columns: 1fr 1px 1fr;
+  -webkit-mask-size: 100% 100%; mask-size: 100% 100%; -webkit-mask-repeat: no-repeat; mask-repeat: no-repeat; }
+.pw-paper { position: absolute; inset: 0; z-index: 0; pointer-events: none;
+  background-size: 100% 100%; background-repeat: no-repeat; }
+.pw-dressed .passport-page-right { background: transparent; }
+.pw-dressed .passport-page-left .member-card-footer { background-color: transparent; }
+.pw-dressed .passport-binding { background: transparent; box-shadow: none; }
+.pw-dressed .member-card-bio-label,
+.pw-dressed .member-card-clusters { color: #45300a; }
+.pw-dressed .passport-page-right .member-card-attribution { color: #6a1a1a; top: auto; bottom: 597px; }   /* PART 182: in the margin above the photo, its foot 4 px above the photo's top, longer credits growing upwards (was at the page's foot, 22 px up); higher, a two-line credit's first line reaches the page's printed inner rule (PART 183, 2.4:1) */
+.pw-dressed .member-card-bio-line[data-bio-label="content-warning"] .member-card-bio-value { color: #6a1a1a; }
+.pw-dressed .passport-photo-frame.silhouette { background: rgba(214, 196, 150, 0.28); }
+/* the printed frame has faded with the sheet */
+.pw-dressed .passport-page::before, .pw-dressed .passport-page::after { opacity: 0.74; }
+.legend-card.pw-dressed::before, .legend-card.pw-dressed::after { opacity: 0.74; }
+/* PART 168 — the Problematic Figures legend's pyramid, inlined (js/charts.js createCard) on the aged paper */
+.legend-card-figure { width: 100%; height: 100%; }
+.legend-card-figure svg { display: block; width: 100%; height: 100%; }
+/* PART 183 — old paper photo corners hold each of the photo's four corners (js/passport_wear.js cornerSvg; they replaced
+   the two eyelets): each a pocket a little larger than the corner it holds (3 px past the photo's edges, 2 px past its top
+   edge), above the photo
+   and below the cluster stamps, casting a faint shadow down and right. None on the blank silhouette. The photo frame lets
+   them past its edges (the photo itself still fills it exactly) */
+.passport-page-right .passport-photo-frame:not(.low-res-inset):not(.silhouette) { overflow: visible; }
+.pw-corner { position: absolute; z-index: 3; width: 30px; height: 30px; pointer-events: none; background-size: 100% 100%;
+  background-repeat: no-repeat; filter: drop-shadow(0.6px 0.9px 0.8px rgba(40, 28, 12, 0.5)); }
+.pw-corner-tl { left: -3px; top: -2px; }    /* 2 px past the top edge, so they stay clear of the credit above */
+.pw-corner-tr { right: -3px; top: -2px; }
+.pw-corner-bl { left: -3px; bottom: -3px; }
+.pw-corner-br { right: -3px; bottom: -3px; }
+/* a small (low-resolution) portrait sits inset in its mat: its corners hold the portrait itself, so it is wrapped; the
+   wrapper carries the size limits the portrait had (78% × 68% of the frame) */
+.passport-photo-frame.low-res-inset .pw-photo-wrap { position: relative; display: inline-block; line-height: 0; }
+.passport-photo-frame.low-res-inset .pw-photo-wrap .passport-photo { max-width: 264px; max-height: 294px; }   /* PART 182: 78% × 68% of the 338 × 433 photo box (was 313 × 401) */
+.pw-photo-wrap .pw-corner { width: 22px; height: 22px; }
+.pw-photo-wrap .pw-corner-tl { left: -2px; top: -2px; }
+.pw-photo-wrap .pw-corner-tr { right: -2px; top: -2px; }
+.pw-photo-wrap .pw-corner-bl { left: -2px; bottom: -2px; }
+.pw-photo-wrap .pw-corner-br { right: -2px; bottom: -2px; }
+.pw-photo-ghost { position: absolute; z-index: 3; left: 16px; top: 368px; width: 130px; height: 130px;   /* PART 182: across the photo's foot (was left 0, bottom 36) */
+  background-size: 100% 100%; mix-blend-mode: multiply; pointer-events: none; }
+
+/* PART 170–182 — the cluster stamps (js/passport_stamps.js): ink imprints, ink multiplied into the paper beneath, which
+   shows through (no label, backing or shadow); placed after layout clear of the text, the spine, the right page above its
+   paper band and each other. PART 180: fully opaque (was 0.92), the strong ink the researcher picked. PART 182: the pale
+   ink on photographs is gone (every stamp in its own ink) */
+.member-passport-spread .member-card-clusters { font-size: 12.25px; }   /* PART 171 (was 10) */
+.pw-cstamp { position: absolute; z-index: 4; pointer-events: none; background-size: 100% 100%; background-repeat: no-repeat;
+  mix-blend-mode: multiply; opacity: 1; }
+/* PART 182 — the small (low-resolution) portrait: inset in the same 338 × 433 box as the photo, above the paper band */
+.passport-page-right .passport-photo-frame.low-res-inset { top: 45px; left: 56px; right: 56px; bottom: auto; width: auto; height: 433px; padding: 0; }
+
+/* PART 189 — the second-generation section in the person drawers (js/second_generation.js) */
+.sg-drawer p { margin: 0 0 6px; }
+.sg-drawer .sg-note { font-style: italic; color: var(--text-muted, #5d5d5d); }
+.sg-drawer .sg-links { margin: 0 0 6px 18px; padding: 0; }
+
+/* PART 266 (task 21) — a roster-only person's career in the drawer */
+.pd-career { margin: 4px 0 6px 18px; padding: 0; font-size: 0.86rem; }
+.pd-career li { margin: 2px 0; }
+.pd-career-y { display: inline-block; min-width: 6.2em; color: var(--txt-muted); }
+
+/* PART 285 — the 2nd Generation Lineage's lineage views (js/g2_lineage_views.js): a third panel below the rings, with a
+   switch between a list grouped by cohort leader (first), a lineage tree and a ring clustered by leader. */
+.cc-split .cc-panel-3 { margin-top: 18px; }
+.cc-split .cc-panel-3 .cluster-extra-block { margin: 0; }
+.g2l-switch { display: inline-flex; flex-wrap: wrap; gap: 0; margin: 4px 0 14px; border: 1px solid var(--jhu); border-radius: 4px; overflow: hidden; align-self: flex-start; }
+.g2l-tab { font: inherit; font-size: 0.88rem; font-weight: 600; color: var(--jhu); background: #fff; border: 0; border-right: 1px solid var(--jhu);
+           padding: 6px 14px; cursor: pointer; }
+.g2l-tab:last-child { border-right: 0; }
+.g2l-tab:hover { background: var(--strat-i-bg); }
+.g2l-tab.is-on { background: var(--jhu); color: #fff; }
+.g2l-tab:focus-visible { outline: 2px solid var(--gold-dk); outline-offset: -3px; }
+.g2l-panel[hidden] { display: none; }
+button.g2l-name { font: inherit; font-weight: 600; color: var(--jhu); background: none; border: 0; padding: 0; cursor: pointer; text-align: left;
+                  border-bottom: 1px dotted transparent; }
+button.g2l-name:hover { border-bottom-color: var(--jhu); }
+button.g2l-name:focus-visible { outline: 2px solid var(--jhu); outline-offset: 2px; border-radius: 2px; }
+.g2l-note { font-size: 0.8rem; color: var(--txt-muted); line-height: 1.5; margin: 8px 0 0; }
+/* B: the list */
+.g2l-cards { column-width: 320px; column-gap: 18px; }
+.g2l-card { break-inside: avoid; border: 1px solid var(--border-lt); border-top: 3px solid var(--g2l-c, var(--jhu)); border-radius: 4px;
+            background: #fff; padding: 10px 14px; margin: 0 0 16px; }
+.g2l-card header { display: flex; align-items: baseline; justify-content: space-between; gap: 10px; }
+.g2l-card header .g2l-name { font-size: 1rem; }
+.g2l-count { font-size: 0.78rem; color: var(--txt-muted); white-space: nowrap; }
+.g2l-count b { color: var(--txt); font-size: 0.95rem; }
+.g2l-where { font-size: 0.8rem; color: var(--txt-mid); margin: 3px 0 6px; line-height: 1.45; }
+.g2l-card ul { list-style: none; margin: 0; padding: 0; }
+.g2l-card li { padding: 5px 0; border-top: 1px solid var(--border-lt); font-size: 0.88rem; line-height: 1.4; }
+.g2l-meta { display: block; font-size: 0.78rem; color: var(--txt-muted); }
+.g2l-also { display: inline-block; font-size: 0.72rem; font-weight: 600; color: var(--strat-ii-fg); background: var(--gold-bg);
+            border: 1px solid var(--gold-lt); border-radius: 3px; padding: 0 5px; margin-left: 5px; }
+/* A: the tree */
+.g2l-tree-box { max-height: 760px; overflow: auto; border: 1px solid var(--border-lt); border-radius: 4px; background: #fff; }
+.g2l-tree-box:focus-visible { outline: 2px solid var(--jhu); outline-offset: 2px; }
+.g2l-svg { display: block; }
+.g2l-svg text { font-family: var(--font-body); }
+.g2l-svg .g2l-hit { cursor: pointer; outline: none; }
+.g2l-svg .g2l-hit:focus-visible text, .g2l-svg .g2l-hit.is-hot text { text-decoration: underline; }
+.g2l-svg .g2l-hit:focus-visible circle { stroke: var(--gold-dk); stroke-width: 3px; }
+.g2l-tree .g2l-link { fill: none; stroke: var(--border); stroke-width: 1.2; }
+.g2l-tree .g2l-link.is-hot { stroke: var(--gold-dk); stroke-width: 2; }
+.g2l-tree .g2l-t-name { font-size: 12px; fill: var(--txt); font-weight: 500; }
+.g2l-tree .g2l-t-meta { font-size: 11px; fill: var(--txt-muted); }
+.g2l-tree .g2l-t-also { font-size: 11px; fill: var(--gold-dk); font-weight: 600; }
+.g2l-tree .g2l-l-name { font-size: 13px; fill: var(--jhu); font-weight: 700; }
+.g2l-tree .g2l-l-count { font-size: 11px; fill: var(--txt-muted); }
+.g2l-tree .g2l-l-name, .g2l-tree .g2l-l-count { paint-order: stroke; stroke: #fff; stroke-width: 4px; stroke-linejoin: round; }
+.g2l-tree .is-hot .g2l-t-name { fill: var(--gold-dk); }
+.g2l-tree .g2l-root { font-family: var(--font-head); font-style: italic; font-size: 16px; fill: var(--jhu); }
+/* C: the ring */
+.g2l-ring-row { display: grid; grid-template-columns: minmax(0, 1fr) 260px; gap: 18px; align-items: start; }
+@media (max-width: 900px) { .g2l-ring-row { grid-template-columns: 1fr; } }
+.g2l-ring svg { width: 100%; max-width: 820px; height: auto; margin: 0 auto; }
+.g2l-ring .g2l-spoke { fill: none; stroke-width: 1.1; opacity: 0.55; }
+.g2l-ring .g2l-axis { stroke: var(--border); stroke-width: 1; }
+.g2l-ring .g2l-dot { stroke: #fff; stroke-width: 1; }
+.g2l-ring .g2l-r-t { font-size: 12px; fill: var(--txt-mid); }
+.g2l-ring .g2l-r-l { font-size: 13px; font-weight: 700; }
+.g2l-ring .g2l-centre { font-family: var(--font-head); font-style: italic; font-size: 16px; fill: var(--jhu); }
+.g2l-ring .g2l-centre, .g2l-ring .g2l-r-l { paint-order: stroke; stroke: #fff; stroke-width: 4px; stroke-linejoin: round; }
+.g2l-ring .g2l-chord { fill: none; stroke: var(--gold-dk); stroke-width: 1.6; stroke-dasharray: 4 3; }
+.g2l-ring.has-hot .g2l-dot:not(.is-hot), .g2l-ring.has-hot .g2l-spoke:not(.is-hot) { opacity: 0.18; }
+.g2l-ring.has-hot .g2l-r-t:not(.is-hot) { opacity: 0.35; }
+.g2l-ring .g2l-r-t.is-hot { fill: var(--txt); font-weight: 700; }
+.g2l-key { list-style: none; margin: 0; padding: 0; font-size: 0.84rem; }
+.g2l-key li { display: flex; align-items: center; gap: 7px; padding: 3px 0; border-bottom: 1px solid var(--border-lt); }
+.g2l-sw { width: 11px; height: 11px; border-radius: 50%; flex: none; }
+.g2l-n { margin-left: auto; color: var(--txt-muted); font-variant-numeric: tabular-nums; }
+/* PART 286 — the leader ring turns: drag, buttons, arrow keys */
+.g2l-ring-col { min-width: 0; }
+.g2l-rot-tools { display: flex; gap: 6px; justify-content: flex-end; margin: 0 0 6px; }
+.g2l-rot-btn { font: inherit; font-size: 0.86rem; font-weight: 600; color: var(--jhu); background: #fff; border: 1px solid var(--jhu);
+               border-radius: 4px; min-width: 32px; min-height: 28px; padding: 2px 9px; cursor: pointer; line-height: 1; }
+.g2l-rot-btn:hover { background: var(--strat-i-bg); }
+.g2l-rot-btn:focus-visible { outline: 2px solid var(--gold-dk); outline-offset: 2px; }
+.g2l-ring { border-radius: 6px; }
+.g2l-ring:focus-visible { outline: 2px solid var(--jhu); outline-offset: 4px; }
+.g2l-ring svg { touch-action: none; cursor: grab; user-select: none; -webkit-user-select: none; }
+.g2l-ring.is-dragging svg, .g2l-ring.is-dragging .g2l-hit { cursor: grabbing; }
+.g2l-sr { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }

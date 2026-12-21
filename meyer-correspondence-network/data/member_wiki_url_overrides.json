@@ -1,0 +1,9 @@
+{
+  "_meta": {
+    "history": {
+      "final_url_unification": "PART Stage 2 Pre-Batch 2 (2026-07-20) — final URL layer unification. Removed I/2706 Robert A. Millikan runtime override (was Wikipedia:Robert_Millikan). Build value from FIELD_OVERRIDES / curated 349 is Wikipedia:Robert_Andrews_Millikan, which is a Wikipedia redirect to Robert_Millikan — same article, different literal URL string. Keeping build value (Task 2b-certified against finding-aid). String cleanup, not content fix. After this removal, member_wiki_url_overrides.json holds ZERO URL override entries. The build script (FIELD_OVERRIDES + EXTENDED_CORRESPONDENT_FIELD_OVERRIDES in _build_dashboard_v5_jsons.py) is now the sole authoritative source for every wikipedia_url the dashboard renders."
+    },
+    "purpose": "Runtime overrides for wikipedia_url. Historically supplied URLs for records where v5 had no wikipedia_url populated; now empty following Path A unification.",
+    "provenance": "Emptied 2026-07-20 during Stage 2 Pre-Batch-2 URL layer unification. Retained as a no-op file to preserve app.js:144 loader compatibility."
+  }
+}

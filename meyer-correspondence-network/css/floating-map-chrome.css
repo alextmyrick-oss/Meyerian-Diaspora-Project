@@ -1,0 +1,398 @@
+/* floating-map-chrome.css — navy banner + floating panel/legend/stats
+   shared between map_census.html (source, part-58 Variant C) and the
+   Institutions map (js/geography.js, hosted in index.html, part-62).
+
+   Extracted from map_census.html at part-62 so both maps share the
+   same navy banner, floating filter panel, legend card, and stats
+   strip. Uses .map-* class selectors so it can drop into either host
+   without ID collisions in index.html; the census map keeps its
+   existing #filters / #legend / #stats IDs (its JS depends on them)
+   and additionally carries .map-filters / .map-legend / .map-stats
+   classes so this file's rules apply.
+
+   Palette tokens (--tt-*) are provided by css/census-drawer.css when
+   the drawer is loaded on the same page; the census map still
+   defines them at :root for its own use, and index.html loads the
+   drawer CSS which scopes them to .census-drawer. The rules in this
+   file therefore include explicit fallbacks (var(--tt-jhu, #002D72)
+   etc.) so the panel renders correctly on hosts without the tokens
+   at :root scope. */
+
+/* ─── Navy banner ─────────────────────────────────────────────── */
+
+.map-header {
+  padding: 12px 20px;
+  background: #002D72;
+  color: #f4ecd8;
+  font-family: "Inter", system-ui, -apple-system, sans-serif;
+}
+.map-header h1,
+.map-header h2 {   /* J-9 (D18): in the Geography tab the Institutions view's header is an h2 */
+  font-size: 18px; margin: 0; font-weight: 500;
+  letter-spacing: 0.5px; font-family: Georgia, serif;
+}
+.map-header p {
+  margin: 4px 0 0; font-size: 12px; opacity: 0.85;
+}
+
+/* ─── Map wrap ────────────────────────────────────────────────── */
+
+.map-wrap {
+  position: relative; width: 100%; overflow: hidden;
+}
+
+/* ─── Floating filter panel (top-left) ─────────────────────────── */
+
+.map-filters {
+  /* Positioning-only wrapper; the visual weight lives on the child
+     cards (.panel-head, .section). Column-flex with 10 px gap so
+     cards stack. */
+  position: absolute; top: 10px; left: 50px;
+  width: 320px; z-index: 601;        /* J-9 (D15): above the stats strip (600), never under it */
+  max-height: calc(100% - 56px);     /* and clear of it (was 100% - 20px) */
+  overflow-y: auto;
+  display: flex; flex-direction: column; gap: 10px;
+  font-size: 12px; line-height: 1.4;
+  padding: 0;
+  font-family: "Inter", system-ui, -apple-system, sans-serif;
+}
+
+.map-filters .panel-head,
+.map-filters .section {
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(10px) saturate(1.4);
+  -webkit-backdrop-filter: blur(10px) saturate(1.4);
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  border-radius: 10px;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+}
+.map-filters .panel-head {
+  display: flex; align-items: center;
+  padding: 10px 14px;
+}
+.map-filters .panel-title {
+  flex: 1 1 auto;
+  font-weight: 600; font-size: 12.5px; letter-spacing: 0.02em;
+  color: var(--tt-txt, #1A1A1A);
+}
+.map-filters .panel-reset {
+  background: transparent; color: var(--tt-txt-mut, #6B6B6B);
+  border: 0; padding: 3px 8px;
+  font-family: inherit; font-size: 10.5px;
+  border-radius: 5px; cursor: pointer;
+}
+.map-filters .panel-reset:hover {
+  background: rgba(0,0,0,0.05); color: var(--tt-jhu, #002D72);
+}
+
+.map-filters .section-head {
+  display: flex; align-items: center; gap: 6px;
+  padding: 8px 12px 6px;
+  cursor: pointer; user-select: none;
+  position: relative;
+}
+/* J-9 (D5) — the head's chevron and title are one toggle <button> (aria-expanded), styled as the head */
+.map-filters .section-head > .section-toggle {
+  display: flex; align-items: center; gap: 6px;
+  flex: 1 1 auto; min-width: 0;
+  margin: 0; padding: 0; border: 0; background: none;
+  font: inherit; color: inherit; text-align: left; cursor: pointer;
+}
+.map-filters .section-head > .section-toggle:focus-visible { outline: 2px solid #002D72; outline-offset: 2px; border-radius: 2px; }
+.map-filters .section-head:hover {
+  background: rgba(0,0,0,0.03);
+  border-top-left-radius: 10px; border-top-right-radius: 10px;
+}
+.map-filters .chevron {
+  flex: 0 0 auto;
+  width: 14px; height: 14px;
+  transition: transform 0.15s ease;
+  color: var(--tt-txt-mut, #6B6B6B);
+}
+.map-filters .section[data-open="false"] .chevron { transform: rotate(-90deg); }
+.map-filters .section[data-open="false"] .section-body { display: none; }
+.map-filters .section-title {
+  flex: 1 1 auto;
+  font-weight: 600; font-size: 11.5px;
+  color: var(--tt-jhu-mid, #003D9C);
+  letter-spacing: 0.01em;
+}
+.map-filters .section-badge {
+  flex: 0 0 auto;
+  font-family: var(--tt-font-mono, ui-monospace, "SF Mono", Menlo, monospace);
+  font-size: 10.5px;
+  color: var(--tt-txt-mid, #3A3A3A);
+  background: rgba(0,0,0,0.04);
+  padding: 1px 6px; border-radius: 4px;
+  white-space: nowrap;
+}
+.map-filters .info-btn {
+  flex: 0 0 auto;
+  width: 15px; height: 15px;
+  border: 1px solid rgba(0,0,0,0.15);
+  background: transparent; color: var(--tt-txt-mut, #6B6B6B);
+  border-radius: 50%; cursor: pointer;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 10px; font-style: italic;
+  line-height: 1; padding: 0;
+  display: inline-flex; align-items: center; justify-content: center;
+}
+.map-filters .info-btn:hover,
+.map-filters .info-btn.on {
+  color: var(--tt-jhu, #002D72); border-color: var(--tt-jhu, #002D72);
+  background: rgba(0, 45, 114, 0.05);
+}
+.map-filters .info-popover {
+  position: absolute; top: 32px; right: 8px;
+  z-index: 20;
+  background: #FFFFFF; color: var(--tt-txt-mid, #3A3A3A);
+  border: 1px solid rgba(0,0,0,0.12);
+  border-radius: 6px; padding: 8px 10px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.10);
+  font-size: 10.5px; line-height: 1.45;
+  width: 260px;
+}
+.map-filters .info-popover[hidden] { display: none; }
+.map-filters .info-popover b { color: var(--tt-txt, #1A1A1A); }
+
+.map-filters .section-actions {
+  flex: 0 0 auto; display: inline-flex; gap: 4px;
+}
+.map-filters .mini-btn {
+  background: transparent; color: var(--tt-txt-mut, #6B6B6B);
+  border: 1px solid rgba(0,0,0,0.10);
+  border-radius: 5px; padding: 1px 6px;
+  font-family: inherit; font-size: 10px; line-height: 1.3;
+  cursor: pointer;
+}
+.map-filters .mini-btn:hover {
+  background: rgba(0,0,0,0.05); color: var(--tt-jhu, #002D72);
+  border-color: rgba(0,45,114,0.30);
+}
+
+.map-filters .section-body { padding: 2px 12px 10px; }
+.map-filters .row {
+  display: flex; align-items: center; gap: 8px;
+  padding: 4px 4px; border-radius: 4px;
+  cursor: pointer;
+}
+.map-filters .row:hover { background: rgba(0,0,0,0.03); }
+.map-filters .row input[type=checkbox] { margin: 0; flex: 0 0 auto; }
+.map-filters .row .pip {
+  width: 10px; height: 10px; border-radius: 50%;
+  display: inline-block; flex: 0 0 auto;
+  border: 0.5px solid rgba(0,0,0,0.20);
+}
+.map-filters .row .lbl {
+  flex: 1 1 auto; min-width: 0;
+  overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
+  font-size: 11.5px; color: var(--tt-txt, #1A1A1A);
+}
+.map-filters .row .badge {
+  flex: 0 0 auto;
+  font-family: var(--tt-font-mono, ui-monospace, "SF Mono", Menlo, monospace);
+  font-size: 10.5px;
+  color: var(--tt-txt-mid, #3A3A3A);
+  background: rgba(0,0,0,0.04);
+  padding: 1px 6px; border-radius: 4px;
+  white-space: nowrap;
+}
+.map-filters .listbox {
+  max-height: 340px; overflow-y: auto;
+  padding: 2px 0;
+  scrollbar-width: thin;
+}
+.map-filters .listbox::-webkit-scrollbar { width: 6px; }
+.map-filters .listbox::-webkit-scrollbar-thumb {
+  background: rgba(0,0,0,0.15); border-radius: 3px;
+}
+
+/* Institutions map — click-to-isolate row states (part-63). No
+   checkboxes; each row is a toggle button. */
+.map-filters .row {
+  background: transparent;
+  border: 1px solid transparent;
+  color: inherit;
+  font-family: inherit;
+  text-align: left;
+  width: 100%;
+  transition: background 0.08s ease-out, border-color 0.08s ease-out,
+              opacity 0.08s ease-out;
+}
+.map-filters .row.is-active {
+  background: rgba(0, 45, 114, 0.10);
+  border-color: rgba(0, 45, 114, 0.30);
+  color: var(--tt-jhu, #002D72);
+}
+.map-filters .row.is-active .lbl { font-weight: 600; }
+.map-filters .row.is-dim { opacity: 0.45; }
+.map-filters .row.is-dim:hover { opacity: 0.85; }
+
+/* Chip strip (top of section-body). Shows one chip per active type
+   with an × close, plus a Show-all clear-all control. Hidden when
+   activeTypes is empty. */
+.map-filters .chip-strip {
+  display: flex; flex-wrap: wrap; gap: 4px;
+  padding: 6px 2px 8px;
+  border-bottom: 1px dashed rgba(0,0,0,0.12);
+  margin-bottom: 4px;
+}
+.map-filters .chip-strip[hidden] { display: none; }
+.map-filters .filter-chip {
+  display: inline-flex; align-items: center; gap: 5px;
+  padding: 2px 6px 2px 4px;
+  background: #fff;
+  border: 1px solid rgba(0, 45, 114, 0.25);
+  border-radius: 999px;
+  font-family: inherit;
+  font-size: 10.5px;
+  color: var(--tt-txt-mid, #3A3A3A);
+  cursor: pointer;
+}
+.map-filters .filter-chip:hover {
+  border-color: rgba(143, 0, 26, 0.6);
+  color: #8b2a1a;
+}
+.map-filters .chip-swatch {
+  display: inline-block;
+  width: 8px; height: 8px;
+  border-radius: 50%;
+  flex: 0 0 auto;
+}
+.map-filters .chip-x {
+  font-size: 12px; line-height: 1;
+  color: #8a8a86; padding-left: 2px;
+}
+.map-filters .clear-all {
+  margin-left: auto;
+  background: transparent;
+  border: 1px solid rgba(0, 45, 114, 0.35);
+  border-radius: 4px;
+  color: var(--tt-jhu, #002D72);
+  font-family: inherit;
+  font-size: 10px;
+  padding: 2px 8px;
+  cursor: pointer;
+}
+.map-filters .clear-all:hover {
+  background: var(--tt-jhu, #002D72);
+  color: #FFFFFF;
+}
+
+/* deck.gl hover tooltip for the Institutions map (part-63). Sits
+   inside .map-wrap as a sibling of the map mount so the tooltip's
+   container-relative positioning works. pointer-events: none so
+   the tooltip never steals the mousemove/mouseout that drives it. */
+.map-wrap .deck-tooltip {
+  position: absolute; z-index: 700;
+  background: rgba(255, 255, 255, 0.96);
+  border: 1px solid rgba(0, 0, 0, 0.10);
+  border-radius: 4px;
+  padding: 6px 9px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+  font-family: "Inter", system-ui, -apple-system, sans-serif;
+  font-size: 11.5px;
+  line-height: 1.4;
+  color: var(--tt-txt, #1A1A1A);
+  pointer-events: none;
+  max-width: 260px;
+}
+.map-wrap .deck-tooltip[hidden] { display: none; }
+.map-wrap .deck-tooltip b { color: var(--tt-jhu, #002D72); }
+
+/* ─── Floating legend card (top-right) ─────────────────────────── */
+
+.map-legend {
+  position: absolute; top: 10px; right: 10px;
+  background: rgba(255, 255, 255, 0.90);
+  backdrop-filter: blur(10px) saturate(1.4);
+  -webkit-backdrop-filter: blur(10px) saturate(1.4);
+  padding: 12px 14px;
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  border-radius: 10px;
+  box-shadow: 0 1px 6px rgba(0,0,0,0.10);
+  font-size: 11px;
+  max-width: 300px; z-index: 600;
+  line-height: 1.4;
+  max-height: calc(100% - 20px);
+  overflow-y: auto;
+  font-family: "Inter", system-ui, -apple-system, sans-serif;
+}
+/* J-9 (D2) — on a narrow screen the (collapsed) legend card moves to the foot of the map, above the stats
+   strip, so the filter panel does not cover it */
+@media (max-width: 600px) {
+  .map-legend { top: auto; bottom: 52px; max-width: calc(100% - 20px); max-height: calc(100% - 100px); overflow-y: auto; }
+}
+.map-legend h2,   /* J-9 (D18): the census legend's title is an h2, styled as the h3 was */
+.map-legend h3 {
+  font-size: 11px; margin: 0 0 6px;
+  font-weight: 700; letter-spacing: 0.5px;
+  text-transform: uppercase; color: var(--tt-txt-mid, #333);
+  display: flex; align-items: center; gap: 6px;
+}
+.map-legend h3.sub { margin-top: 10px; }
+.map-legend .legend-collapse {
+  margin-left: auto;
+  background: transparent; border: 0; cursor: pointer;
+  color: var(--tt-txt-mut, #6B6B6B); font-size: 12px;
+  padding: 0 2px; line-height: 1;
+}
+.map-legend .legend-collapse:hover { color: var(--tt-jhu, #002D72); }
+.map-legend[data-open="false"] .legend-body { display: none; }
+.map-legend p {
+  margin: 6px 0 0; color: var(--tt-txt, #1A1A1A);
+  font-size: 11px; line-height: 1.5;
+}
+.map-legend p.legend-note {
+  font-size: 10px; color: var(--tt-txt-mut, #666); margin-top: 6px;
+  font-style: italic;
+}
+.map-legend .swatch-row {
+  display: flex; align-items: center; margin-bottom: 3px;
+}
+.map-legend .swatch {
+  width: 14px; height: 14px; margin-right: 8px; border-radius: 50%;
+}
+.map-legend .swatch-square { border-radius: 2px; }
+
+/* ─── Floating stats strip (bottom-left) ───────────────────────── */
+
+.map-stats {
+  position: absolute; bottom: 10px; left: 10px;
+  background: rgba(255, 255, 255, 0.95);
+  padding: 6px 12px;
+  border-radius: 4px;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.12);
+  font-size: 11px; z-index: 600;
+  font-family: var(--tt-font-mono, ui-monospace, "SF Mono", Menlo, Consolas, monospace);
+  color: var(--tt-txt, #1A1A1A);
+}
+
+/* ─── Drawer host inside the floating layout ───────────────────
+   Drawers dock right-aligned inside .map-wrap; the map mount inside
+   .map-wrap gets its right offset bumped to make room. */
+.map-wrap > .geo-map-mount {
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+  width: auto; height: auto;
+  min-height: 0;
+}
+
+/* ─── deck.gl overlay div ─────────────────────────────────────
+   MD.map.attachDeckOverlay creates #deck-overlay inside the mount
+   wrap and constructs Deck with `parent: overlayDiv`. Without an
+   explicit positioning + size rule the div is `position: static;
+   height: 0` and Deck's canvas has no measurable parent to size
+   against, so no layer ever renders. This rule pins the overlay
+   to the full .map-wrap so Deck can measure and draw. z-index 500
+   places the WebGL canvas above Leaflet's tile pane (200) and
+   default overlay pane (400) but below the floating filter panel
+   (600) and drawer stack (650). pointer-events: none lets Leaflet
+   receive mousemove / click through the overlay; the handlers
+   route hits back through deckInstance.pickObject(). */
+.map-wrap #deck-overlay {
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+  pointer-events: none;
+  z-index: 500;
+}

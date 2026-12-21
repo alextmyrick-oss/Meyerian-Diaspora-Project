@@ -1,0 +1,3157 @@
+{
+ "dataset": "Meyer's pre-Hopkins associates in the APA directories",
+ "version": "1.0.0",
+ "generated": "2026-10-16",
+ "status_note": "Final. Every reading was checked by eye against the page image (Cowork, PREMEYER check).",
+ "windows": {
+  "Illinois Eastern Hospital for the Insane, Kankakee": "1893-1895",
+  "Worcester Insane (State) Hospital": "1895-1902",
+  "Clark University": "1895-1902",
+  "New York State Pathological Institute (Psychiatric Institute from 1908), Ward's Island": "1902-1910",
+  "Manhattan State Hospital, Ward's Island (wider link only)": "1902-1910",
+  "Cornell University Medical College (teachers only)": "1904-1909"
+ },
+ "record_count": 52,
+ "counts_by_group": {
+  "worked with Meyer (counted)": 14,
+  "wider link: Manhattan State Hospital": 11,
+  "no year printed": 27
+ },
+ "counted": 14,
+ "names_meyer_count": 3,
+ "with_meyer_folder": 22,
+ "counted_with_meyer_folder": 9,
+ "excluded_cohort_members": [
+  {
+   "name": "Campbell, Charles Macfie (F)",
+   "group": "worked with Meyer (counted)"
+  },
+  {
+   "name": "Henderson, David Kennedy (H)",
+   "group": "no year printed"
+  },
+  {
+   "name": "Blanton, Smiley (F). b’ 5/7/82 Unionville,",
+   "group": "worked with Meyer (counted)"
+  }
+ ],
+ "excluded_people": [
+  {
+   "name": "Farnell, Frederick James (F). b’ 85. Ed:",
+   "reason": "Cornell student or degree only"
+  },
+  {
+   "name": "Hellweg, Elizabeth Singley (F). b’ 7/19/77",
+   "reason": "outside Meyer's years"
+  },
+  {
+   "name": "Kieb, Raymond Francis Charles (L). b’",
+   "reason": "Cornell student or degree only"
+  },
+  {
+   "name": "McMurray, George Bolton (F)",
+   "reason": "outside Meyer's years"
+  },
+  {
+   "name": "Merriman, Willis E. (F)",
+   "reason": "outside Meyer's years"
+  },
+  {
+   "name": "Podstata, Vaclav Horace (F)",
+   "reason": "OCR false match"
+  },
+  {
+   "name": "Twitchell, Edward Woodland (F)",
+   "reason": "OCR false match"
+  },
+  {
+   "name": "Twombly, Harriet Elizabeth (F)",
+   "reason": "OCR false match"
+  },
+  {
+   "name": "Wagenhals, Franklin Clark (M)",
+   "reason": "outside Meyer's years"
+  },
+  {
+   "name": "Wearne, Raymond Groves (F). b’ 3/31/84",
+   "reason": "Cornell student or degree only"
+  },
+  {
+   "name": "Wiggin, Dayton Carroll (M)",
+   "reason": "OCR false match"
+  },
+  {
+   "name": "Wright, William Wesley (M)",
+   "reason": "outside Meyer's years"
+  },
+  {
+   "name": "PDollear, Albert Henry (L). b’ 11/3/76, Il.",
+   "reason": "OCR false match"
+  },
+  {
+   "name": "HEALY, WILLIAM (LF) b 1/20/69 Buckinghamshire, Eng. Rush Med Coll 00,",
+   "reason": "OCR false match"
+  },
+  {
+   "name": "Helmer, R. D. (M). b’ 12/4/80, Jordanville,",
+   "reason": "OCR false match"
+  },
+  {
+   "name": "Hutchings, Charles W. (F). b’ 8/21/99",
+   "reason": "outside Meyer's years"
+  },
+  {
+   "name": "Kidd, L. Robert Armstrong, Jr. (M). »b’",
+   "reason": "OCR false match"
+  },
+  {
+   "name": "Ritchey , Romney Moore ( L ) . b ' 10/27/76",
+   "reason": "OCR false match"
+  },
+  {
+   "name": "KELLEHER, JAMES PATRICK (LM) b 12/5/86 Brockton, Mass. Tufts Coll",
+   "reason": "OCR false match"
+  },
+  {
+   "name": "ROSENTHAL, PAULINE S (I) b 8/15/83 Berlad, Rumania. Cornell U 04. PG",
+   "reason": "Cornell student or degree only"
+  },
+  {
+   "name": "SOLOMON, MEYER (LF) b 12/3/87 N Y C. Cornell U 09. Int: St Elizabeths",
+   "reason": "Cornell student or degree only"
+  }
+ ],
+ "excluded_identity": [],
+ "records": [
+  {
+   "id": "PM-001",
+   "surname": "Armstrong",
+   "given_names": "George Gabriel",
+   "directory_headings": [
+    "Armstrong, George Gabriel (M)"
+   ],
+   "birth_as_printed": [
+    "9/8/69"
+   ],
+   "birth_year": 1869,
+   "apa_directories": [
+    "1941"
+   ],
+   "group": "no year printed",
+   "counted": false,
+   "names_meyer": false,
+   "sites": [
+    "NY State Pathological / Psychiatric Institute (Ward's Island)"
+   ],
+   "readings": [
+    {
+     "directory": "1941",
+     "pdf_page": 26,
+     "heading_as_read": "Armstrong, George Gabriel (M)",
+     "site": "NY State Pathological / Psychiatric Institute (Ward's Island)",
+     "meyer_years": "1902-1910",
+     "years_as_printed": "NO YEAR PRINTED",
+     "role_as_printed": "X",
+     "text_as_printed": "P.G. Tr: N.Y. Psychiat Inst, Wards Island, N.Y.",
+     "names_meyer": false,
+     "group": "no year printed"
+    }
+   ],
+   "name_match_level": null,
+   "meyer_finding_aid": [],
+   "status": "final"
+  },
+  {
+   "id": "PM-002",
+   "surname": "Blaisdell",
+   "given_names": "Russell E.",
+   "directory_headings": [
+    "Blaisdell, Russell E. (F). b’ 1/19/83 Frank-",
+    "Blaisdell, Russell Enoch (F)"
+   ],
+   "birth_as_printed": [
+    "1/19/83"
+   ],
+   "birth_year": 1883,
+   "apa_directories": [
+    "1941",
+    "1950"
+   ],
+   "group": "no year printed",
+   "counted": false,
+   "names_meyer": false,
+   "sites": [
+    "NY State Pathological / Psychiatric Institute (Ward's Island)"
+   ],
+   "readings": [
+    {
+     "directory": "1941",
+     "pdf_page": 51,
+     "heading_as_read": "Blaisdell, Russell Enoch (F)",
+     "site": "NY State Pathological / Psychiatric Institute (Ward's Island)",
+     "meyer_years": "1902-1910",
+     "years_as_printed": "NO YEAR PRINTED",
+     "role_as_printed": "N.P.",
+     "text_as_printed": "P.G. Tr: N.P., N.Y. St Psychiat Inst & Hosp.",
+     "names_meyer": false,
+     "group": "no year printed"
+    },
+    {
+     "directory": "1950",
+     "pdf_page": 111,
+     "heading_as_read": "Blaisdell, Russell E. (F). b’ 1/19/83 Frank-",
+     "site": "NY State Pathological / Psychiatric Institute (Ward's Island)",
+     "meyer_years": "1902-1910",
+     "years_as_printed": "NO YEAR PRINTED",
+     "role_as_printed": "N.P.",
+     "text_as_printed": "P.G. Tr: N.P., N.Y. St Psychiat Inst & Hosp.",
+     "names_meyer": false,
+     "group": "no year printed"
+    }
+   ],
+   "name_match_level": null,
+   "meyer_finding_aid": [],
+   "status": "final"
+  },
+  {
+   "id": "PM-003",
+   "surname": "Brent",
+   "given_names": "Meade Stith",
+   "directory_headings": [
+    "Brent, Meade Stith (F). b’ 9/11/81 Heaths-"
+   ],
+   "birth_as_printed": [
+    "9/11/81"
+   ],
+   "birth_year": 1881,
+   "apa_directories": [
+    "1950"
+   ],
+   "group": "no year printed",
+   "counted": false,
+   "names_meyer": false,
+   "sites": [
+    "Manhattan State Hospital (Ward's Island)"
+   ],
+   "readings": [
+    {
+     "directory": "1950",
+     "pdf_page": 130,
+     "heading_as_read": "Brent, Meade Stith (F). b’ 9/11/81 Heaths-",
+     "site": "Manhattan State Hospital (Ward's Island)",
+     "meyer_years": "1902-1910",
+     "years_as_printed": "NO YEAR PRINTED",
+     "role_as_printed": "X",
+     "text_as_printed": "P.G. Tr: St Elizabeths Hosp, Wash D.C.; Manhattan St Hosp, N.Y. Crownsville St Hosp, Md",
+     "names_meyer": false,
+     "group": "no year printed"
+    }
+   ],
+   "name_match_level": null,
+   "meyer_finding_aid": [],
+   "status": "final"
+  },
+  {
+   "id": "PM-004",
+   "surname": "Brill",
+   "given_names": "Abraham Arden",
+   "directory_headings": [
+    "Brill, Abraham Arden (F)"
+   ],
+   "birth_as_printed": [
+    "10/12/74"
+   ],
+   "birth_year": 1874,
+   "apa_directories": [
+    "1941"
+   ],
+   "group": "no year printed",
+   "counted": false,
+   "names_meyer": false,
+   "sites": [
+    "NY State Pathological / Psychiatric Institute (Ward's Island)"
+   ],
+   "readings": [
+    {
+     "directory": "1941",
+     "pdf_page": 64,
+     "heading_as_read": "Brill, Abraham Arden (F)",
+     "site": "NY State Pathological / Psychiatric Institute (Ward's Island)",
+     "meyer_years": "1902-1910",
+     "years_as_printed": "NO YEAR PRINTED",
+     "role_as_printed": "Lect",
+     "text_as_printed": "Teaching: Columbia U, N.Y.U.; Lect, N.Y. St Psychiat Inst & Hosp.",
+     "names_meyer": false,
+     "group": "no year printed"
+    }
+   ],
+   "name_match_level": "surname + initials (both agree)",
+   "meyer_finding_aid": [
+    {
+     "unit": "I/464",
+     "name_in_finding_aid": "Brill, A.A.",
+     "affiliation_in_finding_aid": "New York",
+     "date_range": "1927-1943",
+     "folders": [
+      {
+       "folder": "1",
+       "description": "Correspondence with Adolf Meyer and related material. — 1927-1936"
+      },
+      {
+       "folder": "2",
+       "description": "Correspondence with Adolf Meyer and related material. — 1937-1943"
+      },
+      {
+       "folder": "3",
+       "description": "Notes and related material. — 1943"
+      }
+     ]
+    }
+   ],
+   "status": "final"
+  },
+  {
+   "id": "PM-005",
+   "surname": "Capron",
+   "given_names": "Arthur John",
+   "directory_headings": [
+    "Capron , Arthur John ( L ) . b ' 8/16/71 Albany ,"
+   ],
+   "birth_as_printed": [
+    "8/16/71"
+   ],
+   "birth_year": 1871,
+   "apa_directories": [
+    "1950"
+   ],
+   "group": "no year printed",
+   "counted": false,
+   "names_meyer": true,
+   "sites": [
+    "NY State Pathological / Psychiatric Institute (Ward's Island)"
+   ],
+   "readings": [
+    {
+     "directory": "1950",
+     "pdf_page": 163,
+     "heading_as_read": "Capron , Arthur John ( L ) . b ' 8/16/71 Albany ,",
+     "site": "NY State Pathological / Psychiatric Institute (Ward's Island)",
+     "meyer_years": "1902-1910",
+     "years_as_printed": "NO YEAR PRINTED",
+     "role_as_printed": "X",
+     "text_as_printed": "P.G. Tr: Under Dr Adolph Meyer; P.G. Hosp, N.Y.; N.Y. St Psychiat Inst.",
+     "names_meyer": true,
+     "group": "no year printed"
+    }
+   ],
+   "name_match_level": null,
+   "meyer_finding_aid": [],
+   "status": "final"
+  },
+  {
+   "id": "PM-006",
+   "surname": "Carlisle",
+   "given_names": "Chester Lee",
+   "directory_headings": [
+    "Carlisle, Chester Lee (F)",
+    "Carlisle, Chester Lee (L). b’ 7/18/76 Colum-"
+   ],
+   "birth_as_printed": [
+    "7/18/76"
+   ],
+   "birth_year": 1876,
+   "apa_directories": [
+    "1941",
+    "1950"
+   ],
+   "group": "wider link: Manhattan State Hospital",
+   "counted": false,
+   "names_meyer": false,
+   "sites": [
+    "Manhattan State Hospital (Ward's Island)"
+   ],
+   "readings": [
+    {
+     "directory": "1941",
+     "pdf_page": 78,
+     "heading_as_read": "Carlisle, Chester Lee (F)",
+     "site": "Manhattan State Hospital (Ward's Island)",
+     "meyer_years": "1902-1910",
+     "years_as_printed": "'01-'04",
+     "role_as_printed": "Med Off",
+     "text_as_printed": "Prof Exp: Med Off, Manhattan St Hosp, N.Y.C. '01-'04",
+     "names_meyer": false,
+     "group": "wider link: Manhattan State Hospital"
+    },
+    {
+     "directory": "1950",
+     "pdf_page": 164,
+     "heading_as_read": "Carlisle, Chester Lee (L). b’ 7/18/76 Colum-",
+     "site": "Manhattan State Hospital (Ward's Island)",
+     "meyer_years": "1902-1910",
+     "years_as_printed": "'01-'04",
+     "role_as_printed": "Med Off",
+     "text_as_printed": "Prof Exp: Med Off, Manhattan St Hosp, N.Y.C. '01-'04",
+     "names_meyer": false,
+     "group": "wider link: Manhattan State Hospital"
+    }
+   ],
+   "name_match_level": "surname + first name + second name/initial",
+   "meyer_finding_aid": [
+    {
+     "unit": "I/611",
+     "name_in_finding_aid": "Carlisle, Chester Lee",
+     "affiliation_in_finding_aid": "various Veterans' Administration Hospitals (Chicago, New York, California)",
+     "date_range": "1921-1933",
+     "folders": [
+      {
+       "folder": "1",
+       "description": "Correspondence with Adolf Meyer (encl. Baldy, J.M.). — 1921-1933"
+      }
+     ]
+    }
+   ],
+   "status": "final"
+  },
+  {
+   "id": "PM-007",
+   "surname": "Carpenter",
+   "given_names": "Howard Philip",
+   "directory_headings": [
+    "Carpenter, Howard Philip (M)"
+   ],
+   "birth_as_printed": [
+    "6/19/84"
+   ],
+   "birth_year": 1884,
+   "apa_directories": [
+    "1941"
+   ],
+   "group": "no year printed",
+   "counted": false,
+   "names_meyer": false,
+   "sites": [
+    "NY State Pathological / Psychiatric Institute (Ward's Island)"
+   ],
+   "readings": [
+    {
+     "directory": "1941",
+     "pdf_page": 80,
+     "heading_as_read": "Carpenter, Howard Philip (M)",
+     "site": "NY State Pathological / Psychiatric Institute (Ward's Island)",
+     "meyer_years": "1902-1910",
+     "years_as_printed": "NO YEAR PRINTED",
+     "role_as_printed": "Pathol",
+     "text_as_printed": "P.G. Tr: Pathol, N.Y. St Psychiat Inst.",
+     "names_meyer": false,
+     "group": "no year printed"
+    }
+   ],
+   "name_match_level": null,
+   "meyer_finding_aid": [],
+   "status": "final"
+  },
+  {
+   "id": "PM-008",
+   "surname": "Casamajor",
+   "given_names": "Louis",
+   "directory_headings": [
+    "Casamajor, Louis (F)",
+    "Casamajor, Louis (L). b’ 8/21/81 Bklyn,"
+   ],
+   "birth_as_printed": [
+    "8/12/81",
+    "8/21/81"
+   ],
+   "birth_year": 1881,
+   "apa_directories": [
+    "1941",
+    "1950"
+   ],
+   "group": "wider link: Manhattan State Hospital",
+   "counted": false,
+   "names_meyer": false,
+   "sites": [
+    "Manhattan State Hospital (Ward's Island)"
+   ],
+   "readings": [
+    {
+     "directory": "1941",
+     "pdf_page": 81,
+     "heading_as_read": "Casamajor, Louis (F)",
+     "site": "Manhattan State Hospital (Ward's Island)",
+     "meyer_years": "1902-1910",
+     "years_as_printed": "'08 || NO YEAR PRINTED",
+     "role_as_printed": "X || Cons Neurol",
+     "text_as_printed": "Int'ships: Manhattan Hosp, Wards Island, N.Y. '08 || Prof Exp: Cons Neurol, Sloan Hosp, Beekman St Hosp, Knickerbocker Hosp, Nassau Hosp, Manhattan St Hosp, Kings Pk St Hosp, Pilgrim St Hosp",
+     "names_meyer": false,
+     "group": "wider link: Manhattan State Hospital"
+    },
+    {
+     "directory": "1941",
+     "pdf_page": 81,
+     "heading_as_read": "Casamajor, Louis (F)",
+     "site": "NY State Pathological / Psychiatric Institute (Ward's Island)",
+     "meyer_years": "1902-1910",
+     "years_as_printed": "NO MENTION",
+     "role_as_printed": "X",
+     "text_as_printed": "NO MENTION",
+     "names_meyer": false,
+     "group": "excluded: OCR false match"
+    },
+    {
+     "directory": "1950",
+     "pdf_page": 169,
+     "heading_as_read": "Casamajor, Louis (L). b’ 8/21/81 Bklyn,",
+     "site": "Manhattan State Hospital (Ward's Island)",
+     "meyer_years": "1902-1910",
+     "years_as_printed": "'08 || NO YEAR PRINTED",
+     "role_as_printed": "X || Cons Neurol",
+     "text_as_printed": "Int'ships: ... Manhattan Hosp, Wds Island, N.Y. '08. || Prof Exp: ... Cons Neurol, Sloan Hosp, Beekman St Hosp, Knickerbocker Hosp, Nassau Hosp, Manhattan St Hosp, Kings Pk St Hosp, Pilgrim St Hosp",
+     "names_meyer": false,
+     "group": "wider link: Manhattan State Hospital"
+    }
+   ],
+   "name_match_level": null,
+   "meyer_finding_aid": [],
+   "status": "final"
+  },
+  {
+   "id": "PM-009",
+   "surname": "Chandler",
+   "given_names": "Henry Mulligan",
+   "directory_headings": [
+    "Chandler, Henry Mulligan (F)"
+   ],
+   "birth_as_printed": [
+    "9/15/79"
+   ],
+   "birth_year": 1879,
+   "apa_directories": [
+    "1941"
+   ],
+   "group": "no year printed",
+   "counted": false,
+   "names_meyer": false,
+   "sites": [
+    "NY State Pathological / Psychiatric Institute (Ward's Island)"
+   ],
+   "readings": [
+    {
+     "directory": "1941",
+     "pdf_page": 84,
+     "heading_as_read": "Chandler, Henry Mulligan (F)",
+     "site": "NY State Pathological / Psychiatric Institute (Ward's Island)",
+     "meyer_years": "1902-1910",
+     "years_as_printed": "NO YEAR PRINTED",
+     "role_as_printed": "Course in Psychiat & Neurol",
+     "text_as_printed": "P.G. Tr: Course in Psychiat & Neurol, Psychiat Inst, Ward's Island, N.Y.",
+     "names_meyer": false,
+     "group": "no year printed"
+    }
+   ],
+   "name_match_level": null,
+   "meyer_finding_aid": [],
+   "status": "final"
+  },
+  {
+   "id": "PM-010",
+   "surname": "Conzelmann",
+   "given_names": "Fred John",
+   "directory_headings": [
+    "Conzelmann, Fred John (F)"
+   ],
+   "birth_as_printed": [
+    "6/27/76"
+   ],
+   "birth_year": 1876,
+   "apa_directories": [
+    "1941"
+   ],
+   "group": "no year printed",
+   "counted": false,
+   "names_meyer": false,
+   "sites": [
+    "Manhattan State Hospital (Ward's Island)"
+   ],
+   "readings": [
+    {
+     "directory": "1941",
+     "pdf_page": 97,
+     "heading_as_read": "Conzelmann, Fred John (F)",
+     "site": "Manhattan State Hospital (Ward's Island)",
+     "meyer_years": "1902-1910",
+     "years_as_printed": "NO YEAR PRINTED",
+     "role_as_printed": "Rot'g, Spec in Psychiat",
+     "text_as_printed": "Int'ships: Rot'g, Spec in Psychiat, Manhattan St Hosp.",
+     "names_meyer": false,
+     "group": "no year printed"
+    }
+   ],
+   "name_match_level": null,
+   "meyer_finding_aid": [],
+   "status": "final"
+  },
+  {
+   "id": "PM-011",
+   "surname": "Corcoran",
+   "given_names": "David",
+   "directory_headings": [
+    "Corcoran, David (F)"
+   ],
+   "birth_as_printed": [
+    "7/16/81"
+   ],
+   "birth_year": 1881,
+   "apa_directories": [
+    "1941"
+   ],
+   "group": "no year printed",
+   "counted": false,
+   "names_meyer": false,
+   "sites": [
+    "NY State Pathological / Psychiatric Institute (Ward's Island)"
+   ],
+   "readings": [
+    {
+     "directory": "1941",
+     "pdf_page": 98,
+     "heading_as_read": "Corcoran, David (F)",
+     "site": "NY State Pathological / Psychiatric Institute (Ward's Island)",
+     "meyer_years": "1902-1910",
+     "years_as_printed": "NO YEAR PRINTED",
+     "role_as_printed": "X",
+     "text_as_printed": "P.G. Tr: N.Y. St Psychiat Inst.",
+     "names_meyer": false,
+     "group": "no year printed"
+    }
+   ],
+   "name_match_level": null,
+   "meyer_finding_aid": [],
+   "status": "final"
+  },
+  {
+   "id": "PM-012",
+   "surname": "Coriat",
+   "given_names": "Isador Henry",
+   "directory_headings": [
+    "Coriat, Isador Henry (L)"
+   ],
+   "birth_as_printed": [
+    "12/10/75"
+   ],
+   "birth_year": 1875,
+   "apa_directories": [
+    "1941"
+   ],
+   "group": "worked with Meyer (counted)",
+   "counted": true,
+   "names_meyer": false,
+   "sites": [
+    "Worcester (State/Insane Hospital)"
+   ],
+   "readings": [
+    {
+     "directory": "1941",
+     "pdf_page": 98,
+     "heading_as_read": "Coriat, Isador Henry (L)",
+     "site": "Worcester (State/Insane Hospital)",
+     "meyer_years": "1895-1902",
+     "years_as_printed": "'00-'05",
+     "role_as_printed": "Asst Phys",
+     "text_as_printed": "Prof Exp: Asst Phys, Worcester St Hosp '00-'05",
+     "names_meyer": false,
+     "group": "core"
+    }
+   ],
+   "name_match_level": "surname + first name + second name/initial",
+   "meyer_finding_aid": [
+    {
+     "unit": "I/760",
+     "name_in_finding_aid": "Coriat, Isador Henry",
+     "affiliation_in_finding_aid": "The Worcester Insane Hospital, Worcester, Massachusetts and Boston",
+     "date_range": "1902-1928",
+     "folders": [
+      {
+       "folder": "1",
+       "description": "Correspondence with Adolf Meyer. — 1902-1928"
+      }
+     ]
+    }
+   ],
+   "status": "final"
+  },
+  {
+   "id": "PM-013",
+   "surname": "Currie",
+   "given_names": "Thomas Jefferson",
+   "directory_headings": [
+    "Currie, Thomas Jefferson (M)",
+    "Currie, Thomas Jefferson (M). b’ 11/9/62"
+   ],
+   "birth_as_printed": [
+    "11/9/62"
+   ],
+   "birth_year": 1862,
+   "apa_directories": [
+    "1941",
+    "1950"
+   ],
+   "group": "worked with Meyer (counted)",
+   "counted": true,
+   "names_meyer": false,
+   "sites": [
+    "Manhattan State Hospital (Ward's Island)",
+    "NY State Pathological / Psychiatric Institute (Ward's Island)"
+   ],
+   "readings": [
+    {
+     "directory": "1941",
+     "pdf_page": 105,
+     "heading_as_read": "Currie, Thomas Jefferson (M)",
+     "site": "Manhattan State Hospital (Ward's Island)",
+     "meyer_years": "1902-1910",
+     "years_as_printed": "'04",
+     "role_as_printed": "X",
+     "text_as_printed": "P.G. Tr: Psychiat Inst, Manhattan St Hosp, N.Y. '04.",
+     "names_meyer": false,
+     "group": "core"
+    },
+    {
+     "directory": "1941",
+     "pdf_page": 105,
+     "heading_as_read": "Currie, Thomas Jefferson (M)",
+     "site": "NY State Pathological / Psychiatric Institute (Ward's Island)",
+     "meyer_years": "1902-1910",
+     "years_as_printed": "'04",
+     "role_as_printed": "X",
+     "text_as_printed": "P.G. Tr: Psychiat Inst, Manhattan St Hosp, N.Y. '04.",
+     "names_meyer": false,
+     "group": "core"
+    },
+    {
+     "directory": "1950",
+     "pdf_page": 206,
+     "heading_as_read": "Currie, Thomas Jefferson (M). b’ 11/9/62",
+     "site": "Manhattan State Hospital (Ward's Island)",
+     "meyer_years": "1902-1910",
+     "years_as_printed": "'04",
+     "role_as_printed": "X",
+     "text_as_printed": "P.G. Tr: Psychiat Inst, Manhattan St Hosp, N.Y. '04.",
+     "names_meyer": false,
+     "group": "core"
+    },
+    {
+     "directory": "1950",
+     "pdf_page": 206,
+     "heading_as_read": "Currie, Thomas Jefferson (M). b’ 11/9/62",
+     "site": "NY State Pathological / Psychiatric Institute (Ward's Island)",
+     "meyer_years": "1902-1910",
+     "years_as_printed": "'04",
+     "role_as_printed": "X",
+     "text_as_printed": "P.G. Tr: Psychiat Inst, Manhattan St Hosp, N.Y. '04.",
+     "names_meyer": false,
+     "group": "core"
+    }
+   ],
+   "name_match_level": null,
+   "meyer_finding_aid": [],
+   "status": "final"
+  },
+  {
+   "id": "PM-014",
+   "surname": "Delacroix",
+   "given_names": "Arthur Charles",
+   "directory_headings": [
+    "Delacroix, Arthur Charles (F)"
+   ],
+   "birth_as_printed": [],
+   "birth_year": null,
+   "apa_directories": [
+    "1941"
+   ],
+   "group": "no year printed",
+   "counted": false,
+   "names_meyer": false,
+   "sites": [
+    "Manhattan State Hospital (Ward's Island)"
+   ],
+   "readings": [
+    {
+     "directory": "1941",
+     "pdf_page": 113,
+     "heading_as_read": "Delacroix, Arthur Charles (F)",
+     "site": "Manhattan State Hospital (Ward's Island)",
+     "meyer_years": "1902-1910",
+     "years_as_printed": "NO YEAR PRINTED || NO YEAR PRINTED",
+     "role_as_printed": "X || X",
+     "text_as_printed": "Int'ships: N.Y. Lying-In Hosp; Willard Parker Contagious Hosp; Manhattan St Hosp, Wards Island. || Prof Exp: ... Brit Army '16-'21; Manhattan St Hosp; Ia St Hosp",
+     "names_meyer": false,
+     "group": "no year printed"
+    },
+    {
+     "directory": "1941",
+     "pdf_page": 113,
+     "heading_as_read": "Delacroix, Arthur Charles (F)",
+     "site": "NY State Pathological / Psychiatric Institute (Ward's Island)",
+     "meyer_years": "1902-1910",
+     "years_as_printed": "NO MENTION",
+     "role_as_printed": "X",
+     "text_as_printed": "NO MENTION",
+     "names_meyer": false,
+     "group": "excluded: OCR false match"
+    }
+   ],
+   "name_match_level": "surname + first name + second name/initial",
+   "meyer_finding_aid": [
+    {
+     "unit": "I/896",
+     "name_in_finding_aid": "Delacroix, Arthur C.",
+     "affiliation_in_finding_aid": "Newark, New Jersey",
+     "date_range": "1929-1929",
+     "folders": [
+      {
+       "folder": "1",
+       "description": "Slight correspondence with Adolf Meyer. — 1929"
+      }
+     ]
+    }
+   ],
+   "status": "final"
+  },
+  {
+   "id": "PM-015",
+   "surname": "Dold",
+   "given_names": "William Elliott",
+   "directory_headings": [
+    "Dold, William Elliott (L)"
+   ],
+   "birth_as_printed": [
+    "7/25/56"
+   ],
+   "birth_year": 1856,
+   "apa_directories": [
+    "1941"
+   ],
+   "group": "no year printed",
+   "counted": false,
+   "names_meyer": false,
+   "sites": [
+    "Manhattan State Hospital (Ward's Island)"
+   ],
+   "readings": [
+    {
+     "directory": "1941",
+     "pdf_page": 117,
+     "heading_as_read": "Dold, William Elliott (L)",
+     "site": "Manhattan State Hospital (Ward's Island)",
+     "meyer_years": "1902-1910",
+     "years_as_printed": "NO YEAR PRINTED",
+     "role_as_printed": "X",
+     "text_as_printed": "P.G. Tr: Manhattan St Hosp, Wards Island, N.Y.C.",
+     "names_meyer": false,
+     "group": "no year printed"
+    },
+    {
+     "directory": "1941",
+     "pdf_page": 117,
+     "heading_as_read": "Dold, William Elliott (L)",
+     "site": "NY State Pathological / Psychiatric Institute (Ward's Island)",
+     "meyer_years": "1902-1910",
+     "years_as_printed": "NO MENTION",
+     "role_as_printed": "X",
+     "text_as_printed": "NO MENTION",
+     "names_meyer": false,
+     "group": "excluded: OCR false match"
+    }
+   ],
+   "name_match_level": "surname + first name + second name/initial",
+   "meyer_finding_aid": [
+    {
+     "unit": "I/954",
+     "name_in_finding_aid": "Dold, William E.",
+     "affiliation_in_finding_aid": "River Crest Sanitarium, Astoria, Long Island, New York",
+     "date_range": "1934-1934",
+     "folders": [
+      {
+       "folder": "1",
+       "description": "Correspondence with Adolf Meyer re Adolf Meyer's tribute to Henry Cotton. — 1934"
+      }
+     ]
+    }
+   ],
+   "status": "final"
+  },
+  {
+   "id": "PM-016",
+   "surname": "Fletcher",
+   "given_names": "Christopher",
+   "directory_headings": [
+    "Fletcher, Christopher (M)",
+    "Fletcher, Christopher (M). b’ 2/6/82 Eng-"
+   ],
+   "birth_as_printed": [
+    "2/6/82"
+   ],
+   "birth_year": 1882,
+   "apa_directories": [
+    "1941",
+    "1950"
+   ],
+   "group": "no year printed",
+   "counted": false,
+   "names_meyer": false,
+   "sites": [
+    "NY State Pathological / Psychiatric Institute (Ward's Island)"
+   ],
+   "readings": [
+    {
+     "directory": "1941",
+     "pdf_page": 144,
+     "heading_as_read": "Fletcher, Christopher (M)",
+     "site": "NY State Pathological / Psychiatric Institute (Ward's Island)",
+     "meyer_years": "1902-1910",
+     "years_as_printed": "NO YEAR PRINTED",
+     "role_as_printed": "Psychiat",
+     "text_as_printed": "P.G. Tr: Psychiat, N.Y. St Psychiat Inst.",
+     "names_meyer": false,
+     "group": "no year printed"
+    },
+    {
+     "directory": "1950",
+     "pdf_page": 284,
+     "heading_as_read": "Fletcher, Christopher (M). b’ 2/6/82 Eng-",
+     "site": "NY State Pathological / Psychiatric Institute (Ward's Island)",
+     "meyer_years": "1902-1910",
+     "years_as_printed": "NO YEAR PRINTED",
+     "role_as_printed": "Psychiat",
+     "text_as_printed": "P.G. Tr: Psychiat, N.Y. St Psychiat Inst.",
+     "names_meyer": false,
+     "group": "no year printed"
+    }
+   ],
+   "name_match_level": null,
+   "meyer_finding_aid": [],
+   "status": "final"
+  },
+  {
+   "id": "PM-017",
+   "surname": "Folsom",
+   "given_names": "Ralph Parker",
+   "directory_headings": [
+    "Folsom, Ralph Parker (F)"
+   ],
+   "birth_as_printed": [],
+   "birth_year": null,
+   "apa_directories": [
+    "1941"
+   ],
+   "group": "wider link: Manhattan State Hospital",
+   "counted": false,
+   "names_meyer": false,
+   "sites": [
+    "Manhattan State Hospital (Ward's Island)"
+   ],
+   "readings": [
+    {
+     "directory": "1941",
+     "pdf_page": 144,
+     "heading_as_read": "Folsom, Ralph Parker (F)",
+     "site": "Manhattan State Hospital (Ward's Island)",
+     "meyer_years": "1902-1910",
+     "years_as_printed": "'08-'31 || May 25",
+     "role_as_printed": "Med Int, Asst Phys, Sr Asst Phys, Clin Dir, First Asst Phys || X",
+     "text_as_printed": "Prof Exp: Med Int, Asst Phys, Sr Asst Phys, Clin Dir, First Asst Phys, Manhattan St Hosp, N.Y.C. '08-'31 || Publns: \"Vasectomy & Its Influence Upon 100 Cases of Dementia Praecox Studies at the Manhattan St Hosp,\" (With Drs M. Stern, S. Ritter), State Hosp Quart, Vol 10, #3, May 25",
+     "names_meyer": false,
+     "group": "wider link: Manhattan State Hospital"
+    }
+   ],
+   "name_match_level": null,
+   "meyer_finding_aid": [],
+   "status": "final"
+  },
+  {
+   "id": "PM-018",
+   "surname": "Garvin",
+   "given_names": "William Creighton",
+   "directory_headings": [
+    "Garvin, William Creighton (F)"
+   ],
+   "birth_as_printed": [
+    "11/30/73"
+   ],
+   "birth_year": 1873,
+   "apa_directories": [
+    "1941"
+   ],
+   "group": "no year printed",
+   "counted": false,
+   "names_meyer": false,
+   "sites": [
+    "Manhattan State Hospital (Ward's Island)"
+   ],
+   "readings": [
+    {
+     "directory": "1941",
+     "pdf_page": 157,
+     "heading_as_read": "Garvin, William Creighton (F)",
+     "site": "Manhattan State Hospital (Ward's Island)",
+     "meyer_years": "1902-1910",
+     "years_as_printed": "NO YEAR PRINTED",
+     "role_as_printed": "Jr Phys & 2nd Asst Phys",
+     "text_as_printed": "P.G. Tr: Jr Phys & 2nd Asst Phys, Manhattan St Hosp, Wards Island.",
+     "names_meyer": false,
+     "group": "no year printed"
+    },
+    {
+     "directory": "1941",
+     "pdf_page": 157,
+     "heading_as_read": "Garvin, William Creighton (F)",
+     "site": "NY State Pathological / Psychiatric Institute (Ward's Island)",
+     "meyer_years": "1902-1910",
+     "years_as_printed": "NO MENTION",
+     "role_as_printed": "X",
+     "text_as_printed": "NO MENTION",
+     "names_meyer": false,
+     "group": "excluded: OCR false match"
+    }
+   ],
+   "name_match_level": "surname + first name + second name/initial",
+   "meyer_finding_aid": [
+    {
+     "unit": "I/1310",
+     "name_in_finding_aid": "Garvin, William C.",
+     "affiliation_in_finding_aid": "Superintendent, King's Park State Hospital, King's Park, Long Island, New York and Superintendent, Binghamton State Hospital, Binghamton, New York",
+     "date_range": "1920-1938",
+     "folders": [
+      {
+       "folder": "1",
+       "description": "Correspondence with Adolf Meyer. — 1920-1938"
+      }
+     ]
+    }
+   ],
+   "status": "final"
+  },
+  {
+   "id": "PM-019",
+   "surname": "Goodhart",
+   "given_names": "Simon Philip",
+   "directory_headings": [
+    "Goodhart, Simon Philip (M)",
+    "Goodhart, Simon Philip (M). b’ 1/8/72 New"
+   ],
+   "birth_as_printed": [
+    "1/8/72"
+   ],
+   "birth_year": 1872,
+   "apa_directories": [
+    "1941",
+    "1950"
+   ],
+   "group": "no year printed",
+   "counted": false,
+   "names_meyer": false,
+   "sites": [
+    "Manhattan State Hospital (Ward's Island)"
+   ],
+   "readings": [
+    {
+     "directory": "1941",
+     "pdf_page": 166,
+     "heading_as_read": "Goodhart, Simon Philip (M)",
+     "site": "Manhattan State Hospital (Ward's Island)",
+     "meyer_years": "1902-1910",
+     "years_as_printed": "NO YEAR PRINTED",
+     "role_as_printed": "Cons",
+     "text_as_printed": "Prof Exp: ... Cons, Manhattan St Hosp for Insane.",
+     "names_meyer": false,
+     "group": "no year printed"
+    },
+    {
+     "directory": "1950",
+     "pdf_page": 332,
+     "heading_as_read": "Goodhart, Simon Philip (M). b’ 1/8/72 New",
+     "site": "Manhattan State Hospital (Ward's Island)",
+     "meyer_years": "1902-1910",
+     "years_as_printed": "NO YEAR PRINTED",
+     "role_as_printed": "Cons",
+     "text_as_printed": "Prof Exp: ... Cons, Manhattan St Hosp for Insane.",
+     "names_meyer": false,
+     "group": "no year printed"
+    }
+   ],
+   "name_match_level": null,
+   "meyer_finding_aid": [],
+   "status": "final"
+  },
+  {
+   "id": "PM-020",
+   "surname": "Green",
+   "given_names": "Edward Melvin",
+   "directory_headings": [
+    "Green, Edward Melvin (L)"
+   ],
+   "birth_as_printed": [
+    "6/10/67"
+   ],
+   "birth_year": 1867,
+   "apa_directories": [
+    "1941"
+   ],
+   "group": "wider link: Manhattan State Hospital",
+   "counted": false,
+   "names_meyer": false,
+   "sites": [
+    "Manhattan State Hospital (Ward's Island)"
+   ],
+   "readings": [
+    {
+     "directory": "1941",
+     "pdf_page": 171,
+     "heading_as_read": "Green, Edward Melvin (L)",
+     "site": "Manhattan State Hospital (Ward's Island)",
+     "meyer_years": "1902-1910",
+     "years_as_printed": "'08-'10",
+     "role_as_printed": "X",
+     "text_as_printed": "P.G. Tr: Manhattan St Hosp '08-'10.",
+     "names_meyer": false,
+     "group": "wider link: Manhattan State Hospital"
+    }
+   ],
+   "name_match_level": "surname + initials (both agree)",
+   "meyer_finding_aid": [
+    {
+     "unit": "I/1440",
+     "name_in_finding_aid": "Green, E.M.",
+     "affiliation_in_finding_aid": "Georgia State Hospital, Milledgeville, Georgia and Superintendent, Pennsylvania State Lunatic Hospital, Harrisburg, Pennsylvania",
+     "date_range": "1911-1917",
+     "folders": [
+      {
+       "folder": "1",
+       "description": "Correspondence with Adolf Meyer. — 1911-1913"
+      },
+      {
+       "folder": "2",
+       "description": "Correspondence with Adolf Meyer. — 1913-1917"
+      }
+     ]
+    },
+    {
+     "unit": "I/1441",
+     "name_in_finding_aid": "Green, (The Misses) E.M.",
+     "affiliation_in_finding_aid": "Private Home for Feeble-Minded, Haddonfield, New Jersey",
+     "date_range": "1910-1910",
+     "folders": [
+      {
+       "folder": "1",
+       "description": "Letter to Adolf Meyer. — 1910?"
+      }
+     ]
+    }
+   ],
+   "status": "final"
+  },
+  {
+   "id": "PM-021",
+   "surname": "Hamilton",
+   "given_names": "Samuel W.",
+   "directory_headings": [
+    "Hamilton, Samuel W. (L)"
+   ],
+   "birth_as_printed": [],
+   "birth_year": null,
+   "apa_directories": [
+    "1941"
+   ],
+   "group": "wider link: Manhattan State Hospital",
+   "counted": false,
+   "names_meyer": false,
+   "sites": [
+    "Manhattan State Hospital (Ward's Island)"
+   ],
+   "readings": [
+    {
+     "directory": "1941",
+     "pdf_page": 183,
+     "heading_as_read": "Hamilton, Samuel W. (L)",
+     "site": "Manhattan State Hospital (Ward's Island)",
+     "meyer_years": "1902-1910",
+     "years_as_printed": "'05-'09",
+     "role_as_printed": "Asst Phys",
+     "text_as_printed": "Prof Exp: Asst Phys, Manhattan St Hosp '05-'09",
+     "names_meyer": false,
+     "group": "wider link: Manhattan State Hospital"
+    }
+   ],
+   "name_match_level": "surname + first name + second name/initial",
+   "meyer_finding_aid": [
+    {
+     "unit": "I/1547",
+     "name_in_finding_aid": "Hamilton, Samuel W.",
+     "affiliation_in_finding_aid": "Bloomingdale Hospital, White Plains, New York and U.S. Public Health Service",
+     "date_range": "1922-1945",
+     "folders": [
+      {
+       "folder": "1",
+       "description": "Correspondence with Adolf Meyer. — 1922-1944"
+      },
+      {
+       "folder": "2",
+       "description": "Correspondence with Adolf Meyer re Manfred Bleuler. — 1945"
+      }
+     ]
+    }
+   ],
+   "status": "final"
+  },
+  {
+   "id": "PM-022",
+   "surname": "Hanes",
+   "given_names": "Edward L.",
+   "directory_headings": [
+    "Hanes, Edward L. (F)"
+   ],
+   "birth_as_printed": [
+    "1/2/71"
+   ],
+   "birth_year": 1871,
+   "apa_directories": [
+    "1941"
+   ],
+   "group": "worked with Meyer (counted)",
+   "counted": true,
+   "names_meyer": true,
+   "sites": [
+    "NY State Pathological / Psychiatric Institute (Ward's Island)"
+   ],
+   "readings": [
+    {
+     "directory": "1941",
+     "pdf_page": 185,
+     "heading_as_read": "Hanes, Edward L. (F)",
+     "site": "NY State Pathological / Psychiatric Institute (Ward's Island)",
+     "meyer_years": "1902-1910",
+     "years_as_printed": "'02-'04",
+     "role_as_printed": "X",
+     "text_as_printed": "P.G. Tr: N.Y. St Pathol Inst (Prof Adolf Meyer) '02-'04",
+     "names_meyer": true,
+     "group": "core"
+    }
+   ],
+   "name_match_level": "surname + first name + second name/initial",
+   "meyer_finding_aid": [
+    {
+     "unit": "I/1552",
+     "name_in_finding_aid": "Hanes, Edward L.",
+     "affiliation_in_finding_aid": "Rochester State Hospital, New York",
+     "date_range": "1909-1909",
+     "folders": [
+      {
+       "folder": "1",
+       "description": "Correspondence with Adolf Meyer. — 1909"
+      }
+     ]
+    }
+   ],
+   "status": "final"
+  },
+  {
+   "id": "PM-023",
+   "surname": "Haviland",
+   "given_names": "Frank Ross",
+   "directory_headings": [
+    "Haviland, Frank Ross (F)",
+    "Haviland, Frank Ross (F). b’ 1/18/80 Fulton,"
+   ],
+   "birth_as_printed": [
+    "1/18/80"
+   ],
+   "birth_year": 1880,
+   "apa_directories": [
+    "1941",
+    "1950"
+   ],
+   "group": "wider link: Manhattan State Hospital",
+   "counted": false,
+   "names_meyer": false,
+   "sites": [
+    "Manhattan State Hospital (Ward's Island)"
+   ],
+   "readings": [
+    {
+     "directory": "1941",
+     "pdf_page": 192,
+     "heading_as_read": "Haviland, Frank Ross (F)",
+     "site": "Manhattan State Hospital (Ward's Island)",
+     "meyer_years": "1902-1910",
+     "years_as_printed": "'03-'19",
+     "role_as_printed": "X",
+     "text_as_printed": "Int'ships: ... N.Y. St Hosp Serv, Manhattan St Hosp, '03-'19",
+     "names_meyer": false,
+     "group": "wider link: Manhattan State Hospital"
+    },
+    {
+     "directory": "1950",
+     "pdf_page": 373,
+     "heading_as_read": "Haviland, Frank Ross (F). b’ 1/18/80 Fulton,",
+     "site": "Manhattan State Hospital (Ward's Island)",
+     "meyer_years": "1902-1910",
+     "years_as_printed": "'03-'19",
+     "role_as_printed": "X",
+     "text_as_printed": "Int'ships: ... N.Y. St Hosp Serv, Manhattan St Hosp '03-'19",
+     "names_meyer": false,
+     "group": "wider link: Manhattan State Hospital"
+    }
+   ],
+   "name_match_level": "surname + initials (both agree)",
+   "meyer_finding_aid": [
+    {
+     "unit": "I/1624",
+     "name_in_finding_aid": "Haviland, F. Ross",
+     "affiliation_in_finding_aid": "Acting Superintendent, Brooklyn State Hospital, Brooklyn, New York",
+     "date_range": "1927-1927",
+     "folders": [
+      {
+       "folder": "1",
+       "description": "Slight correspondence with Adolf Meyer. — 1927"
+      }
+     ]
+    }
+   ],
+   "status": "final"
+  },
+  {
+   "id": "PM-024",
+   "surname": "Hedin",
+   "given_names": "Carl Johan",
+   "directory_headings": [
+    "Hedin, Carl Johan (F)"
+   ],
+   "birth_as_printed": [],
+   "birth_year": null,
+   "apa_directories": [
+    "1941"
+   ],
+   "group": "no year printed",
+   "counted": false,
+   "names_meyer": false,
+   "sites": [
+    "Manhattan State Hospital (Ward's Island)"
+   ],
+   "readings": [
+    {
+     "directory": "1941",
+     "pdf_page": 194,
+     "heading_as_read": "Hedin, Carl Johan (F)",
+     "site": "Manhattan State Hospital (Ward's Island)",
+     "meyer_years": "1902-1910",
+     "years_as_printed": "NO YEAR PRINTED",
+     "role_as_printed": "X",
+     "text_as_printed": "P.G. Tr: Manhattan St Hosp, N.Y.",
+     "names_meyer": false,
+     "group": "no year printed"
+    }
+   ],
+   "name_match_level": null,
+   "meyer_finding_aid": [],
+   "status": "final"
+  },
+  {
+   "id": "PM-025",
+   "surname": "Holley",
+   "given_names": "Erving",
+   "directory_headings": [
+    "Holley, Erving (M)",
+    "Holley, Erving (M). b’ 6/6/71 Walton, N.Y."
+   ],
+   "birth_as_printed": [
+    "6/6/71"
+   ],
+   "birth_year": 1871,
+   "apa_directories": [
+    "1941",
+    "1950"
+   ],
+   "group": "no year printed",
+   "counted": false,
+   "names_meyer": false,
+   "sites": [
+    "NY State Pathological / Psychiatric Institute (Ward's Island)"
+   ],
+   "readings": [
+    {
+     "directory": "1941",
+     "pdf_page": 205,
+     "heading_as_read": "Holley, Erving (M)",
+     "site": "NY State Pathological / Psychiatric Institute (Ward's Island)",
+     "meyer_years": "1902-1910",
+     "years_as_printed": "NO YEAR PRINTED",
+     "role_as_printed": "X",
+     "text_as_printed": "P.G. Tr: N.Y. St Psychiat Inst.",
+     "names_meyer": false,
+     "group": "no year printed"
+    },
+    {
+     "directory": "1950",
+     "pdf_page": 398,
+     "heading_as_read": "Holley, Erving (M). b’ 6/6/71 Walton, N.Y.",
+     "site": "NY State Pathological / Psychiatric Institute (Ward's Island)",
+     "meyer_years": "1902-1910",
+     "years_as_printed": "NO YEAR PRINTED",
+     "role_as_printed": "X",
+     "text_as_printed": "P.G. Tr: N.Y. St Psychiat Inst.",
+     "names_meyer": false,
+     "group": "no year printed"
+    }
+   ],
+   "name_match_level": null,
+   "meyer_finding_aid": [],
+   "status": "final"
+  },
+  {
+   "id": "PM-026",
+   "surname": "Hubbell",
+   "given_names": "Hiram G.",
+   "directory_headings": [
+    "Hubbell, Hiram G. (M)",
+    "Hubbell, Hiram G. (M). b’ 1/16/81 N.Y."
+   ],
+   "birth_as_printed": [
+    "1/16/81"
+   ],
+   "birth_year": 1881,
+   "apa_directories": [
+    "1941",
+    "1950"
+   ],
+   "group": "no year printed",
+   "counted": false,
+   "names_meyer": false,
+   "sites": [
+    "NY State Pathological / Psychiatric Institute (Ward's Island)"
+   ],
+   "readings": [
+    {
+     "directory": "1941",
+     "pdf_page": 210,
+     "heading_as_read": "Hubbell, Hiram G. (M)",
+     "site": "NY State Pathological / Psychiatric Institute (Ward's Island)",
+     "meyer_years": "1902-1910",
+     "years_as_printed": "NO YEAR PRINTED",
+     "role_as_printed": "Psychiat",
+     "text_as_printed": "P.G. Tr: Psychiat, N.Y. Psychiat Inst",
+     "names_meyer": false,
+     "group": "no year printed"
+    },
+    {
+     "directory": "1950",
+     "pdf_page": 404,
+     "heading_as_read": "Hubbell, Hiram G. (M). b’ 1/16/81 N.Y.",
+     "site": "NY State Pathological / Psychiatric Institute (Ward's Island)",
+     "meyer_years": "1902-1910",
+     "years_as_printed": "NO YEAR PRINTED",
+     "role_as_printed": "Psychiat",
+     "text_as_printed": "P.G. Tr: Psychiat, N.Y. Psychiat Inst.",
+     "names_meyer": false,
+     "group": "no year printed"
+    }
+   ],
+   "name_match_level": null,
+   "meyer_finding_aid": [],
+   "status": "final"
+  },
+  {
+   "id": "PM-027",
+   "surname": "Kirk",
+   "given_names": "Chester Clyde",
+   "directory_headings": [
+    "Kirk , Chester Clyde ( L ) , b ' 8/1/78 Flushing ,",
+    "Kirk, Chester Clyde (F)"
+   ],
+   "birth_as_printed": [
+    "8/1/78"
+   ],
+   "birth_year": 1878,
+   "apa_directories": [
+    "1941",
+    "1950"
+   ],
+   "group": "no year printed",
+   "counted": false,
+   "names_meyer": false,
+   "sites": [
+    "Cornell University Medical College (Meyer prof. 1904-09)"
+   ],
+   "readings": [
+    {
+     "directory": "1941",
+     "pdf_page": 238,
+     "heading_as_read": "Kirk, Chester Clyde (F)",
+     "site": "Cornell University Medical College (Meyer prof. 1904-09)",
+     "meyer_years": "1904-1909",
+     "years_as_printed": "NO YEAR PRINTED",
+     "role_as_printed": "X",
+     "text_as_printed": "P.G. Tr: N.Y.C. Hosps, Cornell Clin.",
+     "names_meyer": false,
+     "group": "no year printed"
+    },
+    {
+     "directory": "1950",
+     "pdf_page": 453,
+     "heading_as_read": "Kirk , Chester Clyde ( L ) , b ' 8/1/78 Flushing ,",
+     "site": "Cornell University Medical College (Meyer prof. 1904-09)",
+     "meyer_years": "1904-1909",
+     "years_as_printed": "NO YEAR PRINTED",
+     "role_as_printed": "X",
+     "text_as_printed": "P.G. Tr: N.Y.C. Hosps, Cornell Clin.",
+     "names_meyer": false,
+     "group": "no year printed"
+    }
+   ],
+   "name_match_level": "surname + initials (both agree)",
+   "meyer_finding_aid": [
+    {
+     "unit": "I/2114",
+     "name_in_finding_aid": "Kirk, C.C.",
+     "affiliation_in_finding_aid": "Superintendent, State Hospital for Nervous Diseases, Little Rock, Arkansas",
+     "date_range": "1921-1921",
+     "folders": [
+      {
+       "folder": "1",
+       "description": "Letter to Adolf Meyer. — 1921"
+      }
+     ]
+    }
+   ],
+   "status": "final"
+  },
+  {
+   "id": "PM-028",
+   "surname": "Knapp",
+   "given_names": "John Rudolph",
+   "directory_headings": [
+    "Knapp, John Rudolph (F)",
+    "Knapp, John Rudolph (L). b’ 12/24/69 } Mont-"
+   ],
+   "birth_as_printed": [
+    "12/24/69"
+   ],
+   "birth_year": 1869,
+   "apa_directories": [
+    "1941",
+    "1950"
+   ],
+   "group": "wider link: Manhattan State Hospital",
+   "counted": false,
+   "names_meyer": false,
+   "sites": [
+    "Manhattan State Hospital (Ward's Island)"
+   ],
+   "readings": [
+    {
+     "directory": "1941",
+     "pdf_page": 240,
+     "heading_as_read": "Knapp, John Rudolph (F)",
+     "site": "Manhattan State Hospital (Ward's Island)",
+     "meyer_years": "1902-1910",
+     "years_as_printed": "'96-'01, '01-'11, '11-'12, '12-'26, '26- || Jan '06",
+     "role_as_printed": "Jr Asst Phys; Asst Phys; Second Asst Phys; Sr Asst Phys; First Asst Phys & Actg Supt || X",
+     "text_as_printed": "Prof Exp: Jr Asst Phys, Manhattan St Hosp '96-'01, Asst Phys '01-'11, Second Asst Phys '11-'12, Sr Asst Phys '12-'26, First Asst Phys & Actg Supt, Manhattan St Hosp, Wards Island, N.Y. '26- || Publns: \"Observations on Some Recent Surg Cases in the Manhattan St Hosp E,\" Am J. Insanity, Jan '06",
+     "names_meyer": false,
+     "group": "wider link: Manhattan State Hospital"
+    },
+    {
+     "directory": "1941",
+     "pdf_page": 240,
+     "heading_as_read": "Knapp, John Rudolph (F)",
+     "site": "NY State Pathological / Psychiatric Institute (Ward's Island)",
+     "meyer_years": "1902-1910",
+     "years_as_printed": "NO MENTION",
+     "role_as_printed": "X",
+     "text_as_printed": "NO MENTION",
+     "names_meyer": false,
+     "group": "excluded: OCR false match"
+    },
+    {
+     "directory": "1950",
+     "pdf_page": 457,
+     "heading_as_read": "Knapp, John Rudolph (L). b’ 12/24/69 } Mont-",
+     "site": "Manhattan State Hospital (Ward's Island)",
+     "meyer_years": "1902-1910",
+     "years_as_printed": "'96-'01, '01-'11, '11-'12, '12-'26, '26-'41 || '06",
+     "role_as_printed": "Jr Asst Phys; Asst Phys; Second Asst Phys; Sr Asst Phys; First Asst Phys & Actg Supt || X",
+     "text_as_printed": "Prof Exp: Jr Asst Phys, Manhattan St Hosp '96-'01, Asst Phys '01-'11, Second Asst Phys '11-'12, Sr Asst Phys '12-'26, First Asst Phys & Actg Supt, Manhattan St Hosp, Wards Island, N.Y. '26-'41. || Publns: \"Observations on Some Recent Surg Cases in the Manhattan St Hosp E\", Am Jour Insanity '06",
+     "names_meyer": false,
+     "group": "wider link: Manhattan State Hospital"
+    }
+   ],
+   "name_match_level": null,
+   "meyer_finding_aid": [],
+   "status": "final"
+  },
+  {
+   "id": "PM-029",
+   "surname": "La Moure",
+   "given_names": "Charles Ten Eyck",
+   "directory_headings": [
+    "La Moure, Charles Ten Eyck (F)",
+    "La Moure, Charles Ten Eyck (L). b’ 3/29/72"
+   ],
+   "birth_as_printed": [
+    "3/29/72"
+   ],
+   "birth_year": 1872,
+   "apa_directories": [
+    "1941",
+    "1950"
+   ],
+   "group": "worked with Meyer (counted)",
+   "counted": true,
+   "names_meyer": false,
+   "sites": [
+    "NY State Pathological / Psychiatric Institute (Ward's Island)"
+   ],
+   "readings": [
+    {
+     "directory": "1941",
+     "pdf_page": 248,
+     "heading_as_read": "La Moure, Charles Ten Eyck (F)",
+     "site": "NY State Pathological / Psychiatric Institute (Ward's Island)",
+     "meyer_years": "1902-1910",
+     "years_as_printed": "'98 || '03",
+     "role_as_printed": "X || X",
+     "text_as_printed": "P.G. Tr: N.Y. Pathol Inst '98; N.Y. Psychiat Inst '03.",
+     "names_meyer": false,
+     "group": "core"
+    },
+    {
+     "directory": "1950",
+     "pdf_page": 473,
+     "heading_as_read": "La Moure, Charles Ten Eyck (L). b’ 3/29/72",
+     "site": "NY State Pathological / Psychiatric Institute (Ward's Island)",
+     "meyer_years": "1902-1910",
+     "years_as_printed": "'98 || '03",
+     "role_as_printed": "X || X",
+     "text_as_printed": "P.G. Tr: N.Y. Pathol Inst '98; N.Y. Psychiat Inst '03.",
+     "names_meyer": false,
+     "group": "core"
+    }
+   ],
+   "name_match_level": "surname + first name + second name/initial",
+   "meyer_finding_aid": [
+    {
+     "unit": "I/2234",
+     "name_in_finding_aid": "La Moure, Charles T.",
+     "affiliation_in_finding_aid": "Rochester State Hospital, Rochester, New York and Mansfield State Training School and Hospital, Mansfield Depot, Connecticut",
+     "date_range": "1911-1939",
+     "folders": [
+      {
+       "folder": "1",
+       "description": "Correspondence with Adolf Meyer and typed manuscript, \"Results of Special Training in Dementia Praecox Cases\", by Charles T. La Moure. — 1911-1939"
+      }
+     ]
+    }
+   ],
+   "status": "final"
+  },
+  {
+   "id": "PM-030",
+   "surname": "Lambert",
+   "given_names": "Charles Irwin",
+   "directory_headings": [
+    "Lambert, Charles Irwin (F)",
+    "Lambert, Charles Irwin (F). b’ 12/6/77"
+   ],
+   "birth_as_printed": [
+    "12/6/77"
+   ],
+   "birth_year": 1877,
+   "apa_directories": [
+    "1941",
+    "1950"
+   ],
+   "group": "worked with Meyer (counted)",
+   "counted": true,
+   "names_meyer": true,
+   "sites": [
+    "NY State Pathological / Psychiatric Institute (Ward's Island)"
+   ],
+   "readings": [
+    {
+     "directory": "1941",
+     "pdf_page": 248,
+     "heading_as_read": "Lambert, Charles Irwin (F)",
+     "site": "NY State Pathological / Psychiatric Institute (Ward's Island)",
+     "meyer_years": "1902-1910",
+     "years_as_printed": "'04-'13",
+     "role_as_printed": "Asst in Neuropathol",
+     "text_as_printed": "Asst in Neuropathol (Under Dr Adolf Meyer), N.Y. Psychiat Inst '04-'13",
+     "names_meyer": true,
+     "group": "core"
+    },
+    {
+     "directory": "1950",
+     "pdf_page": 472,
+     "heading_as_read": "Lambert, Charles Irwin (F). b’ 12/6/77",
+     "site": "NY State Pathological / Psychiatric Institute (Ward's Island)",
+     "meyer_years": "1902-1910",
+     "years_as_printed": "'04-'13",
+     "role_as_printed": "Asst in Neuropathol",
+     "text_as_printed": "Asst in Neuropathol (Under Dr Adolf Meyer) N.Y. Psychiat Inst '04-'13",
+     "names_meyer": true,
+     "group": "core"
+    }
+   ],
+   "name_match_level": "surname + first name + second name/initial",
+   "meyer_finding_aid": [
+    {
+     "unit": "I/2230",
+     "name_in_finding_aid": "Lambert, Charles I.",
+     "affiliation_in_finding_aid": "Manhattan State Hospital, Ward's Island, New York and Bloomingdale Hospital, White Plains, New York",
+     "date_range": "1911-1920",
+     "folders": [
+      {
+       "folder": "1",
+       "description": "Correspondence with Adolf Meyer. — 1911-1912"
+      },
+      {
+       "folder": "2",
+       "description": "Correspondence with Adolf Meyer. — 1913"
+      },
+      {
+       "folder": "3",
+       "description": "Correspondence with Adolf Meyer. — 1913-1914"
+      },
+      {
+       "folder": "4",
+       "description": "Correspondence with Adolf Meyer. — 1914-1920"
+      }
+     ]
+    }
+   ],
+   "status": "final"
+  },
+  {
+   "id": "PM-031",
+   "surname": "Meriwether",
+   "given_names": "Ellyson Gwynne",
+   "directory_headings": [
+    "Meriwether, Ellyson Gwynne (M)"
+   ],
+   "birth_as_printed": [
+    "4/1/85"
+   ],
+   "birth_year": 1885,
+   "apa_directories": [
+    "1941"
+   ],
+   "group": "no year printed",
+   "counted": false,
+   "names_meyer": false,
+   "sites": [
+    "Manhattan State Hospital (Ward's Island)",
+    "NY State Pathological / Psychiatric Institute (Ward's Island)"
+   ],
+   "readings": [
+    {
+     "directory": "1941",
+     "pdf_page": 293,
+     "heading_as_read": "Meriwether, Ellyson Gwynne (M)",
+     "site": "Manhattan State Hospital (Ward's Island)",
+     "meyer_years": "1902-1910",
+     "years_as_printed": "NO YEAR PRINTED",
+     "role_as_printed": "Psychiat Serv",
+     "text_as_printed": "Int'ships: Rot'g serv, St Josephs Hosp, Memphis, Tenn '09-'10; Psychiat Serv, Manhattan St Hosp & Psychiat Inst, Wards Island, N.Y.",
+     "names_meyer": false,
+     "group": "no year printed"
+    },
+    {
+     "directory": "1941",
+     "pdf_page": 293,
+     "heading_as_read": "Meriwether, Ellyson Gwynne (M)",
+     "site": "NY State Pathological / Psychiatric Institute (Ward's Island)",
+     "meyer_years": "1902-1910",
+     "years_as_printed": "NO YEAR PRINTED",
+     "role_as_printed": "Psychiat Serv",
+     "text_as_printed": "Int'ships: Rot'g serv, St Josephs Hosp, Memphis, Tenn '09-'10; Psychiat Serv, Manhattan St Hosp & Psychiat Inst, Wards Island, N.Y.",
+     "names_meyer": false,
+     "group": "no year printed"
+    }
+   ],
+   "name_match_level": null,
+   "meyer_finding_aid": [],
+   "status": "final"
+  },
+  {
+   "id": "PM-032",
+   "surname": "Mills",
+   "given_names": "George W. T.",
+   "directory_headings": [
+    "Mills, George W. T. (F)"
+   ],
+   "birth_as_printed": [
+    "12/8/80"
+   ],
+   "birth_year": 1880,
+   "apa_directories": [
+    "1941"
+   ],
+   "group": "worked with Meyer (counted)",
+   "counted": true,
+   "names_meyer": false,
+   "sites": [
+    "NY State Pathological / Psychiatric Institute (Ward's Island)"
+   ],
+   "readings": [
+    {
+     "directory": "1941",
+     "pdf_page": 300,
+     "heading_as_read": "Mills, George W. T. (F)",
+     "site": "NY State Pathological / Psychiatric Institute (Ward's Island)",
+     "meyer_years": "1902-1910",
+     "years_as_printed": "'06",
+     "role_as_printed": "X",
+     "text_as_printed": "P.G. Tr: N.Y. St Psychiat Inst '06.",
+     "names_meyer": false,
+     "group": "core"
+    }
+   ],
+   "name_match_level": "surname + first name + second name/initial",
+   "meyer_finding_aid": [
+    {
+     "unit": "I/2709",
+     "name_in_finding_aid": "Mills, George W.",
+     "affiliation_in_finding_aid": "Brooklyn State Hospital, Brooklyn, New York",
+     "date_range": "1928-1928",
+     "folders": [
+      {
+       "folder": "1",
+       "description": "Slight correspondence with Adolf Meyer. — 1928"
+      }
+     ]
+    }
+   ],
+   "status": "final"
+  },
+  {
+   "id": "PM-033",
+   "surname": "Moore",
+   "given_names": "Joseph Waldron",
+   "directory_headings": [
+    "Moore, Joseph Waldron (F). b’ 11/4/79"
+   ],
+   "birth_as_printed": [
+    "11/4/79"
+   ],
+   "birth_year": 1879,
+   "apa_directories": [
+    "1950"
+   ],
+   "group": "worked with Meyer (counted)",
+   "counted": true,
+   "names_meyer": false,
+   "sites": [
+    "Manhattan State Hospital (Ward's Island)"
+   ],
+   "readings": [
+    {
+     "directory": "1950",
+     "pdf_page": 564,
+     "heading_as_read": "Moore, Joseph Waldron (F). b’ 11/4/79",
+     "site": "Manhattan State Hospital (Ward's Island)",
+     "meyer_years": "1902-1910",
+     "years_as_printed": "'06-'10 || '06-'09",
+     "role_as_printed": "X || Research in N.P",
+     "text_as_printed": "Prof Exp: Manhattan St Hosp & Psychiat Inst, '06-'10 || Prof Exp: Research in N.P, Matteawan St Hosp, Psychiat Inst, '06-'09",
+     "names_meyer": false,
+     "group": "core"
+    }
+   ],
+   "name_match_level": "surname + first name + second name/initial",
+   "meyer_finding_aid": [
+    {
+     "unit": "I/2754",
+     "name_in_finding_aid": "Moore, Joseph W.",
+     "affiliation_in_finding_aid": "chiefly at Central Islip State Hospital, Central Islip, New York",
+     "date_range": "1909-1934",
+     "folders": [
+      {
+       "folder": "1",
+       "description": "Correspondence with Adolf Meyer. — 1909-1934"
+      }
+     ]
+    }
+   ],
+   "status": "final"
+  },
+  {
+   "id": "PM-034",
+   "surname": "Oberndorf",
+   "given_names": "Clarence P.",
+   "directory_headings": [
+    "Oberndorf, Clarence P. (L). b’ 2/16/82,",
+    "Oberndorf, Clarence Paul (F)"
+   ],
+   "birth_as_printed": [
+    "2/16/82"
+   ],
+   "birth_year": 1882,
+   "apa_directories": [
+    "1941",
+    "1950"
+   ],
+   "group": "worked with Meyer (counted)",
+   "counted": true,
+   "names_meyer": false,
+   "sites": [
+    "Cornell University Medical College (Meyer prof. 1904-09)"
+   ],
+   "readings": [
+    {
+     "directory": "1941",
+     "pdf_page": 320,
+     "heading_as_read": "Oberndorf, Clarence Paul (F)",
+     "site": "Cornell University Medical College (Meyer prof. 1904-09)",
+     "meyer_years": "1904-1909",
+     "years_as_printed": "'04, M.D. '06 || '17-'23",
+     "role_as_printed": "X || Clin Instr in Neurol & Ch of Neurol Clin",
+     "text_as_printed": "Ed: Cornell U, A.B. '04, M.D. '06. || Teaching: Clin Instr in Neurol & Ch of Neurol Clin, Cornell Med Sch, N.Y.C. '17-'23",
+     "names_meyer": false,
+     "group": "core"
+    },
+    {
+     "directory": "1941",
+     "pdf_page": 320,
+     "heading_as_read": "Oberndorf, Clarence Paul (F)",
+     "site": "Manhattan State Hospital (Ward's Island)",
+     "meyer_years": "1902-1910",
+     "years_as_printed": "'09-'13",
+     "role_as_printed": "X",
+     "text_as_printed": "P.G. Tr: Psychiat studies abroad '08-'09; Manhattan St Hosp, Wards Island, N.Y. '09-'13.",
+     "names_meyer": false,
+     "group": "wider link: Manhattan State Hospital"
+    },
+    {
+     "directory": "1941",
+     "pdf_page": 320,
+     "heading_as_read": "Oberndorf, Clarence Paul (F)",
+     "site": "NY State Pathological / Psychiatric Institute (Ward's Island)",
+     "meyer_years": "1902-1910",
+     "years_as_printed": "NO MENTION",
+     "role_as_printed": "X",
+     "text_as_printed": "NO MENTION",
+     "names_meyer": false,
+     "group": "excluded: OCR false match"
+    },
+    {
+     "directory": "1950",
+     "pdf_page": 592,
+     "heading_as_read": "Oberndorf, Clarence P. (L). b’ 2/16/82,",
+     "site": "Cornell University Medical College (Meyer prof. 1904-09)",
+     "meyer_years": "1904-1909",
+     "years_as_printed": "'04, M.D. '06 || '17-'23",
+     "role_as_printed": "X || Clin Instr in Neurol & Ch of Neurol Clin",
+     "text_as_printed": "Ed: Cornell U, A.B. '04, M.D. '06. || Teaching: Clin Instr in Neurol & Ch of Neurol Clin, Cornell Med Sch, '17-'23.",
+     "names_meyer": false,
+     "group": "core"
+    },
+    {
+     "directory": "1950",
+     "pdf_page": 592,
+     "heading_as_read": "Oberndorf, Clarence P. (L). b’ 2/16/82,",
+     "site": "Manhattan State Hospital (Ward's Island)",
+     "meyer_years": "1902-1910",
+     "years_as_printed": "'09-'13",
+     "role_as_printed": "X",
+     "text_as_printed": "P.G. Tr: Psychiat studies abroad, '08-'09, Manhattan St Hosp, '09-'13.",
+     "names_meyer": false,
+     "group": "wider link: Manhattan State Hospital"
+    }
+   ],
+   "name_match_level": "surname + initials (both agree)",
+   "meyer_finding_aid": [
+    {
+     "unit": "I/2912",
+     "name_in_finding_aid": "Oberndorf, C.P.",
+     "affiliation_in_finding_aid": "New York",
+     "date_range": "1935-1943",
+     "folders": [
+      {
+       "folder": "1",
+       "description": "Correspondence with Adolf Meyer. — 1935-1943"
+      }
+     ]
+    }
+   ],
+   "status": "final"
+  },
+  {
+   "id": "PM-035",
+   "surname": "Parsons",
+   "given_names": "Frederick Williams",
+   "directory_headings": [
+    "Parsons, Frederick Williams (F)",
+    "Parsons, Frederick Williams (L). b’ 11 /13/78"
+   ],
+   "birth_as_printed": [
+    "11/13/78"
+   ],
+   "birth_year": 1878,
+   "apa_directories": [
+    "1941",
+    "1950"
+   ],
+   "group": "worked with Meyer (counted)",
+   "counted": true,
+   "names_meyer": false,
+   "sites": [
+    "NY State Pathological / Psychiatric Institute (Ward's Island)"
+   ],
+   "readings": [
+    {
+     "directory": "1941",
+     "pdf_page": 330,
+     "heading_as_read": "Parsons, Frederick Williams (F)",
+     "site": "NY State Pathological / Psychiatric Institute (Ward's Island)",
+     "meyer_years": "1902-1910",
+     "years_as_printed": "'04",
+     "role_as_printed": "Courses",
+     "text_as_printed": "P.G. Tr: Courses at N.Y. Psychiat Inst '04.",
+     "names_meyer": false,
+     "group": "core"
+    },
+    {
+     "directory": "1950",
+     "pdf_page": 608,
+     "heading_as_read": "Parsons, Frederick Williams (L). b’ 11 /13/78",
+     "site": "NY State Pathological / Psychiatric Institute (Ward's Island)",
+     "meyer_years": "1902-1910",
+     "years_as_printed": "'04",
+     "role_as_printed": "X",
+     "text_as_printed": "P.G. Tr: N.Y. Psychiat Inst, '04.",
+     "names_meyer": false,
+     "group": "core"
+    }
+   ],
+   "name_match_level": "surname + initials (both agree)",
+   "meyer_finding_aid": [
+    {
+     "unit": "I/3006",
+     "name_in_finding_aid": "Parsons, F.W.",
+     "affiliation_in_finding_aid": "Hudson River State Hospital, Poughkeepsie, New York",
+     "date_range": "1913-1913",
+     "folders": [
+      {
+       "folder": "1",
+       "description": "Slight correspondence with Adolf Meyer. — 1913"
+      }
+     ]
+    }
+   ],
+   "status": "final"
+  },
+  {
+   "id": "PM-036",
+   "surname": "Phillips",
+   "given_names": "Arthur Madison",
+   "directory_headings": [
+    "Phillips, Arthur Madison (M)"
+   ],
+   "birth_as_printed": [
+    "6/25/78"
+   ],
+   "birth_year": 1878,
+   "apa_directories": [
+    "1941"
+   ],
+   "group": "wider link: Manhattan State Hospital",
+   "counted": false,
+   "names_meyer": false,
+   "sites": [
+    "Manhattan State Hospital (Ward's Island)"
+   ],
+   "readings": [
+    {
+     "directory": "1941",
+     "pdf_page": 337,
+     "heading_as_read": "Phillips, Arthur Madison (M)",
+     "site": "Cornell University Medical College (Meyer prof. 1904-09)",
+     "meyer_years": "1904-1909",
+     "years_as_printed": "'34-'41",
+     "role_as_printed": "X",
+     "text_as_printed": "Teaching: Instr in Psycho-pathol, Columbia U '25-'40, Fordham U '30-'31; Cornell Med Coll '34-'41.",
+     "names_meyer": false,
+     "group": "excluded: outside Meyer's years"
+    },
+    {
+     "directory": "1941",
+     "pdf_page": 337,
+     "heading_as_read": "Phillips, Arthur Madison (M)",
+     "site": "Manhattan State Hospital (Ward's Island)",
+     "meyer_years": "1902-1910",
+     "years_as_printed": "'04-'06, '06-'14, '14-'29 || '32-'40; '29-",
+     "role_as_printed": "Jr Asst Phys; Asst Phys; Sr Asst Phys || Phys in Chg, Male Dept; First Asst Phys",
+     "text_as_printed": "Prof Exp: Jr Asst Phys, Manhattan St Hosp '04-'06, Asst Phys '06-'14, Sr Asst Phys '14-'29 || Prof Exp: Phys in Chg, Male Dept, Manhattan St Hosp '32-'40; First Asst Phys '29-.",
+     "names_meyer": false,
+     "group": "wider link: Manhattan State Hospital"
+    },
+    {
+     "directory": "1941",
+     "pdf_page": 337,
+     "heading_as_read": "Phillips, Arthur Madison (M)",
+     "site": "NY State Pathological / Psychiatric Institute (Ward's Island)",
+     "meyer_years": "1902-1910",
+     "years_as_printed": "'24",
+     "role_as_printed": "Psychiat & Neuroanat",
+     "text_as_printed": "P.G. Tr: Psychiat & Neuroanat, N.Y. St Psychiat Inst '24.",
+     "names_meyer": false,
+     "group": "excluded: outside Meyer's years"
+    }
+   ],
+   "name_match_level": null,
+   "meyer_finding_aid": [],
+   "status": "final"
+  },
+  {
+   "id": "PM-037",
+   "surname": "Place",
+   "given_names": "Benoni Austin",
+   "directory_headings": [
+    "Place, Benoni Austin (M). b’ 10/10/78, Little"
+   ],
+   "birth_as_printed": [
+    "10/10/78"
+   ],
+   "birth_year": 1878,
+   "apa_directories": [
+    "1950"
+   ],
+   "group": "worked with Meyer (counted)",
+   "counted": true,
+   "names_meyer": false,
+   "sites": [
+    "Cornell University Medical College (Meyer prof. 1904-09)"
+   ],
+   "readings": [
+    {
+     "directory": "1950",
+     "pdf_page": 623,
+     "heading_as_read": "Place, Benoni Austin (M). b’ 10/10/78, Little",
+     "site": "Cornell University Medical College (Meyer prof. 1904-09)",
+     "meyer_years": "1904-1909",
+     "years_as_printed": "'06-'08",
+     "role_as_printed": "Asst in Physiol & Histol & Embryology",
+     "text_as_printed": "Teaching: ... Asst in Physiol & Histol & Embryology at Cornell U, '06-'08.",
+     "names_meyer": false,
+     "group": "core"
+    }
+   ],
+   "name_match_level": null,
+   "meyer_finding_aid": [],
+   "status": "final"
+  },
+  {
+   "id": "PM-038",
+   "surname": "Potter",
+   "given_names": "Clarence Albert",
+   "directory_headings": [
+    "Potter, Clarence Albert (F)",
+    "Potter, Clarence Albert (L). b’ 10/11/74"
+   ],
+   "birth_as_printed": [
+    "10/11/74"
+   ],
+   "birth_year": 1874,
+   "apa_directories": [
+    "1941",
+    "1950"
+   ],
+   "group": "no year printed",
+   "counted": false,
+   "names_meyer": false,
+   "sites": [
+    "NY State Pathological / Psychiatric Institute (Ward's Island)"
+   ],
+   "readings": [
+    {
+     "directory": "1941",
+     "pdf_page": 343,
+     "heading_as_read": "Potter, Clarence Albert (F)",
+     "site": "NY State Pathological / Psychiatric Institute (Ward's Island)",
+     "meyer_years": "1902-1910",
+     "years_as_printed": "NO YEAR PRINTED",
+     "role_as_printed": "X",
+     "text_as_printed": "P.G. Tr: N.Y. St Psychiat Inst.",
+     "names_meyer": false,
+     "group": "no year printed"
+    },
+    {
+     "directory": "1950",
+     "pdf_page": 628,
+     "heading_as_read": "Potter, Clarence Albert (L). b’ 10/11/74",
+     "site": "NY State Pathological / Psychiatric Institute (Ward's Island)",
+     "meyer_years": "1902-1910",
+     "years_as_printed": "NO YEAR PRINTED",
+     "role_as_printed": "X",
+     "text_as_printed": "P.G. Tr: N.Y. St Psychiat Inst.",
+     "names_meyer": false,
+     "group": "no year printed"
+    }
+   ],
+   "name_match_level": null,
+   "meyer_finding_aid": [],
+   "status": "final"
+  },
+  {
+   "id": "PM-039",
+   "surname": "Rosanoff",
+   "given_names": "Aaron Joshua",
+   "directory_headings": [
+    "Rosanoff, Aaron Joshua (F)"
+   ],
+   "birth_as_printed": [
+    "6/26/78"
+   ],
+   "birth_year": 1878,
+   "apa_directories": [
+    "1941"
+   ],
+   "group": "worked with Meyer (counted)",
+   "counted": true,
+   "names_meyer": false,
+   "sites": [
+    "NY State Pathological / Psychiatric Institute (Ward's Island)"
+   ],
+   "readings": [
+    {
+     "directory": "1941",
+     "pdf_page": 366,
+     "heading_as_read": "Rosanoff, Aaron Joshua (F)",
+     "site": "NY State Pathological / Psychiatric Institute (Ward's Island)",
+     "meyer_years": "1902-1910",
+     "years_as_printed": "'05 & '07",
+     "role_as_printed": "Lab & Clin course in Neuropathol & N.P.",
+     "text_as_printed": "P.G. Tr: Lab & Clin course in Neuropathol & N.P., N.Y. St Psychiat Inst '05 & '07.",
+     "names_meyer": false,
+     "group": "core"
+    }
+   ],
+   "name_match_level": "surname + first name + second name/initial",
+   "meyer_finding_aid": [
+    {
+     "unit": "I/3317",
+     "name_in_finding_aid": "Rosanoff, Aaron J.",
+     "affiliation_in_finding_aid": "chiefly at King's Park State Hospital, Long Island and Los Angeles Diagnostic Clinic",
+     "date_range": "1909-1939",
+     "folders": [
+      {
+       "folder": "1",
+       "description": "Letter to Adolf Meyer and notes re his research on the association of ideas. — 1909"
+      },
+      {
+       "folder": "2-3",
+       "description": "Research notes. — 1909"
+      },
+      {
+       "folder": "4",
+       "description": "Letters to Adolf Meyer and related material. — 1909"
+      },
+      {
+       "folder": "5",
+       "description": "Typed manuscript, notes by A.J. Rosanoff on the association of ideas. — 1909"
+      },
+      {
+       "folder": "6",
+       "description": "Correspondence with Adolf Meyer (encl. Rosanoff, M.A.). — 1911"
+      },
+      {
+       "folder": "7",
+       "description": "Correspondence with Adolf Meyer. — 1911-1918"
+      },
+      {
+       "folder": "8",
+       "description": "Correspondence with Adolf Meyer. — 1919-1922"
+      },
+      {
+       "folder": "9",
+       "description": "Correspondence with Adolf Meyer. — 1922-1927"
+      },
+      {
+       "folder": "10",
+       "description": "Correspondence with Adolf Meyer Bond, Earl D.). — 1927-1939"
+      }
+     ]
+    }
+   ],
+   "status": "final"
+  },
+  {
+   "id": "PM-040",
+   "surname": "Russell",
+   "given_names": "Clarence Leonard",
+   "directory_headings": [
+    "Russell, Clarence Leonard (M)"
+   ],
+   "birth_as_printed": [
+    "8/31/79"
+   ],
+   "birth_year": 1879,
+   "apa_directories": [
+    "1941"
+   ],
+   "group": "no year printed",
+   "counted": false,
+   "names_meyer": false,
+   "sites": [
+    "NY State Pathological / Psychiatric Institute (Ward's Island)"
+   ],
+   "readings": [
+    {
+     "directory": "1941",
+     "pdf_page": 375,
+     "heading_as_read": "Russell, Clarence Leonard (M)",
+     "site": "NY State Pathological / Psychiatric Institute (Ward's Island)",
+     "meyer_years": "1902-1910",
+     "years_as_printed": "NO YEAR PRINTED",
+     "role_as_printed": "Pathol",
+     "text_as_printed": "P.G. Tr: Pathol, N.Y. St Psychiat Inst.",
+     "names_meyer": false,
+     "group": "no year printed"
+    }
+   ],
+   "name_match_level": "surname + first name + second name/initial",
+   "meyer_finding_aid": [
+    {
+     "unit": "I/3372",
+     "name_in_finding_aid": "Russell, Clarence L.",
+     "affiliation_in_finding_aid": "Matteawa State Hospital, Fishkill-on-Hudson, New York",
+     "date_range": "1912-1912",
+     "folders": [
+      {
+       "folder": "1",
+       "description": "Letter to Adolf Meyer. — 1912"
+      }
+     ]
+    }
+   ],
+   "status": "final"
+  },
+  {
+   "id": "PM-041",
+   "surname": "Russell",
+   "given_names": "William Logie",
+   "directory_headings": [
+    "Russell, William Logie (L)",
+    "Russell, William Logie (L). b’ 7/24/63"
+   ],
+   "birth_as_printed": [
+    "7/24/63"
+   ],
+   "birth_year": 1863,
+   "apa_directories": [
+    "1941",
+    "1950"
+   ],
+   "group": "no year printed",
+   "counted": false,
+   "names_meyer": false,
+   "sites": [
+    "NY State Pathological / Psychiatric Institute (Ward's Island)"
+   ],
+   "readings": [
+    {
+     "directory": "1941",
+     "pdf_page": 375,
+     "heading_as_read": "Russell, William Logie (L)",
+     "site": "NY State Pathological / Psychiatric Institute (Ward's Island)",
+     "meyer_years": "1902-1910",
+     "years_as_printed": "NO YEAR PRINTED",
+     "role_as_printed": "X",
+     "text_as_printed": "P.G. Tr: N.Y. St Psychiat Inst.",
+     "names_meyer": false,
+     "group": "no year printed"
+    },
+    {
+     "directory": "1950",
+     "pdf_page": 683,
+     "heading_as_read": "Russell, William Logie (L). b’ 7/24/63",
+     "site": "NY State Pathological / Psychiatric Institute (Ward's Island)",
+     "meyer_years": "1902-1910",
+     "years_as_printed": "NO YEAR PRINTED",
+     "role_as_printed": "X",
+     "text_as_printed": "P.G. Tr: N.Y. St Psychiat Inst.",
+     "names_meyer": false,
+     "group": "no year printed"
+    }
+   ],
+   "name_match_level": "surname + first name + second name/initial",
+   "meyer_finding_aid": [
+    {
+     "unit": "I/3375",
+     "name_in_finding_aid": "Russell, William L.",
+     "affiliation_in_finding_aid": "Chiefly at Bloomingdale Hospital, White Plains, New York and New York Hospital, Psychiatric Clinic, New York",
+     "date_range": "1898-1950",
+     "folders": [
+      {
+       "folder": "1",
+       "description": "Letter to Adolf Meyer. — 1898-1903"
+      },
+      {
+       "folder": "2",
+       "description": "Correspondence with Adolf Meyer. — 1908-1911"
+      },
+      {
+       "folder": "3",
+       "description": "Correspondence with Adolf Meyer (encl. Mott, Sir Frederick W.; MacPherson, John). — 1911"
+      },
+      {
+       "folder": "4-6",
+       "description": "Correspondence with Adolf Meyer. — 1911"
+      },
+      {
+       "folder": "7-8",
+       "description": "Correspondence with Adolf Meyer. — 1912"
+      },
+      {
+       "folder": "9",
+       "description": "Correspondence with Adolf Meyer. — 1913-1914"
+      },
+      {
+       "folder": "10",
+       "description": "Correspondence with Adolf Meyer. — 1915-1916"
+      },
+      {
+       "folder": "11",
+       "description": "Correspondence with Adolf Meyer (encl. Bleuler, Eugen; Mahaim, A.). — 1917-1917"
+      },
+      {
+       "folder": "12",
+       "description": "Correspondence with Adolf Meyer. — 1917"
+      },
+      {
+       "folder": "13",
+       "description": "Correspondence with Adolf Meyer. — 1918"
+      },
+      {
+       "folder": "14-15",
+       "description": "Correspondence with Adolf Meyer. — 1919"
+      },
+      {
+       "folder": "16",
+       "description": "Correspondence with Adolf Meyer. — 1920"
+      },
+      {
+       "folder": "17",
+       "description": "Correspondence with Adolf Meyer (encl. Janet, Pierre). — 1921"
+      },
+      {
+       "folder": "18",
+       "description": "Correspondence with Adolf Meyer (encl. Janet, Pierre). — 1921"
+      },
+      {
+       "folder": "19",
+       "description": "Correspondence with Adolf Meyer (encl. Hall, Roscoe W.). — 1921-1922"
+      },
+      {
+       "folder": "20",
+       "description": "Correspondence with Adolf Meyer. — 1922-1923"
+      },
+      {
+       "folder": "21",
+       "description": "Correspondence with Adolf Meyer. — 1923"
+      },
+      {
+       "folder": "22",
+       "description": "Correspondence with Adolf Meyer. — 1924"
+      },
+      {
+       "folder": "23",
+       "description": "Correspondence with Adolf Meyer. — 1924-1925"
+      },
+      {
+       "folder": "24",
+       "description": "Typed manuscript, \"Extension of the Psychiatric Work of the Society of New York Hospital\". — 1925"
+      },
+      {
+       "folder": "25",
+       "description": "Correspondence with Adolf Meyer. — 1926-1927"
+      },
+      {
+       "folder": "26",
+       "description": "Correspondence with Adolf Meyer (encl. Robinson, G. Canby; Schwab, Sidney I.; Kirby, George H.). — 1928"
+      },
+      {
+       "folder": "27",
+       "description": "Correspondence with Adolf Meyer. — 1928-1929"
+      },
+      {
+       "folder": "28",
+       "description": "Correspondence with Adolf Meyer (encl. Amsden, George S.; Campbell, Charles Macfie; Robinson, G. Canby). — 1929"
+      },
+      {
+       "folder": "29",
+       "description": "Correspondence with Adolf Meyer. — 1929"
+      },
+      {
+       "folder": "30-31",
+       "description": "Correspondence with Adolf Meyer. — 1930"
+      },
+      {
+       "folder": "32",
+       "description": "Correspondence with Adolf Meyer. — 1930-1931"
+      },
+      {
+       "folder": "33",
+       "description": "Correspondence with Adolf Meyer (encl. Robinson, G. Canby). — 1931"
+      },
+      {
+       "folder": "34",
+       "description": "Correspondence with Adolf Meyer. — 1931-1932"
+      },
+      {
+       "folder": "35",
+       "description": "Correspondence with Adolf Meyer (encl. Ebaugh, Franklin G.; Hincks, Clarence M.). — 1932"
+      },
+      {
+       "folder": "36",
+       "description": "Correspondence with Adolf Meyer (encl. Burlingame, C. Charles). — 1933"
+      },
+      {
+       "folder": "37",
+       "description": "Correspondence with Adolf Meyer (encl. Burlingame, C. Charles). — 1933"
+      },
+      {
+       "folder": "38",
+       "description": "Correspondence with Adolf Meyer. — 1933-1934"
+      },
+      {
+       "folder": "39",
+       "description": "Correspondence with Adolf Meyer. — 1934-1935"
+      },
+      {
+       "folder": "40",
+       "description": "Typed manuscript of plan for children's psychiatry by Dr. LaMar. — 1935"
+      },
+      {
+       "folder": "41-42",
+       "description": "Correspondence with Adolf Meyer. — 1935"
+      },
+      {
+       "folder": "43",
+       "description": "Correspondence with Adolf Meyer and related material. — 1935"
+      },
+      {
+       "folder": "44",
+       "description": "Correspondence with Adolf Meyer (encl. Diethelm, Oskar). — 1935"
+      },
+      {
+       "folder": "45",
+       "description": "Correspondence with Adolf Meyer (encl. Diethelm, Oskar). — 1935"
+      },
+      {
+       "folder": "46",
+       "description": "Correspondence with Adolf Meyer and notes by Adolf Meyer re. — 1935"
+      },
+      {
+       "folder": "47",
+       "description": "Correspondence with Adolf Meyer and related material. — 1935-1936"
+      },
+      {
+       "folder": "48-49",
+       "description": "Correspondence with Adolf Meyer. — 1936"
+      },
+      {
+       "folder": "50",
+       "description": "Correspondence with Adolf Meyer (encl. Tuckerman, Paul) and related material. — 1936"
+      },
+      {
+       "folder": "51",
+       "description": "Correspondence with Adolf Meyer. — 1936-1937"
+      },
+      {
+       "folder": "52",
+       "description": "Correspondence with Adolf Meyer (encl. Miller, James Alexander). — 1937-1940"
+      },
+      {
+       "folder": "53",
+       "description": "Correspondence with Adolf Meyer (encl. Strecker, Edward A.) and related material. — 1940-1943"
+      },
+      {
+       "folder": "54",
+       "description": "Correspondence with Adolf Meyer. — 1943-1944"
+      },
+      {
+       "folder": "55",
+       "description": "Correspondence with Adolf Meyer (encl. Willcox, Orlando B.; Ruggles, Arthur H.). — 1945"
+      },
+      {
+       "folder": "56",
+       "description": "Correspondence with Adolf Meyer. — 1945-1947"
+      },
+      {
+       "folder": "57",
+       "description": "Correspondence with Adolf Meyer. — 1948-1950"
+      },
+      {
+       "folder": "58",
+       "description": "Miscellaneous notes and drafts, including typed manuscript, \"The Mental Hygiene Movement\", by William L. Russell. — n.d."
+      }
+     ]
+    }
+   ],
+   "status": "final"
+  },
+  {
+   "id": "PM-042",
+   "surname": "Sachs",
+   "given_names": "Bernard",
+   "directory_headings": [
+    "Sachs, Bernard (L)"
+   ],
+   "birth_as_printed": [
+    "1/2/58"
+   ],
+   "birth_year": 1858,
+   "apa_directories": [
+    "1941"
+   ],
+   "group": "no year printed",
+   "counted": false,
+   "names_meyer": false,
+   "sites": [
+    "Manhattan State Hospital (Ward's Island)"
+   ],
+   "readings": [
+    {
+     "directory": "1941",
+     "pdf_page": 377,
+     "heading_as_read": "Sachs, Bernard (L)",
+     "site": "Manhattan State Hospital (Ward's Island)",
+     "meyer_years": "1902-1910",
+     "years_as_printed": "NO YEAR PRINTED",
+     "role_as_printed": "Cons Phys",
+     "text_as_printed": "Prof Exp: ... Cons Phys, Manhattan St Hosp",
+     "names_meyer": false,
+     "group": "no year printed"
+    }
+   ],
+   "name_match_level": "surname + first name (unique in both sources)",
+   "meyer_finding_aid": [
+    {
+     "unit": "I/3381",
+     "name_in_finding_aid": "Sachs, Bernard",
+     "affiliation_in_finding_aid": "New York",
+     "date_range": "1921-1944",
+     "folders": [
+      {
+       "folder": "1",
+       "description": "Correspondence with Adolf Meyer. — 1921-1931"
+      },
+      {
+       "folder": "2",
+       "description": "Correspondence with Adolf Meyer (encl. copy of a letter from Sigmund Freud to Bernard Sachs) and notes by Adolf Meyer re Sachs. — 1931-1942"
+      },
+      {
+       "folder": "3",
+       "description": "Correspondence with Adolf Meyer. — 1942"
+      },
+      {
+       "folder": "4",
+       "description": "Correspondence with Adolf Meyer (encl. Sachs, Mrs. Bernard). — 1943-1944"
+      }
+     ]
+    }
+   ],
+   "status": "final"
+  },
+  {
+   "id": "PM-043",
+   "surname": "Sandy",
+   "given_names": "Williams Charles",
+   "directory_headings": [
+    "Sandy, Williams Charles (F)",
+    "Sandy, Williams Charles (L). b’ 9/9/76 Troy,"
+   ],
+   "birth_as_printed": [
+    "9/9/76"
+   ],
+   "birth_year": 1876,
+   "apa_directories": [
+    "1941",
+    "1950"
+   ],
+   "group": "wider link: Manhattan State Hospital",
+   "counted": false,
+   "names_meyer": false,
+   "sites": [
+    "Manhattan State Hospital (Ward's Island)"
+   ],
+   "readings": [
+    {
+     "directory": "1941",
+     "pdf_page": 379,
+     "heading_as_read": "Sandy, Williams Charles (F)",
+     "site": "Manhattan State Hospital (Ward's Island)",
+     "meyer_years": "1902-1910",
+     "years_as_printed": "'09",
+     "role_as_printed": "X",
+     "text_as_printed": "P.G. Tr: Manhattan St Hosp, Wards Island, N.Y. '09",
+     "names_meyer": false,
+     "group": "wider link: Manhattan State Hospital"
+    },
+    {
+     "directory": "1941",
+     "pdf_page": 379,
+     "heading_as_read": "Sandy, Williams Charles (F)",
+     "site": "NY State Pathological / Psychiatric Institute (Ward's Island)",
+     "meyer_years": "1902-1910",
+     "years_as_printed": "NO MENTION",
+     "role_as_printed": "X",
+     "text_as_printed": "NO MENTION",
+     "names_meyer": false,
+     "group": "excluded: OCR false match"
+    },
+    {
+     "directory": "1950",
+     "pdf_page": 688,
+     "heading_as_read": "Sandy, Williams Charles (L). b’ 9/9/76 Troy,",
+     "site": "Manhattan State Hospital (Ward's Island)",
+     "meyer_years": "1902-1910",
+     "years_as_printed": "'09",
+     "role_as_printed": "X",
+     "text_as_printed": "P.G. Tr: Manhattan St Hosp, Wards Island, N.Y. '09",
+     "names_meyer": false,
+     "group": "wider link: Manhattan State Hospital"
+    },
+    {
+     "directory": "1950",
+     "pdf_page": 688,
+     "heading_as_read": "Sandy, Williams Charles (L). b’ 9/9/76 Troy,",
+     "site": "NY State Pathological / Psychiatric Institute (Ward's Island)",
+     "meyer_years": "1902-1910",
+     "years_as_printed": "NO MENTION",
+     "role_as_printed": "X",
+     "text_as_printed": "NO MENTION",
+     "names_meyer": false,
+     "group": "excluded: OCR false match"
+    }
+   ],
+   "name_match_level": null,
+   "meyer_finding_aid": [],
+   "status": "final"
+  },
+  {
+   "id": "PM-044",
+   "surname": "Schley",
+   "given_names": "R. Montfort",
+   "directory_headings": [
+    "Schley, R. Montfort (F)"
+   ],
+   "birth_as_printed": [
+    "11/26/77"
+   ],
+   "birth_year": 1877,
+   "apa_directories": [
+    "1941"
+   ],
+   "group": "worked with Meyer (counted)",
+   "counted": true,
+   "names_meyer": false,
+   "sites": [
+    "NY State Pathological / Psychiatric Institute (Ward's Island)"
+   ],
+   "readings": [
+    {
+     "directory": "1941",
+     "pdf_page": 383,
+     "heading_as_read": "Schley, R. Montfort (F)",
+     "site": "NY State Pathological / Psychiatric Institute (Ward's Island)",
+     "meyer_years": "1902-1910",
+     "years_as_printed": "'04",
+     "role_as_printed": "Psychiat",
+     "text_as_printed": "P.G. Tr: Neurol, Mass Gen Hosp '08; Psychiat, N.Y. St Inst, Wards Island '04.",
+     "names_meyer": false,
+     "group": "core"
+    }
+   ],
+   "name_match_level": null,
+   "meyer_finding_aid": [],
+   "status": "final"
+  },
+  {
+   "id": "PM-045",
+   "surname": "Smith",
+   "given_names": "Joseph",
+   "directory_headings": [
+    "Smith, Joseph (F)"
+   ],
+   "birth_as_printed": [
+    "5/5/77"
+   ],
+   "birth_year": 1877,
+   "apa_directories": [
+    "1941"
+   ],
+   "group": "no year printed",
+   "counted": false,
+   "names_meyer": false,
+   "sites": [
+    "NY State Pathological / Psychiatric Institute (Ward's Island)"
+   ],
+   "readings": [
+    {
+     "directory": "1941",
+     "pdf_page": 403,
+     "heading_as_read": "Smith, Joseph (F)",
+     "site": "NY State Pathological / Psychiatric Institute (Ward's Island)",
+     "meyer_years": "1902-1910",
+     "years_as_printed": "NO YEAR PRINTED",
+     "role_as_printed": "Psychiat",
+     "text_as_printed": "P.G. Tr: Psychiat, N.Y. Psychiat Inst, N.Y. St Hosps.",
+     "names_meyer": false,
+     "group": "no year printed"
+    }
+   ],
+   "name_match_level": null,
+   "meyer_finding_aid": [],
+   "status": "final"
+  },
+  {
+   "id": "PM-046",
+   "surname": "Strickler",
+   "given_names": "Edward J.",
+   "directory_headings": [
+    "Strickler, Edward J. (M)"
+   ],
+   "birth_as_printed": [
+    "8/16/85"
+   ],
+   "birth_year": 1885,
+   "apa_directories": [
+    "1941"
+   ],
+   "group": "wider link: Manhattan State Hospital",
+   "counted": false,
+   "names_meyer": false,
+   "sites": [
+    "Manhattan State Hospital (Ward's Island)"
+   ],
+   "readings": [
+    {
+     "directory": "1941",
+     "pdf_page": 420,
+     "heading_as_read": "Strickler, Edward J. (M)",
+     "site": "Manhattan State Hospital (Ward's Island)",
+     "meyer_years": "1902-1910",
+     "years_as_printed": "'09-'10",
+     "role_as_printed": "Int",
+     "text_as_printed": "Prof Exp: Int, Manhattan St Hosp for Insane, N.Y.C. '09-'10",
+     "names_meyer": false,
+     "group": "wider link: Manhattan State Hospital"
+    }
+   ],
+   "name_match_level": null,
+   "meyer_finding_aid": [],
+   "status": "final"
+  },
+  {
+   "id": "PM-047",
+   "surname": "Veeder",
+   "given_names": "Willard Hall",
+   "directory_headings": [
+    "Veeder , Willard Hall ( L ) . b ' 2/17/79 Lyons ,",
+    "Veeder, Willard Hall (F)"
+   ],
+   "birth_as_printed": [
+    "2/17/79"
+   ],
+   "birth_year": 1879,
+   "apa_directories": [
+    "1941",
+    "1950"
+   ],
+   "group": "no year printed",
+   "counted": false,
+   "names_meyer": false,
+   "sites": [
+    "NY State Pathological / Psychiatric Institute (Ward's Island)"
+   ],
+   "readings": [
+    {
+     "directory": "1941",
+     "pdf_page": 442,
+     "heading_as_read": "Veeder, Willard Hall (F)",
+     "site": "NY State Pathological / Psychiatric Institute (Ward's Island)",
+     "meyer_years": "1902-1910",
+     "years_as_printed": "NO YEAR PRINTED",
+     "role_as_printed": "Lab & Psychiat courses",
+     "text_as_printed": "P.G. Tr: Lab & Psychiat courses, N.Y. Psychiat Inst.",
+     "names_meyer": false,
+     "group": "no year printed"
+    },
+    {
+     "directory": "1950",
+     "pdf_page": 810,
+     "heading_as_read": "Veeder , Willard Hall ( L ) . b ' 2/17/79 Lyons ,",
+     "site": "NY State Pathological / Psychiatric Institute (Ward's Island)",
+     "meyer_years": "1902-1910",
+     "years_as_printed": "NO YEAR PRINTED",
+     "role_as_printed": "Lab & Psychiat courses",
+     "text_as_printed": "P.G. Tr: Lab & Psychiat courses, N.Y. Psychiat Inst.",
+     "names_meyer": false,
+     "group": "no year printed"
+    }
+   ],
+   "name_match_level": null,
+   "meyer_finding_aid": [],
+   "status": "final"
+  },
+  {
+   "id": "PM-048",
+   "surname": "Williams",
+   "given_names": "Rodney Ralph",
+   "directory_headings": [
+    "Williams, Rodney Ralph (F)",
+    "Williams, Rodney Ralph (L). b’ 11/12/82"
+   ],
+   "birth_as_printed": [
+    "11/12/82"
+   ],
+   "birth_year": 1882,
+   "apa_directories": [
+    "1941",
+    "1950"
+   ],
+   "group": "no year printed",
+   "counted": false,
+   "names_meyer": false,
+   "sites": [
+    "NY State Pathological / Psychiatric Institute (Ward's Island)"
+   ],
+   "readings": [
+    {
+     "directory": "1941",
+     "pdf_page": 463,
+     "heading_as_read": "Williams, Rodney Ralph (F)",
+     "site": "NY State Pathological / Psychiatric Institute (Ward's Island)",
+     "meyer_years": "1902-1910",
+     "years_as_printed": "NO YEAR PRINTED",
+     "role_as_printed": "F",
+     "text_as_printed": "P.G. Tr: F, Natl Com of Ment Hyg, N.Y. St Psychiat Inst.",
+     "names_meyer": false,
+     "group": "no year printed"
+    },
+    {
+     "directory": "1950",
+     "pdf_page": 847,
+     "heading_as_read": "Williams, Rodney Ralph (L). b’ 11/12/82",
+     "site": "NY State Pathological / Psychiatric Institute (Ward's Island)",
+     "meyer_years": "1902-1910",
+     "years_as_printed": "NO YEAR PRINTED",
+     "role_as_printed": "F",
+     "text_as_printed": "P.G. Tr: F, Natl Com of Ment Hyg, N.Y. St Psychiat Inst.",
+     "names_meyer": false,
+     "group": "no year printed"
+    }
+   ],
+   "name_match_level": null,
+   "meyer_finding_aid": [],
+   "status": "final"
+  },
+  {
+   "id": "PM-049",
+   "surname": "Wiseman",
+   "given_names": "John I.",
+   "directory_headings": [
+    "Wiseman, John I. (F)",
+    "Wiseman, John I. (L). b’ 2/15/86 Balti-"
+   ],
+   "birth_as_printed": [
+    "2/15/86",
+    "2/15/87"
+   ],
+   "birth_year": null,
+   "apa_directories": [
+    "1941",
+    "1950"
+   ],
+   "group": "worked with Meyer (counted)",
+   "counted": true,
+   "names_meyer": false,
+   "sites": [
+    "NY State Pathological / Psychiatric Institute (Ward's Island)"
+   ],
+   "readings": [
+    {
+     "directory": "1941",
+     "pdf_page": 467,
+     "heading_as_read": "Wiseman, John I. (F)",
+     "site": "NY State Pathological / Psychiatric Institute (Ward's Island)",
+     "meyer_years": "1902-1910",
+     "years_as_printed": "'10",
+     "role_as_printed": "X",
+     "text_as_printed": "P.G. Tr: N.Y. St Psychiat Inst '10; Maudsley Hosp, London, England '18.",
+     "names_meyer": false,
+     "group": "core"
+    },
+    {
+     "directory": "1950",
+     "pdf_page": 851,
+     "heading_as_read": "Wiseman, John I. (L). b’ 2/15/86 Balti-",
+     "site": "NY State Pathological / Psychiatric Institute (Ward's Island)",
+     "meyer_years": "1902-1910",
+     "years_as_printed": "'10",
+     "role_as_printed": "X",
+     "text_as_printed": "P.G. Tr: N.Y. St Psychiat Inst, '10; Maudsley Hosp, London, England, '18.",
+     "names_meyer": false,
+     "group": "core"
+    }
+   ],
+   "name_match_level": null,
+   "meyer_finding_aid": [],
+   "status": "final"
+  },
+  {
+   "id": "PM-050",
+   "surname": "Woodman",
+   "given_names": "Robert Carlile",
+   "directory_headings": [
+    "Woodman, Robert Carlile (F)",
+    "Woodman, Robert Carlile (L). b’ 1/1/75"
+   ],
+   "birth_as_printed": [
+    "1/1/75"
+   ],
+   "birth_year": 1875,
+   "apa_directories": [
+    "1941",
+    "1950"
+   ],
+   "group": "no year printed",
+   "counted": false,
+   "names_meyer": false,
+   "sites": [
+    "NY State Pathological / Psychiatric Institute (Ward's Island)"
+   ],
+   "readings": [
+    {
+     "directory": "1941",
+     "pdf_page": 472,
+     "heading_as_read": "Woodman, Robert Carlile (F)",
+     "site": "NY State Pathological / Psychiatric Institute (Ward's Island)",
+     "meyer_years": "1902-1910",
+     "years_as_printed": "NO YEAR PRINTED",
+     "role_as_printed": "X",
+     "text_as_printed": "P.G. Tr: N.Y. St Psychiat Inst.",
+     "names_meyer": false,
+     "group": "no year printed"
+    },
+    {
+     "directory": "1950",
+     "pdf_page": 858,
+     "heading_as_read": "Woodman, Robert Carlile (L). b’ 1/1/75",
+     "site": "NY State Pathological / Psychiatric Institute (Ward's Island)",
+     "meyer_years": "1902-1910",
+     "years_as_printed": "NO YEAR PRINTED",
+     "role_as_printed": "X",
+     "text_as_printed": "P.G. Tr: N.Y. St Psychiat Inst.",
+     "names_meyer": false,
+     "group": "no year printed"
+    }
+   ],
+   "name_match_level": "surname + first name + second name/initial",
+   "meyer_finding_aid": [
+    {
+     "unit": "I/4100",
+     "name_in_finding_aid": "Woodman, Robert C.",
+     "affiliation_in_finding_aid": "Middletown State Homeopathic Hospital, Middletown, New York",
+     "date_range": "1905-1911",
+     "folders": [
+      {
+       "folder": "1",
+       "description": "Three letters to Adolf Meyer. — 1905-1911"
+      }
+     ]
+    }
+   ],
+   "status": "final"
+  },
+  {
+   "id": "PM-051",
+   "surname": "Woolley",
+   "given_names": "Herbert Codey",
+   "directory_headings": [
+    "Woolley, Herbert Codey (F)"
+   ],
+   "birth_as_printed": [
+    "8/27/81"
+   ],
+   "birth_year": 1881,
+   "apa_directories": [
+    "1941"
+   ],
+   "group": "wider link: Manhattan State Hospital",
+   "counted": false,
+   "names_meyer": false,
+   "sites": [
+    "Manhattan State Hospital (Ward's Island)"
+   ],
+   "readings": [
+    {
+     "directory": "1941",
+     "pdf_page": 474,
+     "heading_as_read": "Woolley, Herbert Codey (F)",
+     "site": "Manhattan State Hospital (Ward's Island)",
+     "meyer_years": "1902-1910",
+     "years_as_printed": "'05-'07",
+     "role_as_printed": "Psychiat & Surg",
+     "text_as_printed": "Int'ships: Psychiat & Gen, Willard St Hosp, N.Y. '04-'05; Psychiat & Surg, Manhattan St Hosp, N.Y. '05-'07.",
+     "names_meyer": false,
+     "group": "wider link: Manhattan State Hospital"
+    }
+   ],
+   "name_match_level": null,
+   "meyer_finding_aid": [],
+   "status": "final"
+  },
+  {
+   "id": "PM-052",
+   "surname": "Wylie",
+   "given_names": "Arthur Rufus Trego",
+   "directory_headings": [
+    "Wylie, Arthur Rufus Trego (F)"
+   ],
+   "birth_as_printed": [
+    "11/5/71"
+   ],
+   "birth_year": 1871,
+   "apa_directories": [
+    "1941"
+   ],
+   "group": "worked with Meyer (counted)",
+   "counted": true,
+   "names_meyer": false,
+   "sites": [
+    "Clark University (Meyer docent)"
+   ],
+   "readings": [
+    {
+     "directory": "1941",
+     "pdf_page": 477,
+     "heading_as_read": "Wylie, Arthur Rufus Trego (F)",
+     "site": "Clark University (Meyer docent)",
+     "meyer_years": "1895-1902",
+     "years_as_printed": "'01-'02",
+     "role_as_printed": "F in Psychol",
+     "text_as_printed": "P.G. Tr: F in Psychol, Clark U '01-'02",
+     "names_meyer": false,
+     "group": "core"
+    }
+   ],
+   "name_match_level": null,
+   "meyer_finding_aid": [],
+   "status": "final"
+  }
+ ]
+}

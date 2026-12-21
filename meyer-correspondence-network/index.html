@@ -1,0 +1,759 @@
+<!doctype html>
+<html lang="en">
+<head>
+<link rel="icon" href="data:,">   <!-- PART 276: no favicon request (it 404ed on every load) -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=1400">
+<meta name="robots" content="noindex, nofollow">
+<title>The Meyer Correspondence Network — An Interactive Prosopography</title>
+<meta name="description" content="An interactive prosopography of Adolf Meyer's correspondence and trainee network: his Series I correspondents, the Series II and III institutions and the people named in their folders, and the Phipps Clinic's staff and trainees. Evidentiary supplement to The Meyerian Diaspora (PhD dissertation).">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<!-- Leaflet (used by Geography tab and the small map on Institutions) -->
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+      integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+
+<link rel="stylesheet" href="css/style.css?v=20261101-part312">
+<link rel="stylesheet" href="css/parchment-map.css?v=20261101-part312">
+<link rel="stylesheet" href="css/census-drawer.css?v=20261101-part312">
+<link rel="stylesheet" href="css/floating-map-chrome.css?v=20261101-part312">
+<style>
+/* HEADER COLLAPSE ON SCROLL (site-wide). The 227 px .header-hero holds
+   the title + subtitle permanently; once the user has scrolled past
+   its own height, body.is-condensed shrinks it to a compact bar so
+   any tab (Geography especially) can reclaim the height. The JS at
+   the bottom of index.html toggles the class on scroll. */
+.header-hero,
+.header-hero-inner,
+.header-hero h1 {
+  transition: padding 0.15s ease, font-size 0.15s ease, margin 0.15s ease;
+}
+body.is-condensed .header-hero-inner { padding-top: 6px; padding-bottom: 6px; }
+body.is-condensed .header-hero h1 { font-size: 1.05rem; margin-bottom: 0; line-height: 1.2; }
+body.is-condensed .header-hero .header-sub,
+body.is-condensed .header-hero-meta { display: none; }
+
+/* Sub-nav for the Geography tab. Mirrors .tab-link visual language but
+   half a step smaller so it reads as a nested level. */
+.subtab-nav { display: flex; gap: 0; border-bottom: 1px solid var(--border, #ddd); margin: 0 0 12px; }
+.subtab-link {
+  font-family: var(--font-body); font-size: 0.78rem; font-weight: 400;
+  color: var(--txt-mid, #6a6660);
+  padding: 10px 18px; text-decoration: none; letter-spacing: 0.01em;
+  border-bottom: 3px solid transparent;
+  transition: color 0.15s, border-color 0.15s;
+}
+.subtab-link:hover { color: var(--jhu, #002D72); }
+.subtab-link.is-active { color: var(--jhu, #002D72); border-bottom-color: var(--gold, #b8860b); font-weight: 600; }
+.subtab-panel { display: none; }
+.subtab-panel.is-active { display: block; }
+
+/* Geography sub-view sizing (all three uniform). --------------------
+   1. FULL-BLEED WIDTH. main has max-width 1400 with 28 px padding
+      each side, so a normal .tab-section child is capped at 1344 px.
+      The map deserves the full viewport, so each geography sub-view
+      panel escapes main's box:
+        width: 100vw            makes the panel exactly viewport width
+        margin-left: calc((100% - 100vw) / 2)
+        margin-right: same      pulls it out from main's centering +
+                                padding to viewport left/right edges.
+      Only the panels break out; .tab-explainer and .subtab-nav stay
+      inside main's max-width so headings line up with the other tabs.
+   2. VIEWPORT-BASED HEIGHT. All three targets (two iframes + the
+      institutions Leaflet map mount) share one rule:
+        height: calc(100vh - 220px)   ~= 80 vh on 1000-high windows,
+                                          scales up on tall monitors,
+                                          shrinks on short laptops.
+        min-height: 520px             floor so a 12" laptop still
+                                          gets a usable map (short-
+                                          viewport case).
+      Resize: Leaflet's map already re-invalidates on window resize
+      (js/geography.js + map_common.js), so the map re-fits when the
+      window changes size. */
+#geography .subtab-panel {
+  width: 100vw;
+  margin-left: calc((100% - 100vw) / 2);
+  margin-right: calc((100% - 100vw) / 2);
+}
+/* Institutions view (part-62 restyle): matches the census map's
+   full-bleed layout — navy banner across the top, floating filter
+   panel, legend card, and stats strip over a full-width map. The
+   #geography-app container flex-columns the banner over the map
+   wrap; the wrap fills the remaining height and hosts the Leaflet
+   mount + the three floating cards + any right-docked drawers.
+   Runtime --geo-map-h drives the whole column's height (same JS
+   as the two iframe panels). */
+#geography-institutions #geography-app {
+  display: flex;
+  flex-direction: column;
+  height: var(--geo-map-h, calc(100vh - 220px));
+  min-height: 600px;
+}
+#geography-institutions .map-header { flex: 0 0 auto; }
+#geography-institutions .map-wrap {
+  flex: 1 1 auto;
+  min-height: 0;   /* flex-item overflow guard */
+}
+#geography-diffusion iframe,
+#geography-census iframe {
+  width: 100%;
+  height: var(--geo-map-h, calc(100vh - 220px));
+  min-height: 420px;   /* J-9 (D2): was 600, which put the diffusion map's Play and sliders below the fold at 1440 x 900 */
+  border: 0;
+  display: block;
+}
+
+/* Fullscreen override for #geography-institutions. The browser
+   scales the fullscreen element to 100% x 100%, but our
+   #geography-app takes its height from --geo-map-h (unchanged by
+   fullscreen), so without these rules the fullscreen viewport just
+   shows the pre-fullscreen size with empty space beneath it. Fixing
+   #geography-app to 100vh, then letting flex fill the .map-wrap,
+   propagates via the invalidateSize + resize dispatch to Leaflet
+   and to installParchmentFit's refit. */
+#geography-institutions:fullscreen {
+  background: #f8f6f1;
+  padding: 0;
+}
+#geography-institutions:fullscreen #geography-app {
+  height: 100vh;
+  min-height: 100vh;
+  max-height: 100vh;
+}
+</style>
+</head>
+<body>
+
+<!-- Mobile / narrow-screen advisory; hidden on desktop via CSS -->
+<div class="narrow-banner" role="note">
+  This dashboard is designed for desktop viewing. Tables work on smaller screens; the correspondents chart and maps require ≥900&nbsp;px.
+</div>
+<script>
+/* J-1 (D1): the page keeps width=1400 on phones, so the 900 px media query above never fires
+   there. Show the notice from the screen itself: a small screen, or a coarse pointer on one. */
+(function () {
+  try {
+    if (screen.width < 900 || matchMedia("(pointer: coarse) and (max-device-width: 900px)").matches)
+      document.querySelector(".narrow-banner").classList.add("is-shown");
+  } catch (e) { /* the notice is advisory */ }
+})();
+</script>
+
+<!-- ===== Header — 3 zones (matches Phipps Roster + Staff Conferences) === -->
+<header class="site-header">
+  <div class="header-topbar">
+    <div class="header-topbar-inner">
+      <span>The Meyer Correspondence Network · PhD Dissertation Research Project</span>
+      <span>Alex Myrick · last updated <span id="last-updated"></span></span>
+    </div>
+  </div>
+  <div class="header-identity">
+    <div class="header-identity-inner">
+      <div class="header-identity-title">The Meyer Correspondence Network</div>
+      <div class="header-identity-sub">An Interactive Prosopography</div>
+    </div>
+  </div>
+  <div class="header-hero">
+    <div class="header-hero-inner">
+      <h1>The Correspondence Network of <em>Adolf Meyer</em>, 1883–1949</h1>
+      <p class="header-sub">
+        Evidentiary supplement to <em>The Meyerian Diaspora</em>, a doctoral dissertation on Adolf Meyer's influence on twentieth-century psychiatry. Drawn from the Adolf Meyer Collection at the Alan Mason Chesney Medical Archives, Johns Hopkins University, supplemented by the researcher's Phipps cohort roster (the cohort master database), matched to the Series&nbsp;I correspondents.
+      </p>
+      <div class="header-hero-meta">Companion dashboards: <em>Phipps Staff Roster, 1893–1941</em> · <em>Phipps Staff Conferences</em></div>
+    </div>
+  </div>
+</header>
+
+<nav class="tabs" aria-label="Dashboard sections">
+  <div class="tabs-inner">
+    <a href="#homepage"      id="tab-homepage" data-tab="homepage"      class="tab-link">Homepage</a>
+    <a href="#overview"      id="tab-overview" data-tab="overview"      class="tab-link">Overview</a>
+    <a href="#network"       id="tab-network" data-tab="network"       class="tab-link">Correspondents: Volume &amp; Timing</a>
+    <a href="#individuals"   id="tab-individuals" data-tab="individuals"   class="tab-link">Individuals</a>
+    <a href="#institutions"  id="tab-institutions" data-tab="institutions"  class="tab-link">Institutions</a>
+    <a href="#clusters"      id="tab-clusters" data-tab="clusters"      class="tab-link">Clusters</a>
+    <a href="#geography"     id="tab-geography" data-tab="geography"     class="tab-link">Geography</a>
+    <a href="#about"         id="tab-about" data-tab="about"         class="tab-link">About</a>
+  </div>
+</nav>
+
+<div id="loading" class="loading-state">
+  <p>Loading prosopography data…</p>
+</div>
+
+<main id="main" hidden>
+
+  <!-- ================= HOMEPAGE ================= -->
+  <!-- PART 73 — section id and hash route renamed from #overview to
+       #homepage; a NEW Overview tab (below) takes the #overview slot.
+       Order inside the section, top to bottom:
+         1. .overview-stats            (8 tiles under the tab menu bar)
+         2. .chart-carousel-wrapper    (the Meyer slide and the stills;
+                                        the 3 chart slides moved to
+                                        the new Overview tab)
+       PART 305 — the "What you're looking at" box is gone from the
+       Homepage, by the researcher's ruling: its mount and its entry in
+       content.json's tabExplainers are removed, so the stats run straight
+       into the carousel.
+       PART 307 — the carousel has a slide per tab in the tabs' order after
+       the Meyer slide, the Meyer slide as an open passport and a filmstrip
+       under the card (the researcher's picks, task 25).
+       h2.tab-page-title stays removed per PART 67 spec; a visually hidden
+       h2 names the section for screen readers (accessibility J-6, D18). -->
+  <section id="homepage" class="tab-section" aria-labelledby="homepage-title">
+    <h2 class="visually-hidden" id="homepage-title">Homepage</h2>
+
+    <div class="overview-stats" role="group" aria-label="Headline statistics">
+      <!-- Filled by js/charts.js -->
+    </div>
+
+    <!-- The Homepage carousel. PART 307 (task 25) — the researcher's picks from homepage_variants.html (PART 306; the page
+         is removed): one slide per tab after the Meyer slide, in the tabs' order; the Meyer slide as an open passport (M1);
+         and a filmstrip of thumbnails under the card in place of the round arrows and the dots (B4). js/charts.js
+         initChartCarousel builds the filmstrip from the slides (each thumbnail is the slide's own picture and its
+         data-carousel-name), so nothing here counts them. The arrow keys, Home and End move between slides from the buttons
+         and the strip, a sideways swipe on the card does too, and each slide is announced as "slide n of 7". The slides
+         slide by the translateX mechanics of js/charts.js initCarouselNav. -->
+    <section class="chart-carousel-wrapper chart-carousel-filmstrip" data-carousel-root data-chart-carousel
+             aria-roledescription="carousel" aria-label="Homepage slides">
+      <div class="chart-carousel-viewport" data-carousel-viewport>
+        <div class="chart-carousel-track" data-carousel-track>
+
+          <!-- PART 302 (task 15) — the Meyer slide, first: the researcher's text, exactly as given, in three paragraphs, in the
+               slides' caption type (0.8rem), never shrunk to fit. PART 304: the photograph's credit under it, and the inscription
+               on the back of the print as its alt text. PART 307 (task 25) — laid out as an open passport, the researcher's pick
+               M1: the text on the left page, the photograph on the right in old paper photo corners with its credit under it,
+               on the Clusters passports' aged paper (drawn at the spread's size by js/meyer_passport.js); below 960 px the
+               pages stack, the photograph's page first, with the fold between them. -->
+          <div class="chart-carousel-slide meyer-slide" data-carousel-height="own" data-carousel-name="Adolf Meyer">
+            <div class="meyer-passport-shadow">
+              <div class="meyer-passport">
+                <div class="meyer-passport-page meyer-passport-text-page">
+                  <h3>Adolf Meyer</h3>
+                  <div class="meyer-passport-text">
+                    <p>Adolf Meyer (1866–1950) was born in Niederweningen, near Zurich, and trained in medicine at the University of Zurich, writing his thesis under August Forel at the Burghölzli. After further study in Paris, London, Edinburgh, Berlin and Vienna, he emigrated to the United States in 1892. After a short time in Chicago, Meyer became pathologist at the Illinois Eastern Hospital for the Insane in Kankakee. In 1895 he moved to the Worcester State Lunatic Asylum in Massachusetts, and in 1902 he took charge of the Pathological Institute of the New York State Hospitals. Selected in 1908 as Johns Hopkins's first psychiatrist-in-chief, he directed its Henry Phipps Psychiatric Clinic from its opening in 1913 until his retirement in 1941.</p>
+                    <p>Meyer saw each patient as one living organism, with no division between mind and body, and held that the organism's powers of thought and action had evolved to help it cope with the demands of its surroundings. Psychobiology treated mental disorder as a breakdown in that coping, brought on by bodily, personal and social causes acting on one another. Meyer traced those causes by recording each patient's life in detail and comparing it with other cases, and some of what he found could be changed through treatment.</p>
+                    <p>Meyer pursued a program of reform that reached well past the hospital ward. He wanted psychiatry taught and researched in universities like any other branch of medicine, offered in urban clinics that people could enter voluntarily, and practised by specialists trained to common standards. He also suggested the name “mental hygiene” for the movement he helped found to prevent mental illness in everyday life. The 327 people he trained at the Phipps Clinic carried that program far beyond the asylum, into universities, clinics, courts, schools, the military, social work and public health, across North America and beyond.</p>
+                    <p class="meyer-passport-credit">Psychobiology after S.D. Lamb, <em>Pathologist of the Mind</em> (2014)</p>
+                  </div>
+                </div>
+                <figure class="meyer-passport-page meyer-passport-photo-page">
+                  <span class="meyer-passport-photo">
+                    <img src="assets/meyer_portrait.webp?v=20261101-part312" alt="Portrait of Adolf Meyer. Inscribed on the reverse: ‘Adolf Meyer, a leading US psychiatrist during 1920s &amp; 30s (Johns Hopkins). Chief Sc. Advisor in NCMH’." width="1260" height="1909" decoding="async">
+                    <span class="meyer-passport-corner meyer-passport-corner-tl" aria-hidden="true"></span><span class="meyer-passport-corner meyer-passport-corner-tr" aria-hidden="true"></span><span class="meyer-passport-corner meyer-passport-corner-bl" aria-hidden="true"></span><span class="meyer-passport-corner meyer-passport-corner-br" aria-hidden="true"></span>
+                  </span>
+                  <figcaption>Courtesy of CAMH Archives, Toronto, F04, 6-P237</figcaption>
+                </figure>
+              </div>
+            </div>
+          </div>
+
+          <!-- PART 73 — the three chart slides (donut, decade, top-ten)
+               moved out of the Homepage carousel and back into a vertical
+               stack on the new #overview tab (below in the file). The
+               Homepage carousel now carries only visual overview stills:
+               the diffusion still (above), the passport still and (PART 160)
+               the Individuals still (below).
+               The chart-frame IDs (chart-institution-types /
+               custom-legend-institution-types / chart-decade-timeline /
+               chart-top-degree) live under #overview now, but
+               js/charts.js's renderInstitutionDonut / renderDecadeTimeline
+               / renderTopDegree query by id so their mount points survive
+               the move without any render-code change. -->
+
+          <!-- PART 307 (task 25) — one slide per tab, in the tabs' order after the Meyer slide (the researcher's ruling; About has
+               nothing visual). Overview, Correspondents and Institutions are stills of the live tabs taken with
+               scripts/capture_still.py (the commands are in docs/DRIFT_WATCH.md §Z54; re-take one whenever its tab changes,
+               section E), each with a one-line caption ending in a link to its tab. The link is the way in for the keyboard and
+               screen readers; the picture is a second one for the mouse, so it is out of the tab order and hidden from them. -->
+          <div class="chart-carousel-slide chart-carousel-slide-image" data-carousel-name="Overview">
+            <h3>Overview</h3>
+            <p class="chart-caption">Charts of the whole network: here, Series&nbsp;I correspondents by the decade of their first folder. <a class="chart-carousel-open" href="#overview">Open the Overview tab</a></p>
+            <a href="#overview" class="chart-carousel-image-link" tabindex="-1" aria-hidden="true">
+              <img loading="lazy" decoding="async" src="assets/overview_decade_20x11.webp?v=20261101-part312"
+                   alt=""
+                   width="3280"
+                   height="1804">
+            </a>
+          </div>
+
+          <div class="chart-carousel-slide chart-carousel-slide-image" data-carousel-name="Correspondents">
+            <h3>Correspondents: Volume &amp; Timing</h3>
+            <p class="chart-caption">All <span data-live-count="seriesI">4,145</span> Series&nbsp;I correspondents around Meyer: nearer and larger for more folders, placed round the circle by the year their folders begin. <a class="chart-carousel-open" href="#network">Open the Correspondents tab</a></p>
+            <a href="#network" class="chart-carousel-image-link" tabindex="-1" aria-hidden="true">
+              <img loading="lazy" decoding="async" src="assets/correspondents_star_20x11.webp?v=20261101-part312"
+                   alt=""
+                   width="3200"
+                   height="1760">
+            </a>
+          </div>
+
+          <!-- PART 160 (task 4) — the Individuals tab as a first visit opens it (sidebar open,
+               nothing selected, list at the top), framed on the whole app. A frozen image of a
+               live tab: re-take it with scripts/capture_still.py (the command is in its
+               docstring) whenever the tab changes (DRIFT_WATCH section E). The record count in
+               the caption is live (individualsTotal). Task 15's Meyer slide will go first;
+               the filmstrip's thumbnails are built from the slides (PART 307), so nothing here
+               counts them. PART 308: captioned with a link to its tab, as the newer slides are. -->
+          <div class="chart-carousel-slide chart-carousel-slide-image" data-carousel-name="Individuals">
+            <h3>Individuals</h3>
+            <p class="chart-caption">The <strong>Individuals</strong> tab lists all <span data-live-count="individualsTotal">5,811</span> people in the prosopography, shown here as a first visit opens it. Narrow it by series, attribute or analytical cluster, search by name or institution, and download any selection as CSV. <a class="chart-carousel-open" href="#individuals">Open the Individuals tab</a></p>
+            <a href="#individuals" class="chart-carousel-image-link" tabindex="-1" aria-hidden="true">
+              <img loading="lazy" decoding="async" src="assets/individuals_tab_20x11.webp?v=20261101-part312"
+                   alt=""
+                   width="3040"
+                   height="1672">
+            </a>
+          </div>
+
+          <div class="chart-carousel-slide chart-carousel-slide-image" data-carousel-name="Institutions">
+            <h3>Institutions</h3>
+            <p class="chart-caption">All <span data-live-count="institutions">2,008</span> institutions in the network in a sortable table, with a donut of their types that filters it. <a class="chart-carousel-open" href="#institutions">Open the Institutions tab</a></p>
+            <a href="#institutions" class="chart-carousel-image-link" tabindex="-1" aria-hidden="true">
+              <img loading="lazy" decoding="async" src="assets/institutions_tab_20x11.webp?v=20261101-part312"
+                   alt=""
+                   width="2880"
+                   height="1584">
+            </a>
+          </div>
+
+          <!-- PART 71 — Passport slide clicks through to the new Clusters tab.
+               Still captured from the Nobel Laureates cluster (first card in
+               MD.buildClusters' order) at the anchor member position, which
+               is I.P. Pavlov (I/3029). PART 167: re-taken for the aged 900 × 638
+               passport, which no longer fills 20:11 on its own, so the still frames it
+               on the carousel's navy stage with its neighbours at the sides: 1270 × 698.5
+               CSS px at 2x = 2540 × 1397, centred on the passport (scripts/capture_still.py
+               --page "index.html#clusters/nobel" --element ".cluster-card.cp-current
+               .member-rolodex-card.rolodex-center" --viewport-height 960 --width 1270,
+               ready once the three passports have their marks and photos; DRIFT_WATCH E).
+               PART 171: re-taken for the larger text, the added fields and the cluster stamps; PART 172: for the stamp
+               priority (Pavlov's Nobel Laureates stamp now takes the room his Scientific Luminaries stamp had); PART 173: for
+               the paper label (his Scientific Luminaries stamp on a label over the photo); PART 174: for the redrawn stamps,
+               the label now below his face; PART 176: ink imprints only, no label (his Nobel stamp faint on the photo); PART 178: pale
+               ink on the photo's dark parts (his Nobel stamp turns cream where it crosses his coat); PART 180: the strong ink
+               (both his stamps bolder and fully opaque) and the wear's ghost stamps halved; PART 182: the smaller photo with
+               its credit above it, both his stamps in the paper band below it, dark ink only; PART 183: paper photo corners
+               in place of the eyelets. PART 296: re-taken for the rulings' wording (units as I/3029), and all three
+               stills are lossless WebP (list 1 #52, L-4): the capture scripts write WebP when --out ends in .webp.
+               PART 309: the slide opens the Clusters tab on Nobel Laureates (#clusters/nobel), the cluster
+               the still shows; the tab's own default is Medical Luminaries. -->
+          <div class="chart-carousel-slide chart-carousel-slide-image" data-carousel-name="Clusters">
+            <h3>Analytical clusters</h3>
+            <p class="chart-caption">The <strong>Clusters</strong> tab groups Meyer's correspondents into analytical clusters that cut across the finding aid's series — Nobel Laureates, Phipps Staff &amp; Trainees, Scientific Luminaries, Immigrant &amp; Refugee Scholars, Politicians, and more. Each cluster shows its members as a rolodex of passport cards, and as rings around Meyer by folders of correspondence. The still shows the first passport of the first cluster: <strong>I.P. Pavlov</strong> (1849–1936), Russian physiologist and 1904 Nobel laureate in Physiology or Medicine, whose Meyer correspondence runs 1928–1933 (1 folder, I/3029). <a class="chart-carousel-open" href="#clusters/nobel">Open the Clusters tab</a></p>
+            <a href="#clusters/nobel" class="chart-carousel-image-link" tabindex="-1" aria-hidden="true">
+              <img loading="lazy" decoding="async" src="assets/passport_pavlov_nobel_laureates.webp?v=20261101-part312"
+                   alt=""
+                   width="2540"
+                   height="1397">
+            </a>
+          </div>
+
+          <!-- PART 69 — diffusion moved from slide 4 to slide 1. The
+               carousel's initial index is 0, so the image slide is now
+               the first thing a visitor sees. initChartCarousel fires
+               its onChange for slide 0 on first paint; the image slide
+               has no .chart-frame children so the Plotly resize forEach
+               finds zero matches and no-ops, which is the intended
+               behaviour (nothing to resize on an image). Donut, decade
+               and top-ten charts still render at full width because
+               every slide sits at flex 0 0 100% inside the track — off-
+               viewport slides have the same box width as the visible
+               one at Plotly.newPlot time. PART 307: now last, the Geography tab's
+               slide in the tabs' order. -->
+          <div class="chart-carousel-slide chart-carousel-slide-image" data-carousel-name="Geography">
+            <h3>Correspondence diffusion</h3>
+            <p class="chart-caption">The <strong>Correspondence diffusion</strong> view on the Geography tab plays the correspondence year by year: each folder is an arc ending at the city where Meyer lived that year, and each place letters came from stays marked once it appears. This still shows <strong>1933</strong>, the busiest year (<span id="diffusion-still-arcs">1,295</span> folders open at once), with Meyer in Baltimore and the places letters came from marked across five continents — the transatlantic bundle to Europe, the North American cluster, and the sparse but real reach into South Asia and the Pacific. <a class="chart-carousel-open" href="#geography/diffusion">Open the Geography tab</a></p>
+            <a href="#geography/diffusion" class="chart-carousel-image-link" tabindex="-1" aria-hidden="true">
+              <img src="assets/diffusion_1933_datafit_20x11.webp?v=20261101-part312"
+                   alt=""
+                   width="2800"
+                   height="1540">
+            </a>
+          </div>
+
+        </div>
+      </div>
+      <div class="chart-carousel-nav">
+        <button class="chart-carousel-step" data-carousel-arrow="prev" type="button" aria-label="Previous slide">
+          <svg width="9" height="16" viewBox="0 0 9 16" aria-hidden="true" focusable="false"><polyline points="8,1 1,8 8,15"/></svg>
+        </button>
+        <div class="chart-carousel-strip" role="group" aria-label="Choose a slide"></div>
+        <button class="chart-carousel-step" data-carousel-arrow="next" type="button" aria-label="Next slide">
+          <svg width="9" height="16" viewBox="0 0 9 16" aria-hidden="true" focusable="false"><polyline points="1,1 8,8 1,15"/></svg>
+        </button>
+      </div>
+      <p class="visually-hidden" aria-live="polite" aria-atomic="true" data-carousel-live></p>
+    </section>
+
+    <!-- PART 71 — Analytical clusters section moved out of the Homepage
+         (formerly #overview) to its own top-level tab (#clusters,
+         further down the file). The Homepage carousel gained a
+         passport-still slide that clicks through to the new tab.
+         Rendering code (renderClusterCarousel) is unchanged; only
+         MD.tabInit routing moved (js/charts.js). -->
+  </section>
+
+  <!-- ================= OVERVIEW ================= -->
+  <!-- PART 73 — new top-level Overview tab that holds the three charts
+       that used to be Homepage carousel slides 2-4. Vertical stack of
+       full-width chart cards, matching the layout the Homepage had
+       before the PART 66 carousel. layout.height on the three Plotly
+       charts is restored to its pre-carousel value (720) in js/charts.js
+       — see report in the commit body for the before/after numbers.
+       Titles, captions, tooltip-key hooks and the donut's click-to-
+       filter behaviour are all preserved verbatim from the old carousel
+       slide markup. -->
+  <section id="overview" class="tab-section" aria-labelledby="overview-title">
+    <h2 class="tab-page-title" id="overview-title">Overview</h2>
+    <div class="tab-explainer" data-explainer="overview"></div>
+    <div class="overview-charts">
+      <!-- PART 122 — order: donut, top ten, decade, carousel A (active per year), carousel C (type by series). -->
+      <div class="chart-card chart-card-wide">
+        <h3>Institution-type composition</h3>
+        <p class="chart-caption">All institutions in the network, by type. The 30 largest types have their own slices; the 9 smallest (30 institutions, 1.5% of all institutions) are grouped as “Other” — hover it to see the list. Click any slice or legend row to filter the Individuals tab to that type.</p>
+        <div class="donut-legend-split">
+          <div id="chart-institution-types" class="chart-frame"></div>
+          <div id="custom-legend-institution-types" class="custom-legend" role="list" aria-label="Institution-type legend"></div>
+        </div>
+      </div>
+      <div class="chart-card chart-card-wide">
+        <h3>Top ten by folder count</h3>
+        <p class="chart-caption">The ten Series&nbsp;I correspondents with the most folders under their own name in the finding aid: a measure of how much of their correspondence with Meyer was kept and filed, in folders, not letters. Gold bars mark members of the Phipps cohort.</p>
+        <div id="chart-top-degree" class="chart-frame"></div>
+      </div>
+      <div class="chart-card chart-card-wide">
+        <h3>Correspondence by decade</h3>
+        <p class="chart-caption" data-tooltip-key="decadeChart">Series&nbsp;I correspondents by the decade of their first folder. Active correspondence ran <strong>1883–1949</strong>, and every first folder falls in those years; later folders, to <span data-live-count="lastFolderYear" data-live-format="year">1966</span>, are posthumous material (estate papers, biographical exhibits and later scholarship the finding aid records).</p>
+        <div id="chart-decade-timeline" class="chart-frame"></div>
+      </div>
+      <!-- PART 121 — Carousel A, active correspondents per year: three slides. The Homepage carousel's .chart-carousel-*
+           markup and mechanics (js/charts.js initChartCarouselIn); this one holds
+           its tallest slide's height so the page does not jump between slides.
+           Figures in the captions are [data-live-count] spans filled at boot. -->
+      <div class="chart-carousel-wrapper overview-carousel" data-carousel-root data-overview-carousel="active">
+        <button class="chart-carousel-arrow chart-carousel-arrow-prev" data-carousel-arrow="prev" aria-label="Previous chart" type="button">‹</button>
+        <div class="chart-carousel-viewport" data-carousel-viewport>
+          <div class="chart-carousel-track" data-carousel-track>
+            <div class="chart-carousel-slide">
+              <h3>Active correspondents per year, 1883–1949</h3>
+              <p class="chart-caption">A unit (a Series&nbsp;I correspondent or a Series&nbsp;II or III institution) counts as <strong>active</strong> in every year from its first folder to its last. Active units peak at <span data-live-count="activePeakCount">868</span> in <span data-live-count="activePeakYears">1928</span>; <strong>first folders</strong> peak at <span data-live-count="activeFirstPeakCount">212</span> in <span data-live-count="activeFirstPeakYear" data-live-format="year">1913</span>. The <span data-live-count="activeUndated">109</span> units with no dated folder are left out.<br><strong>Population:</strong> Series&nbsp;I correspondents and Series&nbsp;II and III institutions together. The decade chart above counts Series&nbsp;I correspondents only, so its totals will not match the first-folder line.</p>
+              <div id="chart-ov-active-lines" class="chart-frame"></div>
+            </div>
+            <div class="chart-carousel-slide">
+              <h3>Active correspondents per year, by series</h3>
+              <p class="chart-caption">The same active count, split by series: <span data-live-count="seriesI">4,145</span> Series&nbsp;I correspondents, <span data-live-count="seriesIIUnits">520</span> Series&nbsp;II and <span data-live-count="seriesIIIUnits">281</span> Series&nbsp;III institutions, less the <span data-live-count="activeUndated">109</span> undated.</p>
+              <div id="chart-ov-active-series" class="chart-frame"></div>
+            </div>
+            <div class="chart-carousel-slide">
+              <h3>New and continuing correspondents per year</h3>
+              <p class="chart-caption">Each year's active units split into <strong>new</strong> (their first folder falls in that year) and <strong>continuing</strong> (begun in an earlier year). The most new in one year: <span data-live-count="activeFirstPeakCount">212</span>, in <span data-live-count="activeFirstPeakYear" data-live-format="year">1913</span>.<br><strong>Population:</strong> as in the first slide, Series&nbsp;I correspondents and Series&nbsp;II and III institutions together. The decade chart above counts Series&nbsp;I correspondents only, so its totals will not match the new bars.</p>
+              <div id="chart-ov-active-new" class="chart-frame"></div>
+            </div>
+          </div>
+        </div>
+        <button class="chart-carousel-arrow chart-carousel-arrow-next" data-carousel-arrow="next" aria-label="Next chart" type="button">›</button>
+        <div class="chart-carousel-indicator" aria-hidden="false">
+          <div class="chart-carousel-dots" role="tablist" aria-label="Chart selector"></div>
+          <span class="chart-carousel-counter" aria-live="polite" aria-atomic="true">1 / 3</span>
+        </div>
+      </div>
+      <!-- PART 121 — Carousel C, institution type by series: three slides. The Homepage carousel's .chart-carousel-*
+           markup and mechanics (js/charts.js initChartCarouselIn); this one holds
+           its tallest slide's height so the page does not jump between slides.
+           Figures in the captions are [data-live-count] spans filled at boot. -->
+      <div class="chart-carousel-wrapper overview-carousel" data-carousel-root data-overview-carousel="types">
+        <button class="chart-carousel-arrow chart-carousel-arrow-prev" data-carousel-arrow="prev" aria-label="Previous chart" type="button">‹</button>
+        <div class="chart-carousel-viewport" data-carousel-viewport>
+          <div class="chart-carousel-track" data-carousel-track>
+            <div class="chart-carousel-slide">
+              <h3>Institution type by series</h3>
+              <p class="chart-caption">Every unit in each series by the type of its main institution, as a share of the series. Each series shows in its own colour every type that makes up 1% or more of its units with a type; its remaining types are grouped as <strong>Other types</strong>. <strong>No institution recorded</strong> (grey) is <span data-live-count="noInstitutionI">1,966</span> of the <span data-live-count="seriesI">4,145</span> Series&nbsp;I correspondents. Types and colours as on the Correspondents: Volume &amp; Timing chart.</p>
+              <div id="chart-ov-type-composition" class="chart-frame"></div>
+            </div>
+            <div class="chart-carousel-slide">
+              <h3>The ten most common types in each series</h3>
+              <p class="chart-caption">Each series' ten most common types, as a share of its units with a type: <span data-live-count="seriesITyped">2,179</span> of the <span data-live-count="seriesI">4,145</span> Series&nbsp;I correspondents, <span data-live-count="seriesIIUnits">520</span> Series&nbsp;II and <span data-live-count="seriesIIIUnits">281</span> Series&nbsp;III institutions. The <span data-live-count="noInstitutionI">1,966</span> Series&nbsp;I correspondents with no institution recorded are left out; Private / Individual (<span data-live-count="privateIndividualI">39</span>) counts as a type.</p>
+              <div id="chart-ov-type-top10" class="chart-frame"></div>
+            </div>
+            <div class="chart-carousel-slide">
+              <h3>Twenty institution types across the three series</h3>
+              <p class="chart-caption">The 20 types with the highest mean share across the three series. Each cell gives the number of units; its shading is the type's share of that series' units with a type, so the three columns compare despite their different sizes.</p>
+              <div id="chart-ov-type-grid" class="chart-frame"></div>
+            </div>
+            <!-- PART 290 — the researcher's pick (T5): who historians can trace, by group (js/charts.js renderVisibility) -->
+            <div class="chart-carousel-slide">
+              <h3>Who historians can trace, by group</h3>
+              <p class="chart-caption" id="ov-visibility-caption">Each bar is one group of people on the Individuals tab: the share with a Wikipedia article, a link to an archive or finding aid for their own papers, both, or neither.</p>
+              <div id="chart-ov-visibility" class="chart-frame"></div>
+            </div>
+          </div>
+        </div>
+        <button class="chart-carousel-arrow chart-carousel-arrow-next" data-carousel-arrow="next" aria-label="Next chart" type="button">›</button>
+        <div class="chart-carousel-indicator" aria-hidden="false">
+          <div class="chart-carousel-dots" role="tablist" aria-label="Chart selector"></div>
+          <span class="chart-carousel-counter" aria-live="polite" aria-atomic="true">1 / 3</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CORRESPONDENTS: VOLUME & TIMING (id / route "network") ============ -->
+  <section id="network" class="tab-section" aria-labelledby="network-title">
+    <h2 class="tab-page-title" id="network-title">Correspondents: Volume &amp; Timing</h2>
+    <div class="tab-explainer" data-explainer="network"></div>
+    <div id="network-app" class="star-app">
+      <div class="placeholder-frame">Loading correspondents…</div>
+    </div>
+  </section>
+
+  <!-- ================= INDIVIDUALS ================= -->
+  <section id="individuals" class="tab-section" aria-labelledby="individuals-title">
+    <h2 class="tab-page-title" id="individuals-title">Individuals</h2>
+    <div class="tab-explainer" data-explainer="individuals"></div>
+    <div id="individuals-app" class="table-app">
+      <!-- Filled by js/correspondents.js -->
+    </div>
+  </section>
+
+  <!-- ================= INSTITUTIONS ================= -->
+  <section id="institutions" class="tab-section" aria-labelledby="institutions-title">
+    <h2 class="tab-page-title" id="institutions-title">Institutions</h2>
+    <div class="tab-explainer" data-explainer="institutions"></div>
+    <div id="institutions-app" class="table-app">
+      <!-- Filled by js/institutions.js -->
+    </div>
+  </section>
+
+  <!-- ================= CLUSTERS ================= -->
+  <!-- PART 71 — Analytical Clusters lifted from Overview to its own tab.
+       Route: #clusters. Tab init: MD.tabInit.clusters in js/charts.js calls
+       renderClusterCarousel, which mounts into #clusters-section unchanged
+       (same DOM id + heading id it used on the Homepage). content.json has
+       no `clusters` entry in tabExplainers yet, so populateExplainers finds
+       no wrap-target and no-ops on this tab; the researcher can add
+       tabExplainers.clusters copy in a later PART. -->
+  <section id="clusters" class="tab-section" aria-labelledby="clusters-title">
+    <h2 class="tab-page-title" id="clusters-title">Clusters</h2>
+    <div class="tab-explainer" data-explainer="clusters"></div>
+    <section class="clusters-section" id="clusters-section" aria-labelledby="clusters-section-title">
+      <!-- Populated by js/charts.js renderClusterCarousel(data). -->
+    </section>
+  </section>
+
+  <!-- ================= GEOGRAPHY ================= -->
+  <section id="geography" class="tab-section" aria-labelledby="geography-title">
+    <h2 class="tab-page-title" id="geography-title">Geography</h2>
+    <div class="tab-explainer" data-explainer="geography"></div>
+    <nav class="subtab-nav" aria-label="Geography views">
+      <a href="#geography/diffusion"    class="subtab-link" data-subview="diffusion">Correspondence diffusion</a>
+      <a href="#geography/institutions" class="subtab-link" data-subview="institutions">Institutions</a>
+      <a href="#geography/census"       class="subtab-link" data-subview="census">Correspondents census</a>
+    </nav>
+    <div id="geography-diffusion" class="subtab-panel"></div>
+    <div id="geography-institutions" class="subtab-panel parchment-map">
+      <div id="geography-app">
+        <div class="placeholder-frame">Geography map renders here.</div>
+      </div>
+    </div>
+    <div id="geography-census"    class="subtab-panel"></div>
+  </section>
+
+  <!-- ================= ABOUT ================= -->
+  <section id="about" class="tab-section" aria-labelledby="about-title">
+    <div class="prose-block">
+      <h2 id="about-title">About</h2>
+
+      <h3>The project</h3>
+      <p>
+        <em>The Meyerian Diaspora</em> is a doctoral dissertation on Adolf Meyer's influence on twentieth-century psychiatry. Meyer (1866–1950), Swiss-American psychiatrist and founding director of the Henry Phipps Psychiatric Clinic at Johns Hopkins (1913–1941), trained generations of psychiatrists, corresponded, over more than half a century, with thousands of clinicians, scientists and reformers, chiefly in North America and Europe, and shaped the institutional contours of the field through editorial, advisory, and policy roles. This dashboard is the evidentiary supplement to the written dissertation: a citable, public-facing prosopography of his network.
+      </p>
+
+      <h3>Sources</h3>
+      <p>
+        The primary archival source is the <strong>Adolf Meyer Collection</strong> at the Alan Mason Chesney Medical Archives, Johns Hopkins University. The prosopography draws from Series&nbsp;I, <em>Correspondence with individuals and related material</em> (<span data-live-count="seriesI">4,145</span> correspondents); Series&nbsp;II, <em>Correspondence with societies and other organizations</em> (<span data-live-count="seriesIIUnits">520</span> institutions); and Series&nbsp;III, <em>Corporate correspondence</em> (<span data-live-count="seriesIIIUnits">281</span> institutions). The Phipps cohort comes from the researcher's cohort roster (the cohort master database), matched to the Series&nbsp;I records.
+      </p>
+
+      <h3>Methodology: who counts as a correspondent</h3>
+      <p>
+        The dashboard distinguishes <strong>Series&nbsp;I correspondents</strong> from <strong>individuals in institutions</strong> (formerly &ldquo;inferred correspondents&rdquo;). Series&nbsp;I correspondents (<span data-live-count="seriesI">4,145</span> individuals) have their own folder in the individual-correspondence series; their folder counts show how much of their correspondence was kept. Individuals in institutions (<span data-live-count="inferredKC">233</span>) are named figures whose Meyer correspondence was filed institutionally — within Series&nbsp;II or Series&nbsp;III folders organized by topic or institution rather than by correspondent name. Per the Adolf Meyer Collection's finding-aid conventions, named individuals listed in folder descriptions of an institutional unit are direct correspondents whose letters concerned that institution's work.
+      </p>
+      <p>
+        <strong>A worked example.</strong> Albert Einstein has no dedicated Series&nbsp;I folder, but appears as the named correspondent in the single folder of II/226 (Emergency Committee of Atomic Scientists, 1946–1947). The dashboard shows him as an individual in institutions — a real letter exchange exists, but it is filed under the institutional context that occasioned it. The same is true for John&nbsp;H. Wigmore (the Committee on Graduate Studies in France, 1917), Charles&nbsp;J. Bonaparte (the Baltimore Reform League, 1916) and Katharine&nbsp;F. Lenroot (the Association for Research on the Family, 1939–1940): <span data-live-count="inferredKC">233</span> individuals in institutions in all.
+      </p>
+      <p>
+        <strong>An important caveat.</strong> The <span data-live-count="inferredKC">233</span> individuals in institutions are themselves a curated subset of the named figures in Series&nbsp;II/III folder descriptions — the prosopography's compiler chose only the most prominent or recurring people named in each institution's folders. A complete folder-by-folder extraction would yield substantially more names. The dashboard therefore does not claim person-level coverage of Series&nbsp;II/III: beyond the names the prosopography highlighted as institutionally important, it adds only the co-named correspondents described below. For Series&nbsp;I correspondents the dashboard counts the folders under their name. For individuals in institutions, the Correspondents chart counts the folders that name them (Clifford W. Beers is named in <span data-live-count="beersNamedFolders">198</span>), shown in its tooltip and details panel but never as distance from Meyer; the Individuals table shows 1 for each of them.
+      </p>
+      <p>
+        The Individuals tab also includes <span data-live-count="cohortOnly">66</span> roster-only members of the Phipps cohort, from the researcher's cohort master database, who have no correspondence of their own in the finding aid. They are included because their time at the Phipps Clinic under Meyer is itself evidence of network membership, even where no letters of theirs are filed. It also lists <span data-live-count="extendedNew">1,367</span> co-named correspondents: people named beside another correspondent in a folder's description, or among a folder's enclosures, who have no record of their own otherwise.
+      </p>
+      <p>
+        <strong>A note on folder count as a measure.</strong> The <em>Correspondents: Volume &amp; Timing</em> tab places each Series&nbsp;I correspondent, and in its other views each Series&nbsp;II and III institution, by the number of folders the finding aid holds for them. Folder count measures how much correspondence was kept and filed under a person's name. It is not a measure of their importance to Meyer, and it says nothing about ties between correspondents, which the finding aid does not record. Individuals in institutions have no folders of their own. They appear only in the chart's optional outer band, without a line to Meyer.
+      </p>
+
+      <h3 id="about-clusters">Analytical clusters: how membership is determined</h3>
+      <div id="cluster-methodology">
+        <p class="small-note">Cluster methodology loads from <code>content.json</code>. If you are reading this, JavaScript has not yet populated this section.</p>
+      </div>
+
+      <h3 id="sig-metric">How &ldquo;Most Extensively Documented Correspondents&rdquo; is computed</h3>
+      <p>
+        The Clusters tab's card <em>Most Extensively Documented Correspondents</em> ranks the people in Meyer's network by how thoroughly <strong>this prosopography</strong> documents them &mdash; a measure of <strong>evidentiary depth, not of historical fame</strong>.
+      </p>
+      <p>
+        A correspondent must carry a <strong>Wikipedia link</strong> to enter the ranking at all; this is a hard gate, and everyone without one &mdash; together with all institutions &mdash; is excluded. Among eligible people, a documentation score is built from three signals: <strong>+1</strong> for the Wikipedia link itself, <strong>+1</strong> for a link to an archive that holds their papers, and <strong>up to +2</strong> for the length of substantive biographical notes on the record (internal correction- and audit-trail lines are stripped first, so they cannot pad the score). The maximum score is 4, and the card shows the <strong>top 30</strong>; at present the 30th-ranked correspondent scores <strong><span data-live-count="sig30thScore">2.676</span></strong>.
+      </p>
+      <p>
+        The pool spans Series&nbsp;I correspondents, individuals in institutions and co-named correspondents: <strong><span data-live-count="sigEligible">701</span></strong> of their records carry a Wikipedia link and are therefore eligible (institutions and roster-only members are not ranked). For individuals in institutions the note points read the short label the prosopography records for the basis of their significance, not a note; co-named correspondents have no note or archive link recorded, so they score at most 1.
+      </p>
+      <p>
+        Because the metric rewards documentation rather than fame, a less famous but exhaustively documented figure can outrank a household name. <strong>Jacques Loeb</strong> ranks first &mdash; with a Wikipedia article, an archive link and a long biographical note &mdash; whereas <strong>Albert Einstein</strong>, though <em>eligible</em> (he carries a Wikipedia link), ranks well outside the top 30 (rank <span data-live-count="sigEinsteinRank">179</span>) because his documentation <em>within the Meyer corpus</em> is comparatively thin. The card is a window onto where the prosopography's evidentiary work is deepest, not a leaderboard of importance.
+      </p>
+
+      <h3>Disambiguation example: the three Davenports</h3>
+      <p>
+        The original prosopography's list of the people named in institutions' folders had wrongly mapped <strong>Charles&nbsp;B. Davenport</strong> (the Cold Spring Harbor eugenicist, who has no Series&nbsp;I unit of his own) to two unrelated Series&nbsp;I records: I/843 (Anna&nbsp;K. Davenport) and I/844 (Isabel Davenport), both real psychiatrists at their own institutions. A separate person, <strong>William&nbsp;H. Davenport</strong> (Baltimore civic reformer), had also been mismapped to I/844. This project separated the records: I/843 and I/844 keep only their own correspondence with Meyer, and Charles&nbsp;B. and William&nbsp;H. Davenport now appear as co-named correspondents, named in other people's folders. The disambiguation illustrates the prosopography's general approach to source-data ambiguity.
+      </p>
+
+      <h3>Geographic conventions</h3>
+      <p>
+        The Geography tab keeps the sources' country labels even where they differ from modern political geography: Twillingate appears under “Newfoundland”, and Moscow, Leningrad (St. Petersburg) and Kharkov under “U.S.S.R.”, with coordinates resolved to their modern locations. This convention reflects the historicity of the source rather than relabelling places to present-day borders.
+      </p>
+
+      <h3>Known data quality issues</h3>
+      <ul>
+        <li><strong>Tooth, Geoffrey (I/3846)</strong>: the prosopography placed him in London, Ontario; the finding aid gives only “London and other addresses”. The researcher has confirmed London, England, and the dashboard shows him there.</li>
+        <li><strong>Phipps Clinic disambiguation</strong>: the Phipps Clinic appears as two institutions. One is the main institution of <span data-live-count="phippsHospitalAffiliates">102</span> Series&nbsp;I correspondents, “Johns Hopkins Hospital, Henry Phipps Psychiatric Clinic”. The other is the finding aid's own Series&nbsp;III file, III/21 (“Johns Hopkins University School of Medicine, The Henry Phipps Psychiatric Clinic”, <span data-live-count="iii21Folders">219</span> folders). Both are kept apart from the Johns Hopkins Hospital.</li>
+        <li><strong>Phipps cohort coverage</strong>: the Phipps cohort is the researcher's cohort master database, <span data-live-count="clusterMembers_phipps_cohort">327</span> people (<span data-live-count="cohortMasterRows">330</span> rows, less Adolf Meyer, Henry M. Hurd and John C. Whitehorn, none of whom Meyer trained). Of these, <span data-live-count="phippsCohortWithV5">261</span> have correspondence of their own in the finding aid and <span data-live-count="phippsCohortOnly">66</span> are roster-only (no correspondence of their own in the finding aid). <span data-live-count="phippsDirectoryOnly">58</span> are directory-only claimants, whose Phipps time rests on their own APA directory entry rather than on the Hopkins reports.</li>
+        <li><strong>Wikipedia coverage</strong>: <strong><span data-live-count="wikiFileRows">906</span> of <span data-live-count="allSeriesArchivalUnits">4,960</span> rows (<span data-live-count="wikiFileRowsPct">18.3%</span>)</strong> carry a Wikipedia link, each checked by hand against the person (completed May 2026). <strong><span data-live-count="archiveFileRows">272</span> rows also carry a link to an archive that holds the person's papers.</strong> Series&nbsp;I correspondents with ten or more folders and no Wikipedia link are flagged in the Individuals table with a <span class="wiki-gap-flag">?</span> icon to show the remaining gaps. Before that check, 159 of 4,533 rows (3.5%) had one — a <span data-live-count="wikiCoverageGain">5.2×</span> coverage increase. The source list is curatorial, not exhaustive, and contributions are welcome.</li>
+        <li><strong>Phipps cohort membership</strong>: membership on every tab comes from the researcher's cohort roster. The early Wikipedia-derived Phipps tags and the 143-row candidate list are no longer used, except by the Overview's top-ten chart, whose gold bars still read the old tag (it agrees with the roster for all ten).</li>
+        <li><strong>Geocoding</strong>: <span data-live-count="geoPlotted">1,832</span> of the <span data-live-count="institutions">2,008</span> institutions (<span data-live-count="geoPlottedPct">91%</span>) are on the Institutions map. <span data-live-count="geoNoCity">175</span> have no city recorded, only a state or a country or nothing, and <span data-live-count="geoUnplaced">1</span> could not be placed; they are in the tables and charts but not on the map, since plotting them at a country's centre would suggest a precision the sources do not have.</li>
+      </ul>
+
+      <h3>Data downloads</h3>
+      <p>The data files underlying the dashboard. The files whose names end in “_v5” are built from the researcher's prosopography spreadsheet (version 5); the others are the finding aid's own text or the project's own files.</p>
+      <ul class="data-links">
+        <li><a href="data/meyer_all_series_v5.json" download>meyer_all_series_v5.json</a> — <span data-live-count="allSeriesArchivalUnits">4,960</span> rows (Series I + II + III)</li>
+        <li><a href="data/v5_added_records.json" download>v5_added_records.json</a> — <span data-live-count="v5AddedRecords">7</span> Series I units the finding aid has and the spreadsheet lacks, copied by hand from the finding aid and added at load</li>
+        <li><a href="data/meyer_institutions_v5.json" download>meyer_institutions_v5.json</a> — <span data-live-count="institutions">2,008</span> institutions, gathered from the records (the file holds one more, merged at load)</li>
+        <li><a href="data/meyer_keycontacts_v5.json" download>meyer_keycontacts_v5.json</a> — <span data-live-count="keycontacts">252</span> records of people named in institutions' folders (the <span data-live-count="inferredKC">233</span> individuals in institutions, once records of people listed under another record are set aside)</li>
+        <li><a href="data/meyer_phipps_inventory_v5.json" download>meyer_phipps_inventory_v5.json</a> — <span data-live-count="phippsInventory">143</span> rows: an early list of Phipps candidates, superseded by the cohort roster</li>
+        <li><a href="data/geocode_lookup.csv" download>geocode_lookup.csv</a> — <span data-live-count="geocodeLookup">1,004</span> rows (city, state and country → latitude and longitude)</li>
+        <li><a href="data/meyer_extended_correspondents_v5.json" download>meyer_extended_correspondents_v5.json</a> — the co-named correspondents: people named beside another correspondent in a folder's description or among its enclosures</li>
+        <li><a href="data/meyer_cohort_master_roster_v5.json" download>meyer_cohort_master_roster_v5.json</a> — the Phipps cohort roster as first built from the spreadsheet</li>
+        <li><a href="data/cohort_roster_from_master.json" download>cohort_roster_from_master.json</a> — what the researcher's cohort master database adds to that roster (each member's Phipps years, and the members it lacked), for <span data-live-count="clusterMembers_phipps_cohort">327</span> people in all</li>
+        <li><a href="data/series23_folder_links.json" download>series23_folder_links.json</a> — the finding-aid folders that name each individual in institutions</li>
+        <li><a href="data/series1_findingaid.txt" download>series1_findingaid.txt</a>, <a href="data/series2_findingaid.txt" download>series2_findingaid.txt</a>, <a href="data/series3_findingaid.txt" download>series3_findingaid.txt</a> — the text of the finding aid, Series I, II and III</li>
+        <li><a href="data/content.json" download>content.json</a> — long-form copy (tab explainers, tooltip definitions)</li>
+      </ul>
+      <p class="small-note">Earlier CSV files (<code>nodes.csv</code>, <code>edges.csv</code>, <code>affiliations.csv</code>, <code>key_contacts.csv</code>) remain in the <code>data/</code> folder as a historical archive; the dashboard no longer loads them.</p>
+
+      <h3>Citation</h3>
+      <p class="citation-block">
+        Myrick, Alex. 2026. <em>The Meyer Correspondence Network: An Interactive Prosopography</em>. Version 1.0.
+        <!-- PART 298 (list 1 #33): the address is held until the researcher supplies it (was https://[username].github.io/meyerian-diaspora) -->
+      </p>
+      <p class="small-note">
+        This project may be archived to Zenodo in a future revision to provide a stable, version-pinned DOI for long-term citation. If and when a DOI is registered, the citation above will be updated to include it. Readers wishing to cite a specific state of the data should record the access date.
+      </p>
+
+      <!-- PART 298 (list 1 #33): hidden until the researcher supplies the text -->
+      <h3 hidden>Acknowledgements</h3>
+      <p hidden class="placeholder-text" style="background: #fff8d8; border-left: 4px solid #b8893a; padding: 12px 14px;"><strong>TODO — author to provide:</strong> Acknowledgments text (archive staff at the Alan Mason Chesney Medical Archives, dissertation advisors, funders, contributors to the Phipps Roster verification effort, and any other parties to credit). Replace this block when ready.</p>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div style="max-width: var(--max-w); margin: 0 auto; padding: 0 var(--gutter);">
+    <em>The Meyer Correspondence Network: An Interactive Prosopography</em>. Built by Alex Myrick with Claude Code (Anthropic) as build assistant. Companion to <em>Phipps Staff Roster, 1893–1941</em> and <em>Phipps Staff Conferences</em>.
+  </div>
+</footer>
+
+<!-- v5 build-date constant: surfaces in the header "Last built" field -->
+<script>window.MD_BUILD_DATE = "23 October 2026";</script>
+
+<!-- Third-party libs (CDN) -->
+<script src="https://unpkg.com/papaparse@5.4.1/papaparse.min.js"></script>
+<!-- PART 294 (L-3): d3 loads with js/network.js, the only code that uses it (js/app.js LAZY_TAB_SCRIPTS) -->
+<script src="https://unpkg.com/plotly.js-dist-min@2.35.2/plotly.min.js"></script>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+        integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+<!-- deck.gl 8.9.35 — GPU-drawn scatter/path layers over the parchment
+     basemap. Loaded here (part-63) so js/geography.js can render its
+     2,009 institution markers through a ScatterplotLayer via
+     MD.map.attachDeckOverlay (js/map_common.js), the same path the
+     census map has used since part-27. Must load BEFORE
+     js/map_common.js's callers. -->
+<script src="https://unpkg.com/deck.gl@8.9.35/dist.min.js"></script>
+
+<!-- Stage B.1 build: cache-busting query strings force browser reload of all JS -->
+<script src="js/utils.js?v=20261101-part312"></script>
+<script src="js/same_person.js?v=20261101-part312"></script>   <!-- PART 204: one index of the records that are the same person (task 9) -->
+<!-- map_common.js defines MD.map.addPositronTiles, used by both
+     institutions.js (mini-map) and geography.js (Institutions sub-view
+     full map). Must load before either. -->
+<script src="js/map_common.js?v=20261101-part312"></script>
+<!-- PART 141 — the cluster wall under each cluster's rolodex (Clusters tab) -->
+<script src="js/cluster_wall.js?v=20261101-part312"></script>
+<script src="js/passport_wear.js?v=20261101-part312"></script>   <!-- PART 166–167: the aged passport sheet -->
+<script src="js/passport_stamps.js?v=20261101-part312"></script>   <!-- PART 170–171: the cluster stamps -->
+<script src="js/second_generation.js?v=20261101-part312"></script>   <!-- PART 189: second-generation trainees -->
+<script src="js/g2_lineage_views.js?v=20261101-part312"></script>   <!-- PART 285: the 2nd Generation Lineage's lineage panel -->
+<script src="js/pre_hopkins.js?v=20261101-part312"></script>   <!-- PART 256: pre-Hopkins staff and trainees -->
+<script src="js/meyer_passport.js?v=20261101-part312"></script>   <!-- PART 307: the Meyer slide's passport paper -->
+<script src="js/charts.js?v=20261101-part312"></script>
+<script src="js/person_drawer.js?v=20261101-part312"></script>   <!-- PART 196: the shared person drawer (task 19 preview) -->
+<script src="js/correspondents.js?v=20261101-part312"></script>
+<script src="js/institutions.js?v=20261101-part312"></script>
+<script src="js/geography.js?v=20261101-part312"></script>
+<script src="js/geo_subviews.js?v=20261101-part312"></script>
+<!-- PART 120 — js/network.js is fetched when the Correspondents: Volume & Timing
+     tab is first opened (js/app.js, LAZY_TAB_SCRIPTS); the band builder it
+     shares with app.js's boot-time counts loads here. -->
+<script src="js/series23_band.js?v=20261101-part312"></script>
+<!-- PART 121 — institution types, their colours and the population rules, shared by
+     the Overview carousels (js/charts.js) and the Correspondents chart. -->
+<script src="js/institution_types.js?v=20261101-part312"></script>
+<script src="js/app.js?v=20261101-part312"></script>
+
+<script>
+/* Header-hero collapse on scroll. Applies to every tab. Once the
+   viewport has scrolled past ~100 px (below the hero's own bottom
+   edge), body gets .is-condensed and the CSS at the top of the file
+   shrinks the hero to a compact bar (~32 px tall vs 227 expanded).
+   The scroll listener re-runs MD.setGeoMapHeight at once and again when
+   the header has finished resizing, so the Geography sub-view's
+   --geo-map-h picks up the recovered pixels. */
+(function () {
+  const THRESH = 100;
+  let condensed = false;
+  function apply() {
+    const shouldCondense = window.scrollY > THRESH;
+    if (shouldCondense === condensed) return;
+    condensed = shouldCondense;
+    document.body.classList.toggle('is-condensed', shouldCondense);
+    if (window.MD && typeof MD.setGeoMapHeight === 'function') MD.setGeoMapHeight();
+  }
+  // PART 131 — DRIFT_WATCH §H1b. Measure again when the header's padding
+  // transition has finished: the call above runs while the header is still
+  // mid-way (on its own the maps stopped short of the window after collapsing
+  // and ran below it after expanding). The call above has to stay: without it
+  // the page shortens while the header shrinks, the browser pulls the scroll
+  // back under the threshold, and the header flips back open.
+  const inner = document.querySelector('.header-hero-inner');
+  if (inner) inner.addEventListener('transitionend', e => {
+    if (e.target === inner && e.propertyName === 'padding-top' && window.MD && typeof MD.setGeoMapHeight === 'function') MD.setGeoMapHeight();
+  });
+  window.addEventListener('scroll', apply, { passive: true });
+  window.addEventListener('resize', apply);
+  document.addEventListener('DOMContentLoaded', apply);
+})();
+</script>
+
+</body>
+</html>

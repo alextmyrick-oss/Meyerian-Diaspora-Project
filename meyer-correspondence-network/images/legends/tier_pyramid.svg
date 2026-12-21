@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1704" height="894" viewBox="0 0 1704 894"
+     font-family="'American Typewriter', 'Courier New', Georgia, serif">
+<text x="46" y="60" font-size="34" font-weight="700" fill="#003071" letter-spacing="0.4">Problematic Figures — Severity Framework</text>
+<text x="46" y="97" font-size="21" fill="#3b352b">A single axis governs placement: magnitude of harm multiplied by number of people reached.</text>
+<polygon points="164.0,656 676.0,656 740.0,788 100.0,788" fill="#4A6C89" stroke="#3E3324" stroke-width="1.5" stroke-linejoin="miter"/>
+<polygon points="228.0,524 612.0,524 676.0,656 164.0,656" fill="#6A6660" stroke="#3E3324" stroke-width="1.5" stroke-linejoin="miter"/>
+<polygon points="292.0,392 548.0,392 612.0,524 228.0,524" fill="#B88840" stroke="#3E3324" stroke-width="1.5" stroke-linejoin="miter"/>
+<polygon points="356.0,260 484.0,260 548.0,392 292.0,392" fill="#C77D40" stroke="#3E3324" stroke-width="1.5" stroke-linejoin="miter"/>
+<polygon points="420.0,128 420.0,128 484.0,260 356.0,260" fill="#A62E35" stroke="#3E3324" stroke-width="1.5" stroke-linejoin="miter"/>
+<text x="503" y="165" font-size="28" font-weight="700" fill="#003071" letter-spacing="1.5">A · EXTERMINATION</text>
+<text x="503" y="203" font-size="28" fill="#003071">Designed or administered policy whose intended outcome was</text>
+<text x="503" y="235" font-size="28" fill="#003071">the death of a class of people.</text>
+<text data-tier-count="A" x="1470" y="200" font-size="22" fill="#3b352b" text-anchor="end">1 figure</text>
+<circle cx="1560" cy="194" r="58" fill="none" stroke="#A62E35" stroke-width="5"/>
+<text x="1560" y="213" font-size="54" font-weight="700" fill="#6a1a1a" text-anchor="middle">A</text>
+<text x="567" y="297" font-size="28" font-weight="700" fill="#003071" letter-spacing="1.5">B · COERCION AT SCALE</text>
+<text x="567" y="335" font-size="28" fill="#003071">Compulsory intervention enacted upon populations,</text>
+<text x="567" y="367" font-size="28" fill="#003071">without exterminatory intent.</text>
+<text data-tier-count="B" x="1470" y="332" font-size="22" fill="#3b352b" text-anchor="end">8 figures</text>
+<circle cx="1560" cy="326" r="58" fill="none" stroke="#C77D40" stroke-width="5"/>
+<text x="1560" y="345" font-size="54" font-weight="700" fill="#5a2e08" text-anchor="middle">B</text>
+<text x="631" y="429" font-size="28" font-weight="700" fill="#003071" letter-spacing="1.5">C · HARM IN CARE</text>
+<text x="631" y="467" font-size="28" fill="#003071">Practitioners who killed or permanently damaged</text>
+<text x="631" y="499" font-size="28" fill="#003071">patients in their care.</text>
+<text data-tier-count="C" x="1470" y="464" font-size="22" fill="#3b352b" text-anchor="end">16 figures</text>
+<circle cx="1560" cy="458" r="58" fill="none" stroke="#B88840" stroke-width="5"/>
+<text x="1560" y="477" font-size="54" font-weight="700" fill="#4a3a08" text-anchor="middle">C</text>
+<text x="695" y="561" font-size="28" font-weight="700" fill="#003071" letter-spacing="1.5">D · ADVOCACY AND THEORY</text>
+<text x="695" y="599" font-size="28" fill="#003071">Published or institutional work that shaped</text>
+<text x="695" y="631" font-size="28" fill="#003071">harmful practice at one remove.</text>
+<text data-tier-count="D" x="1470" y="596" font-size="22" fill="#3b352b" text-anchor="end">36 figures</text>
+<circle cx="1560" cy="590" r="58" fill="none" stroke="#6A6660" stroke-width="5"/>
+<text x="1560" y="609" font-size="54" font-weight="700" fill="#3e3a35" text-anchor="middle">D</text>
+<text x="759" y="693" font-size="28" font-weight="700" fill="#003071" letter-spacing="1.5">E · ASSOCIATION AND ADJACENCY</text>
+<text x="759" y="731" font-size="28" fill="#003071">Membership, endorsement, or proximity</text>
+<text x="759" y="763" font-size="28" fill="#003071">without direct participation.</text>
+<text data-tier-count="E" x="1470" y="728" font-size="22" fill="#3b352b" text-anchor="end">10 figures</text>
+<circle cx="1560" cy="722" r="58" fill="none" stroke="#4A6C89" stroke-width="5"/>
+<text x="1560" y="741" font-size="54" font-weight="700" fill="#22394f" text-anchor="middle">E</text>
+<line x1="46" y1="824" x2="1658" y2="824" stroke="#9c8c6c" stroke-width="1"/>
+<text x="46" y="861" font-size="19" fill="#3b352b">Nothing else moves a record — not movement membership, not motive, not profession.</text>
+<text x="1658" y="861" font-size="18" font-weight="700" fill="#003071" letter-spacing="2" text-anchor="end">THE CORRESPONDENCE NETWORK OF ADOLF MEYER, 1883–1949</text>
+</svg>

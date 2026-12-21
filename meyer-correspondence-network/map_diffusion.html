@@ -1,0 +1,696 @@
+<!doctype html>
+<html lang="en">
+<head>
+<link rel="icon" href="data:,">   <!-- PART 276: no favicon request (it 404ed on every load) -->
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">   <!-- J-9 (D2): with the legend collapsed under 600 px -->
+<title>The Meyer Correspondence Network — Correspondence diffusion</title>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<link rel="stylesheet" href="css/parchment-map.css?v=20261101-part312">
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="https://unpkg.com/deck.gl@8.9.35/dist.min.js"></script>
+<script src="js/map_common.js?v=20261101-part312"></script>
+<style>
+  html, body { margin: 0; height: 100%; font-family: system-ui, -apple-system, sans-serif; background: #fae9d3; }
+  /* Parchment ocean + tile filter live in css/parchment-map.css, scoped
+     under .parchment-map so other Leaflet maps on the site (institutions
+     map, mini-map) can share the layout code without inheriting the
+     filter. The #map-wrap gets the class below. */
+  /* Full-bleed map fills the viewport. All chrome floats on top. */
+  #map-wrap { position: fixed; inset: 0; }
+  #map { width: 100%; height: 100%; }
+  #deck-overlay { position: absolute; top: 0; left: 0; width: 100%; height: 100%; pointer-events: none; z-index: 500; }
+
+  /* Aged-map palette:
+       ink text        #3B2A1D
+       body sepia      #5A4128 (headings / de-emphasised)
+       parchment       rgba(245, 232, 210, 0.94)
+       ink title bar   #3B2A1D
+       accent ink red  #7A2818 (hub border, hover)
+  */
+  /* Title overlay, top-left, no bar. */
+  #title-overlay {
+    position: absolute; top: 10px; left: 60px; z-index: 600;
+    background: rgba(59, 42, 29, 0.92); color: #f4ecd8;
+    padding: 8px 14px; border-radius: 4px; box-shadow: 0 1px 6px rgba(0,0,0,0.2);
+    pointer-events: none; max-width: 46vw;
+  }
+  #title-overlay h1 { font-size: 16px; margin: 0; font-weight: 500; letter-spacing: 0.5px; font-family: Georgia, serif; }
+  #title-overlay p { margin: 3px 0 0; font-size: 11px; opacity: 0.85; }
+
+  /* Hub readout — sits below the title. */
+  #hub-readout {
+    position: absolute; top: 74px; left: 60px; z-index: 600;
+    background: rgba(245, 232, 210, 0.96); padding: 6px 10px; border-radius: 3px;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.12); border-left: 3px solid #002D72;
+    pointer-events: none; min-width: 180px; color: #3B2A1D;
+  }
+
+  #legend {
+    position: absolute; top: 10px; right: 10px; background: rgba(245, 232, 210, 0.94);
+    padding: 12px 14px; border-radius: 4px; box-shadow: 0 1px 6px rgba(0,0,0,0.18);
+    font-size: 11px; max-width: 320px; z-index: 600; line-height: 1.4;
+    max-height: calc(100vh - 110px); overflow-y: auto;
+    color: #3B2A1D; backdrop-filter: blur(2px);
+  }
+  #legend h2, #legend h3 { font-size: 11px; margin: 0 0 6px; font-weight: 700; letter-spacing: 0.5px; text-transform: uppercase; color: #5A4128; }   /* J-9 (D18): the title is an h2 */
+  #legend h3.sub { margin-top: 10px; }
+  .legend-bullet { margin-bottom: 4px; }
+  .legend-note { font-size: 10px; color: #7A6248; margin-top: 6px; }
+
+  /* Controls float over the map on a translucent strip at the bottom. */
+  #controls {
+    position: absolute; bottom: 10px; left: 60px; right: 10px;
+    background: rgba(245, 232, 210, 0.92); padding: 8px 14px; border-radius: 4px;
+    box-shadow: 0 1px 6px rgba(0,0,0,0.18); z-index: 600;
+    display: flex; align-items: center; gap: 12px; font-size: 12px;
+    font-family: monospace;
+    color: #3B2A1D; backdrop-filter: blur(2px);
+  }
+  #controls button {
+    background: #3B2A1D; color: #f4ecd8; border: none; border-radius: 3px;
+    padding: 6px 12px; font-size: 12px; cursor: pointer; min-width: 50px;
+  }
+  #controls button:hover { background: #5A4128; }
+  #year-slider { flex: 1; min-width: 200px; }
+  #year-display { min-width: 60px; font-weight: bold; font-size: 14px; color: #3B2A1D; }
+  #speed { width: 100px; }
+  #speed-display { min-width: 70px; color: #6B5843; }
+  #arc-count-display { min-width: 100px; text-align: right; color: #3B2A1D; font-weight: bold; }
+  #fps-display { min-width: 60px; color: #7A6248; }
+  .control-label { color: #6B5843; font-size: 10px; text-transform: uppercase; letter-spacing: 0.5px; }
+  /* PART 296 — up to a tablet's width the controls wrap rather than run past the bar (the arc count reached 805 px at 768) */
+  @media (max-width: 900px) {
+    #controls { flex-wrap: wrap; row-gap: 6px; }
+  }
+  /* J-9 (D2) — on a narrow screen the controls wrap, and the title and readout give the legend room */
+  @media (max-width: 600px) {
+    #controls { left: 10px; flex-wrap: wrap; gap: 6px 10px; }
+    #year-slider { min-width: 120px; }
+    #title-overlay { max-width: calc(100vw - 80px); }
+    #legend { top: auto; bottom: 130px; max-width: calc(100vw - 20px); max-height: calc(100vh - 260px); }
+  }
+</style>
+</head>
+<body>
+<main id="map-wrap" class="parchment-map">   <!-- J-9 (D18): the page's main landmark -->
+  <div id="map"></div>
+  <div id="title-overlay">
+    <h1>The Meyer Correspondence Network — Correspondence diffusion</h1>
+    <p>One arc per folder. Destination follows Meyer: Zurich → Kankakee → Worcester → New York → Baltimore.</p>
+  </div>
+  <div id="hub-readout">…</div>
+  <div id="legend"></div>
+  <div id="controls">
+    <button id="play" title="Play/Pause" aria-label="Play/Pause">▶</button>
+    <span class="control-label">year</span>
+    <input type="range" id="year-slider" aria-label="Year" min="1883" max="1967" step="1" value="1883">
+    <span id="year-display">1883</span>
+    <span class="control-label">speed</span>
+    <input type="range" id="speed" aria-label="Speed" min="1" max="10" step="0.5" value="3">
+    <span id="speed-display">3.0 yrs/s</span>
+    <span id="arc-count-display">0 arcs</span>
+    <span id="fps-display" hidden>-- fps</span>
+  </div>
+</main>
+<script>
+const YEAR_MIN = 1883, YEAR_MAX = 1967;
+// List 1 #32 (K-12): the frame-rate meter, the zero-length counts and their notes show only with ?debug.
+const DEBUG = new URLSearchParams(location.search).has('debug');
+// Palette pulled from js/map_common.js so any future map can share it.
+const _PAL           = MD.map.PARCHMENT_PALETTE;
+const ARC_COLOR      = _PAL.ARC;
+const ORIGIN_FILL    = _PAL.ORIGIN_FILL;
+const ORIGIN_STROKE  = _PAL.ORIGIN_STROKE;
+// Meyer hub: site yellow (--gold #F0B323 = rgb(240,179,35)) with a
+// navy ring (--jhu / site navy #002D72 = rgb(0,45,114)). Overrides the
+// module's default HUB / HUB_STROKE for this map only.
+const HUB_COLOR      = [240, 179,  35, 240];
+const HUB_STROKE     = [  0,  45, 114, 255];
+
+// Meyer's residence segments (destination follows his career).
+// Half-open intervals [from, to): fractional years never fall in a gap.
+// Last segment is closed at YEAR_MAX so 1967 belongs to Baltimore.
+// meyer_match_id = the integer we filter on to hide zero-length arcs each year.
+const SEGMENTS = [
+  {from: 1883, to: 1893, city: 'Zurich',    latlon: [ 8.5410, 47.3744], match_id: 0},
+  {from: 1893, to: 1895, city: 'Kankakee',  latlon: [-87.8487, 41.1254], match_id: 1},
+  {from: 1895, to: 1902, city: 'Worcester', latlon: [-71.8019, 42.2626], match_id: 2},
+  {from: 1902, to: 1910, city: 'New York',  latlon: [-74.0060, 40.7127], match_id: 3},
+  {from: 1910, to: 1968, city: 'Baltimore', latlon: [-76.6108, 39.2909], match_id: 4},   // to=1968 so 1967 still matches [1910,1968)
+];
+const ALL_MATCH_IDS = [0, 1, 2, 3, 4, 99];   // 99 = no Meyer-city match
+
+// No silent fallback: any year in [YEAR_MIN, YEAR_MAX] must hit exactly one segment.
+// If none matches, that is a real bug — log loudly (not per-frame spam: dedup by year)
+// and throw. Callers should never pass values outside [YEAR_MIN, YEAR_MAX].
+const _segmentMissWarned = new Set();
+function segmentForYear(y) {
+  for (const s of SEGMENTS) if (s.from <= y && y < s.to) return s;
+  const key = Math.round(y * 100);
+  if (!_segmentMissWarned.has(key)) {
+    _segmentMissWarned.add(key);
+    console.error(`segmentForYear: no segment matches year ${y} — bug (should never happen for y in [${YEAR_MIN}, ${YEAR_MAX}])`);
+  }
+  throw new Error(`segmentForYear: no segment for year ${y}`);
+}
+
+const PAGE_LOAD_START = performance.now();
+
+fetch('data/arc_dataset.json?v=20261101-part312').then(r => r.json()).then(data => {
+  const folders = data.folders;
+  const summary = data.summary;
+
+  // Arc-eligible: resolved AND has both y1 & y2 (drops 367 undated).
+  // NOTE: Baltimore-origin folders (previously excluded outright) now stay
+  // in the dataset — they may or may not be zero-length depending on the
+  // year. The zero-length gate is now year-dependent (matches segment dest).
+  const arcs = folders.filter(f =>
+    f.origin_lat != null &&
+    f.y1 != null && f.y2 != null
+  );
+  const undated_dropped = folders.filter(f =>
+    f.origin_lat != null && (f.y1 == null || f.y2 == null)
+  ).length;
+  const unresolved = folders.filter(f => f.origin_lat == null).length;
+
+  // Pre-tag each arc with meyer_match_id based on origin lat/lon match to
+  // any segment destination. This is a per-arc constant, uploaded once as
+  // a GPU attribute for the categorical filter.
+  for (const a of arcs) {
+    a.meyer_match_id = 99;
+    for (const s of SEGMENTS) {
+      if (Math.abs(a.origin_lon - s.latlon[0]) < 0.001 &&
+          Math.abs(a.origin_lat - s.latlon[1]) < 0.001) {
+        a.meyer_match_id = s.match_id;
+        break;
+      }
+    }
+  }
+  // Split the arc set: origins with lon > 60 OR lon < -140 render with
+  // greatCircle: false (planar bezier, arriving as a direct line from the
+  // map edge). The greatCircle path for these origins would otherwise loop
+  // across the top of Canada / bottom of South America instead of taking
+  // the true shortest path across the Pacific, which this projection
+  // cannot show. The +60 threshold pulls in South Asia (Delhi 77, Warud
+  // 78, Ranchi 85, Bengal 88, Calcutta 88) alongside the East-Asia /
+  // Australia / Pacific set already covered by lon > 100.
+  const pacific_arcs = arcs.filter(a => a.origin_lon > 60 || a.origin_lon < -140);
+  const rest_arcs    = arcs.filter(a => !(a.origin_lon > 60 || a.origin_lon < -140));
+  console.log(`Split: ${rest_arcs.length} greatCircle arcs, ${pacific_arcs.length} planar direct-line arcs.`);
+
+  // ── Origin-city aggregation (for the accumulating dot layer).
+  // RULE (B): exclude folders whose full [y1, y2] span sits INSIDE Meyer's
+  // residence segment for THAT city. Letters written from the city Meyer
+  // was living in at the time are not counted as origin contributions.
+  // Folders whose origin doesn't match any Meyer segment (meyer_match_id
+  // === 99) are included regardless. Straddling folders (y1 before Meyer
+  // arrived OR y2 after he left) are also included — they count.
+  const cityAgg = new Map();
+  const SEGMENT_BY_ID = {};
+  for (const s of SEGMENTS) SEGMENT_BY_ID[s.match_id] = s;
+  for (const a of arcs) {
+    const seg = SEGMENT_BY_ID[a.meyer_match_id];
+    // Half-open [from, to): "fully inside Meyer's residence" means y2 STRICTLY LESS
+    // than the segment's exclusive upper bound. E.g. Baltimore [1910, 1968) excludes
+    // a folder with y2=1967 but not one with y2=1968 (which extends past our data).
+    if (seg && a.y1 >= seg.from && a.y2 < seg.to) continue;   // rule (b) drop
+    const key = `${a.origin_lat.toFixed(4)}|${a.origin_lon.toFixed(4)}`;
+    let c = cityAgg.get(key);
+    if (!c) {
+      c = {lat: a.origin_lat, lon: a.origin_lon, name: a.origin_city, country: a.origin_country, y1s: []};
+      cityAgg.set(key, c);
+    }
+    c.y1s.push(a.y1);
+  }
+  const cityList = [];
+  for (const c of cityAgg.values()) {
+    c.y1s.sort((a,b) => a-b);
+    c.first_active_year = c.y1s[0];
+    c.total = c.y1s.length;
+    // cumulative-by-year lookup: indexed by year offset from YEAR_MIN.
+    c.cum = new Int32Array(YEAR_MAX - YEAR_MIN + 1);
+    let idx = 0;
+    for (let y = YEAR_MIN, ci = 0; y <= YEAR_MAX; y++, ci++) {
+      while (idx < c.y1s.length && c.y1s[idx] <= y) idx++;
+      c.cum[ci] = idx;
+    }
+    cityList.push(c);
+  }
+  console.log(`Origin cities aggregated: ${cityList.length}`);
+
+  console.log(`Loaded ${folders.length} folders; ${arcs.length} arc-eligible ` +
+              `(under moving destination); ${undated_dropped} undated (dropped); ` +
+              `${unresolved} unresolved.`);
+
+  // ── Leaflet base map
+  const parseHash = () => {
+    const h = location.hash.slice(1);
+    if (!h) return null;
+    const q = Object.fromEntries(h.split('&').map(kv => kv.split('=')));
+    const lng = parseFloat(q.lng), lat = parseFloat(q.lat), zoom = parseFloat(q.zoom);
+    if (isNaN(lng) || isNaN(lat) || isNaN(zoom)) return null;
+    return { center: [lat, lng], zoom };
+  };
+  const initial = parseHash() || { center: [40, -30], zoom: 2 };
+
+  // Pan clamp used once zoomed in. At load zoom the world spans the viewport
+  // width edge-to-edge and dragging is disabled, so this only bites after
+  // the user zooms in. Southern -60 cuts empty Antarctica but keeps Dunedin
+  // (-45.87); northern +78 trims empty Arctic.
+  const WORLD_BOUNDS = L.latLngBounds([[-60, -180], [78, 180]]);
+
+  // Height-driven fit: pick the zoom that makes the target latitude window
+  // exactly fill the viewport height minus the title and controls overlays.
+  // World width may exceed viewport width — longitude crops symmetrically at
+  // the anti-meridian (equal amounts of empty Pacific on each side). That
+  // is acceptable per the design; there must be no grey margin.
+  // Fit rule: fit the target latitude band into the available height, no
+  // matter what that means for width. If the world ends up narrower than
+  // the viewport, we centre it and let the page background (#d4dadc, the
+  // CARTO ocean colour) show at the sides so it reads as continuous ocean
+  // rather than a grey band.
+  //   -57 keeps the southern tip of South America (Cape Horn at -56)
+  //   +69 keeps the top of Scandinavia / Iceland
+  const TARGET_LAT_SOUTH = -57;
+  const TARGET_LAT_NORTH = 69;
+  const CENTER_LNG = 0;   // centre longitude on the prime meridian
+
+  // Leaflet map: shared defaults from MD.map.createLeafletMap + diffusion-
+  // specific options (single-world clamp, maxBounds + viscosity, no
+  // trackResize because we own the resize path in installParchmentFit).
+  const leafletMap = window._leaflet = MD.map.createLeafletMap('map', {
+    center: initial.center, zoom: initial.zoom,
+    worldCopyJump: false,
+    maxBounds: WORLD_BOUNDS,
+    maxBoundsViscosity: 1.0,
+    // zoomSnap 0 = continuous zoom (wheel + pinch land on any
+    //   fractional level, no snap-back to a quantum).
+    // zoomDelta 0.5 = the step used by zoom buttons and keyboard
+    //   +/-. Kept distinct from the wheel's continuous glide: a
+    //   button click is a decisive half-level hop with animation.
+    // wheelPxPerZoomLevel 80: a typical 100 px wheel notch advances
+    //   ~1.25 zoom levels, matching browser-user expectations.
+    // wheelDebounceTime 20 (down from 40): flushes fire ~50 Hz
+    //   instead of 25 Hz. Combined with the smooth-wheel patch in
+    //   MD.map.createLeafletMap (which snaps each flush instantly
+    //   with {animate: false}), continuous scroll reads as a
+    //   glide instead of a queue of animated hops.
+    // scrollWheelZoom true: wheel zooms toward the cursor so the
+    //   point of interest stays under the mouse.
+    zoomSnap: 0, zoomDelta: 0.5,
+    wheelPxPerZoomLevel: 80,
+    wheelDebounceTime: 20,
+    scrollWheelZoom: true,
+    // installParchmentFit re-runs the fit on resize; disable Leaflet's own
+    // trackResize (which calls invalidateSize({pan:true}) and drifts the
+    // centre when combined with maxBoundsViscosity=1.0).
+    trackResize: false,
+  });
+  MD.map.addPositronTiles(leafletMap, { noWrap: true });
+  MD.map.addCountryBorders(leafletMap);
+  // Fullscreen toggle - targets #map-wrap so the title-overlay,
+  // hub-readout, legend, and controls strip all go fullscreen
+  // together (they are absolute-positioned children of #map-wrap).
+  MD.map.addFullscreenControl(leafletMap, document.getElementById('map-wrap'));
+
+  // deck.gl overlay + viewport sync from MD.map.attachDeckOverlay.
+  // layersFn() is invoked initially and on every syncDeck() call.
+  const {ArcLayer, ScatterplotLayer, TextLayer, DataFilterExtension} = deck;
+
+  // Fractional year clock. currentYear is a float; the displayed year uses
+  // Math.floor for the integer readout. filterRange/filterSoftRange take the
+  // float value, so arcs fade in/out across a sub-year window.
+  let currentYear = YEAR_MIN;
+
+  // ── GPU-side filtering: numeric filterSize=2 on [y1, y2] AND
+  //    categorical categorySize=1 on meyer_match_id.
+  const filterExt = new DataFilterExtension({filterSize: 2, categorySize: 1});
+  function currentFilterRange(y) {
+    // Hard gate: arc visible if y1 <= currentYear AND y2 >= currentYear.
+    // Extend the range by the fade window so the soft edge has room to breathe.
+    return [[YEAR_MIN, y + FADE_WINDOW], [y - FADE_WINDOW, YEAR_MAX]];
+  }
+  function currentFilterSoftRange(y) {
+    // Full-opacity zone: y1 <= y - FADE_WINDOW and y2 >= y + FADE_WINDOW.
+    // Between softRange and filterRange, GPU fades alpha linearly. At the
+    // exact birth year (y1 == currentYear) the arc is 50% opacity and
+    // fades to full by currentYear = y1 + FADE_WINDOW.
+    return [[YEAR_MIN, y - FADE_WINDOW], [y + FADE_WINDOW, YEAR_MAX]];
+  }
+  // FADE_WINDOW is one-sided in years. At 3 y/s the total fade span
+  // (2 * FADE_WINDOW) plays out in (2 * FADE_WINDOW / 3) seconds. Chosen
+  // 0.25 so the fade is ~1/6 of a second (10 frames at 60fps) — smooth,
+  // but each arc still has a definite peak-visibility year.
+  const FADE_WINDOW = 0.25;
+  function currentFilterCategories(y) {
+    const segId = segmentForYear(y).match_id;
+    return [ALL_MATCH_IDS.filter(id => id !== segId)];
+  }
+
+  // Per-year active + zero counts (CPU; O(N) at 7,972 — trivial).
+  function countsForYear(y) {
+    const segId = segmentForYear(y).match_id;
+    let active = 0, zero = 0;
+    for (let i = 0; i < arcs.length; i++) {
+      const a = arcs[i];
+      if (a.y1 <= y && y <= a.y2) {
+        if (a.meyer_match_id === segId) zero++;
+        else active++;
+      }
+    }
+    return {active, zero};
+  }
+
+  // Zoom-scaled arc height: 0.3 at zoom 2 (world), tapering linearly to 0
+  // by zoom 6 (regional). Rationale: at world zoom the arch reads as
+  // "correspondence flowing"; at close zoom the same 0.3 makes every arc
+  // leave Baltimore steeply, obscuring direction. Linear ramp is simple
+  // and preview-able; clamp at 0 for zooms >= 6.
+  function heightForZoom(z) {
+    return Math.max(0, 0.3 * (1 - (z - 2) / 4));
+    // z=2 -> 0.30
+    // z=3 -> 0.225
+    // z=4 -> 0.150
+    // z=5 -> 0.075
+    // z>=6 -> 0
+  }
+
+  // Shared arc props (both sub-layers use the same appearance + filters).
+  function arcBaseProps(year, layerId, data, greatCircle) {
+    const seg = segmentForYear(year);
+    return {
+      id: layerId,
+      data,
+      getSourcePosition: d => [d.origin_lon, d.origin_lat],
+      getTargetPosition: seg.latlon,
+      getSourceColor: ARC_COLOR,
+      getTargetColor: ARC_COLOR,
+      getWidth: 1.4,
+      widthUnits: 'pixels',
+      greatCircle,                           // true for rest, false for Pacific
+      numSegments: 100,
+      getHeight: heightForZoom(leafletMap.getZoom()),
+      pickable: false,
+      parameters: {depthTest: false},
+      getFilterValue: d => [d.y1, d.y2],
+      filterRange:     currentFilterRange(year),
+      filterSoftRange: currentFilterSoftRange(year),
+      getFilterCategory: d => d.meyer_match_id,
+      filterCategories: currentFilterCategories(year),
+      extensions: [filterExt],
+      updateTriggers: {getTargetPosition: [year]},
+    };
+  }
+  function makeArcLayerRest(year)    { return new ArcLayer(arcBaseProps(year, 'arcs-rest',    rest_arcs,    true)); }
+  function makeArcLayerPacific(year) { return new ArcLayer(arcBaseProps(year, 'arcs-pacific', pacific_arcs, false)); }
+
+  // Accumulating origin dots. A city persists once it has appeared.
+  // Radius scales sqrt(cumulative folder count up to floor(currentYear)).
+  function makeOriginDotsLayer(year) {
+    const yi = Math.max(YEAR_MIN, Math.min(YEAR_MAX, Math.floor(year))) - YEAR_MIN;
+    const visible = [];
+    for (const c of cityList) {
+      if (c.first_active_year <= year) {
+        const n = c.cum[yi];
+        if (n > 0) visible.push({lat: c.lat, lon: c.lon, name: c.name, n});
+      }
+    }
+    return new ScatterplotLayer({
+      id: 'origin-dots',
+      data: visible,
+      getPosition: d => [d.lon, d.lat],
+      getRadius: d => 1.5 + Math.sqrt(d.n) * 0.43,  // sqrt scale, capped so NYC (n=2,268 @ 1950) hits ~22 px; scaled proportionally from the previous 0.9 multiplier (44 px was overplotting Baltimore)
+      radiusUnits: 'pixels',
+      getFillColor: ORIGIN_FILL,               // muted sepia, sits beneath arcs
+      stroked: true,
+      getLineColor: ORIGIN_STROKE,
+      getLineWidth: 0.5, lineWidthUnits: 'pixels',
+      pickable: false,
+      parameters: {depthTest: false},
+      updateTriggers: {getRadius: [year], getPosition: [year]},
+    });
+  }
+
+  // Moving Meyer hub marker. Fixed 6px radius — the active-arc count is
+  // already shown in the Meyer-at readout, so the marker doesn't need to
+  // encode it too. Fixed size keeps the marker unobtrusive at peak years
+  // (1933) where the sqrt scaling used to grow it into a distracting blob.
+  function makeHubLayer(year) {
+    const seg = segmentForYear(year);
+    return new ScatterplotLayer({
+      id: 'meyer-hub',
+      data: [{position: seg.latlon}],
+      getPosition: d => d.position,
+      getRadius: 6,
+      radiusUnits: 'pixels',
+      getFillColor: HUB_COLOR,
+      stroked: true,
+      getLineColor: HUB_STROKE,
+      getLineWidth: 1.5,
+      lineWidthUnits: 'pixels',
+      updateTriggers: {getPosition: [year]},
+    });
+  }
+  // Hub label removed from the map overlay — replaced by a fixed-corner
+  // readout so it never overlaps the arc bundle regardless of zoom or
+  // which segment Meyer is in. See #hub-readout DOM element created below.
+  function updateHubReadout(year) {
+    const seg = segmentForYear(year);
+    const yInt = Math.floor(year);
+    const c = countsForYear(yInt);
+    const el = document.getElementById('hub-readout');
+    if (!el) return;
+    const zero = DEBUG && c.zero > 0 ? ` · <span style="color:#7A6248">${c.zero.toLocaleString()} zero-len (origin here)</span>` : '';
+    el.innerHTML =
+      `<div style="font-family:Georgia,serif;font-size:13px;color:#3B2A1D"><b>Meyer at ${seg.city}</b>, ${yInt}</div>` +
+      `<div style="font-size:11px;color:#5A4128;margin-top:2px">${c.active.toLocaleString()} active arcs${zero}</div>`;
+  }
+
+  // Deck.gl overlay + move/zoom viewport sync. layersFn is called on every
+  // syncDeck() so a fresh set of ArcLayers/ScatterplotLayers is built with
+  // the current year filter and hub position.
+  const _deckBundle = MD.map.attachDeckOverlay(
+    leafletMap,
+    document.getElementById('map-wrap'),
+    () => [
+      makeOriginDotsLayer(currentYear),
+      makeArcLayerRest(currentYear),
+      makeArcLayerPacific(currentYear),
+      makeHubLayer(currentYear),
+    ]
+  );
+  const deckInstance = window._deck = _deckBundle.deck;
+  const _baseSyncDeck = _deckBundle.syncDeck;
+  // Wrap the module's syncDeck so we also refresh the fixed-corner hub
+  // readout whenever layers refresh (year clock, playback tick, etc.).
+  function syncDeck() {
+    _baseSyncDeck();
+    updateHubReadout(currentYear);
+  }
+
+  // ── Year controls
+  const yearSlider  = document.getElementById('year-slider');
+  const yearDisp    = document.getElementById('year-display');
+  const playBtn     = document.getElementById('play');
+  const speedSlider = document.getElementById('speed');
+  const speedDisp   = document.getElementById('speed-display');
+  const arcCntDisp  = document.getElementById('arc-count-display');
+  const fpsDisp     = document.getElementById('fps-display');
+  if (DEBUG) fpsDisp.hidden = false;
+
+  function setYear(y) {
+    currentYear = Math.min(YEAR_MAX, Math.max(YEAR_MIN, y));
+    // Slider snap: HTML range steps in whole years for scrubbing legibility,
+    // but currentYear stays fractional between scrubs.
+    yearSlider.value = Math.round(currentYear);
+    // Displayed year is always the integer floor of the fractional clock.
+    yearDisp.textContent = Math.floor(currentYear);
+    // Arc-count display: counts on the integer year (whole-year semantics).
+    const c = countsForYear(Math.floor(currentYear));
+    arcCntDisp.textContent = c.active.toLocaleString() + ' arcs' +
+                             (DEBUG ? ' · ' + c.zero.toLocaleString() + ' zero-len' : '');
+    // Early-years annotation: shown only 1883-1892
+    const anno = document.getElementById('early-years-anno');
+    if (anno) anno.style.display = Math.floor(currentYear) <= 1892 ? '' : 'none';
+    syncDeck();
+  }
+
+  yearSlider.addEventListener('input', e => {
+    setYear(parseFloat(e.target.value));
+    if (playing) togglePlay();
+  });
+
+  // ── Playback loop — fractional year advance
+  let playing = false;
+  let lastFrameT = 0;
+
+  // FPS meter — rolling 60-frame window
+  let fpsFrames = [];
+
+  function frame(now) {
+    if (!lastFrameT) lastFrameT = now;
+    const dt = (now - lastFrameT) / 1000;
+    lastFrameT = now;
+
+    // Advance year fractionally (dt seconds * years/sec).
+    if (playing) {
+      const speed = parseFloat(speedSlider.value);
+      let nextY = currentYear + dt * speed;
+      if (nextY > YEAR_MAX) nextY = YEAR_MIN;
+      setYear(nextY);
+    }
+
+    // FPS (shown only with ?debug)
+    if (DEBUG) {
+      fpsFrames.push(dt);
+      if (fpsFrames.length > 60) fpsFrames.shift();
+      const avgDt = fpsFrames.reduce((a, b) => a + b, 0) / fpsFrames.length;
+      const fps = avgDt > 0 ? 1 / avgDt : 0;
+      fpsDisp.textContent = `${fps.toFixed(0)} fps`;
+      fpsDisp.style.color = fps < 30 ? '#7A2818' : (fps < 50 ? '#8A5A20' : '#7A6248');
+    }
+
+    requestAnimationFrame(frame);
+  }
+  requestAnimationFrame(frame);
+
+  function togglePlay() {
+    playing = !playing;
+    playBtn.textContent = playing ? '⏸' : '▶';
+    playBtn.title = playing ? 'Pause' : 'Play';
+    if (playing && currentYear >= YEAR_MAX) setYear(YEAR_MIN);
+  }
+  playBtn.addEventListener('click', togglePlay);
+
+  speedSlider.addEventListener('input', e => {
+    speedDisp.textContent = parseFloat(e.target.value).toFixed(1) + ' yrs/s';
+  });
+
+  // ── Legend (title + hub-follows-Meyer copy + collapse toggle)
+  // List 1 #23-24: figures the legend quotes, counted from the arcs as the readout counts them.
+  const _thin = {first: null, max: 0}, _peak = {y: null, n: -1};
+  for (let y = YEAR_MIN; y <= 1900; y++) {
+    const n = countsForYear(y).active;
+    if (n > 0 && _thin.first == null) _thin.first = y;
+    _thin.max = Math.max(_thin.max, n);
+  }
+  for (let y = 1927; y <= 1938; y++) { const n = countsForYear(y).active; if (n > _peak.n) { _peak.n = n; _peak.y = y; } }
+  if (_thin.first === YEAR_MIN) _thin.first = null;
+  const _chronN = new Set(folders.filter(f => (f.origin_route || '').startsWith('loc14')).map(f => f.unit)).size;
+  document.getElementById('legend').innerHTML = `
+    <div style="display:flex;align-items:center;justify-content:space-between">
+      <h2 style="margin:0">Correspondence diffusion</h2>
+      <button id="legend-toggle" title="Collapse/expand" aria-label="Collapse/expand" aria-expanded="true" style="background:transparent;border:1px solid #8B7355;border-radius:2px;cursor:pointer;font-size:10px;padding:1px 6px;color:#3B2A1D">−</button>
+    </div>
+    <div id="legend-body">
+      <div class="legend-bullet" style="margin-top:6px">
+        Arcs count <b>archival folders</b>, not letters. A folder is a container;
+        the folder-to-letter ratio varies with how the material was processed.
+      </div>
+      <div class="legend-bullet">
+        Arcs are placed at a correspondent's primary location unless a dated chronology exists.
+        ${_chronN} correspondents have dated chronologies; the rest are held at one location for the whole period.
+      </div>
+      <div class="legend-bullet">
+        ${unresolved.toLocaleString()} folders are not drawn because the place they came from is not known.
+      </div>
+      <div class="legend-bullet">
+        ${undated_dropped} folders carry no date in the finding aid and are not shown.
+      </div>
+      <div class="legend-bullet">
+        Correspondence after 1950 is posthumous — chiefly Mrs. Meyer and Eunice Winters assembling the archive.
+      </div>
+      <div class="legend-bullet">
+        Arcs from South Asia, East Asia, Australia and the Pacific are drawn as direct lines.
+        Their true shortest path crosses the Pacific, which this projection cannot show.
+      </div>
+      <div class="legend-bullet">
+        Dots mark places correspondence reached Meyer from, and persist once they appear.
+        Letters written from the city Meyer was living in at the time are not counted.
+      </div>
+
+      <h3 class="sub">Meyer's residences (destination follows his career)</h3>
+      <div class="legend-bullet"><b>1883–1892</b> &nbsp; Zurich, Switzerland</div>
+      <div class="legend-bullet"><b>1893–1895</b> &nbsp; Kankakee, Illinois</div>
+      <div class="legend-bullet"><b>1895–1902</b> &nbsp; Worcester, Massachusetts</div>
+      <div class="legend-bullet"><b>1902–1910</b> &nbsp; New York, New York</div>
+      <div class="legend-bullet"><b>1910–1967</b> &nbsp; Baltimore, Maryland</div>
+      <div class="legend-note" style="margin-top:4px">
+        The years of each post are Meyer's own dates; in a year he moved, the map draws that year's arcs to his new city.
+      </div>
+      <div class="legend-note" style="margin-top:4px">
+        Meyer spent nine months of 1890–91 studying in Paris, Edinburgh and London.
+        This is not shown as a move.
+      </div>
+
+      <h3 class="sub">Reading the map</h3>
+      <div class="legend-bullet">Each red arc is one folder, ending at the city where Meyer lived that year.</div>
+      <div class="legend-bullet">
+        <span style="display:inline-block;width:12px;height:12px;background:#F0B323;border:1.5px solid #002D72;border-radius:50%;vertical-align:middle;margin-right:4px"></span>
+        The yellow marker with a navy ring sits at Meyer's residence — fixed size, unobtrusive. The city, year and
+        active-arc count appear in the fixed <b>Meyer at …</b> readout at the top-left of the map.
+      </div>
+      <div class="legend-bullet" id="early-years-anno" style="background:rgba(232,215,183,0.7);border-left:3px solid #3B2A1D;padding:6px 8px;margin-top:6px;font-style:italic">
+        Meyer studied and graduated in Zurich. Up to 1889 every folder the map can place was written from Zurich itself, so no arcs show; from 1890 a few reach him from elsewhere.
+      </div>
+
+      <h3 class="sub">Playback</h3>
+      <div class="legend-bullet">
+        Default speed: <b>3.0 years/second</b> (28 seconds for the full 1883–1967 span).
+        Adjustable 1.0–10.0 y/s via the speed slider. The 1883–1900 stretch is thin
+        (${_thin.first ? `none before ${_thin.first}, then ` : ''}at most ${_thin.max.toLocaleString()} concurrent arcs); the 1927–1938 plateau is dense (up to ${_peak.n.toLocaleString()} in ${_peak.y}).
+      </div>
+      ${DEBUG ? `<div class="legend-note">
+        FPS meter (bottom-right) reports RAF-throttled framerate — in this browser pane it caps
+        near 10–15 fps because <code>document.visibilityState="hidden"</code>. Real GPU render
+        cost measured &lt;0.1 ms/frame at the 1933 peak (headroom for ~19,000 fps).
+      </div>` : ''}
+    </div>
+  `;
+  document.getElementById('legend-toggle').addEventListener('click', function() {
+    const body = document.getElementById('legend-body');
+    const collapsed = body.style.display === 'none';
+    body.style.display = collapsed ? '' : 'none';
+    this.textContent = collapsed ? '−' : '+';
+    this.setAttribute('aria-expanded', String(collapsed));
+  });
+  // J-9 (D2) — on a narrow screen the legend starts collapsed, so the map shows
+  if (window.matchMedia && matchMedia('(max-width: 600px)').matches) document.getElementById('legend-toggle').click();
+
+  // Initial state
+  setYear(YEAR_MIN);
+
+  // Fit: height-driven only. Measure the container and the two overlays
+  // at load, solve for the zoom that makes target latitude [-57, +69] span
+  // the available height exactly. Width is not consulted. If world_w at
+  // that zoom is less than viewport_w, we centre the world at lng 0 and
+  // let the #d4dadc page background show at the sides (see stylesheet -
+  // matches the CARTO ocean colour so it reads as continuous ocean).
+  // Web Mercator projects lat L (radians) to mercator y = ln(tan(pi/4 + L/2));
+  // pixels-per-radian at zoom z = (256 * 2^z) / (2*pi); so
+  //   available_h = ppr * y_span
+  //   =>  z = log2(available_h * pi / (128 * y_span))
+  // Fit lifecycle: MD.map.installParchmentFit bundles the height-driven
+  // fit + minZoom + snap-back moveend guard + resize handler + dragging /
+  // maxBounds toggle. spec.parseHash lets a URL-hash view pin the map
+  // (matches the previous behaviour of fitWorldToWindow).
+  MD.map.installParchmentFit(leafletMap, document.getElementById('map'), {
+    latSouth:      TARGET_LAT_SOUTH,
+    latNorth:      TARGET_LAT_NORTH,
+    centerLng:     CENTER_LNG,
+    worldBounds:   WORLD_BOUNDS,
+    // Diffusion is not panned; keep the moveend snap-back guard here
+    // to correct paint-driven drift at load. Census does NOT opt in
+    // (part27); its exploratory panning fought the guard even after
+    // the drag-latch (part25) and interaction audit (part26).
+    snapBackAtMin: true,
+    titleEl:       document.getElementById('title-overlay'),
+    controlsEl:    document.getElementById('controls'),
+    parseHash:     parseHash,
+  });
+});
+</script>
+</body>
+</html>

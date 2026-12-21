@@ -1,0 +1,84 @@
+/* parchment-map.css - shared aged-parchment palette for Leaflet-based maps.
+
+   Opt-in per map: add class="parchment-map" to the map container's outer
+   wrapper. The filter is scoped so that dashboards hosting an unfiltered
+   institutions map (js/geography.js) or a mini-map (js/institutions.js)
+   in the same document are NOT affected.
+
+   The ocean colour (#fae9d3) is CARTO Positron's raw ocean (#d4dadc)
+   passed through the same filter chain, so world-edge overhang past
+   +/-180 blends with the filtered tile ocean instead of showing a seam.
+
+   Palette rationale documented in map_diffusion.html + js/map_common.js. */
+
+.parchment-map,
+.parchment-map .leaflet-container {
+  background: #fae9d3;
+}
+
+.parchment-map .leaflet-tile-pane {
+  filter: sepia(0.4) saturate(1.2) hue-rotate(-10deg);
+}
+
+/* Shortened zoom animation. Leaflet's default .leaflet-zoom-animated
+   transition is 0.25s cubic-bezier(0,0,0.25,1); on the parchment maps
+   that produces a perceptibly slow "swim" per zoom step (measured
+   ~275-300 ms wall-clock on census and diffusion at zoom 2 -> 3).
+   0.12s halves perceived latency while keeping the ease-out curve so
+   the animation still feels weighted, not snapped. Scoped under
+   .parchment-map so only the census, diffusion, and institutions
+   maps get it - any un-classed Leaflet instance falls back to
+   Leaflet's default duration. */
+.parchment-map .leaflet-zoom-animated {
+  transition: transform 0.12s cubic-bezier(0, 0, 0.25, 1);
+}
+
+/* Wheel-only override. The smooth-wheel patch in
+   MD.map.createLeafletMap toggles .wheel-zoom-active on the Leaflet
+   container div for each wheel-driven zoom (added before the flush,
+   removed on zoomend). This selector wins on specificity (0,2,0 vs
+   the 0,2,0 above - .leaflet-container adds one more class), so
+   wheel flushes get 0.06 s linear and the +/- buttons + keyboard +
+   setView keep the 0.12 s ease-out from the rule above.
+
+   Linear (not cubic-bezier ease-out): the ease-out was what caused
+   the perceived staccato at 0.12 s - visual velocity decays to zero
+   between flushes. Linear at 0.06 s keeps the tile pane moving at
+   constant speed across the whole cover window, so back-to-back
+   flushes glide instead of visibly settling.
+
+   Duration rationale: the point of the animation is to keep the
+   PREVIOUS-zoom tile pane CSS-transformed and visible while the
+   new-zoom tiles fetch. Cache-warm fetches on CARTO Positron
+   typically decode in 20-40 ms locally, so 60 ms covers the common
+   case; cold cache tiles taking 100-300 ms will still produce a
+   brief blank near the end of the animation. If that residual
+   blank is observed regularly, the next step is to raise this to
+   0.10 s (still noticeably smoother than the pre-part20 0.12 s)
+   rather than paper over it with heavier keepBuffer settings. */
+.leaflet-container.wheel-zoom-active .leaflet-zoom-animated {
+  transition: transform 0.06s linear;
+}
+
+/* Fullscreen toggle. Sits directly under Leaflet's zoom buttons in
+   the top-left `leaflet-bar` stack; matches their 26x26 chrome. The
+   svg is centred with flexbox rather than line-height so both the
+   'enter fullscreen' and 'exit fullscreen' icons sit on the same
+   baseline. The is-fs class flips which icon is visible. */
+.md-fs-control { margin-top: 12px !important; }   /* small gap under zoom */
+.md-fullscreen-btn {
+  display: flex !important;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+}
+.md-fullscreen-btn .fs-exit  { display: none; }
+.md-fs-control.is-fs .md-fullscreen-btn .fs-enter { display: none; }
+.md-fs-control.is-fs .md-fullscreen-btn .fs-exit  { display: block; }
+/* Browser fullscreen backdrop is jet-black by default and shows for
+   an eyeblink before tiles paint. Match it to the parchment ocean so
+   the transition reads as continuous rather than a flash. */
+.parchment-map:fullscreen,
+:fullscreen .parchment-map {
+  background: #fae9d3;
+}

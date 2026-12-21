@@ -1,0 +1,5088 @@
+{
+ "_meta": {
+  "purpose": "PART 261 (task 5) — what the cohort master database brings to the Phipps cohort roster: the master's Person_ID, directory-only flag and Phipps years for each roster entry (\"fields\", by cohort_pid, the master's Legacy_ID; the dashboard's names kept), and the master's members the roster lacks (\"additions\"). Applied at load by js/app.js and scripts/v5_loader.py load_roster, before the COHORT/ overrides; data/meyer_cohort_master_roster_v5.json is not edited. Built by scripts/build_cohort_roster.py; do not edit by hand.",
+  "rulings": "the researcher's rulings, PART 261 (2026-10-16), on the PART 260 review page",
+  "master": "Cohort_Master_Sheets_rev1127.3.xlsx",
+  "master_sha256": "0768df9c0c5810d9904dbdfb80e63334847caa3c8c50425e157edd4c20960692",
+  "master_rows": 330,
+  "excluded": [
+   {
+    "person_id": "00205",
+    "name": "Adolf Meyer, the clinic's director"
+   },
+   {
+    "person_id": "00138",
+    "name": "Henry M. Hurd, who predates the clinic"
+   },
+   {
+    "person_id": "00317",
+    "name": "John C. Whitehorn, Meyer's successor, whom Meyer did not train (the researcher's ruling, PART 303)"
+   }
+  ],
+  "members": 327,
+  "on_roster_file": 317,
+  "added": 10,
+  "added_with_series_i_unit": 6,
+  "directory_only": 58,
+  "with_phipps_years": 323,
+  "years_from_master": 316,
+  "year_disagreements": [],
+  "years_ruled": [
+   {
+    "person_id": "00128",
+    "cohort_pid": "00124",
+    "name": "Max Helfand",
+    "roster": [
+     1931,
+     1933
+    ],
+    "master": [
+     1931,
+     1932
+    ],
+    "shown": "the master's, by the researcher's ruling (PART 262)"
+   },
+   {
+    "person_id": "00168",
+    "cohort_pid": "00162",
+    "name": "Orthello Langworthy",
+    "roster": [
+     1922,
+     1923
+    ],
+    "master": [
+     1940,
+     1944
+    ],
+    "shown": "the master's, by the researcher's ruling (PART 262)"
+   },
+   {
+    "person_id": "00220",
+    "cohort_pid": "00210",
+    "name": "Clarence Olsen",
+    "roster": [
+     1932,
+     1933
+    ],
+    "master": [
+     1937,
+     1938
+    ],
+    "shown": "the master's, by the researcher's ruling (PART 262)"
+   }
+  ],
+  "phipps_years_widened": [
+   {
+    "person_id": "00010",
+    "name": "Baker",
+    "master": [
+     [
+      1925,
+      1948
+     ]
+    ],
+    "shown": [
+     [
+      1925,
+      1949
+     ]
+    ]
+   },
+   {
+    "person_id": "00014",
+    "name": "Barbu",
+    "master": [
+     [
+      1930,
+      1932
+     ]
+    ],
+    "shown": [
+     [
+      1929,
+      1932
+     ]
+    ]
+   },
+   {
+    "person_id": "00027",
+    "name": "Bigalow",
+    "master": [
+     [
+      1929,
+      1932
+     ]
+    ],
+    "shown": [
+     [
+      1928,
+      1932
+     ]
+    ]
+   },
+   {
+    "person_id": "00028",
+    "name": "Billings",
+    "master": [
+     [
+      1931,
+      1934
+     ]
+    ],
+    "shown": [
+     [
+      1931,
+      1935
+     ]
+    ]
+   },
+   {
+    "person_id": "00061",
+    "name": "Cotton",
+    "master": [
+     [
+      1935,
+      1936
+     ]
+    ],
+    "shown": [
+     [
+      1934,
+      1936
+     ]
+    ]
+   },
+   {
+    "person_id": "00066",
+    "name": "Danziger",
+    "master": [
+     [
+      1938,
+      1939
+     ]
+    ],
+    "shown": [
+     [
+      1937,
+      1939
+     ]
+    ]
+   },
+   {
+    "person_id": "00077",
+    "name": "Duncan",
+    "master": [
+     [
+      1940,
+      1942
+     ]
+    ],
+    "shown": [
+     [
+      1940,
+      1943
+     ]
+    ]
+   },
+   {
+    "person_id": "00079",
+    "name": "Dunham",
+    "master": [
+     [
+      1917,
+      1920
+     ]
+    ],
+    "shown": [
+     [
+      1912,
+      1913
+     ],
+     [
+      1917,
+      1920
+     ]
+    ]
+   },
+   {
+    "person_id": "00094",
+    "name": "Ford",
+    "master": [
+     [
+      1920,
+      1921
+     ]
+    ],
+    "shown": [
+     [
+      1920,
+      1921
+     ],
+     [
+      1924,
+      1958
+     ]
+    ]
+   },
+   {
+    "person_id": "00134",
+    "name": "Hohman",
+    "master": [
+     [
+      1917,
+      1942
+     ]
+    ],
+    "shown": [
+     [
+      1917,
+      1947
+     ]
+    ]
+   },
+   {
+    "person_id": "00158",
+    "name": "Klein",
+    "master": [
+     [
+      1929,
+      1931
+     ]
+    ],
+    "shown": [
+     [
+      1928,
+      1931
+     ]
+    ]
+   },
+   {
+    "person_id": "00160",
+    "name": "Kozol",
+    "master": [
+     [
+      1937,
+      1938
+     ]
+    ],
+    "shown": [
+     [
+      1936,
+      1938
+     ]
+    ]
+   },
+   {
+    "person_id": "00174",
+    "name": "Levin",
+    "master": [
+     [
+      1924,
+      1942
+     ]
+    ],
+    "shown": [
+     [
+      1924,
+      1948
+     ]
+    ]
+   },
+   {
+    "person_id": "00180",
+    "name": "Lewis",
+    "master": [
+     [
+      1918,
+      1919
+     ]
+    ],
+    "shown": [
+     [
+      1914,
+      1919
+     ]
+    ]
+   },
+   {
+    "person_id": "00182",
+    "name": "Lidz",
+    "master": [
+     [
+      1936,
+      1942
+     ]
+    ],
+    "shown": [
+     [
+      1936,
+      1945
+     ]
+    ]
+   },
+   {
+    "person_id": "00183",
+    "name": "Lidz",
+    "master": [
+     [
+      1938,
+      1942
+     ]
+    ],
+    "shown": [
+     [
+      1938,
+      1951
+     ]
+    ]
+   },
+   {
+    "person_id": "00185",
+    "name": "Loewenbach",
+    "master": [
+     [
+      1939,
+      1940
+     ]
+    ],
+    "shown": [
+     [
+      1938,
+      1940
+     ]
+    ]
+   },
+   {
+    "person_id": "00194",
+    "name": "Marshall",
+    "master": [
+     [
+      1920,
+      1942
+     ]
+    ],
+    "shown": [
+     [
+      1928,
+      1939
+     ]
+    ],
+    "arrival_also": 1927
+   },
+   {
+    "person_id": "00228",
+    "name": "Patry",
+    "master": [
+     [
+      1929,
+      1931
+     ]
+    ],
+    "shown": [
+     [
+      1928,
+      1931
+     ]
+    ]
+   },
+   {
+    "person_id": "00243",
+    "name": "Richards",
+    "master": [
+     [
+      1915,
+      1950
+     ]
+    ],
+    "shown": [
+     [
+      1915,
+      1952
+     ]
+    ]
+   },
+   {
+    "person_id": "00251",
+    "name": "Rosenberg",
+    "master": [
+     [
+      1939,
+      1941
+     ]
+    ],
+    "shown": [
+     [
+      1939,
+      1948
+     ]
+    ]
+   },
+   {
+    "person_id": "00268",
+    "name": "Scott",
+    "master": [
+     [
+      1915,
+      1920
+     ]
+    ],
+    "shown": [
+     [
+      1914,
+      1920
+     ]
+    ]
+   },
+   {
+    "person_id": "00283",
+    "name": "Stevenson",
+    "master": [
+     [
+      1920,
+      1921
+     ],
+     [
+      1927,
+      1927
+     ]
+    ],
+    "shown": [
+     [
+      1920,
+      1921
+     ],
+     [
+      1927,
+      1928
+     ]
+    ]
+   },
+   {
+    "person_id": "00294",
+    "name": "Thompson",
+    "master": [
+     [
+      1915,
+      1924
+     ]
+    ],
+    "shown": [
+     [
+      1914,
+      1924
+     ]
+    ]
+   },
+   {
+    "person_id": "00299",
+    "name": "Traugott",
+    "master": [
+     [
+      1939,
+      1941
+     ]
+    ],
+    "shown": [
+     [
+      1939,
+      1941
+     ],
+     [
+      1947,
+      1948
+     ],
+     [
+      1950,
+      1956
+     ]
+    ]
+   },
+   {
+    "person_id": "00301",
+    "name": "Truitt",
+    "master": [
+     [
+      1913,
+      1915
+     ]
+    ],
+    "shown": [
+     [
+      1912,
+      1915
+     ]
+    ]
+   },
+   {
+    "person_id": "00309",
+    "name": "Wang",
+    "master": [
+     [
+      1927,
+      1928
+     ]
+    ],
+    "shown": [
+     [
+      1927,
+      1929
+     ]
+    ]
+   },
+   {
+    "person_id": "00006",
+    "name": "Anthonisen",
+    "master": [
+     [
+      1929,
+      1931
+     ]
+    ],
+    "shown": [
+     [
+      1927,
+      1931
+     ]
+    ]
+   },
+   {
+    "person_id": "00034",
+    "name": "Branscombe",
+    "master": [
+     [
+      1935,
+      1936
+     ]
+    ],
+    "shown": [
+     [
+      1935,
+      1939
+     ]
+    ]
+   },
+   {
+    "person_id": "00069",
+    "name": "Dewan",
+    "master": [],
+    "shown": [
+     [
+      1935,
+      1936
+     ]
+    ]
+   },
+   {
+    "person_id": "00103",
+    "name": "Gantt",
+    "master": [
+     [
+      1929,
+      1942
+     ]
+    ],
+    "shown": [
+     [
+      1929,
+      1963
+     ]
+    ]
+   },
+   {
+    "person_id": "00105",
+    "name": "Gardner",
+    "master": [
+     [
+      1939,
+      1942
+     ]
+    ],
+    "shown": [
+     [
+      1939,
+      1947
+     ]
+    ]
+   },
+   {
+    "person_id": "00109",
+    "name": "Goduco-Aguilar",
+    "master": [
+     [
+      1935,
+      1936
+     ],
+     [
+      1938,
+      1939
+     ]
+    ],
+    "shown": [
+     [
+      1935,
+      1936
+     ],
+     [
+      1938,
+      1939
+     ],
+     [
+      1950,
+      1951
+     ]
+    ]
+   },
+   {
+    "person_id": "00124",
+    "name": "Hartz",
+    "master": [
+     [
+      1939,
+      1942
+     ]
+    ],
+    "shown": [
+     [
+      1937,
+      1960
+     ]
+    ]
+   },
+   {
+    "person_id": "00212",
+    "name": "Muncie",
+    "master": [
+     [
+      1929,
+      1942
+     ]
+    ],
+    "shown": [
+     [
+      1929,
+      1942
+     ],
+     [
+      1948,
+      1963
+     ]
+    ]
+   },
+   {
+    "person_id": "00214",
+    "name": "Musgrove",
+    "master": [],
+    "shown": [
+     [
+      1925,
+      1926
+     ]
+    ]
+   },
+   {
+    "person_id": "00245",
+    "name": "Robbins",
+    "master": [
+     [
+      1932,
+      1933
+     ]
+    ],
+    "shown": [
+     [
+      1932,
+      1934
+     ]
+    ]
+   },
+   {
+    "person_id": "00270",
+    "name": "Seliger",
+    "master": [
+     [
+      1927,
+      1942
+     ]
+    ],
+    "shown": [
+     [
+      1927,
+      1947
+     ],
+     [
+      1950,
+      1953
+     ]
+    ]
+   },
+   {
+    "person_id": "00300",
+    "name": "Trawick",
+    "master": [
+     [
+      1940,
+      1942
+     ]
+    ],
+    "shown": [
+     [
+      1940,
+      1943
+     ]
+    ]
+   },
+   {
+    "person_id": "00131",
+    "name": "Hershey",
+    "master": [],
+    "shown": [
+     [
+      1929,
+      1930
+     ]
+    ]
+   }
+  ]
+ },
+ "fields": {
+  "00001": {
+   "person_id": "00001",
+   "directory_only": false,
+   "phipps_arrival": 1935,
+   "phipps_departure": 1936,
+   "phipps_stays": [
+    [
+     1935,
+     1936
+    ]
+   ]
+  },
+  "00003": {
+   "person_id": "00003",
+   "directory_only": false,
+   "phipps_arrival": 1921,
+   "phipps_departure": 1925,
+   "phipps_stays": [
+    [
+     1921,
+     1925
+    ]
+   ]
+  },
+  "00004": {
+   "person_id": "00004",
+   "directory_only": false,
+   "phipps_arrival": 1937,
+   "phipps_departure": 1942,
+   "phipps_stays": [
+    [
+     1937,
+     1942
+    ]
+   ]
+  },
+  "00005": {
+   "person_id": "00005",
+   "directory_only": false,
+   "phipps_arrival": 1927,
+   "phipps_departure": 1929,
+   "phipps_stays": [
+    [
+     1927,
+     1929
+    ]
+   ]
+  },
+  "00007": {
+   "person_id": "00007",
+   "directory_only": false,
+   "phipps_arrival": 1939,
+   "phipps_departure": 1941,
+   "phipps_stays": [
+    [
+     1939,
+     1941
+    ]
+   ]
+  },
+  "00008": {
+   "person_id": "00008",
+   "directory_only": false,
+   "phipps_arrival": 1938,
+   "phipps_departure": 1939,
+   "phipps_stays": [
+    [
+     1938,
+     1939
+    ]
+   ]
+  },
+  "00009": {
+   "person_id": "00009",
+   "directory_only": false,
+   "phipps_arrival": 1914,
+   "phipps_departure": 1943,
+   "phipps_stays": [
+    [
+     1914,
+     1943
+    ]
+   ]
+  },
+  "00010": {
+   "person_id": "00010",
+   "directory_only": false,
+   "phipps_arrival": 1925,
+   "phipps_departure": 1949,
+   "phipps_stays": [
+    [
+     1925,
+     1949
+    ]
+   ],
+   "phipps_years_master": [
+    [
+     1925,
+     1948
+    ]
+   ],
+   "phipps_years_correction": "Phipps years 1925–1949 (the researcher's ruling, PART 268, 2026-10-18): the cohort master database's Phipps Clinic Information sheet gives 1925–1948, and its Career Trajectory sheet has 7 rows at the Henry Phipps Psychiatric Clinic dated between 1925 and 1949. The years shown join the two."
+  },
+  "00011": {
+   "person_id": "00011",
+   "directory_only": false,
+   "phipps_arrival": 1929,
+   "phipps_departure": 1943,
+   "phipps_stays": [
+    [
+     1929,
+     1943
+    ]
+   ]
+  },
+  "00013": {
+   "person_id": "00013",
+   "directory_only": false,
+   "phipps_arrival": 1931,
+   "phipps_departure": 1933,
+   "phipps_stays": [
+    [
+     1931,
+     1933
+    ]
+   ]
+  },
+  "00014": {
+   "person_id": "00014",
+   "directory_only": false,
+   "phipps_arrival": 1929,
+   "phipps_departure": 1932,
+   "phipps_stays": [
+    [
+     1929,
+     1932
+    ]
+   ],
+   "phipps_years_master": [
+    [
+     1930,
+     1932
+    ]
+   ],
+   "phipps_years_correction": "Phipps years 1929–1932 (the researcher's ruling, PART 268, 2026-10-18): the cohort master database's Phipps Clinic Information sheet gives 1930–1932, and its Career Trajectory sheet has 2 rows at the Henry Phipps Psychiatric Clinic dated between 1929 and 1932 (steps 9 and 11). The years shown join the two."
+  },
+  "00016": {
+   "person_id": "00017",
+   "directory_only": true,
+   "phipps_arrival": 1924,
+   "phipps_departure": 1926,
+   "phipps_stays": [
+    [
+     1924,
+     1926
+    ]
+   ]
+  },
+  "00018": {
+   "person_id": "00019",
+   "directory_only": false,
+   "phipps_arrival": 1925,
+   "phipps_departure": 1929,
+   "phipps_stays": [
+    [
+     1925,
+     1929
+    ]
+   ]
+  },
+  "00019": {
+   "person_id": "00020",
+   "directory_only": false,
+   "phipps_arrival": 1926,
+   "phipps_departure": 1928,
+   "phipps_stays": [
+    [
+     1926,
+     1928
+    ]
+   ]
+  },
+  "00020": {
+   "person_id": "00021",
+   "directory_only": false,
+   "phipps_arrival": 1929,
+   "phipps_departure": 1930,
+   "phipps_stays": [
+    [
+     1929,
+     1930
+    ]
+   ]
+  },
+  "00021": {
+   "person_id": "00022",
+   "directory_only": false,
+   "phipps_arrival": 1938,
+   "phipps_departure": 1942,
+   "phipps_stays": [
+    [
+     1938,
+     1942
+    ]
+   ]
+  },
+  "00022": {
+   "person_id": "00023",
+   "directory_only": true,
+   "phipps_arrival": 1924,
+   "phipps_departure": 1925,
+   "phipps_stays": [
+    [
+     1924,
+     1925
+    ]
+   ]
+  },
+  "00023": {
+   "person_id": "00024",
+   "directory_only": false,
+   "phipps_arrival": 1896,
+   "phipps_departure": 1940,
+   "phipps_stays": [
+    [
+     1896,
+     1940
+    ]
+   ]
+  },
+  "00025": {
+   "person_id": "00026",
+   "directory_only": false,
+   "phipps_arrival": 1934,
+   "phipps_departure": 1935,
+   "phipps_stays": [
+    [
+     1934,
+     1935
+    ]
+   ]
+  },
+  "00026": {
+   "person_id": "00027",
+   "directory_only": false,
+   "phipps_arrival": 1928,
+   "phipps_departure": 1932,
+   "phipps_stays": [
+    [
+     1928,
+     1932
+    ]
+   ],
+   "phipps_years_master": [
+    [
+     1929,
+     1932
+    ]
+   ],
+   "phipps_years_correction": "Phipps years 1928–1932 (the researcher's ruling, PART 268, 2026-10-18): the cohort master database's Phipps Clinic Information sheet gives 1929–1932, and its Career Trajectory sheet has 3 rows at the Henry Phipps Psychiatric Clinic dated between 1928 and 1932 (steps 7, 8 and 9). The years shown join the two."
+  },
+  "00027": {
+   "person_id": "00028",
+   "directory_only": false,
+   "phipps_arrival": 1931,
+   "phipps_departure": 1935,
+   "phipps_stays": [
+    [
+     1931,
+     1935
+    ]
+   ],
+   "phipps_years_master": [
+    [
+     1931,
+     1934
+    ]
+   ],
+   "phipps_years_correction": "Phipps years 1931–1935 (the researcher's ruling, PART 268, 2026-10-18): the cohort master database's Phipps Clinic Information sheet gives 1931–1934, and its Career Trajectory sheet has 6 rows at the Henry Phipps Psychiatric Clinic dated between 1931 and 1935. The years shown join the two."
+  },
+  "00028": {
+   "person_id": "00029",
+   "directory_only": false,
+   "phipps_arrival": 1916,
+   "phipps_departure": 1917,
+   "phipps_stays": [
+    [
+     1916,
+     1917
+    ]
+   ]
+  },
+  "00030": {
+   "person_id": "00031",
+   "directory_only": false,
+   "phipps_arrival": 1935,
+   "phipps_departure": 1941,
+   "phipps_stays": [
+    [
+     1935,
+     1941
+    ]
+   ]
+  },
+  "00034": {
+   "person_id": "00035",
+   "directory_only": false,
+   "phipps_arrival": 1926,
+   "phipps_departure": 1927,
+   "phipps_stays": [
+    [
+     1926,
+     1927
+    ]
+   ]
+  },
+  "00035": {
+   "person_id": "00036",
+   "directory_only": false,
+   "phipps_arrival": 1936,
+   "phipps_departure": 1939,
+   "phipps_stays": [
+    [
+     1936,
+     1939
+    ]
+   ]
+  },
+  "00036": {
+   "person_id": "00037",
+   "directory_only": false,
+   "phipps_arrival": 1939,
+   "phipps_departure": 1942,
+   "phipps_stays": [
+    [
+     1939,
+     1942
+    ]
+   ]
+  },
+  "00037": {
+   "person_id": "00038",
+   "directory_only": false,
+   "phipps_arrival": 1935,
+   "phipps_departure": 1936,
+   "phipps_stays": [
+    [
+     1935,
+     1936
+    ]
+   ]
+  },
+  "00038": {
+   "person_id": "00039",
+   "directory_only": false,
+   "phipps_arrival": 1938,
+   "phipps_departure": 1939,
+   "phipps_stays": [
+    [
+     1938,
+     1939
+    ]
+   ]
+  },
+  "00039": {
+   "person_id": "00040",
+   "directory_only": false,
+   "phipps_arrival": 1916,
+   "phipps_departure": 1920,
+   "phipps_stays": [
+    [
+     1916,
+     1920
+    ]
+   ]
+  },
+  "00041": {
+   "person_id": "00044",
+   "directory_only": false,
+   "phipps_arrival": 1926,
+   "phipps_departure": 1927,
+   "phipps_stays": [
+    [
+     1926,
+     1927
+    ]
+   ]
+  },
+  "00043": {
+   "person_id": "00045",
+   "directory_only": false,
+   "phipps_arrival": 1911,
+   "phipps_departure": 1927,
+   "phipps_stays": [
+    [
+     1911,
+     1927
+    ]
+   ]
+  },
+  "00044": {
+   "person_id": "00046",
+   "directory_only": false,
+   "phipps_arrival": 1926,
+   "phipps_departure": 1928,
+   "phipps_stays": [
+    [
+     1926,
+     1928
+    ]
+   ]
+  },
+  "00045": {
+   "person_id": "00047",
+   "directory_only": false,
+   "phipps_arrival": 1934,
+   "phipps_departure": 1939,
+   "phipps_stays": [
+    [
+     1934,
+     1939
+    ]
+   ]
+  },
+  "00046": {
+   "person_id": "00048",
+   "directory_only": false,
+   "phipps_arrival": 1938,
+   "phipps_departure": 1939,
+   "phipps_stays": [
+    [
+     1938,
+     1939
+    ]
+   ]
+  },
+  "00047": {
+   "person_id": "00049",
+   "directory_only": false,
+   "phipps_arrival": 1933,
+   "phipps_departure": 1938,
+   "phipps_stays": [
+    [
+     1933,
+     1938
+    ]
+   ]
+  },
+  "00048": {
+   "person_id": "00050",
+   "directory_only": false,
+   "phipps_arrival": 1913,
+   "phipps_departure": 1921,
+   "phipps_stays": [
+    [
+     1913,
+     1921
+    ]
+   ]
+  },
+  "00049": {
+   "person_id": "00051",
+   "directory_only": false,
+   "phipps_arrival": 1932,
+   "phipps_departure": 1933,
+   "phipps_stays": [
+    [
+     1932,
+     1933
+    ]
+   ]
+  },
+  "00050": {
+   "person_id": "00052",
+   "directory_only": false,
+   "phipps_arrival": 1935,
+   "phipps_departure": 1938,
+   "phipps_stays": [
+    [
+     1935,
+     1938
+    ]
+   ]
+  },
+  "00051": {
+   "person_id": "00053",
+   "directory_only": false,
+   "phipps_arrival": 1916,
+   "phipps_departure": 1919,
+   "phipps_stays": [
+    [
+     1916,
+     1919
+    ]
+   ]
+  },
+  "00052": {
+   "person_id": "00054",
+   "directory_only": false,
+   "phipps_arrival": 1937,
+   "phipps_departure": 1938,
+   "phipps_stays": [
+    [
+     1937,
+     1938
+    ]
+   ]
+  },
+  "00053": {
+   "person_id": "00055",
+   "directory_only": false,
+   "phipps_arrival": 1929,
+   "phipps_departure": 1932,
+   "phipps_stays": [
+    [
+     1929,
+     1932
+    ]
+   ]
+  },
+  "00054": {
+   "person_id": "00056",
+   "directory_only": false,
+   "phipps_arrival": 1924,
+   "phipps_departure": 1938,
+   "phipps_stays": [
+    [
+     1924,
+     1938
+    ]
+   ]
+  },
+  "00055": {
+   "person_id": "00057",
+   "directory_only": false,
+   "phipps_arrival": 1939,
+   "phipps_departure": 1940,
+   "phipps_stays": [
+    [
+     1939,
+     1940
+    ]
+   ]
+  },
+  "00056": {
+   "person_id": "00058",
+   "directory_only": false,
+   "phipps_arrival": 1931,
+   "phipps_departure": 1963,
+   "phipps_stays": [
+    [
+     1931,
+     1963
+    ]
+   ]
+  },
+  "00057": {
+   "person_id": "00059",
+   "directory_only": false,
+   "phipps_arrival": 1908,
+   "phipps_departure": 1916,
+   "phipps_stays": [
+    [
+     1908,
+     1916
+    ]
+   ]
+  },
+  "00058": {
+   "person_id": "00060",
+   "directory_only": false,
+   "phipps_arrival": 1929,
+   "phipps_departure": 1931,
+   "phipps_stays": [
+    [
+     1929,
+     1931
+    ]
+   ]
+  },
+  "00059": {
+   "person_id": "00061",
+   "directory_only": false,
+   "phipps_arrival": 1934,
+   "phipps_departure": 1936,
+   "phipps_stays": [
+    [
+     1934,
+     1936
+    ]
+   ],
+   "phipps_years_master": [
+    [
+     1935,
+     1936
+    ]
+   ],
+   "phipps_years_correction": "Phipps years 1934–1936 (the researcher's ruling, PART 268, 2026-10-18): the cohort master database's Phipps Clinic Information sheet gives 1935–1936, and its Career Trajectory sheet has 3 rows at the Henry Phipps Psychiatric Clinic dated between 1934 and 1936 (steps 3, 4 and 6). The years shown join the two."
+  },
+  "00060": {
+   "person_id": "00062",
+   "directory_only": true,
+   "phipps_arrival": 1926,
+   "phipps_departure": 1927,
+   "phipps_stays": [
+    [
+     1926,
+     1927
+    ]
+   ]
+  },
+  "00061": {
+   "person_id": "00063",
+   "directory_only": false,
+   "phipps_arrival": 1930,
+   "phipps_departure": 1931,
+   "phipps_stays": [
+    [
+     1930,
+     1931
+    ]
+   ]
+  },
+  "00062": {
+   "person_id": "00064",
+   "directory_only": false,
+   "phipps_arrival": 1938,
+   "phipps_departure": 1939,
+   "phipps_stays": [
+    [
+     1938,
+     1939
+    ]
+   ]
+  },
+  "00064": {
+   "person_id": "00066",
+   "directory_only": false,
+   "phipps_arrival": 1937,
+   "phipps_departure": 1939,
+   "phipps_stays": [
+    [
+     1937,
+     1939
+    ]
+   ],
+   "phipps_years_master": [
+    [
+     1938,
+     1939
+    ]
+   ],
+   "phipps_years_correction": "Phipps years 1937–1939 (the researcher's ruling, PART 268, 2026-10-18): the cohort master database's Phipps Clinic Information sheet gives 1938–1939, and its Career Trajectory sheet has 5 rows at the Henry Phipps Psychiatric Clinic dated between 1937 and 1939. The years shown join the two."
+  },
+  "00065": {
+   "person_id": "00067",
+   "directory_only": false,
+   "phipps_arrival": 1939,
+   "phipps_departure": 1940,
+   "phipps_stays": [
+    [
+     1939,
+     1940
+    ]
+   ]
+  },
+  "00066": {
+   "person_id": "00068",
+   "directory_only": true,
+   "phipps_arrival": 1925,
+   "phipps_departure": 1926,
+   "phipps_stays": [
+    [
+     1925,
+     1926
+    ]
+   ]
+  },
+  "00068": {
+   "person_id": "00070",
+   "directory_only": false,
+   "phipps_arrival": 1940,
+   "phipps_departure": 1941,
+   "phipps_stays": [
+    [
+     1940,
+     1941
+    ]
+   ]
+  },
+  "00069": {
+   "person_id": "00071",
+   "directory_only": false,
+   "phipps_arrival": 1928,
+   "phipps_departure": 1930,
+   "phipps_stays": [
+    [
+     1928,
+     1930
+    ]
+   ]
+  },
+  "00070": {
+   "person_id": "00072",
+   "directory_only": false,
+   "phipps_arrival": 1925,
+   "phipps_departure": 1936,
+   "phipps_stays": [
+    [
+     1925,
+     1936
+    ]
+   ]
+  },
+  "00072": {
+   "person_id": "00074",
+   "directory_only": false,
+   "phipps_arrival": 1939,
+   "phipps_departure": 1940,
+   "phipps_stays": [
+    [
+     1939,
+     1940
+    ]
+   ]
+  },
+  "00073": {
+   "person_id": "00075",
+   "directory_only": false,
+   "phipps_arrival": 1939,
+   "phipps_departure": 1940,
+   "phipps_stays": [
+    [
+     1939,
+     1940
+    ]
+   ]
+  },
+  "00075": {
+   "person_id": "00077",
+   "directory_only": false,
+   "phipps_arrival": 1940,
+   "phipps_departure": 1943,
+   "phipps_stays": [
+    [
+     1940,
+     1943
+    ]
+   ],
+   "phipps_years_master": [
+    [
+     1940,
+     1942
+    ]
+   ],
+   "phipps_years_correction": "Phipps years 1940–1943 (the researcher's ruling, PART 268, 2026-10-18): the cohort master database's Phipps Clinic Information sheet gives 1940–1942, and its Career Trajectory sheet has 2 rows at the Henry Phipps Psychiatric Clinic dated between 1940 and 1943 (steps 6 and 8). The years shown join the two."
+  },
+  "00077": {
+   "person_id": "00079",
+   "directory_only": false,
+   "phipps_arrival": 1912,
+   "phipps_departure": 1920,
+   "phipps_stays": [
+    [
+     1912,
+     1913
+    ],
+    [
+     1917,
+     1920
+    ]
+   ],
+   "phipps_years_master": [
+    [
+     1917,
+     1920
+    ]
+   ],
+   "phipps_years_correction": "Phipps years 1912–1913; 1917–1920 (the researcher's ruling, PART 268, 2026-10-18): the cohort master database's Phipps Clinic Information sheet gives 1917–1920, and its Career Trajectory sheet has 2 rows at the Henry Phipps Psychiatric Clinic dated between 1912 and 1920 (steps 1 and 3). The years shown join the two."
+  },
+  "00078": {
+   "person_id": "00080",
+   "directory_only": false,
+   "phipps_arrival": 1931,
+   "phipps_departure": 1939,
+   "phipps_stays": [
+    [
+     1931,
+     1939
+    ]
+   ]
+  },
+  "00079": {
+   "person_id": "00081",
+   "directory_only": false,
+   "phipps_arrival": 1904,
+   "phipps_departure": 1942,
+   "phipps_stays": [
+    [
+     1904,
+     1942
+    ]
+   ]
+  },
+  "00080": {
+   "person_id": "00082",
+   "directory_only": false,
+   "phipps_arrival": 1919,
+   "phipps_departure": 1920,
+   "phipps_stays": [
+    [
+     1919,
+     1920
+    ]
+   ]
+  },
+  "00081": {
+   "person_id": "00083",
+   "directory_only": false,
+   "phipps_arrival": 1916,
+   "phipps_departure": 1917,
+   "phipps_stays": [
+    [
+     1916,
+     1917
+    ]
+   ]
+  },
+  "00083": {
+   "person_id": "00086",
+   "directory_only": false,
+   "phipps_arrival": 1921,
+   "phipps_departure": 1923,
+   "phipps_stays": [
+    [
+     1921,
+     1923
+    ]
+   ]
+  },
+  "00084": {
+   "person_id": "00087",
+   "directory_only": false,
+   "phipps_arrival": 1916,
+   "phipps_departure": 1939,
+   "phipps_stays": [
+    [
+     1916,
+     1939
+    ]
+   ]
+  },
+  "00085": {
+   "person_id": "00088",
+   "directory_only": false,
+   "phipps_arrival": 1931,
+   "phipps_departure": 1938,
+   "phipps_stays": [
+    [
+     1931,
+     1938
+    ]
+   ]
+  },
+  "00086": {
+   "person_id": "00089",
+   "directory_only": false,
+   "phipps_arrival": 1904,
+   "phipps_departure": 1913,
+   "phipps_stays": [
+    [
+     1904,
+     1913
+    ]
+   ]
+  },
+  "00087": {
+   "person_id": "00090",
+   "directory_only": false,
+   "phipps_arrival": 1941,
+   "phipps_departure": 1943,
+   "phipps_stays": [
+    [
+     1941,
+     1943
+    ]
+   ]
+  },
+  "00088": {
+   "person_id": "00091",
+   "directory_only": true,
+   "phipps_arrival": 1927,
+   "phipps_departure": 1928,
+   "phipps_stays": [
+    [
+     1927,
+     1928
+    ]
+   ]
+  },
+  "00090": {
+   "person_id": "00094",
+   "directory_only": false,
+   "phipps_arrival": 1920,
+   "phipps_departure": 1958,
+   "phipps_stays": [
+    [
+     1920,
+     1921
+    ],
+    [
+     1924,
+     1958
+    ]
+   ],
+   "phipps_years_master": [
+    [
+     1920,
+     1921
+    ]
+   ],
+   "phipps_years_correction": "Phipps years 1920–1921; 1924–1958 (the researcher's ruling, PART 268, 2026-10-18): the cohort master database's Phipps Clinic Information sheet gives 1920–1921, and its Career Trajectory sheet has 11 rows at the Henry Phipps Psychiatric Clinic dated between 1920 and 1958. The years shown join the two."
+  },
+  "00091": {
+   "person_id": "00095",
+   "directory_only": true,
+   "phipps_arrival": 1932,
+   "phipps_departure": 1933,
+   "phipps_stays": [
+    [
+     1932,
+     1933
+    ]
+   ]
+  },
+  "00092": {
+   "person_id": "00096",
+   "directory_only": false,
+   "phipps_arrival": 1933,
+   "phipps_departure": 1942,
+   "phipps_stays": [
+    [
+     1933,
+     1942
+    ]
+   ]
+  },
+  "00093": {
+   "person_id": "00097",
+   "directory_only": false,
+   "phipps_arrival": 1940,
+   "phipps_departure": 1963,
+   "phipps_stays": [
+    [
+     1940,
+     1963
+    ]
+   ]
+  },
+  "00094": {
+   "person_id": "00098",
+   "directory_only": false,
+   "phipps_arrival": 1938,
+   "phipps_departure": 1941,
+   "phipps_stays": [
+    [
+     1938,
+     1941
+    ]
+   ]
+  },
+  "00095": {
+   "person_id": "00099",
+   "directory_only": true,
+   "phipps_arrival": 1923,
+   "phipps_departure": 1925,
+   "phipps_stays": [
+    [
+     1923,
+     1925
+    ]
+   ]
+  },
+  "00098": {
+   "person_id": "00102",
+   "directory_only": false,
+   "phipps_arrival": 1936,
+   "phipps_departure": 1937,
+   "phipps_stays": [
+    [
+     1936,
+     1937
+    ]
+   ]
+  },
+  "00100": {
+   "person_id": "00104",
+   "directory_only": false,
+   "phipps_arrival": 1939,
+   "phipps_departure": 1942,
+   "phipps_stays": [
+    [
+     1939,
+     1942
+    ]
+   ]
+  },
+  "00102": {
+   "person_id": "00106",
+   "directory_only": false,
+   "phipps_arrival": 1940,
+   "phipps_departure": 1941,
+   "phipps_stays": [
+    [
+     1940,
+     1941
+    ]
+   ]
+  },
+  "00103": {
+   "person_id": "00107",
+   "directory_only": false,
+   "phipps_arrival": 1918,
+   "phipps_departure": 1920,
+   "phipps_stays": [
+    [
+     1918,
+     1920
+    ]
+   ]
+  },
+  "00104": {
+   "person_id": "00108",
+   "directory_only": false,
+   "phipps_arrival": 1923,
+   "phipps_departure": 1925,
+   "phipps_stays": [
+    [
+     1923,
+     1925
+    ]
+   ]
+  },
+  "00106": {
+   "person_id": "00110",
+   "directory_only": false,
+   "phipps_arrival": 1932,
+   "phipps_departure": 1934,
+   "phipps_stays": [
+    [
+     1932,
+     1934
+    ]
+   ]
+  },
+  "00107": {
+   "person_id": "00111",
+   "directory_only": false,
+   "phipps_arrival": 1937,
+   "phipps_departure": 1938,
+   "phipps_stays": [
+    [
+     1937,
+     1938
+    ]
+   ]
+  },
+  "00108": {
+   "person_id": "00112",
+   "directory_only": false,
+   "phipps_arrival": 1916,
+   "phipps_departure": 1928,
+   "phipps_stays": [
+    [
+     1916,
+     1928
+    ]
+   ]
+  },
+  "00109": {
+   "person_id": "00113",
+   "directory_only": false,
+   "phipps_arrival": 1933,
+   "phipps_departure": 1935,
+   "phipps_stays": [
+    [
+     1933,
+     1935
+    ]
+   ]
+  },
+  "00110": {
+   "person_id": "00114",
+   "directory_only": false,
+   "phipps_arrival": 1929,
+   "phipps_departure": 1930,
+   "phipps_stays": [
+    [
+     1929,
+     1930
+    ]
+   ]
+  },
+  "00111": {
+   "person_id": "00115",
+   "directory_only": false,
+   "phipps_arrival": 1940,
+   "phipps_departure": 1963,
+   "phipps_stays": [
+    [
+     1940,
+     1963
+    ]
+   ]
+  },
+  "00112": {
+   "person_id": "00116",
+   "directory_only": false,
+   "phipps_arrival": 1932,
+   "phipps_departure": 1963,
+   "phipps_stays": [
+    [
+     1932,
+     1963
+    ]
+   ]
+  },
+  "00113": {
+   "person_id": "00117",
+   "directory_only": false,
+   "phipps_arrival": 1913,
+   "phipps_departure": 1920,
+   "phipps_stays": [
+    [
+     1913,
+     1920
+    ]
+   ]
+  },
+  "00116": {
+   "person_id": "00120",
+   "directory_only": false,
+   "phipps_arrival": 1935,
+   "phipps_departure": 1939,
+   "phipps_stays": [
+    [
+     1935,
+     1939
+    ]
+   ]
+  },
+  "00117": {
+   "person_id": "00121",
+   "directory_only": true,
+   "phipps_arrival": 1916,
+   "phipps_departure": 1917,
+   "phipps_stays": [
+    [
+     1916,
+     1917
+    ]
+   ]
+  },
+  "00118": {
+   "person_id": "00122",
+   "directory_only": false,
+   "phipps_arrival": 1929,
+   "phipps_departure": 1930,
+   "phipps_stays": [
+    [
+     1929,
+     1930
+    ]
+   ]
+  },
+  "00119": {
+   "person_id": "00123",
+   "directory_only": false,
+   "phipps_arrival": 1924,
+   "phipps_departure": 1925,
+   "phipps_stays": [
+    [
+     1924,
+     1925
+    ]
+   ]
+  },
+  "00121": {
+   "person_id": "00125",
+   "directory_only": false,
+   "phipps_arrival": 1920,
+   "phipps_departure": 1922,
+   "phipps_stays": [
+    [
+     1920,
+     1922
+    ]
+   ]
+  },
+  "00122": {
+   "person_id": "00126",
+   "directory_only": false,
+   "phipps_arrival": 1929,
+   "phipps_departure": 1935,
+   "phipps_stays": [
+    [
+     1929,
+     1935
+    ]
+   ]
+  },
+  "00123": {
+   "person_id": "00127",
+   "directory_only": true,
+   "phipps_arrival": 1938,
+   "phipps_departure": 1939,
+   "phipps_stays": [
+    [
+     1938,
+     1939
+    ]
+   ]
+  },
+  "00124": {
+   "person_id": "00128",
+   "directory_only": true,
+   "phipps_arrival": 1931,
+   "phipps_departure": 1932,
+   "phipps_stays": [
+    [
+     1931,
+     1932
+    ]
+   ]
+  },
+  "00125": {
+   "person_id": "00129",
+   "directory_only": false,
+   "phipps_arrival": 1912,
+   "phipps_departure": 1915,
+   "phipps_stays": [
+    [
+     1912,
+     1915
+    ]
+   ]
+  },
+  "00126": {
+   "person_id": "00130",
+   "directory_only": false,
+   "phipps_arrival": 1922,
+   "phipps_departure": 1923,
+   "phipps_stays": [
+    [
+     1922,
+     1923
+    ]
+   ]
+  },
+  "00127": {
+   "person_id": "00132",
+   "directory_only": false,
+   "phipps_arrival": 1930,
+   "phipps_departure": 1932,
+   "phipps_stays": [
+    [
+     1930,
+     1932
+    ]
+   ]
+  },
+  "00129": {
+   "person_id": "00134",
+   "directory_only": false,
+   "phipps_arrival": 1917,
+   "phipps_departure": 1947,
+   "phipps_stays": [
+    [
+     1917,
+     1947
+    ]
+   ],
+   "phipps_years_master": [
+    [
+     1917,
+     1942
+    ]
+   ],
+   "phipps_years_correction": "Phipps years 1917–1947 (the researcher's ruling, PART 268, 2026-10-18): the cohort master database's Phipps Clinic Information sheet gives 1917–1942, and its Career Trajectory sheet has 10 rows at the Henry Phipps Psychiatric Clinic dated between 1917 and 1947. The years shown join the two."
+  },
+  "00130": {
+   "person_id": "00135",
+   "directory_only": false,
+   "phipps_arrival": 1938,
+   "phipps_departure": 1941,
+   "phipps_stays": [
+    [
+     1938,
+     1941
+    ]
+   ]
+  },
+  "00131": {
+   "person_id": "00136",
+   "directory_only": false,
+   "phipps_arrival": 1938,
+   "phipps_departure": 1939,
+   "phipps_stays": [
+    [
+     1938,
+     1939
+    ]
+   ]
+  },
+  "00132": {
+   "person_id": "00137",
+   "directory_only": false,
+   "phipps_arrival": 1911,
+   "phipps_departure": 1913,
+   "phipps_stays": [
+    [
+     1911,
+     1913
+    ]
+   ]
+  },
+  "00135": {
+   "person_id": "00140",
+   "directory_only": false,
+   "phipps_arrival": 1935,
+   "phipps_departure": 1936,
+   "phipps_stays": [
+    [
+     1935,
+     1936
+    ]
+   ]
+  },
+  "00137": {
+   "person_id": "00142",
+   "directory_only": false,
+   "phipps_arrival": 1922,
+   "phipps_departure": 1924,
+   "phipps_stays": [
+    [
+     1922,
+     1924
+    ]
+   ]
+  },
+  "00138": {
+   "person_id": "00143",
+   "directory_only": false,
+   "phipps_arrival": 1936,
+   "phipps_departure": 1942,
+   "phipps_stays": [
+    [
+     1936,
+     1942
+    ]
+   ]
+  },
+  "00142": {
+   "person_id": "00146",
+   "directory_only": true,
+   "phipps_arrival": 1913,
+   "phipps_departure": 1914,
+   "phipps_stays": [
+    [
+     1913,
+     1914
+    ]
+   ]
+  },
+  "00143": {
+   "person_id": "00148",
+   "directory_only": false,
+   "phipps_arrival": 1940,
+   "phipps_departure": 1941,
+   "phipps_stays": [
+    [
+     1940,
+     1941
+    ]
+   ]
+  },
+  "00144": {
+   "person_id": "00149",
+   "directory_only": false,
+   "phipps_arrival": 1929,
+   "phipps_departure": 1980,
+   "phipps_stays": [
+    [
+     1929,
+     1980
+    ]
+   ]
+  },
+  "00145": {
+   "person_id": "00150",
+   "directory_only": false,
+   "phipps_arrival": 1928,
+   "phipps_departure": 1938,
+   "phipps_stays": [
+    [
+     1928,
+     1938
+    ]
+   ]
+  },
+  "00146": {
+   "person_id": "00151",
+   "directory_only": false,
+   "phipps_arrival": 1934,
+   "phipps_departure": 1935,
+   "phipps_stays": [
+    [
+     1934,
+     1935
+    ]
+   ]
+  },
+  "00147": {
+   "person_id": "00152",
+   "directory_only": false,
+   "phipps_arrival": 1934,
+   "phipps_departure": 1935,
+   "phipps_stays": [
+    [
+     1934,
+     1935
+    ]
+   ]
+  },
+  "00148": {
+   "person_id": "00153",
+   "directory_only": false,
+   "phipps_arrival": 1913,
+   "phipps_departure": 1915,
+   "phipps_stays": [
+    [
+     1913,
+     1915
+    ]
+   ]
+  },
+  "00149": {
+   "person_id": "00154",
+   "directory_only": false,
+   "phipps_arrival": 1937,
+   "phipps_departure": 1938,
+   "phipps_stays": [
+    [
+     1937,
+     1938
+    ]
+   ]
+  },
+  "00150": {
+   "person_id": "00155",
+   "directory_only": false,
+   "phipps_arrival": 1913,
+   "phipps_departure": 1914,
+   "phipps_stays": [
+    [
+     1913,
+     1914
+    ]
+   ]
+  },
+  "00151": {
+   "person_id": "00156",
+   "directory_only": false,
+   "phipps_arrival": 1925,
+   "phipps_departure": 1927,
+   "phipps_stays": [
+    [
+     1925,
+     1927
+    ]
+   ]
+  },
+  "00152": {
+   "person_id": "00158",
+   "directory_only": false,
+   "phipps_arrival": 1928,
+   "phipps_departure": 1931,
+   "phipps_stays": [
+    [
+     1928,
+     1931
+    ]
+   ],
+   "phipps_years_master": [
+    [
+     1929,
+     1931
+    ]
+   ],
+   "phipps_years_correction": "Phipps years 1928–1931 (the researcher's ruling, PART 268, 2026-10-18): the cohort master database's Phipps Clinic Information sheet gives 1929–1931, and its Career Trajectory sheet has 3 rows at the Henry Phipps Psychiatric Clinic dated between 1928 and 1931 (steps 9, 10 and 12). The years shown join the two."
+  },
+  "00153": {
+   "person_id": "00159",
+   "directory_only": false,
+   "phipps_arrival": 1934,
+   "phipps_departure": 1935,
+   "phipps_stays": [
+    [
+     1934,
+     1935
+    ]
+   ]
+  },
+  "00154": {
+   "person_id": "00160",
+   "directory_only": false,
+   "phipps_arrival": 1936,
+   "phipps_departure": 1938,
+   "phipps_stays": [
+    [
+     1936,
+     1938
+    ]
+   ],
+   "phipps_years_master": [
+    [
+     1937,
+     1938
+    ]
+   ],
+   "phipps_years_correction": "Phipps years 1936–1938 (the researcher's ruling, PART 268, 2026-10-18): the cohort master database's Phipps Clinic Information sheet gives 1937–1938, and its Career Trajectory sheet has 4 rows at the Henry Phipps Psychiatric Clinic dated between 1936 and 1938 (steps 7, 10, 11 and 14). The years shown join the two."
+  },
+  "00155": {
+   "person_id": "00161",
+   "directory_only": false,
+   "phipps_arrival": 1931,
+   "phipps_departure": 1932,
+   "phipps_stays": [
+    [
+     1931,
+     1932
+    ]
+   ]
+  },
+  "00156": {
+   "person_id": "00162",
+   "directory_only": false,
+   "phipps_arrival": 1921,
+   "phipps_departure": 1926,
+   "phipps_stays": [
+    [
+     1921,
+     1926
+    ]
+   ]
+  },
+  "00157": {
+   "person_id": "00163",
+   "directory_only": true
+  },
+  "00158": {
+   "person_id": "00164",
+   "directory_only": false,
+   "phipps_arrival": 1934,
+   "phipps_departure": 1935,
+   "phipps_stays": [
+    [
+     1934,
+     1935
+    ]
+   ]
+  },
+  "00160": {
+   "person_id": "00166",
+   "directory_only": false,
+   "phipps_arrival": 1938,
+   "phipps_departure": 1941,
+   "phipps_stays": [
+    [
+     1938,
+     1941
+    ]
+   ]
+  },
+  "00162": {
+   "person_id": "00168",
+   "directory_only": true,
+   "phipps_arrival": 1940,
+   "phipps_departure": 1944,
+   "phipps_stays": [
+    [
+     1940,
+     1944
+    ]
+   ]
+  },
+  "00163": {
+   "person_id": "00169",
+   "directory_only": false,
+   "phipps_arrival": 1927,
+   "phipps_departure": 1929,
+   "phipps_stays": [
+    [
+     1927,
+     1929
+    ]
+   ]
+  },
+  "00165": {
+   "person_id": "00171",
+   "directory_only": false,
+   "phipps_arrival": 1936,
+   "phipps_departure": 1942,
+   "phipps_stays": [
+    [
+     1936,
+     1942
+    ]
+   ]
+  },
+  "00167": {
+   "person_id": "00173",
+   "directory_only": false,
+   "phipps_arrival": 1936,
+   "phipps_departure": 1942,
+   "phipps_stays": [
+    [
+     1936,
+     1942
+    ]
+   ]
+  },
+  "00168": {
+   "person_id": "00174",
+   "directory_only": false,
+   "phipps_arrival": 1924,
+   "phipps_departure": 1948,
+   "phipps_stays": [
+    [
+     1924,
+     1948
+    ]
+   ],
+   "phipps_years_master": [
+    [
+     1924,
+     1942
+    ]
+   ],
+   "phipps_years_correction": "Phipps years 1924–1948 (the researcher's ruling, PART 268, 2026-10-18): the cohort master database's Phipps Clinic Information sheet gives 1924–1942, and its Career Trajectory sheet has 12 rows at the Henry Phipps Psychiatric Clinic dated between 1924 and 1948. The years shown join the two."
+  },
+  "00169": {
+   "person_id": "00175",
+   "directory_only": false,
+   "phipps_arrival": 1928,
+   "phipps_departure": 1932,
+   "phipps_stays": [
+    [
+     1928,
+     1932
+    ]
+   ]
+  },
+  "00170": {
+   "person_id": "00176",
+   "directory_only": false,
+   "phipps_arrival": 1936,
+   "phipps_departure": 1937,
+   "phipps_stays": [
+    [
+     1936,
+     1937
+    ]
+   ]
+  },
+  "00171": {
+   "person_id": "00177",
+   "directory_only": false,
+   "phipps_arrival": 1920,
+   "phipps_departure": 1922,
+   "phipps_stays": [
+    [
+     1920,
+     1922
+    ]
+   ]
+  },
+  "00172": {
+   "person_id": "00180",
+   "directory_only": false,
+   "phipps_arrival": 1914,
+   "phipps_departure": 1919,
+   "phipps_stays": [
+    [
+     1914,
+     1919
+    ]
+   ],
+   "phipps_years_master": [
+    [
+     1918,
+     1919
+    ]
+   ],
+   "phipps_years_correction": "Phipps years 1914–1919 (the researcher's ruling, PART 268, 2026-10-18): the cohort master database's Phipps Clinic Information sheet gives 1918–1919, and its Career Trajectory sheet has 3 rows at the Henry Phipps Psychiatric Clinic dated between 1914 and 1919 (steps 4, 5 and 8). The years shown join the two."
+  },
+  "00173": {
+   "person_id": "00178",
+   "directory_only": true,
+   "phipps_arrival": 1926,
+   "phipps_departure": 1928,
+   "phipps_stays": [
+    [
+     1926,
+     1928
+    ]
+   ]
+  },
+  "00175": {
+   "person_id": "00182",
+   "directory_only": false,
+   "phipps_arrival": 1936,
+   "phipps_departure": 1945,
+   "phipps_stays": [
+    [
+     1936,
+     1945
+    ]
+   ],
+   "phipps_years_master": [
+    [
+     1936,
+     1942
+    ]
+   ],
+   "phipps_years_correction": "Phipps years 1936–1945 (the researcher's ruling, PART 268, 2026-10-18): the cohort master database's Phipps Clinic Information sheet gives 1936–1942, and its Career Trajectory sheet has 4 rows at the Henry Phipps Psychiatric Clinic dated between 1937 and 1945 (steps 7, 10, 11 and 14). The years shown join the two."
+  },
+  "00176": {
+   "person_id": "00183",
+   "directory_only": false,
+   "phipps_arrival": 1938,
+   "phipps_departure": 1951,
+   "phipps_stays": [
+    [
+     1938,
+     1951
+    ]
+   ],
+   "phipps_years_master": [
+    [
+     1938,
+     1942
+    ]
+   ],
+   "phipps_years_correction": "Phipps years 1938–1951 (the researcher's ruling, PART 268, 2026-10-18): the cohort master database's Phipps Clinic Information sheet gives 1938–1942, and its Career Trajectory sheet has 7 rows at the Henry Phipps Psychiatric Clinic dated between 1938 and 1951. The years shown join the two."
+  },
+  "00177": {
+   "person_id": "00184",
+   "directory_only": true,
+   "phipps_arrival": 1937,
+   "phipps_departure": 1938,
+   "phipps_stays": [
+    [
+     1937,
+     1938
+    ]
+   ]
+  },
+  "00178": {
+   "person_id": "00185",
+   "directory_only": false,
+   "phipps_arrival": 1938,
+   "phipps_departure": 1940,
+   "phipps_stays": [
+    [
+     1938,
+     1940
+    ]
+   ],
+   "phipps_years_master": [
+    [
+     1939,
+     1940
+    ]
+   ],
+   "phipps_years_correction": "Phipps years 1938–1940 (the researcher's ruling, PART 268, 2026-10-18): the cohort master database's Phipps Clinic Information sheet gives 1939–1940, and its Career Trajectory sheet has 2 rows at the Henry Phipps Psychiatric Clinic dated between 1938 and 1940 (steps 9 and 10). The years shown join the two."
+  },
+  "00179": {
+   "person_id": "00186",
+   "directory_only": false,
+   "phipps_arrival": 1931,
+   "phipps_departure": 1936,
+   "phipps_stays": [
+    [
+     1931,
+     1936
+    ]
+   ]
+  },
+  "00180": {
+   "person_id": "00187",
+   "directory_only": false,
+   "phipps_arrival": 1937,
+   "phipps_departure": 1938,
+   "phipps_stays": [
+    [
+     1937,
+     1938
+    ]
+   ]
+  },
+  "00181": {
+   "person_id": "00188",
+   "directory_only": false,
+   "phipps_arrival": 1920,
+   "phipps_departure": 1923,
+   "phipps_stays": [
+    [
+     1920,
+     1923
+    ]
+   ]
+  },
+  "00182": {
+   "person_id": "00189",
+   "directory_only": false,
+   "phipps_arrival": 1927,
+   "phipps_departure": 1931,
+   "phipps_stays": [
+    [
+     1927,
+     1931
+    ]
+   ]
+  },
+  "00183": {
+   "person_id": "00190",
+   "directory_only": false,
+   "phipps_arrival": 1937,
+   "phipps_departure": 1938,
+   "phipps_stays": [
+    [
+     1937,
+     1938
+    ]
+   ]
+  },
+  "00184": {
+   "person_id": "00191",
+   "directory_only": false,
+   "phipps_arrival": 1921,
+   "phipps_departure": 1940,
+   "phipps_stays": [
+    [
+     1921,
+     1940
+    ]
+   ]
+  },
+  "00185": {
+   "person_id": "00192",
+   "directory_only": false,
+   "phipps_arrival": 1930,
+   "phipps_departure": 1932,
+   "phipps_stays": [
+    [
+     1930,
+     1932
+    ]
+   ]
+  },
+  "00186": {
+   "person_id": "00193",
+   "directory_only": false,
+   "phipps_arrival": 1925,
+   "phipps_departure": 1926,
+   "phipps_stays": [
+    [
+     1925,
+     1926
+    ]
+   ]
+  },
+  "00187": {
+   "person_id": "00194",
+   "directory_only": false,
+   "phipps_arrival": 1928,
+   "phipps_departure": 1939,
+   "phipps_stays": [
+    [
+     1928,
+     1939
+    ]
+   ],
+   "phipps_years_master": [
+    [
+     1920,
+     1942
+    ]
+   ],
+   "phipps_years_correction": "Phipps years 1927 or 1928 – 1939 (the researcher's ruling, PART 268, 2026-10-18): the cohort master database's Phipps Clinic Information sheet gives 1920–1942, its arrival from a 1920–1921 post as assistant dispensary physician that the master files under the Phipps out-patient department (Career Trajectory steps 3 and 5) and that the American Psychiatric Association's directories of 1941 and 1950 place at the Barnes Hospital, St. Louis (the 1963 directory lists only his Washington University posts of 1920–1922). The years shown begin in 1927, as the directories of 1941 and 1950 date the Hopkins dispensary post ('27-'39), or in 1928, the first year the Hopkins reports list it, and end in 1939, as the directories and the Career Trajectory sheet (step 10, 1928–1939) give it.",
+   "phipps_arrival_also": 1927
+  },
+  "00188": {
+   "person_id": "00195",
+   "directory_only": false,
+   "phipps_arrival": 1939,
+   "phipps_departure": 1940,
+   "phipps_stays": [
+    [
+     1939,
+     1940
+    ]
+   ]
+  },
+  "00189": {
+   "person_id": "00196",
+   "directory_only": false,
+   "phipps_arrival": 1932,
+   "phipps_departure": 1935,
+   "phipps_stays": [
+    [
+     1932,
+     1935
+    ]
+   ]
+  },
+  "00191": {
+   "person_id": "00199",
+   "directory_only": false,
+   "phipps_arrival": 1940,
+   "phipps_departure": 1941,
+   "phipps_stays": [
+    [
+     1940,
+     1941
+    ]
+   ]
+  },
+  "00192": {
+   "person_id": "00201",
+   "directory_only": true,
+   "phipps_arrival": 1919,
+   "phipps_departure": 1920,
+   "phipps_stays": [
+    [
+     1919,
+     1920
+    ]
+   ]
+  },
+  "00193": {
+   "person_id": "00202",
+   "directory_only": false,
+   "phipps_arrival": 1938,
+   "phipps_departure": 1940,
+   "phipps_stays": [
+    [
+     1938,
+     1940
+    ]
+   ]
+  },
+  "00194": {
+   "person_id": "00203",
+   "directory_only": false,
+   "phipps_arrival": 1917,
+   "phipps_departure": 1918,
+   "phipps_stays": [
+    [
+     1917,
+     1918
+    ]
+   ]
+  },
+  "00198": {
+   "person_id": "00207",
+   "directory_only": false,
+   "phipps_arrival": 1910,
+   "phipps_departure": 1915,
+   "phipps_stays": [
+    [
+     1910,
+     1915
+    ]
+   ]
+  },
+  "00199": {
+   "person_id": "00208",
+   "directory_only": false,
+   "phipps_arrival": 1933,
+   "phipps_departure": 1934,
+   "phipps_stays": [
+    [
+     1933,
+     1934
+    ]
+   ]
+  },
+  "00201": {
+   "person_id": "00210",
+   "directory_only": false,
+   "phipps_arrival": 1916,
+   "phipps_departure": 1957,
+   "phipps_stays": [
+    [
+     1916,
+     1957
+    ]
+   ]
+  },
+  "00203": {
+   "person_id": "00213",
+   "directory_only": false,
+   "phipps_arrival": 1932,
+   "phipps_departure": 1933,
+   "phipps_stays": [
+    [
+     1932,
+     1933
+    ]
+   ]
+  },
+  "00205": {
+   "person_id": "00215",
+   "directory_only": false,
+   "phipps_arrival": 1917,
+   "phipps_departure": 1934,
+   "phipps_stays": [
+    [
+     1917,
+     1934
+    ]
+   ]
+  },
+  "00206": {
+   "person_id": "00216",
+   "directory_only": false,
+   "phipps_arrival": 1916,
+   "phipps_departure": 1919,
+   "phipps_stays": [
+    [
+     1916,
+     1919
+    ]
+   ]
+  },
+  "00207": {
+   "person_id": "00217",
+   "directory_only": false,
+   "phipps_arrival": 1920,
+   "phipps_departure": 1927,
+   "phipps_stays": [
+    [
+     1920,
+     1927
+    ]
+   ]
+  },
+  "00210": {
+   "person_id": "00220",
+   "directory_only": true,
+   "phipps_arrival": 1937,
+   "phipps_departure": 1938,
+   "phipps_stays": [
+    [
+     1937,
+     1938
+    ]
+   ]
+  },
+  "00213": {
+   "person_id": "00224",
+   "directory_only": false,
+   "phipps_arrival": 1938,
+   "phipps_departure": 1941,
+   "phipps_stays": [
+    [
+     1938,
+     1941
+    ]
+   ]
+  },
+  "00214": {
+   "person_id": "00225",
+   "directory_only": false,
+   "phipps_arrival": 1938,
+   "phipps_departure": 1939,
+   "phipps_stays": [
+    [
+     1938,
+     1939
+    ]
+   ]
+  },
+  "00215": {
+   "person_id": "00226",
+   "directory_only": false,
+   "phipps_arrival": 1930,
+   "phipps_departure": 1931,
+   "phipps_stays": [
+    [
+     1930,
+     1931
+    ]
+   ]
+  },
+  "00216": {
+   "person_id": "00227",
+   "directory_only": false,
+   "phipps_arrival": 1899,
+   "phipps_departure": 1942,
+   "phipps_stays": [
+    [
+     1899,
+     1942
+    ]
+   ]
+  },
+  "00217": {
+   "person_id": "00228",
+   "directory_only": false,
+   "phipps_arrival": 1928,
+   "phipps_departure": 1931,
+   "phipps_stays": [
+    [
+     1928,
+     1931
+    ]
+   ],
+   "phipps_years_master": [
+    [
+     1929,
+     1931
+    ]
+   ],
+   "phipps_years_correction": "Phipps years 1928–1931 (the researcher's ruling, PART 268, 2026-10-18): the cohort master database's Phipps Clinic Information sheet gives 1929–1931, and its Career Trajectory sheet has 4 rows at the Henry Phipps Psychiatric Clinic dated between 1928 and 1931 (steps 12, 13, 15 and 16). The years shown join the two."
+  },
+  "00218": {
+   "person_id": "00229",
+   "directory_only": false,
+   "phipps_arrival": 1931,
+   "phipps_departure": 1934,
+   "phipps_stays": [
+    [
+     1931,
+     1934
+    ]
+   ]
+  },
+  "00221": {
+   "person_id": "00232",
+   "directory_only": false,
+   "phipps_arrival": 1936,
+   "phipps_departure": 1938,
+   "phipps_stays": [
+    [
+     1936,
+     1938
+    ]
+   ]
+  },
+  "00223": {
+   "person_id": "00234",
+   "directory_only": false,
+   "phipps_arrival": 1915,
+   "phipps_departure": 1916,
+   "phipps_stays": [
+    [
+     1915,
+     1916
+    ]
+   ]
+  },
+  "00224": {
+   "person_id": "00235",
+   "directory_only": false,
+   "phipps_arrival": 1925,
+   "phipps_departure": 1926,
+   "phipps_stays": [
+    [
+     1925,
+     1926
+    ]
+   ]
+  },
+  "00225": {
+   "person_id": "00236",
+   "directory_only": false,
+   "phipps_arrival": 1934,
+   "phipps_departure": 1936,
+   "phipps_stays": [
+    [
+     1934,
+     1936
+    ]
+   ]
+  },
+  "00226": {
+   "person_id": "00237",
+   "directory_only": false,
+   "phipps_arrival": 1938,
+   "phipps_departure": 1939,
+   "phipps_stays": [
+    [
+     1938,
+     1939
+    ]
+   ]
+  },
+  "00227": {
+   "person_id": "00238",
+   "directory_only": false,
+   "phipps_arrival": 1924,
+   "phipps_departure": 1926,
+   "phipps_stays": [
+    [
+     1924,
+     1926
+    ]
+   ]
+  },
+  "00230": {
+   "person_id": "00241",
+   "directory_only": true,
+   "phipps_arrival": 1932,
+   "phipps_departure": 1933,
+   "phipps_stays": [
+    [
+     1932,
+     1933
+    ]
+   ]
+  },
+  "00231": {
+   "person_id": "00242",
+   "directory_only": false,
+   "phipps_arrival": 1931,
+   "phipps_departure": 1938,
+   "phipps_stays": [
+    [
+     1931,
+     1938
+    ]
+   ]
+  },
+  "00232": {
+   "person_id": "00243",
+   "directory_only": false,
+   "phipps_arrival": 1915,
+   "phipps_departure": 1952,
+   "phipps_stays": [
+    [
+     1915,
+     1952
+    ]
+   ],
+   "phipps_years_master": [
+    [
+     1915,
+     1950
+    ]
+   ],
+   "phipps_years_correction": "Phipps years 1915–1952 (the researcher's ruling, PART 268, 2026-10-18): the cohort master database's Phipps Clinic Information sheet gives 1915–1950, and its Career Trajectory sheet has 6 rows at the Henry Phipps Psychiatric Clinic dated between 1915 and 1952. The years shown join the two."
+  },
+  "00235": {
+   "person_id": "00246",
+   "directory_only": false,
+   "phipps_arrival": 1931,
+   "phipps_departure": 1932,
+   "phipps_stays": [
+    [
+     1931,
+     1932
+    ]
+   ]
+  },
+  "00236": {
+   "person_id": "00247",
+   "directory_only": false,
+   "phipps_arrival": 1934,
+   "phipps_departure": 1935,
+   "phipps_stays": [
+    [
+     1934,
+     1935
+    ]
+   ]
+  },
+  "00237": {
+   "person_id": "00248",
+   "directory_only": false,
+   "phipps_arrival": 1927,
+   "phipps_departure": 1928,
+   "phipps_stays": [
+    [
+     1927,
+     1928
+    ]
+   ]
+  },
+  "00238": {
+   "person_id": "00249",
+   "directory_only": false,
+   "phipps_arrival": 1940,
+   "phipps_departure": 1959,
+   "phipps_stays": [
+    [
+     1940,
+     1959
+    ]
+   ]
+  },
+  "00239": {
+   "person_id": "00250",
+   "directory_only": false,
+   "phipps_arrival": 1940,
+   "phipps_departure": 1942,
+   "phipps_stays": [
+    [
+     1940,
+     1942
+    ]
+   ]
+  },
+  "00240": {
+   "person_id": "00251",
+   "directory_only": false,
+   "phipps_arrival": 1939,
+   "phipps_departure": 1948,
+   "phipps_stays": [
+    [
+     1939,
+     1948
+    ]
+   ],
+   "phipps_years_master": [
+    [
+     1939,
+     1941
+    ]
+   ],
+   "phipps_years_correction": "Phipps years 1939–1948 (the researcher's ruling, PART 268, 2026-10-18): the cohort master database's Phipps Clinic Information sheet gives 1939–1941, and its Career Trajectory sheet has 5 rows at the Henry Phipps Psychiatric Clinic dated between 1939 and 1948. The years shown join the two."
+  },
+  "00241": {
+   "person_id": "00252",
+   "directory_only": false,
+   "phipps_arrival": 1937,
+   "phipps_departure": 1938,
+   "phipps_stays": [
+    [
+     1937,
+     1938
+    ]
+   ]
+  },
+  "00242": {
+   "person_id": "00253",
+   "directory_only": false,
+   "phipps_arrival": 1935,
+   "phipps_departure": 1939,
+   "phipps_stays": [
+    [
+     1935,
+     1939
+    ]
+   ]
+  },
+  "00243": {
+   "person_id": "00254",
+   "directory_only": false,
+   "phipps_arrival": 1915,
+   "phipps_departure": 1916,
+   "phipps_stays": [
+    [
+     1915,
+     1916
+    ]
+   ]
+  },
+  "00245": {
+   "person_id": "00256",
+   "directory_only": true,
+   "phipps_arrival": 1932,
+   "phipps_departure": 1935,
+   "phipps_stays": [
+    [
+     1932,
+     1935
+    ]
+   ]
+  },
+  "00246": {
+   "person_id": "00257",
+   "directory_only": false,
+   "phipps_arrival": 1938,
+   "phipps_departure": 1939,
+   "phipps_stays": [
+    [
+     1938,
+     1939
+    ]
+   ]
+  },
+  "00247": {
+   "person_id": "00259",
+   "directory_only": false,
+   "phipps_arrival": 1924,
+   "phipps_departure": 1926,
+   "phipps_stays": [
+    [
+     1924,
+     1926
+    ]
+   ]
+  },
+  "00248": {
+   "person_id": "00260",
+   "directory_only": false,
+   "phipps_arrival": 1926,
+   "phipps_departure": 1930,
+   "phipps_stays": [
+    [
+     1926,
+     1930
+    ]
+   ]
+  },
+  "00250": {
+   "person_id": "00262",
+   "directory_only": false,
+   "phipps_arrival": 1909,
+   "phipps_departure": 1923,
+   "phipps_stays": [
+    [
+     1909,
+     1923
+    ]
+   ]
+  },
+  "00251": {
+   "person_id": "00263",
+   "directory_only": false,
+   "phipps_arrival": 1925,
+   "phipps_departure": 1926,
+   "phipps_stays": [
+    [
+     1925,
+     1926
+    ]
+   ]
+  },
+  "00252": {
+   "person_id": "00264",
+   "directory_only": false,
+   "phipps_arrival": 1921,
+   "phipps_departure": 1923,
+   "phipps_stays": [
+    [
+     1921,
+     1923
+    ]
+   ]
+  },
+  "00253": {
+   "person_id": "00265",
+   "directory_only": false,
+   "phipps_arrival": 1935,
+   "phipps_departure": 1936,
+   "phipps_stays": [
+    [
+     1935,
+     1936
+    ]
+   ]
+  },
+  "00254": {
+   "person_id": "00266",
+   "directory_only": false,
+   "phipps_arrival": 1934,
+   "phipps_departure": 1936,
+   "phipps_stays": [
+    [
+     1934,
+     1936
+    ]
+   ]
+  },
+  "00255": {
+   "person_id": "00267",
+   "directory_only": true,
+   "phipps_arrival": 1925,
+   "phipps_departure": 1926,
+   "phipps_stays": [
+    [
+     1925,
+     1926
+    ]
+   ]
+  },
+  "00256": {
+   "person_id": "00268",
+   "directory_only": false,
+   "phipps_arrival": 1914,
+   "phipps_departure": 1920,
+   "phipps_stays": [
+    [
+     1914,
+     1920
+    ]
+   ],
+   "phipps_years_master": [
+    [
+     1915,
+     1920
+    ]
+   ],
+   "phipps_years_correction": "Phipps years 1914–1920 (the researcher's ruling, PART 268, 2026-10-18): the cohort master database's Phipps Clinic Information sheet gives 1915–1920, and its Career Trajectory sheet has 5 rows at the Henry Phipps Psychiatric Clinic dated between 1914 and 1920. The years shown join the two."
+  },
+  "00259": {
+   "person_id": "00271",
+   "directory_only": false,
+   "phipps_arrival": 1936,
+   "phipps_departure": 1937,
+   "phipps_stays": [
+    [
+     1936,
+     1937
+    ]
+   ]
+  },
+  "00262": {
+   "person_id": "00274",
+   "directory_only": false,
+   "phipps_arrival": 1920,
+   "phipps_departure": 1921,
+   "phipps_stays": [
+    [
+     1920,
+     1921
+    ]
+   ]
+  },
+  "00263": {
+   "person_id": "00275",
+   "directory_only": false,
+   "phipps_arrival": 1933,
+   "phipps_departure": 1935,
+   "phipps_stays": [
+    [
+     1933,
+     1935
+    ]
+   ]
+  },
+  "00264": {
+   "person_id": "00276",
+   "directory_only": true,
+   "phipps_arrival": 1919,
+   "phipps_departure": 1920,
+   "phipps_stays": [
+    [
+     1919,
+     1920
+    ]
+   ]
+  },
+  "00265": {
+   "person_id": "00277",
+   "directory_only": false,
+   "phipps_arrival": 1934,
+   "phipps_departure": 1936,
+   "phipps_stays": [
+    [
+     1934,
+     1936
+    ]
+   ]
+  },
+  "00266": {
+   "person_id": "00278",
+   "directory_only": false,
+   "phipps_arrival": 1913,
+   "phipps_departure": 1914,
+   "phipps_stays": [
+    [
+     1913,
+     1914
+    ]
+   ]
+  },
+  "00267": {
+   "person_id": "00279",
+   "directory_only": true,
+   "phipps_arrival": 1940,
+   "phipps_departure": 1941,
+   "phipps_stays": [
+    [
+     1940,
+     1941
+    ]
+   ]
+  },
+  "00269": {
+   "person_id": "00281",
+   "directory_only": true,
+   "phipps_arrival": 1935,
+   "phipps_departure": 1936,
+   "phipps_stays": [
+    [
+     1935,
+     1936
+    ]
+   ]
+  },
+  "00270": {
+   "person_id": "00282",
+   "directory_only": false,
+   "phipps_arrival": 1929,
+   "phipps_departure": 1930,
+   "phipps_stays": [
+    [
+     1929,
+     1930
+    ]
+   ]
+  },
+  "00271": {
+   "person_id": "00284",
+   "directory_only": false,
+   "phipps_arrival": 1919,
+   "phipps_departure": 1920,
+   "phipps_stays": [
+    [
+     1919,
+     1920
+    ]
+   ]
+  },
+  "00272": {
+   "person_id": "00283",
+   "directory_only": true,
+   "phipps_arrival": 1920,
+   "phipps_departure": 1928,
+   "phipps_stays": [
+    [
+     1920,
+     1921
+    ],
+    [
+     1927,
+     1928
+    ]
+   ],
+   "phipps_years_master": [
+    [
+     1920,
+     1921
+    ],
+    [
+     1927,
+     1927
+    ]
+   ],
+   "phipps_years_correction": "Phipps years 1920–1921; 1927–1928 (the researcher's ruling, PART 268, 2026-10-18): the cohort master database's Phipps Clinic Information sheet gives 1920–1921; 1927, and its Career Trajectory sheet has 3 rows at the Henry Phipps Psychiatric Clinic dated between 1920 and 1928 (steps 8, 14 and 16). The years shown join the two."
+  },
+  "00274": {
+   "person_id": "00286",
+   "directory_only": false,
+   "phipps_arrival": 1935,
+   "phipps_departure": 1937,
+   "phipps_stays": [
+    [
+     1935,
+     1937
+    ]
+   ]
+  },
+  "00275": {
+   "person_id": "00287",
+   "directory_only": false,
+   "phipps_arrival": 1938,
+   "phipps_departure": 1940,
+   "phipps_stays": [
+    [
+     1938,
+     1940
+    ]
+   ]
+  },
+  "00276": {
+   "person_id": "00288",
+   "directory_only": false,
+   "phipps_arrival": 1922,
+   "phipps_departure": 1927,
+   "phipps_stays": [
+    [
+     1922,
+     1927
+    ]
+   ]
+  },
+  "00277": {
+   "person_id": "00289",
+   "directory_only": false,
+   "phipps_arrival": 1935,
+   "phipps_departure": 1936,
+   "phipps_stays": [
+    [
+     1935,
+     1936
+    ]
+   ]
+  },
+  "00279": {
+   "person_id": "00291",
+   "directory_only": true,
+   "phipps_arrival": 1927,
+   "phipps_departure": 1928,
+   "phipps_stays": [
+    [
+     1927,
+     1928
+    ]
+   ]
+  },
+  "00281": {
+   "person_id": "00293",
+   "directory_only": false,
+   "phipps_arrival": 1929,
+   "phipps_departure": 1935,
+   "phipps_stays": [
+    [
+     1929,
+     1935
+    ]
+   ]
+  },
+  "00282": {
+   "person_id": "00294",
+   "directory_only": false,
+   "phipps_arrival": 1914,
+   "phipps_departure": 1924,
+   "phipps_stays": [
+    [
+     1914,
+     1924
+    ]
+   ],
+   "phipps_years_master": [
+    [
+     1915,
+     1924
+    ]
+   ],
+   "phipps_years_correction": "Phipps years 1914–1924 (the researcher's ruling, PART 268, 2026-10-18): the cohort master database's Phipps Clinic Information sheet gives 1915–1924, and its Career Trajectory sheet has 3 rows at the Henry Phipps Psychiatric Clinic dated between 1914 and 1924 (steps 4, 6 and 7). The years shown join the two."
+  },
+  "00283": {
+   "person_id": "00295",
+   "directory_only": false,
+   "phipps_arrival": 1920,
+   "phipps_departure": 1926,
+   "phipps_stays": [
+    [
+     1920,
+     1926
+    ]
+   ]
+  },
+  "00284": {
+   "person_id": "00296",
+   "directory_only": false,
+   "phipps_arrival": 1937,
+   "phipps_departure": 1939,
+   "phipps_stays": [
+    [
+     1937,
+     1939
+    ]
+   ]
+  },
+  "00285": {
+   "person_id": "00297",
+   "directory_only": false,
+   "phipps_arrival": 1921,
+   "phipps_departure": 1922,
+   "phipps_stays": [
+    [
+     1921,
+     1922
+    ]
+   ]
+  },
+  "00286": {
+   "person_id": "00298",
+   "directory_only": false,
+   "phipps_arrival": 1935,
+   "phipps_departure": 1937,
+   "phipps_stays": [
+    [
+     1935,
+     1937
+    ]
+   ]
+  },
+  "00287": {
+   "person_id": "00299",
+   "directory_only": false,
+   "phipps_arrival": 1939,
+   "phipps_departure": 1956,
+   "phipps_stays": [
+    [
+     1939,
+     1941
+    ],
+    [
+     1947,
+     1948
+    ],
+    [
+     1950,
+     1956
+    ]
+   ],
+   "phipps_years_master": [
+    [
+     1939,
+     1941
+    ]
+   ],
+   "phipps_years_correction": "Phipps years 1939–1941; 1947–1948; 1950–1956 (the researcher's ruling, PART 268, 2026-10-18): the cohort master database's Phipps Clinic Information sheet gives 1939–1941, and its Career Trajectory sheet has 5 rows at the Henry Phipps Psychiatric Clinic dated between 1939 and 1956. The years shown join the two."
+  },
+  "00289": {
+   "person_id": "00301",
+   "directory_only": false,
+   "phipps_arrival": 1912,
+   "phipps_departure": 1915,
+   "phipps_stays": [
+    [
+     1912,
+     1915
+    ]
+   ],
+   "phipps_years_master": [
+    [
+     1913,
+     1915
+    ]
+   ],
+   "phipps_years_correction": "Phipps years 1912–1915 (the researcher's ruling, PART 268, 2026-10-18): the cohort master database's Phipps Clinic Information sheet gives 1913–1915, and its Career Trajectory sheet has 3 rows at the Henry Phipps Psychiatric Clinic dated between 1912 and 1915 (steps 5, 7 and 8). The years shown join the two."
+  },
+  "00291": {
+   "person_id": "00303",
+   "directory_only": false,
+   "phipps_arrival": 1919,
+   "phipps_departure": 1920,
+   "phipps_stays": [
+    [
+     1919,
+     1920
+    ]
+   ]
+  },
+  "00292": {
+   "person_id": "00304",
+   "directory_only": true,
+   "phipps_arrival": 1930,
+   "phipps_departure": 1931,
+   "phipps_stays": [
+    [
+     1930,
+     1931
+    ]
+   ]
+  },
+  "00293": {
+   "person_id": "00305",
+   "directory_only": false,
+   "phipps_arrival": 1932,
+   "phipps_departure": 1933,
+   "phipps_stays": [
+    [
+     1932,
+     1933
+    ]
+   ]
+  },
+  "00294": {
+   "person_id": "00306",
+   "directory_only": false,
+   "phipps_arrival": 1918,
+   "phipps_departure": 1919,
+   "phipps_stays": [
+    [
+     1918,
+     1919
+    ]
+   ]
+  },
+  "00295": {
+   "person_id": "00307",
+   "directory_only": false,
+   "phipps_arrival": 1923,
+   "phipps_departure": 1927,
+   "phipps_stays": [
+    [
+     1923,
+     1927
+    ]
+   ]
+  },
+  "00296": {
+   "person_id": "00308",
+   "directory_only": false,
+   "phipps_arrival": 1940,
+   "phipps_departure": 1942,
+   "phipps_stays": [
+    [
+     1940,
+     1942
+    ]
+   ]
+  },
+  "00297": {
+   "person_id": "00309",
+   "directory_only": false,
+   "phipps_arrival": 1927,
+   "phipps_departure": 1929,
+   "phipps_stays": [
+    [
+     1927,
+     1929
+    ]
+   ],
+   "phipps_years_master": [
+    [
+     1927,
+     1928
+    ]
+   ],
+   "phipps_years_correction": "Phipps years 1927–1929 (the researcher's ruling, PART 268, 2026-10-18): the cohort master database's Phipps Clinic Information sheet gives 1927–1928, and its Career Trajectory sheet has 2 rows at the Henry Phipps Psychiatric Clinic dated between 1927 and 1929 (steps 3 and 4). The years shown join the two."
+  },
+  "00298": {
+   "person_id": "00310",
+   "directory_only": true,
+   "phipps_arrival": 1936,
+   "phipps_departure": 1937,
+   "phipps_stays": [
+    [
+     1936,
+     1937
+    ]
+   ]
+  },
+  "00299": {
+   "person_id": "00311",
+   "directory_only": false,
+   "phipps_arrival": 1930,
+   "phipps_departure": 1932,
+   "phipps_stays": [
+    [
+     1930,
+     1932
+    ]
+   ]
+  },
+  "00300": {
+   "person_id": "00312",
+   "directory_only": false,
+   "phipps_arrival": 1933,
+   "phipps_departure": 1935,
+   "phipps_stays": [
+    [
+     1933,
+     1935
+    ]
+   ]
+  },
+  "00303": {
+   "person_id": "00315",
+   "directory_only": false,
+   "phipps_arrival": 1933,
+   "phipps_departure": 1934,
+   "phipps_stays": [
+    [
+     1933,
+     1934
+    ]
+   ]
+  },
+  "00304": {
+   "person_id": "00316",
+   "directory_only": false,
+   "phipps_arrival": 1931,
+   "phipps_departure": 1934,
+   "phipps_stays": [
+    [
+     1931,
+     1934
+    ]
+   ]
+  },
+  "00307": {
+   "person_id": "00320",
+   "directory_only": false,
+   "phipps_arrival": 1936,
+   "phipps_departure": 1937,
+   "phipps_stays": [
+    [
+     1936,
+     1937
+    ]
+   ]
+  },
+  "00308": {
+   "person_id": "00319",
+   "directory_only": true,
+   "phipps_arrival": 1936,
+   "phipps_departure": 1937,
+   "phipps_stays": [
+    [
+     1936,
+     1937
+    ]
+   ]
+  },
+  "00309": {
+   "person_id": "00321",
+   "directory_only": false,
+   "phipps_arrival": 1931,
+   "phipps_departure": 1932,
+   "phipps_stays": [
+    [
+     1931,
+     1932
+    ]
+   ]
+  },
+  "00310": {
+   "person_id": "00322",
+   "directory_only": true,
+   "phipps_arrival": 1928,
+   "phipps_departure": 1929,
+   "phipps_stays": [
+    [
+     1928,
+     1929
+    ]
+   ]
+  },
+  "00311": {
+   "person_id": "00323",
+   "directory_only": false,
+   "phipps_arrival": 1932,
+   "phipps_departure": 1933,
+   "phipps_stays": [
+    [
+     1932,
+     1933
+    ]
+   ]
+  },
+  "00313": {
+   "person_id": "00325",
+   "directory_only": false,
+   "phipps_arrival": 1930,
+   "phipps_departure": 1931,
+   "phipps_stays": [
+    [
+     1930,
+     1931
+    ]
+   ]
+  },
+  "00314": {
+   "person_id": "00326",
+   "directory_only": false,
+   "phipps_arrival": 1938,
+   "phipps_departure": 1939,
+   "phipps_stays": [
+    [
+     1938,
+     1939
+    ]
+   ]
+  },
+  "00315": {
+   "person_id": "00327",
+   "directory_only": false,
+   "phipps_arrival": 1936,
+   "phipps_departure": 1937,
+   "phipps_stays": [
+    [
+     1936,
+     1937
+    ]
+   ]
+  },
+  "00316": {
+   "person_id": "00328",
+   "directory_only": false,
+   "phipps_arrival": 1925,
+   "phipps_departure": 1927,
+   "phipps_stays": [
+    [
+     1925,
+     1927
+    ]
+   ]
+  },
+  "00317": {
+   "person_id": "00329",
+   "directory_only": true,
+   "phipps_arrival": 1932,
+   "phipps_departure": 1933,
+   "phipps_stays": [
+    [
+     1932,
+     1933
+    ]
+   ]
+  },
+  "00318": {
+   "person_id": "00330",
+   "directory_only": false,
+   "phipps_arrival": 1932,
+   "phipps_departure": 1933,
+   "phipps_stays": [
+    [
+     1932,
+     1933
+    ]
+   ]
+  },
+  "00319": {
+   "person_id": "00331",
+   "directory_only": false,
+   "phipps_arrival": 1939,
+   "phipps_departure": 1942,
+   "phipps_stays": [
+    [
+     1939,
+     1942
+    ]
+   ]
+  },
+  "00320": {
+   "person_id": "00332",
+   "directory_only": false,
+   "phipps_arrival": 1923,
+   "phipps_departure": 1924,
+   "phipps_stays": [
+    [
+     1923,
+     1924
+    ]
+   ]
+  },
+  "00002": {
+   "person_id": "00002",
+   "directory_only": false,
+   "phipps_arrival": 1929,
+   "phipps_departure": 1931,
+   "phipps_stays": [
+    [
+     1929,
+     1931
+    ]
+   ]
+  },
+  "00115": {
+   "person_id": "00119",
+   "directory_only": false,
+   "phipps_arrival": 1924,
+   "phipps_departure": 1925,
+   "phipps_stays": [
+    [
+     1924,
+     1925
+    ]
+   ]
+  },
+  "00159": {
+   "person_id": "00165",
+   "directory_only": false,
+   "phipps_arrival": 1937,
+   "phipps_departure": 1940,
+   "phipps_stays": [
+    [
+     1937,
+     1940
+    ]
+   ]
+  },
+  "00161": {
+   "person_id": "00167",
+   "directory_only": false,
+   "phipps_arrival": 1934,
+   "phipps_departure": 1935,
+   "phipps_stays": [
+    [
+     1934,
+     1935
+    ]
+   ]
+  },
+  "00195": {
+   "person_id": "00204",
+   "directory_only": false,
+   "phipps_arrival": 1937,
+   "phipps_departure": 1939,
+   "phipps_stays": [
+    [
+     1937,
+     1939
+    ]
+   ]
+  },
+  "00229": {
+   "person_id": "00240",
+   "directory_only": false,
+   "phipps_arrival": 1931,
+   "phipps_departure": 1941,
+   "phipps_stays": [
+    [
+     1931,
+     1941
+    ]
+   ]
+  },
+  "00244": {
+   "person_id": "00255",
+   "directory_only": true,
+   "phipps_arrival": 1917,
+   "phipps_departure": 1924,
+   "phipps_stays": [
+    [
+     1917,
+     1924
+    ]
+   ]
+  },
+  "00257": {
+   "person_id": "00269",
+   "directory_only": false,
+   "phipps_arrival": 1928,
+   "phipps_departure": 1929,
+   "phipps_stays": [
+    [
+     1928,
+     1929
+    ]
+   ]
+  },
+  "00301": {
+   "person_id": "00313",
+   "directory_only": false,
+   "phipps_arrival": 1933,
+   "phipps_departure": 1935,
+   "phipps_stays": [
+    [
+     1933,
+     1935
+    ]
+   ]
+  },
+  "00082": {
+   "person_id": "00085",
+   "directory_only": false,
+   "phipps_arrival": 1929,
+   "phipps_departure": 1932,
+   "phipps_stays": [
+    [
+     1929,
+     1932
+    ]
+   ]
+  },
+  "00140": {
+   "person_id": "00145",
+   "directory_only": false,
+   "phipps_arrival": 1934,
+   "phipps_departure": 1937,
+   "phipps_stays": [
+    [
+     1934,
+     1937
+    ]
+   ]
+  },
+  "00278": {
+   "person_id": "00290",
+   "directory_only": true,
+   "phipps_arrival": 1931,
+   "phipps_departure": 1938,
+   "phipps_stays": [
+    [
+     1931,
+     1938
+    ]
+   ]
+  },
+  "00006": {
+   "person_id": "00006",
+   "directory_only": false,
+   "phipps_arrival": 1927,
+   "phipps_departure": 1931,
+   "phipps_stays": [
+    [
+     1927,
+     1931
+    ]
+   ],
+   "phipps_years_master": [
+    [
+     1929,
+     1931
+    ]
+   ],
+   "phipps_years_correction": "Phipps years 1927–1931 (the researcher's ruling, PART 268, 2026-10-18): the cohort master database's Phipps Clinic Information sheet gives 1929–1931, and its Career Trajectory sheet has 7 rows at the Henry Phipps Psychiatric Clinic dated between 1927 and 1931. The years shown join the two."
+  },
+  "00012": {
+   "person_id": "00012",
+   "directory_only": false,
+   "phipps_arrival": 1939,
+   "phipps_departure": 1994,
+   "phipps_stays": [
+    [
+     1939,
+     1994
+    ]
+   ]
+  },
+  "00015": {
+   "person_id": "00015",
+   "directory_only": false,
+   "phipps_arrival": 1938,
+   "phipps_departure": 1940,
+   "phipps_stays": [
+    [
+     1938,
+     1940
+    ]
+   ]
+  },
+  "00017": {
+   "person_id": "00018",
+   "directory_only": true,
+   "phipps_arrival": 1925,
+   "phipps_departure": 1926,
+   "phipps_stays": [
+    [
+     1925,
+     1926
+    ]
+   ]
+  },
+  "00024": {
+   "person_id": "00025",
+   "directory_only": false,
+   "phipps_arrival": 1938,
+   "phipps_departure": 1963,
+   "phipps_stays": [
+    [
+     1938,
+     1963
+    ]
+   ]
+  },
+  "00029": {
+   "person_id": "00030",
+   "directory_only": true,
+   "phipps_arrival": 1938,
+   "phipps_departure": 1939,
+   "phipps_stays": [
+    [
+     1938,
+     1939
+    ]
+   ]
+  },
+  "00031": {
+   "person_id": "00032",
+   "directory_only": false,
+   "phipps_arrival": 1915,
+   "phipps_departure": 1917,
+   "phipps_stays": [
+    [
+     1915,
+     1917
+    ]
+   ]
+  },
+  "00033": {
+   "person_id": "00034",
+   "directory_only": true,
+   "phipps_arrival": 1935,
+   "phipps_departure": 1939,
+   "phipps_stays": [
+    [
+     1935,
+     1939
+    ]
+   ],
+   "phipps_years_master": [
+    [
+     1935,
+     1936
+    ]
+   ],
+   "phipps_years_correction": "Phipps years 1935–1939 (the researcher's ruling, PART 267, 2026-10-18): the cohort master database's Phipps Clinic Information sheet gives 1935–1936, and its Career Trajectory sheet has 3 rows at the Henry Phipps Psychiatric Clinic dated between 1935 and 1939 (steps 8, 9 and 12). The years shown join the two."
+  },
+  "00040": {
+   "person_id": "00042",
+   "directory_only": false,
+   "phipps_arrival": 1930,
+   "phipps_departure": 1931,
+   "phipps_stays": [
+    [
+     1930,
+     1931
+    ]
+   ]
+  },
+  "00063": {
+   "person_id": "00065",
+   "directory_only": false,
+   "phipps_arrival": 1937,
+   "phipps_departure": 1941,
+   "phipps_stays": [
+    [
+     1937,
+     1941
+    ]
+   ]
+  },
+  "00067": {
+   "person_id": "00069",
+   "directory_only": true,
+   "phipps_arrival": 1935,
+   "phipps_departure": 1936,
+   "phipps_stays": [
+    [
+     1935,
+     1936
+    ]
+   ],
+   "phipps_years_master": [],
+   "phipps_years_correction": "Phipps years 1935–1936 (the researcher's ruling, PART 267, 2026-10-18): the cohort master database's Phipps Clinic Information sheet gives no years, and its Career Trajectory sheet has a row at the Henry Phipps Psychiatric Clinic dated 1935–1936 (step 6). The years shown join the two."
+  },
+  "00071": {
+   "person_id": "00073",
+   "directory_only": false,
+   "phipps_arrival": 1933,
+   "phipps_departure": 1935,
+   "phipps_stays": [
+    [
+     1933,
+     1935
+    ]
+   ]
+  },
+  "00074": {
+   "person_id": "00076",
+   "directory_only": false,
+   "phipps_arrival": 1937,
+   "phipps_departure": 1938,
+   "phipps_stays": [
+    [
+     1937,
+     1938
+    ]
+   ]
+  },
+  "00089": {
+   "person_id": "00092",
+   "directory_only": false,
+   "phipps_arrival": 1913,
+   "phipps_departure": 1915,
+   "phipps_stays": [
+    [
+     1913,
+     1915
+    ]
+   ]
+  },
+  "00096": {
+   "person_id": "00100",
+   "directory_only": true,
+   "phipps_arrival": 1931,
+   "phipps_departure": 1932,
+   "phipps_stays": [
+    [
+     1931,
+     1932
+    ]
+   ]
+  },
+  "00097": {
+   "person_id": "00101",
+   "directory_only": true,
+   "phipps_arrival": 1937,
+   "phipps_departure": 1938,
+   "phipps_stays": [
+    [
+     1937,
+     1938
+    ]
+   ]
+  },
+  "00099": {
+   "person_id": "00103",
+   "directory_only": false,
+   "phipps_arrival": 1929,
+   "phipps_departure": 1963,
+   "phipps_stays": [
+    [
+     1929,
+     1963
+    ]
+   ],
+   "phipps_years_master": [
+    [
+     1929,
+     1942
+    ]
+   ],
+   "phipps_years_correction": "Phipps years 1929–1963 (the researcher's ruling, PART 267, 2026-10-18): the cohort master database's Phipps Clinic Information sheet gives 1929–1942, and its Career Trajectory sheet has a row at the Henry Phipps Psychiatric Clinic dated 1930–1963 (step 17). The years shown join the two."
+  },
+  "00101": {
+   "person_id": "00105",
+   "directory_only": false,
+   "phipps_arrival": 1939,
+   "phipps_departure": 1947,
+   "phipps_stays": [
+    [
+     1939,
+     1947
+    ]
+   ],
+   "phipps_years_master": [
+    [
+     1939,
+     1942
+    ]
+   ],
+   "phipps_years_correction": "Phipps years 1939–1947 (the researcher's ruling, PART 267, 2026-10-18): the cohort master database's Phipps Clinic Information sheet gives 1939–1942, and its Career Trajectory sheet has a row at the Henry Phipps Psychiatric Clinic dated 1939–1947 (step 12). The years shown join the two."
+  },
+  "00105": {
+   "person_id": "00109",
+   "directory_only": true,
+   "phipps_arrival": 1935,
+   "phipps_departure": 1951,
+   "phipps_stays": [
+    [
+     1935,
+     1936
+    ],
+    [
+     1938,
+     1939
+    ],
+    [
+     1950,
+     1951
+    ]
+   ],
+   "phipps_years_master": [
+    [
+     1935,
+     1936
+    ],
+    [
+     1938,
+     1939
+    ]
+   ],
+   "phipps_years_correction": "Phipps years 1935–1936; 1938–1939; 1950–1951 (the researcher's ruling, PART 268, 2026-10-18): the cohort master database's Phipps Clinic Information sheet gives 1935–1936; 1938–1939, and its Career Trajectory sheet has 3 rows at the Henry Phipps Psychiatric Clinic dated between 1935 and 1951 (steps 7, 17 and 23). The years shown join the two."
+  },
+  "00114": {
+   "person_id": "00118",
+   "directory_only": false,
+   "phipps_arrival": 1915,
+   "phipps_departure": 1916,
+   "phipps_stays": [
+    [
+     1915,
+     1916
+    ]
+   ]
+  },
+  "00120": {
+   "person_id": "00124",
+   "directory_only": false,
+   "phipps_arrival": 1937,
+   "phipps_departure": 1960,
+   "phipps_stays": [
+    [
+     1937,
+     1960
+    ]
+   ],
+   "phipps_years_master": [
+    [
+     1939,
+     1942
+    ]
+   ],
+   "phipps_years_correction": "Phipps years 1937–1960 (the researcher's ruling, PART 267, 2026-10-18): the cohort master database's Phipps Clinic Information sheet gives 1939–1942, and its Career Trajectory sheet has 8 rows at the Henry Phipps Psychiatric Clinic dated between 1937 and 1960. The years shown join the two."
+  },
+  "00128": {
+   "person_id": "00133",
+   "directory_only": false,
+   "phipps_arrival": 1939,
+   "phipps_departure": 1942,
+   "phipps_stays": [
+    [
+     1939,
+     1942
+    ]
+   ]
+  },
+  "00136": {
+   "person_id": "00141",
+   "directory_only": true,
+   "phipps_arrival": 1941,
+   "phipps_departure": 1943,
+   "phipps_stays": [
+    [
+     1941,
+     1943
+    ]
+   ]
+  },
+  "00164": {
+   "person_id": "00170",
+   "directory_only": true,
+   "phipps_arrival": 1930,
+   "phipps_departure": 1931,
+   "phipps_stays": [
+    [
+     1930,
+     1931
+    ]
+   ]
+  },
+  "00174": {
+   "person_id": "00181",
+   "directory_only": false,
+   "phipps_arrival": 1921,
+   "phipps_departure": 1922,
+   "phipps_stays": [
+    [
+     1921,
+     1922
+    ]
+   ]
+  },
+  "00190": {
+   "person_id": "00197",
+   "directory_only": false,
+   "phipps_arrival": 1931,
+   "phipps_departure": 1935,
+   "phipps_stays": [
+    [
+     1931,
+     1935
+    ]
+   ]
+  },
+  "00197": {
+   "person_id": "00206",
+   "directory_only": false,
+   "phipps_arrival": 1918,
+   "phipps_departure": 1919,
+   "phipps_stays": [
+    [
+     1918,
+     1919
+    ]
+   ]
+  },
+  "00200": {
+   "person_id": "00209",
+   "directory_only": false,
+   "phipps_arrival": 1921,
+   "phipps_departure": 1924,
+   "phipps_stays": [
+    [
+     1921,
+     1924
+    ]
+   ]
+  },
+  "00202": {
+   "person_id": "00212",
+   "directory_only": false,
+   "phipps_arrival": 1929,
+   "phipps_departure": 1963,
+   "phipps_stays": [
+    [
+     1929,
+     1942
+    ],
+    [
+     1948,
+     1963
+    ]
+   ],
+   "phipps_years_master": [
+    [
+     1929,
+     1942
+    ]
+   ],
+   "phipps_years_correction": "Phipps years 1929–1942; 1948–1963 (the researcher's ruling, PART 267, 2026-10-18): the cohort master database's Phipps Clinic Information sheet gives 1929–1942, and its Career Trajectory sheet has 6 rows at the Henry Phipps Psychiatric Clinic dated between 1929 and 1963. The years shown join the two."
+  },
+  "00204": {
+   "person_id": "00214",
+   "directory_only": true,
+   "phipps_arrival": 1925,
+   "phipps_departure": 1926,
+   "phipps_stays": [
+    [
+     1925,
+     1926
+    ]
+   ],
+   "phipps_years_master": [],
+   "phipps_years_correction": "Phipps years 1925–1926 (the researcher's ruling, PART 267, 2026-10-18): the cohort master database's Phipps Clinic Information sheet gives no years, and its Career Trajectory sheet has a row at the Henry Phipps Psychiatric Clinic dated 1925–1926 (step 6). The years shown join the two."
+  },
+  "00208": {
+   "person_id": "00218",
+   "directory_only": false,
+   "phipps_arrival": 1928,
+   "phipps_departure": 1929,
+   "phipps_stays": [
+    [
+     1928,
+     1929
+    ]
+   ]
+  },
+  "00211": {
+   "person_id": "00221",
+   "directory_only": false,
+   "phipps_arrival": 1932,
+   "phipps_departure": 1933,
+   "phipps_stays": [
+    [
+     1932,
+     1933
+    ]
+   ]
+  },
+  "00212": {
+   "person_id": "00222",
+   "directory_only": false,
+   "phipps_arrival": 1935,
+   "phipps_departure": 1936,
+   "phipps_stays": [
+    [
+     1935,
+     1936
+    ]
+   ]
+  },
+  "00219": {
+   "person_id": "00230",
+   "directory_only": false,
+   "phipps_arrival": 1912,
+   "phipps_departure": 1913,
+   "phipps_stays": [
+    [
+     1912,
+     1913
+    ]
+   ]
+  },
+  "00222": {
+   "person_id": "00233",
+   "directory_only": false,
+   "phipps_arrival": 1940,
+   "phipps_departure": 1942,
+   "phipps_stays": [
+    [
+     1940,
+     1942
+    ]
+   ]
+  },
+  "00228": {
+   "person_id": "00239",
+   "directory_only": true,
+   "phipps_arrival": 1936,
+   "phipps_departure": 1938,
+   "phipps_stays": [
+    [
+     1936,
+     1938
+    ]
+   ]
+  },
+  "00234": {
+   "person_id": "00245",
+   "directory_only": false,
+   "phipps_arrival": 1932,
+   "phipps_departure": 1934,
+   "phipps_stays": [
+    [
+     1932,
+     1934
+    ]
+   ],
+   "phipps_years_master": [
+    [
+     1932,
+     1933
+    ]
+   ],
+   "phipps_years_correction": "Phipps years 1932–1934 (the researcher's ruling, PART 267, 2026-10-18): the cohort master database's Phipps Clinic Information sheet gives 1932–1933, and its Career Trajectory sheet has 2 rows at the Henry Phipps Psychiatric Clinic dated between 1932 and 1934 (steps 7 and 9). The years shown join the two."
+  },
+  "00249": {
+   "person_id": "00261",
+   "directory_only": true,
+   "phipps_arrival": 1927,
+   "phipps_departure": 1928,
+   "phipps_stays": [
+    [
+     1927,
+     1928
+    ]
+   ]
+  },
+  "00258": {
+   "person_id": "00270",
+   "directory_only": false,
+   "phipps_arrival": 1927,
+   "phipps_departure": 1953,
+   "phipps_stays": [
+    [
+     1927,
+     1947
+    ],
+    [
+     1950,
+     1953
+    ]
+   ],
+   "phipps_years_master": [
+    [
+     1927,
+     1942
+    ]
+   ],
+   "phipps_years_correction": "Phipps years 1927–1947; 1950–1953 (the researcher's ruling, PART 267, 2026-10-18): the cohort master database's Phipps Clinic Information sheet gives 1927–1942, and its Career Trajectory sheet has 31 rows at the Henry Phipps Psychiatric Clinic dated between 1927 and 1953. The years shown join the two."
+  },
+  "00268": {
+   "person_id": "00280",
+   "directory_only": false,
+   "phipps_arrival": 1928,
+   "phipps_departure": 1932,
+   "phipps_stays": [
+    [
+     1928,
+     1932
+    ]
+   ]
+  },
+  "00280": {
+   "person_id": "00292",
+   "directory_only": true,
+   "phipps_arrival": 1931,
+   "phipps_departure": 1937,
+   "phipps_stays": [
+    [
+     1931,
+     1937
+    ]
+   ]
+  },
+  "00288": {
+   "person_id": "00300",
+   "directory_only": false,
+   "phipps_arrival": 1940,
+   "phipps_departure": 1943,
+   "phipps_stays": [
+    [
+     1940,
+     1943
+    ]
+   ],
+   "phipps_years_master": [
+    [
+     1940,
+     1942
+    ]
+   ],
+   "phipps_years_correction": "Phipps years 1940–1943 (the researcher's ruling, PART 268, 2026-10-18): the cohort master database's Phipps Clinic Information sheet gives 1940–1942, and its Career Trajectory sheet has 2 rows at the Henry Phipps Psychiatric Clinic dated between 1940 and 1943 (steps 9 and 11). The years shown join the two."
+  },
+  "00290": {
+   "person_id": "00302",
+   "directory_only": false,
+   "phipps_arrival": 1936,
+   "phipps_departure": 1963,
+   "phipps_stays": [
+    [
+     1936,
+     1963
+    ]
+   ]
+  },
+  "00302": {
+   "person_id": "00314",
+   "directory_only": false,
+   "phipps_arrival": 1922,
+   "phipps_departure": 1930,
+   "phipps_stays": [
+    [
+     1922,
+     1930
+    ]
+   ]
+  },
+  "00306": {
+   "person_id": "00318",
+   "directory_only": false,
+   "phipps_arrival": 1940,
+   "phipps_departure": 1943,
+   "phipps_stays": [
+    [
+     1940,
+     1943
+    ]
+   ]
+  },
+  "00141": {
+   "person_id": "00147",
+   "directory_only": false,
+   "phipps_arrival": 1939,
+   "phipps_departure": 1941,
+   "phipps_stays": [
+    [
+     1939,
+     1941
+    ]
+   ]
+  },
+  "00209": {
+   "person_id": "00219",
+   "directory_only": false,
+   "phipps_arrival": 1916,
+   "phipps_departure": 1940,
+   "phipps_stays": [
+    [
+     1916,
+     1940
+    ]
+   ]
+  },
+  "00032": {
+   "person_id": "00033",
+   "directory_only": false,
+   "phipps_arrival": 1938,
+   "phipps_departure": 1940,
+   "phipps_stays": [
+    [
+     1938,
+     1940
+    ]
+   ]
+  },
+  "00042": {
+   "person_id": "00043",
+   "directory_only": true,
+   "phipps_arrival": 1917,
+   "phipps_departure": 1918,
+   "phipps_stays": [
+    [
+     1917,
+     1918
+    ]
+   ]
+  },
+  "00076": {
+   "person_id": "00078",
+   "directory_only": true,
+   "phipps_arrival": 1919,
+   "phipps_departure": 1921,
+   "phipps_stays": [
+    [
+     1919,
+     1921
+    ]
+   ]
+  },
+  "00134": {
+   "person_id": "00139",
+   "directory_only": true,
+   "phipps_arrival": 1934,
+   "phipps_departure": 1935,
+   "phipps_stays": [
+    [
+     1934,
+     1935
+    ]
+   ]
+  },
+  "00139": {
+   "person_id": "00144",
+   "directory_only": false,
+   "phipps_arrival": 1936,
+   "phipps_departure": 1937,
+   "phipps_stays": [
+    [
+     1936,
+     1937
+    ]
+   ]
+  },
+  "00166": {
+   "person_id": "00172",
+   "directory_only": false,
+   "phipps_arrival": 1937,
+   "phipps_departure": 1942,
+   "phipps_stays": [
+    [
+     1937,
+     1942
+    ]
+   ]
+  },
+  "00220": {
+   "person_id": "00231",
+   "directory_only": false,
+   "phipps_arrival": 1920,
+   "phipps_departure": 1921,
+   "phipps_stays": [
+    [
+     1920,
+     1921
+    ]
+   ]
+  },
+  "00233": {
+   "person_id": "00244",
+   "directory_only": false,
+   "phipps_arrival": 1921,
+   "phipps_departure": 1988,
+   "phipps_stays": [
+    [
+     1921,
+     1988
+    ]
+   ]
+  },
+  "00260": {
+   "person_id": "00272",
+   "directory_only": false,
+   "phipps_arrival": 1936,
+   "phipps_departure": 1937,
+   "phipps_stays": [
+    [
+     1936,
+     1937
+    ]
+   ]
+  },
+  "00261": {
+   "person_id": "00273",
+   "directory_only": false,
+   "phipps_arrival": 1936,
+   "phipps_departure": 1937,
+   "phipps_stays": [
+    [
+     1936,
+     1937
+    ]
+   ]
+  },
+  "00273": {
+   "person_id": "00285",
+   "directory_only": false,
+   "phipps_arrival": 1913,
+   "phipps_departure": 1921,
+   "phipps_stays": [
+    [
+     1913,
+     1921
+    ]
+   ]
+  },
+  "00312": {
+   "person_id": "00324",
+   "directory_only": false,
+   "phipps_arrival": 1914,
+   "phipps_departure": 1918,
+   "phipps_stays": [
+    [
+     1914,
+     1918
+    ]
+   ]
+  }
+ },
+ "additions": [
+  {
+   "cohort_pid": "00321",
+   "person_id": "00016",
+   "last": "Barraclough",
+   "first": "William",
+   "middle": "Wray",
+   "phipps_arrival": 1928,
+   "phipps_departure": 1929,
+   "phipps_stays": [
+    [
+     1928,
+     1929
+    ]
+   ],
+   "cohort_source": "cohort_master",
+   "source_identification": "apa_directories",
+   "directory_only": true,
+   "added": "the researcher's rulings, PART 261 (2026-10-16), on the PART 260 review page",
+   "v5_crosswalk": {
+    "unit": "I/202",
+    "display_name": "William W. Barraclough",
+    "total_folders": 1,
+    "date_start": 1928,
+    "date_end": 1928
+   },
+   "cohort_only": false
+  },
+  {
+   "cohort_pid": "00328",
+   "person_id": "00084",
+   "last": "Enright",
+   "first": "James",
+   "middle": "Robert",
+   "phipps_arrival": null,
+   "phipps_departure": null,
+   "phipps_stays": [],
+   "cohort_source": "cohort_master",
+   "source_identification": "apa_directories",
+   "directory_only": true,
+   "added": "the researcher's rulings, PART 261 (2026-10-16), on the PART 260 review page",
+   "v5_crosswalk": null,
+   "cohort_only": true
+  },
+  {
+   "cohort_pid": "00323",
+   "person_id": "00093",
+   "last": "Foertmeyer",
+   "first": "Adolphus",
+   "middle": "William",
+   "phipps_arrival": null,
+   "phipps_departure": null,
+   "phipps_stays": [],
+   "cohort_source": "cohort_master",
+   "source_identification": "apa_directories",
+   "directory_only": true,
+   "added": "the researcher's rulings, PART 261 (2026-10-16), on the PART 260 review page",
+   "v5_crosswalk": {
+    "unit": "I/1196",
+    "display_name": "A.W. Foertmeyer",
+    "total_folders": 1,
+    "date_start": 1919,
+    "date_end": 1940
+   },
+   "cohort_only": false
+  },
+  {
+   "cohort_pid": "00329",
+   "person_id": "00131",
+   "last": "Hershey",
+   "first": "Lynn",
+   "middle": "N.",
+   "phipps_arrival": 1929,
+   "phipps_departure": 1930,
+   "phipps_stays": [
+    [
+     1929,
+     1930
+    ]
+   ],
+   "cohort_source": "cohort_master",
+   "source_identification": "apa_directories",
+   "directory_only": true,
+   "added": "the researcher's rulings, PART 261 (2026-10-16), on the PART 260 review page",
+   "phipps_years_master": [],
+   "phipps_years_correction": "Phipps years 1929–1930 (the researcher's ruling, PART 268, 2026-10-18): the cohort master database's Phipps Clinic Information sheet gives no years, and its Career Trajectory sheet has a row at the Henry Phipps Psychiatric Clinic dated 1929–1930 (step 8). The years shown join the two.",
+   "v5_crosswalk": {
+    "unit": "I/1680",
+    "display_name": "Lynn N. Hershey",
+    "total_folders": 1,
+    "date_start": 1928,
+    "date_end": 1929
+   },
+   "cohort_only": false
+  },
+  {
+   "cohort_pid": "00324",
+   "person_id": "00157",
+   "last": "King",
+   "first": "S.",
+   "middle": "Stanley",
+   "phipps_arrival": 1922,
+   "phipps_departure": 1924,
+   "phipps_stays": [
+    [
+     1922,
+     1924
+    ]
+   ],
+   "cohort_source": "cohort_master",
+   "source_identification": "apa_directories",
+   "directory_only": true,
+   "added": "the researcher's rulings, PART 261 (2026-10-16), on the PART 260 review page",
+   "v5_crosswalk": {
+    "unit": "I/2104",
+    "display_name": "S. Stanley King",
+    "total_folders": 1,
+    "date_start": 1924,
+    "date_end": 1924
+   },
+   "cohort_only": false
+  },
+  {
+   "cohort_pid": "00325",
+   "person_id": "00179",
+   "last": "Lewis",
+   "first": "Edmund",
+   "middle": "Percy",
+   "phipps_arrival": 1925,
+   "phipps_departure": 1926,
+   "phipps_stays": [
+    [
+     1925,
+     1926
+    ]
+   ],
+   "cohort_source": "cohort_master",
+   "source_identification": "apa_directories",
+   "directory_only": true,
+   "added": "the researcher's rulings, PART 261 (2026-10-16), on the PART 260 review page",
+   "v5_crosswalk": null,
+   "cohort_only": true
+  },
+  {
+   "cohort_pid": "00326",
+   "person_id": "00198",
+   "last": "Mathers",
+   "first": "Alvin",
+   "middle": "Trotter",
+   "phipps_arrival": 1918,
+   "phipps_departure": 1919,
+   "phipps_stays": [
+    [
+     1918,
+     1919
+    ]
+   ],
+   "cohort_source": "cohort_master",
+   "source_identification": "apa_directories",
+   "directory_only": true,
+   "added": "the researcher's rulings, PART 261 (2026-10-16), on the PART 260 review page",
+   "v5_crosswalk": {
+    "unit": "I/2611",
+    "display_name": "Alvin T. Mathers",
+    "total_folders": 1,
+    "date_start": 1925,
+    "date_end": 1938
+   },
+   "cohort_only": false
+  },
+  {
+   "cohort_pid": "00330",
+   "person_id": "00200",
+   "last": "Mays",
+   "first": "John",
+   "middle": "Richard Shannon",
+   "phipps_arrival": null,
+   "phipps_departure": null,
+   "phipps_stays": [],
+   "cohort_source": "cohort_master",
+   "source_identification": "apa_directories",
+   "directory_only": true,
+   "added": "the researcher's rulings, PART 261 (2026-10-16), on the PART 260 review page",
+   "v5_crosswalk": null,
+   "cohort_only": true
+  },
+  {
+   "cohort_pid": "00327",
+   "person_id": "00211",
+   "last": "Morphy",
+   "first": "Arthur",
+   "middle": "George",
+   "phipps_arrival": 1920,
+   "phipps_departure": 1921,
+   "phipps_stays": [
+    [
+     1920,
+     1921
+    ]
+   ],
+   "cohort_source": "cohort_master",
+   "source_identification": "apa_directories",
+   "directory_only": true,
+   "added": "the researcher's rulings, PART 261 (2026-10-16), on the PART 260 review page",
+   "v5_crosswalk": {
+    "unit": "I/2770",
+    "display_name": "A.G. Morphy",
+    "total_folders": 1,
+    "date_start": 1919,
+    "date_end": 1938
+   },
+   "cohort_only": false
+  },
+  {
+   "cohort_pid": "00333",
+   "person_id": "00333",
+   "last": "Waterman",
+   "first": "John",
+   "middle": "Howard",
+   "phipps_arrival": 1937,
+   "phipps_departure": 1938,
+   "phipps_stays": [
+    [
+     1937,
+     1938
+    ]
+   ],
+   "cohort_source": "cohort_master",
+   "source_identification": "apa_directories",
+   "directory_only": true,
+   "added": "the researcher's rulings, PART 261 (2026-10-16), on the PART 260 review page",
+   "v5_crosswalk": null,
+   "cohort_only": true
+  }
+ ]
+}

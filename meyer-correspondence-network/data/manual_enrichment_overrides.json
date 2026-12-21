@@ -1,0 +1,328 @@
+{
+  "_meta": {
+    "purpose": "PART 8 3.j-r4 — researcher-supplied biographical enrichment for records whose Wikipedia article is missing, incorrect, or resolves to an organization / disease / other non-person entity. Manually-entered fields overlay MD.enrichment[unit] at boot. Distinct from data/v5_field_overrides.json which patches raw v5-record fields (name, hist_sig_note); this file patches enrichment fields (birth_date, occupation, known_for, etc.).",
+    "established": "PART 8 3.j-r4 with I/1710 Clarence Hincks as the first test case. Card link treatment for non-Wikipedia source_url is GATED — pattern not yet chosen; source_url stored but not rendered until researcher approves the icon design.",
+    "history": {
+      "3p_r1_wertham_known_for": "PART 8 3.p r1 — approved_by=AM, approved_date=2026-07-16. Item 7: I/4000 Wertham — added known_for. Prior state: no known_for field in enrichment. Now includes Seduction of the Innocent, Lafargue Clinic in Harlem, and doll studies contribution to Brown v. Board of Education per approved directive.",
+      "2026-10-15_part200_ruesch_birth_date": "PART 200 — approved_by=AM, approved_date=2026-10-15. I/3363 Jurgen Ruesch: birth_date 1909-11-09 over Wikidata's 1910-00-00 (Wikipedia; VIAF 12383080 via the SECONDGEN release; the Parsifal catalogue heading in Wikidata). Age at death 85.",
+      "2026-10-15_part206_addams_death_date": "PART 206 — approved_by=AM, approved_date=2026-10-15. I/21 Jane Addams: death_date 1935-05-21 over Wikidata's 1935-06-21, citing her linked Wikipedia article.",
+      "2026-10-16_part225_task19_dates": "PART 225: the researcher's ruling (task 19): 25 birth or death dates corrected to the linked article's own date, each citing the article and its revision (24 people; Cotton and Wolff, whose articles give two dates, the year only): I/3149 birth_date: 1886-06-08 -> 1886-06-06; KC_004 death_date: 1973-11-24 -> 1973-11-03; I/767 birth_date: 1876-05-18 -> 1876-00-00; I/1808 birth_date: 1869-03-29 -> 1869-03-30; I/1192 birth_date: 1853-08-15 -> 1854-08-15; EXT/2700 birth_date: 1882-04-10 -> 1880-04-10; KC_229 birth_date: 1854-05-22 -> 1854-05-02; I/1547 birth_date: 1898-00-00 -> 1878-00-00; I/3624 birth_date: 1876-07-27 -> 1876-07-28; I/3685 birth_date: 1878-07-14 -> 1878-08-26; I/1530 death_date: 1951-00-00 -> 1952-06-26; I/3422 death_date: 1940-12-18 -> 1940-12-07; I/3720 birth_date: 1891-10-11 -> 1891-11-11; I/2568 birth_date: 1881-01-17 -> 1881-07-12; I/2568 death_date: 1940-01-17 -> 1940-03-20; I/2917 death_date: 1983-02-23 -> 1986-02-23; I/2674 birth_date: 1873-06-15 -> 1873-06-14; KC_126 death_date: 1916-12-19 -> 1916-12-16; I/2692 death_date: 1970-01-17 -> 1970-07-29; I/1548 birth_date: 1877-12-20 -> 1877-12-21; I/1908 death_date: 1917-12-28 -> 1917-12-27; I/3148 birth_date: 1854-12-21 -> 1854-12-22; I/1423 death_date: 1997-01-09 -> 1997-01-08; I/2297 birth_date: 1890-09-13 -> 1890-06-11; I/4093 birth_date: 1898-05-26 -> 1898-00-00.",
+      "2026-10-16_part228_dates": "PART 228: the researcher's ruling 1 (PART 225) applied as precedent to batch 21: I/898 birth_date: 1892-09-27 -> 1892-09-26; I/898 death_date: 1969-11-27 -> 1969-11-28; I/700 death_date: 1945-11-28 -> 1945-11-29; I/382 birth_date: 1868-03-21 -> 1868-03-31. Also I/88 birth_date: 1858-08-28 -> 1858-07-28.",
+      "2026-10-16_part229_dates": "PART 229: the researcher's ruling 1 (PART 225) applied as precedent to batch 20: I/1069 birth_date: 1875-00-00 -> 1874-10-19; I/3820 death_date: 1955-09-30 -> 1955-09-29; I/3861 death_date: 1956-11-24 -> 1958-00-00; I/939 birth_date: 1870-06-02 -> 1871-06-02.",
+      "2026-10-16_part230_dates": "PART 230: the researcher's ruling 1 (PART 225) applied as precedent to batch 22: I/3569 birth_date: 1871-01-01 -> 1870-10-13; I/3263 birth_date: 1887-01-01 -> 1877-09-27; I/3209 birth_date: 1861-01-01 -> 1862-00-00; I/2711 death_date: 1950-11-15 -> 1950-09-15; I/2708 death_date: 1930-01-01 -> 1931-05-28.",
+      "2026-10-16_part231_dates": "PART 231: the researcher's ruling 1 (PART 225) applied as precedent to batch 23: I/2579 birth_date: 1888-09-20 -> 1880-09-20; I/2443 birth_date: 1902-07-03 -> 1902-07-16; I/2359 death_date: 1967-01-01 -> 1962-00-00; I/2344 death_date: 1916-04-04 -> 1918-04-04; I/2145 death_date: 1911-05-01 -> 1911-04-30; I/2071 death_date: 1973-09-18 -> 1973-09-19; I/2051 birth_date: 1878-01-01 -> 1877-05-05; I/195 death_date: 1968-08-26 -> 1968-08-25; I/1856 death_date: 1977-05-15 -> 1977-05-14.",
+      "2026-10-16_part232_dates": "PART 232: the researcher's ruling 1 (PART 225) applied as precedent to batch 24: I/1667 death_date: 1930-12-04 -> 1930-12-16; I/1389 birth_date: 1899-11-21 -> 1899-11-20; I/1198 death_date: 1934-10-23 -> 1934-10-25.",
+      "2026-10-16_part233_dates": "PART 233: the researcher's ruling 1 (PART 225) applied as precedent to batch 25: KC_178 death_date: 1978-00-00 -> 1979-00-00; KC_156 death_date: 1974-01-11 -> 1974-01-10; KC_038 death_date: 1936-04-18 -> 1936-04-19.",
+      "2026-10-16_part237_both_dates": "PART 237 (2026-10-16), the researcher's ruling 3 (task 19), a standing rule: where the record and Wikidata agree against the article, both dates are shown (birth_date_also / death_date_also beside the article's; js/charts.js). Of the 56 date corrections, three: I/1069 Haven Emerson (born 1874 or 1875), I/3861 Konstantin Tretiakoff (died 1956 or 1958), I/3148 Morton Prince (born 21 or 22 December 1854)."
+    }
+  },
+  "I/1710": {
+    "source_url": "http://thecanadianencyclopedia.ca/en/article/clarence-meredith-hincks",
+    "source_name": "Canadian Encyclopedia",
+    "birth_date": "1885-04-08",
+    "birthplace": "St Marys, Ontario, Canada",
+    "death_date": "1964-12-17",
+    "deathplace": "Toronto, Ontario, Canada",
+    "citizenship": "Canada",
+    "occupation": [
+      "Physician",
+      "Mental Health Reformer"
+    ],
+    "education": [
+      "University of Toronto"
+    ],
+    "known_for": "Co-founding the Canadian National Committee for Mental Hygiene",
+    "_researcher_ruling": "PART 288 (2026-10-23), the researcher's ruling on docs/DECISIONS_PLAIN.html, list 1 #6: the death date is 17 December 1964 (the researcher's ruling; the sources had conflicted between 16 and 17 December)."
+  },
+  "I/3828": {
+    "wikidata_qid": null,
+    "birth_date": null,
+    "death_date": null,
+    "birthplace": null,
+    "deathplace": null,
+    "occupation": null,
+    "citizenship": null,
+    "education": null,
+    "known_for": null,
+    "_provenance": "PART 8 3.m A.1+A.2 — wrong-person wikipedia_url stripped; enrichment fields nulled to suppress false biographical display. No Wikipedia article exists for the correct figure — awaiting researcher-supplied biographical enrichment."
+  },
+  "I/2336": {
+    "wikidata_qid": null,
+    "birth_date": null,
+    "death_date": null,
+    "birthplace": null,
+    "deathplace": null,
+    "occupation": null,
+    "citizenship": null,
+    "education": null,
+    "known_for": null,
+    "_provenance": "PART 8 3.m A.1+A.2 — wrong-person wikipedia_url stripped; enrichment fields nulled to suppress false biographical display. No Wikipedia article exists for the correct figure — awaiting researcher-supplied biographical enrichment."
+  },
+  "I/3289": {
+    "wikidata_qid": null,
+    "birth_date": null,
+    "death_date": null,
+    "birthplace": null,
+    "deathplace": null,
+    "occupation": null,
+    "citizenship": null,
+    "education": null,
+    "known_for": null,
+    "_provenance": "PART 8 3.m item 6 — wrong-person wikipedia_url stripped; enrichment fields nulled to suppress false biographical display."
+  },
+  "I/2489": {
+    "wikidata_qid": null,
+    "birth_date": null,
+    "death_date": null,
+    "birthplace": null,
+    "deathplace": null,
+    "occupation": null,
+    "citizenship": null,
+    "education": null,
+    "known_for": null,
+    "_provenance": "PART 8 3.m item 6 — wrong-person wikipedia_url stripped; enrichment fields nulled to suppress false biographical display."
+  },
+  "I/674": {
+    "wikidata_qid": null,
+    "birth_date": null,
+    "death_date": null,
+    "birthplace": null,
+    "deathplace": null,
+    "occupation": null,
+    "citizenship": null,
+    "education": null,
+    "known_for": null,
+    "_provenance": "PART 8 3.m item 6 — wrong-person wikipedia_url stripped; enrichment fields nulled to suppress false biographical display."
+  },
+  "I/4000": {
+    "known_for": "Seduction of the Innocent, Lafargue Clinic in Harlem, doll studies contribution to Brown v. Board of Education"
+  },
+  "I/3437": {
+    "source_url": "https://encyclopedia.yivo.org/article.aspx/Shneurson_Fishl",
+    "source_name": "YIVO Encyclopedia",
+    "_provenance": "AUTHORITY-LINK MIGRATION 2026-07-23 — F. Schneersohn (Shneurson Fishl). Under ratified wikipedia-url-content-rule policy, non-Wikipedia authority links live in the §-icon layer, not in wikipedia_url. Original disposition ACCEPT_NONWIKI stands from BATCH_1_PRE; only field placement migrated. Renders § icon at charts.js:2381 pattern (Hincks precedent)."
+  },
+  "I/3363": {
+    "birth_date": "1909-11-09",
+    "_correction_birth_date": "PART 200 (2026-10-15), the researcher's ruling: born 9 November 1909, not 1910. Wikipedia, \"Jurgen Ruesch\", gives 9 November 1909, Naples; SECONDGEN_meyer_people 1.2.1, SG-108, its link evidence, gives 1909 from VIAF 12383080; the Parsifal library catalogue's heading for him, recorded in Wikidata (Q5956648), reads \"Ruesch, Jurgen, 1909-1995\". Wikidata's birth date, 1910 to the year only, was imported from a Wikimedia project with no other reference."
+  },
+  "I/21": {
+    "death_date": "1935-05-21",
+    "_correction_death_date": "PART 206 (2026-10-15), the researcher's ruling: died 21 May 1935, not 21 June. Her linked Wikipedia article, \"Jane Addams\" (revision 1379617017), gives 21 May 1935, at the Passavant hospital in Chicago; Wikidata's date (Q180989), which the passport read, was 21 June 1935."
+  },
+  "I/3149": {
+    "birth_date": "1886-06-06",
+    "_correction_birth_date": "PART 225 (2026-10-16), the researcher's ruling (task 19): born 6 June 1886, not 8 June 1886. The linked Wikipedia article, \"Hans Prinzhorn\" (revision 1372559229), gives 6 June 1886 in its opening; Wikidata's date (Q67093), which the passport read, was 8 June 1886."
+  },
+  "KC_004": {
+    "death_date": "1973-11-03",
+    "_correction_death_date": "PART 225 (2026-10-16), the researcher's ruling (task 19): died 3 November 1973, not 24 November 1973. The linked Wikipedia article, \"John G. Neihardt\" (revision 1379834195), gives 3 November 1973 in its opening; Wikidata's date (Q6250218), which the passport read, was 24 November 1973."
+  },
+  "I/767": {
+    "birth_date": "1876-00-00",
+    "_correction_birth_date": "PART 225 (2026-10-16), the researcher's ruling (task 19): the year only, 1876. His linked Wikipedia article, \"Henry Cotton (doctor)\" (revision 1377960825), gives two dates, 'May 19, 1869 or May 18, 1876'; Wikidata (Q1606627) and the record give 1876; Wikidata's day, 18 May 1876, which the passport read, is not shown."
+  },
+  "I/1808": {
+    "birth_date": "1869-03-30",
+    "_correction_birth_date": "PART 225 (2026-10-16), the researcher's ruling (task 19): born 30 March 1869, not 29 March 1869. The linked Wikipedia article, \"Aleš Hrdlička\" (revision 1370157999), gives 30 March 1869 in its opening; Wikidata's date (Q593717), which the passport read, was 29 March 1869."
+  },
+  "I/1192": {
+    "birth_date": "1854-08-15",
+    "_correction_birth_date": "PART 225 (2026-10-16), the researcher's ruling (task 19): born 15 August 1854, not 15 August 1853. The linked Wikipedia article, \"Théodore Flournoy\" (revision 1372002025), gives 15 August 1854 in its opening; Wikidata's date (Q667117), which the passport read, was 15 August 1853."
+  },
+  "EXT/2700": {
+    "birth_date": "1880-04-10",
+    "_correction_birth_date": "PART 225 (2026-10-16), the researcher's ruling (task 19): born 10 April 1880, not 10 April 1882. The linked Wikipedia article, \"Frances Perkins\" (revision 1378250091), gives 10 April 1880 in its opening; Wikidata's date (Q254478), which the passport read, was 10 April 1882."
+  },
+  "KC_229": {
+    "birth_date": "1854-05-02",
+    "_correction_birth_date": "PART 225 (2026-10-16), the researcher's ruling (task 19): born 2 May 1854, not 22 May 1854. The linked Wikipedia article, \"Jacob Gould Schurman\" (revision 1377091702), gives 2 May 1854 in its opening; Wikidata's date (Q324407), which the passport read, was 22 May 1854."
+  },
+  "I/1547": {
+    "birth_date": "1878-00-00",
+    "_correction_birth_date": "PART 225 (2026-10-16), the researcher's ruling (task 19): born 1878, not 1898. The linked Wikipedia article, \"Samuel Warren Hamilton\" (revision 1345421889), gives 1878 in its opening; Wikidata's date (Q15998101), which the passport read, was 1898."
+  },
+  "I/3624": {
+    "birth_date": "1876-07-28",
+    "_correction_birth_date": "PART 225 (2026-10-16), the researcher's ruling (task 19): born 28 July 1876, not 27 July 1876. The linked Wikipedia article, \"Elmer Ernest Southard\" (revision 1372627339), gives 28 July 1876 in its opening; Wikidata's date (Q5366539), which the passport read, was 27 July 1876."
+  },
+  "I/3685": {
+    "birth_date": "1878-08-26",
+    "_correction_birth_date": "PART 225 (2026-10-16), the researcher's ruling (task 19): born 26 August 1878, not 14 July 1878. The linked Wikipedia article, \"Lina Stern\" (revision 1379380048), gives 26 August 1878 in its opening; Wikidata's date (Q465706), which the passport read, was 14 July 1878."
+  },
+  "I/1530": {
+    "death_date": "1952-06-26",
+    "_correction_death_date": "PART 225 (2026-10-16), the researcher's ruling (task 19): died 26 June 1952, not 1951. The linked Wikipedia article, \"Fanny Halpern\" (revision 1374691386), gives 26 June 1952 in its opening; Wikidata's date (Q51880184), which the passport read, was 1951."
+  },
+  "I/3422": {
+    "death_date": "1940-12-07",
+    "_correction_death_date": "PART 225 (2026-10-16), the researcher's ruling (task 19): died 7 December 1940, not 18 December 1940. The linked Wikipedia article, \"Paul Ferdinand Schilder\" (revision 1367332057), gives 7 December 1940 in its opening; Wikidata's date (Q78969), which the passport read, was 18 December 1940."
+  },
+  "I/3720": {
+    "birth_date": "1891-11-11",
+    "_correction_birth_date": "PART 225 (2026-10-16), the researcher's ruling (task 19): born 11 November 1891, not 11 October 1891. The linked Wikipedia article, \"Erwin Straus\" (revision 1302785595), gives 11 November 1891 in its opening; Wikidata's date (Q78075), which the passport read, was 11 October 1891."
+  },
+  "I/2568": {
+    "birth_date": "1881-07-12",
+    "_correction_birth_date": "PART 225 (2026-10-16), the researcher's ruling (task 19): born 12 July 1881, not 17 January 1881. The linked Wikipedia article, \"Edward Mapother\" (revision 1372482315), gives 12 July 1881 in its opening; Wikidata's date (Q18576096), which the passport read, was 17 January 1881.",
+    "death_date": "1940-03-20",
+    "_correction_death_date": "PART 225 (2026-10-16), the researcher's ruling (task 19): died 20 March 1940, not 17 January 1940. The linked Wikipedia article, \"Edward Mapother\" (revision 1372482315), gives 20 March 1940 in its opening; Wikidata's date (Q18576096), which the passport read, was 17 January 1940."
+  },
+  "I/2917": {
+    "death_date": "1986-02-23",
+    "_correction_death_date": "PART 225 (2026-10-16), the researcher's ruling (task 19): died 23 February 1986, not 23 February 1983. The linked Wikipedia article, \"Ørnulv Ødegård\" (revision 1341038032), gives 23 February 1986 in its opening; Wikidata's date (Q8079233), which the passport read, was 23 February 1983."
+  },
+  "I/2674": {
+    "birth_date": "1873-06-14",
+    "_correction_birth_date": "PART 225 (2026-10-16), the researcher's ruling (task 19): born 14 June 1873, not 15 June 1873. The linked Wikipedia article, \"Max Friedrich Meyer\" (revision 1375217247), gives 14 June 1873 in its opening; Wikidata's date (Q95484), which the passport read, was 15 June 1873."
+  },
+  "KC_126": {
+    "death_date": "1916-12-16",
+    "_correction_death_date": "PART 225 (2026-10-16), the researcher's ruling (task 19): died 16 December 1916, not 19 December 1916. The linked Wikipedia article, \"Hugo Münsterberg\" (revision 1372011525), gives 16 December 1916 in its opening; Wikidata's date (Q57946), which the passport read, was 19 December 1916."
+  },
+  "I/2692": {
+    "death_date": "1970-07-29",
+    "_correction_death_date": "PART 225 (2026-10-16), the researcher's ruling (task 19): died 29 July 1970, not 17 January 1970. The linked Wikipedia article, \"Emanuel Miller\" (revision 1365717535), gives 29 July 1970 in its opening; Wikidata's date (Q18576147), which the passport read, was 17 January 1970."
+  },
+  "I/1548": {
+    "birth_date": "1877-12-21",
+    "_correction_birth_date": "PART 225 (2026-10-16), the researcher's ruling (task 19): born 21 December 1877, not 20 December 1877. The linked Wikipedia article, \"Louis Hamman\" (revision 1372400469), gives 21 December 1877 in its opening; Wikidata's date (Q1872030), which the passport read, was 20 December 1877."
+  },
+  "I/1908": {
+    "death_date": "1917-12-27",
+    "_correction_death_date": "PART 225 (2026-10-16), the researcher's ruling (task 19): died 27 December 1917, not 28 December 1917. The linked Wikipedia article, \"Theodore Caldwell Janeway\" (revision 1375358765), gives 27 December 1917 in its opening; Wikidata's date (Q7781726), which the passport read, was 28 December 1917."
+  },
+  "I/3148": {
+    "birth_date": "1854-12-22",
+    "_correction_birth_date": "PART 237 (2026-10-16), the researcher's ruling 3 (task 19), a standing rule, applied to the day: born 21 or 22 December 1854. The linked Wikipedia article, \"Morton Prince\" (revision 1371082633), gives 22 December 1854 in its opening; Wikidata (Q3324608) and the dashboard's record (date of birth 1854-12-21) give 21 December 1854. Where the record and Wikidata agree against the article, both are shown (PART 225 had shown the article's date only).",
+    "birth_date_also": "1854-12-21"
+  },
+  "I/1423": {
+    "death_date": "1997-01-08",
+    "_correction_death_date": "PART 225 (2026-10-16), the researcher's ruling (task 19): died 8 January 1997, not 9 January 1997. The linked Wikipedia article, \"Harold Foote Gosnell\" (revision 1292384075), gives 8 January 1997 in its opening; Wikidata's date (Q4146369), which the passport read, was 9 January 1997."
+  },
+  "I/2297": {
+    "birth_date": "1890-06-11",
+    "_correction_birth_date": "PART 225 (2026-10-16), the researcher's ruling (task 19): born 11 June 1890, not 13 September 1890. The linked Wikipedia article, \"Robert Devore Leigh\" (revision 1373260121), gives 11 June 1890 in its opening; Wikidata's date (Q56607706), which the passport read, was 13 September 1890."
+  },
+  "I/4093": {
+    "birth_date": "1898-00-00",
+    "_correction_birth_date": "PART 225 (2026-10-16), the researcher's ruling (task 19), with Cotton's rule for an article that gives two dates: the year only, 1898. His linked Wikipedia article, \"Harold Wolff\" (revision 1361758563), gives 28 May 1898 in its opening and 26 May 1898 in its 'Early life' section; Wikidata (Q5662817), which the passport read, gave 26 May 1898."
+  },
+  "I/898": {
+    "birth_date": "1892-09-26",
+    "_correction_birth_date": "PART 228, the researcher's ruling 1 (PART 225) as precedent: born 26 September 1892, not 27 September 1892. The linked Wikipedia article, \"Honorio Delgado\" (revision 1292181330), gives 26 September 1892 in its opening; Wikidata's date (Q303747), which the passport read, was 27 September 1892.",
+    "death_date": "1969-11-28",
+    "_correction_death_date": "PART 228, the researcher's ruling 1 (PART 225) as precedent: died 28 November 1969, not 27 November 1969. The linked Wikipedia article, \"Honorio Delgado\" (revision 1292181330), gives 28 November 1969 in its opening; Wikidata's date (Q303747), which the passport read, was 27 November 1969."
+  },
+  "I/700": {
+    "death_date": "1945-11-29",
+    "_correction_death_date": "PART 228, the researcher's ruling 1 (PART 225) as precedent: died 29 November 1945, not 28 November 1945. The linked Wikipedia article, \"Henri Claude\" (revision 1353444155), gives 29 November 1945 in its opening; Wikidata's date (Q1339057), which the passport read, was 28 November 1945."
+  },
+  "I/382": {
+    "birth_date": "1868-03-31",
+    "_correction_birth_date": "PART 228, the researcher's ruling 1 (PART 225) as precedent: born 31 March 1868, not 21 March 1868. The linked Wikipedia article, \"Karl Bonhoeffer\" (revision 1380211872), gives 31 March 1868 in its opening; Wikidata's date (Q106829), which the passport read, was 21 March 1868."
+  },
+  "I/88": {
+    "birth_date": "1858-07-28",
+    "_correction_birth_date": "PART 228, the researcher's ruling 1 (PART 225) as precedent: Gabriel Anton born 28 July 1858, not 28 August 1858. The linked article, \"Gabriel Anton\" (revision 1341561987), gives 28 July 1858 in its opening; Wikidata (Q63981), which the passport read, gave 28 August. Whether the 1910 telegram from Vienna is his is a separate question (the note is the finding aid's alone)."
+  },
+  "I/1069": {
+    "birth_date": "1874-10-19",
+    "_correction_birth_date": "PART 237 (2026-10-16), the researcher's ruling 3 (task 19), a standing rule: born 1874 or 1875. The linked Wikipedia article, \"Haven Emerson\" (revision 1373493351), gives 19 October 1874 in its opening; Wikidata (Q119102261) and the dashboard's record (\"1875-1957\") give 1875. Where the record and Wikidata agree against the article, both are shown (PART 229 had shown the article's date only).",
+    "birth_date_also": "1875-00-00"
+  },
+  "I/3820": {
+    "death_date": "1955-09-29",
+    "_correction_death_date": "PART 229, the researcher's ruling 1 (PART 225) as precedent: died 29 September 1955, not 30 September 1955. The linked Wikipedia article, \"Louis Leon Thurstone\" (revision 1379759761), gives 29 September 1955 in its opening; Wikidata's date (Q914054), which the passport read, was 30 September 1955."
+  },
+  "I/3861": {
+    "death_date": "1958-00-00",
+    "_correction_death_date": "PART 237 (2026-10-16), the researcher's ruling 3 (task 19), a standing rule: died 1956 or 1958. The linked Wikipedia article, \"Konstantin Tretiakoff\" (revision 1372020309), gives 1958 in its opening; Wikidata (Q4462695) gives 24 November 1956 and the dashboard's record \"1892-1956\". Where the record and Wikidata agree against the article, both are shown (PART 229 had shown the article's year only).",
+    "death_date_also": "1956-11-24"
+  },
+  "I/939": {
+    "birth_date": "1871-06-02",
+    "_correction_birth_date": "PART 229, the researcher's ruling 1 (PART 225) as precedent: born 2 June 1871, not 2 June 1870. The linked Wikipedia article, \"Walter Ernest Dixon\" (revision 1368037345), gives 2 June 1871 in its opening; Wikidata's date (Q15994403), which the passport read, was 2 June 1870."
+  },
+  "I/3569": {
+    "birth_date": "1870-10-13",
+    "_correction_birth_date": "PART 230, the researcher's ruling 1 (PART 225) as precedent: born 13 October 1870, not 1 January 1871. The linked Wikipedia article, \"Eleanor Clarke Slagle\" (revision 1361489726), gives 13 October 1870 in its opening; Wikidata's date (Q5354245), which the passport read, was 1 January 1871."
+  },
+  "I/3263": {
+    "birth_date": "1877-09-27",
+    "_correction_birth_date": "PART 230, the researcher's ruling 1 (PART 225) as precedent: born 27 September 1877, not 1 January 1887. The linked Wikipedia article, \"Oscar Riddle\" (revision 1378324770), gives 27 September 1877 in its opening; Wikidata's date (Q2872583), which the passport read, was 1 January 1887."
+  },
+  "I/3209": {
+    "birth_date": "1862-00-00",
+    "_correction_birth_date": "PART 230, the researcher's ruling 1 (PART 225) as precedent: born 1862, not 1 January 1861. The linked Wikipedia article, \"Mazÿck P. Ravenel\" (revision 1284786894), gives 1862 in its opening; Wikidata's date (Q55720726), which the passport read, was 1 January 1861."
+  },
+  "I/2711": {
+    "death_date": "1950-09-15",
+    "_correction_death_date": "PART 230, the researcher's ruling 1 (PART 225) as precedent: died 15 September 1950, not 15 November 1950. The linked Wikipedia article, \"Françoise Minkowska\" (revision 1341033438), gives 15 September 1950 in its opening; Wikidata's date (Q5493502), which the passport read, was 15 November 1950."
+  },
+  "I/2708": {
+    "death_date": "1931-05-28",
+    "_correction_death_date": "PART 230, the researcher's ruling 1 (PART 225) as precedent: died 28 May 1931, not 1 January 1930. The linked Wikipedia article, \"Charles Karsner Mills\" (revision 1370253237), gives 28 May 1931 in its opening; Wikidata's date (Q9189047), which the passport read, was 1 January 1930."
+  },
+  "I/2579": {
+    "birth_date": "1880-09-20",
+    "_correction_birth_date": "PART 231, the researcher's ruling 1 (PART 225) as precedent: born 20 September 1880, not 20 September 1888. The linked Wikipedia article, \"David Marine\" (revision 1371985360), gives 20 September 1880 in its opening; Wikidata's date (Q5237127), which the passport read, was 20 September 1888."
+  },
+  "I/2443": {
+    "birth_date": "1902-07-16",
+    "_correction_birth_date": "PART 231, the researcher's ruling 1 (PART 225) as precedent: born 16 July 1902, not 3 July 1902. The linked Wikipedia article, \"Alexander Luria\" (revision 1372474007), gives 16 July 1902 in its opening; Wikidata's date (Q350778), which the passport read, was 3 July 1902."
+  },
+  "I/2359": {
+    "death_date": "1962-00-00",
+    "_correction_death_date": "PART 231, the researcher's ruling 1 (PART 225) as precedent: died 1962, not 1 January 1967. The linked Wikipedia article, \"Howard Liddell (psychologist)\" (revision 1306733444), gives 1962 in its opening; Wikidata's date (Q16005837), which the passport read, was 1 January 1967."
+  },
+  "I/2344": {
+    "death_date": "1918-04-04",
+    "_correction_death_date": "PART 231, the researcher's ruling 1 (PART 225) as precedent: died 4 April 1918, not 4 April 1916. The linked Wikipedia article, \"Max Lewandowsky\" (revision 1341566796), gives 4 April 1918 in its opening; Wikidata's date (Q73143), which the passport read, was 4 April 1916."
+  },
+  "I/2145": {
+    "death_date": "1911-04-30",
+    "_correction_death_date": "PART 231, the researcher's ruling 1 (PART 225) as precedent: died 30 April 1911, not 1 May 1911. The linked Wikipedia article, \"Jacob Hermann Knapp\" (revision 1373379429), gives 30 April 1911 in its opening; Wikidata's date (Q5914996), which the passport read, was 1 May 1911."
+  },
+  "I/2071": {
+    "death_date": "1973-09-19",
+    "_correction_death_date": "PART 231, the researcher's ruling 1 (PART 225) as precedent: died 19 September 1973, not 18 September 1973. The linked Wikipedia article, \"Grace Helen Kent\" (revision 1376697468), gives 19 September 1973 in its opening; Wikidata's date (Q3112999), which the passport read, was 18 September 1973."
+  },
+  "I/2051": {
+    "birth_date": "1877-05-05",
+    "_correction_birth_date": "PART 231, the researcher's ruling 1 (PART 225) as precedent: born 5 May 1877, not 1 January 1878. The linked Wikipedia article, \"Amy Kelly\" (revision 1278006141), gives 5 May 1877 in its opening; Wikidata's date (Q116681116), which the passport read, was 1 January 1878."
+  },
+  "I/195": {
+    "death_date": "1968-08-25",
+    "_correction_death_date": "PART 231, the researcher's ruling 1 (PART 225) as precedent: died 25 August 1968, not 26 August 1968. The linked Wikipedia article, \"Harry Elmer Barnes\" (revision 1377182592), gives 25 August 1968 in its opening; Wikidata's date (Q571932), which the passport read, was 26 August 1968."
+  },
+  "I/1856": {
+    "death_date": "1977-05-14",
+    "_correction_death_date": "PART 231, the researcher's ruling 1 (PART 225) as precedent: died 14 May 1977, not 15 May 1977. The linked Wikipedia article, \"Robert Maynard Hutchins\" (revision 1374284503), gives 14 May 1977 in its opening; Wikidata's date (Q561814), which the passport read, was 15 May 1977."
+  },
+  "I/1667": {
+    "death_date": "1930-12-16",
+    "_correction_death_date": "PART 232, the researcher's ruling 1 (PART 225) as precedent: died 16 December 1930, not 4 December 1930. The linked Wikipedia article, \"Salomon Eberhard Henschen\" (revision 1341040645), gives 16 December 1930 in its opening; Wikidata's date (Q2214976), which the passport read, was 4 December 1930."
+  },
+  "I/1389": {
+    "birth_date": "1899-11-20",
+    "_correction_birth_date": "PART 232, the researcher's ruling 1 (PART 225) as precedent: born 20 November 1899, not 21 November 1899. The linked Wikipedia article, \"Hans Goldmann\" (revision 1341040988), gives 20 November 1899 in its opening; Wikidata's date (Q1579843), which the passport read, was 21 November 1899."
+  },
+  "I/1198": {
+    "death_date": "1934-10-25",
+    "_correction_death_date": "PART 232, the researcher's ruling 1 (PART 225) as precedent: died 25 October 1934, not 23 October 1934. The linked Wikipedia article, \"Otto Folin\" (revision 1371980999), gives 25 October 1934 in its opening; Wikidata's date (Q909297), which the passport read, was 23 October 1934."
+  },
+  "KC_178": {
+    "death_date": "1979-00-00",
+    "_correction_death_date": "PART 233, the researcher's ruling 1 (PART 225) as precedent: died 1979, not 1978. The linked Wikipedia article, \"Austin MacCormick\" (revision 1376577278), gives 1979 in its opening; Wikidata's date (Q56063506), which the passport read, was 1978."
+  },
+  "KC_156": {
+    "death_date": "1974-01-10",
+    "_correction_death_date": "PART 233, the researcher's ruling 1 (PART 225) as precedent: died 10 January 1974, not 11 January 1974. The linked Wikipedia article, \"Richard F. Cleveland\" (revision 1377122428), gives 10 January 1974 in its opening; Wikidata's date (Q27922171), which the passport read, was 11 January 1974."
+  },
+  "KC_038": {
+    "death_date": "1936-04-19",
+    "_correction_death_date": "PART 233, the researcher's ruling 1 (PART 225) as precedent: died 19 April 1936, not 18 April 1936. The linked Wikipedia article, \"Horace Westlake Frink\" (revision 260268192), gives 19 April 1936 in its opening; Wikidata's date (Q9293801), which the passport read, was 18 April 1936."
+  }
+}

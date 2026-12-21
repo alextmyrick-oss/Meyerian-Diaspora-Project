@@ -1,0 +1,505 @@
+{
+  "_meta": {
+    "purpose": "PART 189; PART 261 — the cohort_pid values in SECONDGEN_meyer_people are the cohort master database's Person_IDs. Each is matched here to its Phipps cohort roster entry exactly, through the Person_ID every entry now carries (data/cohort_roster_from_master.json); the roster's own cohort_pid is the master's Legacy_ID.",
+    "built_by": "scripts/build_cohort_roster.py",
+    "release_version": "1.2.3",
+    "master": "Cohort_Master_Sheets_rev1127.3.xlsx"
+  },
+  "person_ids": {
+    "00014": {
+      "name": "Valer Barbu",
+      "master_last": "Barbu",
+      "master_first": "Valer",
+      "directory_only": false,
+      "roster_cohort_pid": "00014",
+      "in_roster": true,
+      "roster_matches": 1
+    },
+    "00021": {
+      "name": "Lauretta Bender",
+      "master_last": "Bender",
+      "master_first": "Lauretta",
+      "directory_only": false,
+      "roster_cohort_pid": "00020",
+      "in_roster": true,
+      "roster_matches": 1
+    },
+    "00044": {
+      "name": "Dorothy Burdick",
+      "master_last": "Burdick",
+      "master_first": "Dorothy",
+      "directory_only": false,
+      "roster_cohort_pid": "00041",
+      "in_roster": true,
+      "roster_matches": 1
+    },
+    "00050": {
+      "name": "Charles Campbell",
+      "master_last": "Campbell",
+      "master_first": "Charles",
+      "directory_only": false,
+      "roster_cohort_pid": "00048",
+      "in_roster": true,
+      "roster_matches": 1
+    },
+    "00052": {
+      "name": "Dean Clark",
+      "master_last": "Clark",
+      "master_first": "Dean",
+      "directory_only": false,
+      "roster_cohort_pid": "00050",
+      "in_roster": true,
+      "roster_matches": 1
+    },
+    "00053": {
+      "name": "Stanley Cobb",
+      "master_last": "Cobb",
+      "master_first": "Stanley",
+      "directory_only": false,
+      "roster_cohort_pid": "00051",
+      "in_roster": true,
+      "roster_matches": 1
+    },
+    "00062": {
+      "name": "Raymond Crispell",
+      "master_last": "Crispell*",
+      "master_first": "Raymond",
+      "directory_only": true,
+      "roster_cohort_pid": "00060",
+      "in_roster": true,
+      "roster_matches": 1
+    },
+    "00069": {
+      "name": "John Dewan",
+      "master_last": "Dewan*",
+      "master_first": "John",
+      "directory_only": true,
+      "roster_cohort_pid": "00067",
+      "in_roster": true,
+      "roster_matches": 1
+    },
+    "00072": {
+      "name": "Oskar Diethelm",
+      "master_last": "Diethelm",
+      "master_first": "Oskar",
+      "directory_only": false,
+      "roster_cohort_pid": "00070",
+      "in_roster": true,
+      "roster_matches": 1
+    },
+    "00082": {
+      "name": "Franklin Ebaugh",
+      "master_last": "Ebaugh",
+      "master_first": "Franklin",
+      "directory_only": false,
+      "roster_cohort_pid": "00080",
+      "in_roster": true,
+      "roster_matches": 1
+    },
+    "00083": {
+      "name": "Joseph Eidson",
+      "master_last": "Eidson",
+      "master_first": "Joseph",
+      "directory_only": false,
+      "roster_cohort_pid": "00081",
+      "in_roster": true,
+      "roster_matches": 1
+    },
+    "00089": {
+      "name": "Clarence Farrar",
+      "master_last": "Farrar",
+      "master_first": "Clarence",
+      "directory_only": false,
+      "roster_cohort_pid": "00086",
+      "in_roster": true,
+      "roster_matches": 1
+    },
+    "00102": {
+      "name": "Constance Friess",
+      "master_last": "Friess",
+      "master_first": "Constance",
+      "directory_only": false,
+      "roster_cohort_pid": "00098",
+      "in_roster": true,
+      "roster_matches": 1
+    },
+    "00105": {
+      "name": "Robert Gardner",
+      "master_last": "Gardner",
+      "master_first": "Robert",
+      "directory_only": false,
+      "roster_cohort_pid": "00101",
+      "in_roster": true,
+      "roster_matches": 1
+    },
+    "00111": {
+      "name": "Mitchell Gratwick",
+      "master_last": "Gratwick",
+      "master_first": "Mitchell",
+      "directory_only": false,
+      "roster_cohort_pid": "00107",
+      "in_roster": true,
+      "roster_matches": 1
+    },
+    "00112": {
+      "name": "Phyllis Greenacre",
+      "master_last": "Greenacre",
+      "master_first": "Phyllis",
+      "directory_only": false,
+      "roster_cohort_pid": "00108",
+      "in_roster": true,
+      "roster_matches": 1
+    },
+    "00117": {
+      "name": "Roscoe Hall",
+      "master_last": "Hall",
+      "master_first": "Roscoe",
+      "directory_only": false,
+      "roster_cohort_pid": "00113",
+      "in_roster": true,
+      "roster_matches": 1
+    },
+    "00128": {
+      "name": "Max Helfand",
+      "master_last": "Helfand*",
+      "master_first": "Max",
+      "directory_only": true,
+      "roster_cohort_pid": "00124",
+      "in_roster": true,
+      "roster_matches": 1
+    },
+    "00143": {
+      "name": "Walter Jahrreiss",
+      "master_last": "Jahrreiss",
+      "master_first": "Walter",
+      "directory_only": false,
+      "roster_cohort_pid": "00138",
+      "in_roster": true,
+      "roster_matches": 1
+    },
+    "00144": {
+      "name": "Richard Jenkins",
+      "master_last": "Jenkins",
+      "master_first": "Richard",
+      "directory_only": false,
+      "roster_cohort_pid": "00139",
+      "in_roster": true,
+      "roster_matches": 1
+    },
+    "00150": {
+      "name": "Solomon Katzenelbogen",
+      "master_last": "Katzenelbogen",
+      "master_first": "Solomon",
+      "directory_only": false,
+      "roster_cohort_pid": "00145",
+      "in_roster": true,
+      "roster_matches": 1
+    },
+    "00156": {
+      "name": "Elaine Kinder",
+      "master_last": "Kinder",
+      "master_first": "Elaine",
+      "directory_only": false,
+      "roster_cohort_pid": "00151",
+      "in_roster": true,
+      "roster_matches": 1
+    },
+    "00160": {
+      "name": "Harry Kozol",
+      "master_last": "Kozol",
+      "master_first": "Harry",
+      "directory_only": false,
+      "roster_cohort_pid": "00154",
+      "in_roster": true,
+      "roster_matches": 1
+    },
+    "00162": {
+      "name": "Lawrence Kubie",
+      "master_last": "Kubie",
+      "master_first": "Lawrence",
+      "directory_only": false,
+      "roster_cohort_pid": "00156",
+      "in_roster": true,
+      "roster_matches": 1
+    },
+    "00175": {
+      "name": "Maurice Levine",
+      "master_last": "Levine",
+      "master_first": "Maurice",
+      "directory_only": false,
+      "roster_cohort_pid": "00169",
+      "in_roster": true,
+      "roster_matches": 1
+    },
+    "00176": {
+      "name": "Norman Levy",
+      "master_last": "Levy",
+      "master_first": "Norman",
+      "directory_only": false,
+      "roster_cohort_pid": "00170",
+      "in_roster": true,
+      "roster_matches": 1
+    },
+    "00178": {
+      "name": "Aubrey Lewis",
+      "master_last": "Lewis*",
+      "master_first": "Aubrey",
+      "directory_only": true,
+      "roster_cohort_pid": "00173",
+      "in_roster": true,
+      "roster_matches": 1
+    },
+    "00179": {
+      "name": "Edmund Lewis",
+      "master_last": "Lewis*",
+      "master_first": "Edmund",
+      "directory_only": true,
+      "roster_cohort_pid": "00325",
+      "in_roster": true,
+      "roster_matches": 1
+    },
+    "00180": {
+      "name": "Nolan Lewis",
+      "master_last": "Lewis",
+      "master_first": "Nolan",
+      "directory_only": false,
+      "roster_cohort_pid": "00172",
+      "in_roster": true,
+      "roster_matches": 1
+    },
+    "00196": {
+      "name": "Jules Masserman",
+      "master_last": "Masserman",
+      "master_first": "Jules",
+      "directory_only": false,
+      "roster_cohort_pid": "00189",
+      "in_roster": true,
+      "roster_matches": 1
+    },
+    "00197": {
+      "name": "Vera Mather (Stevenson/Behrendt/Eiden)",
+      "master_last": "Mather (Stevenson/Behrendt/Eiden)",
+      "master_first": "Vera",
+      "directory_only": false,
+      "roster_cohort_pid": "00190",
+      "in_roster": true,
+      "roster_matches": 1
+    },
+    "00209": {
+      "name": "James Molloy Jr.",
+      "master_last": "Molloy Jr.",
+      "master_first": "James",
+      "directory_only": false,
+      "roster_cohort_pid": "00200",
+      "in_roster": true,
+      "roster_matches": 1
+    },
+    "00216": {
+      "name": "Clarence Neymann",
+      "master_last": "Neymann",
+      "master_first": "Clarence",
+      "directory_only": false,
+      "roster_cohort_pid": "00206",
+      "in_roster": true,
+      "roster_matches": 1
+    },
+    "00227": {
+      "name": "Stewart Paton",
+      "master_last": "Paton",
+      "master_first": "Stewart",
+      "directory_only": false,
+      "roster_cohort_pid": "00216",
+      "in_roster": true,
+      "roster_matches": 1
+    },
+    "00231": {
+      "name": "Martin Peck",
+      "master_last": "Peck",
+      "master_first": "Martin",
+      "directory_only": false,
+      "roster_cohort_pid": "00220",
+      "in_roster": true,
+      "roster_matches": 1
+    },
+    "00248": {
+      "name": "Bernhard Rogowski",
+      "master_last": "Rogowski",
+      "master_first": "Bernhard",
+      "directory_only": false,
+      "roster_cohort_pid": "00237",
+      "in_roster": true,
+      "roster_matches": 1
+    },
+    "00256": {
+      "name": "Hyman Rubinstein",
+      "master_last": "Rubinstein*",
+      "master_first": "Hyman",
+      "directory_only": true,
+      "roster_cohort_pid": "00245",
+      "in_roster": true,
+      "roster_matches": 1
+    },
+    "00260": {
+      "name": "Charles Ryan",
+      "master_last": "Ryan",
+      "master_first": "Charles",
+      "directory_only": false,
+      "roster_cohort_pid": "00248",
+      "in_roster": true,
+      "roster_matches": 1
+    },
+    "00264": {
+      "name": "Eleanora Saunders",
+      "master_last": "Saunders",
+      "master_first": "Eleanora",
+      "directory_only": false,
+      "roster_cohort_pid": "00252",
+      "in_roster": true,
+      "roster_matches": 1
+    },
+    "00278": {
+      "name": "Irving Spear",
+      "master_last": "Spear",
+      "master_first": "Irving",
+      "directory_only": false,
+      "roster_cohort_pid": "00266",
+      "in_roster": true,
+      "roster_matches": 1
+    },
+    "00285": {
+      "name": "Daniel Stuart",
+      "master_last": "Stuart",
+      "master_first": "Daniel",
+      "directory_only": false,
+      "roster_cohort_pid": "00273",
+      "in_roster": true,
+      "roster_matches": 1
+    },
+    "00290": {
+      "name": "Charles Taylor",
+      "master_last": "Taylor*",
+      "master_first": "Charles",
+      "directory_only": true,
+      "roster_cohort_pid": "00278",
+      "in_roster": true,
+      "roster_matches": 1
+    },
+    "00294": {
+      "name": "Charles Thompson",
+      "master_last": "Thompson",
+      "master_first": "Charles",
+      "directory_only": false,
+      "roster_cohort_pid": "00282",
+      "in_roster": true,
+      "roster_matches": 1
+    },
+    "00297": {
+      "name": "Harry Tiebout",
+      "master_last": "Tiebout",
+      "master_first": "Harry",
+      "directory_only": false,
+      "roster_cohort_pid": "00285",
+      "in_roster": true,
+      "roster_matches": 1
+    },
+    "00301": {
+      "name": "Ralph Truitt",
+      "master_last": "Truitt",
+      "master_first": "Ralph",
+      "directory_only": false,
+      "roster_cohort_pid": "00289",
+      "in_roster": true,
+      "roster_matches": 1
+    },
+    "00302": {
+      "name": "Isadore Tuerke",
+      "master_last": "Tuerke",
+      "master_first": "Isadore",
+      "directory_only": false,
+      "roster_cohort_pid": "00290",
+      "in_roster": true,
+      "roster_matches": 1
+    },
+    "00313": {
+      "name": "Exie Welsch",
+      "master_last": "Welsch",
+      "master_first": "Exie",
+      "directory_only": false,
+      "roster_cohort_pid": "00301",
+      "in_roster": true,
+      "roster_matches": 1
+    },
+    "00314": {
+      "name": "Frederick Wertheimer (Wertham)",
+      "master_last": "Wertheimer (Wertham)",
+      "master_first": "Frederick",
+      "directory_only": false,
+      "roster_cohort_pid": "00302",
+      "in_roster": true,
+      "roster_matches": 1
+    },
+    "00316": {
+      "name": "Paul White",
+      "master_last": "White",
+      "master_first": "Paul",
+      "directory_only": false,
+      "roster_cohort_pid": "00304",
+      "in_roster": true,
+      "roster_matches": 1
+    },
+    "00317": {
+      "name": "John Whitehorn",
+      "master_last": "Whitehorn",
+      "master_first": "John",
+      "directory_only": false,
+      "roster_cohort_pid": null,
+      "in_roster": false,
+      "roster_matches": 0
+    },
+    "00326": {
+      "name": "Joseph Wortis",
+      "master_last": "Wortis",
+      "master_first": "Joseph",
+      "directory_only": false,
+      "roster_cohort_pid": "00314",
+      "in_roster": true,
+      "roster_matches": 1
+    },
+    "00327": {
+      "name": "S. Wortis",
+      "master_last": "Wortis",
+      "master_first": "S.",
+      "directory_only": false,
+      "roster_cohort_pid": "00315",
+      "in_roster": true,
+      "roster_matches": 1
+    },
+    "00329": {
+      "name": "Morris Yorshis",
+      "master_last": "Yorshis*",
+      "master_first": "Morris",
+      "directory_only": true,
+      "roster_cohort_pid": "00317",
+      "in_roster": true,
+      "roster_matches": 1
+    },
+    "00332": {
+      "name": "Lloyd Ziegler",
+      "master_last": "Ziegler",
+      "master_first": "Lloyd",
+      "directory_only": false,
+      "roster_cohort_pid": "00320",
+      "in_roster": true,
+      "roster_matches": 1
+    },
+    "00333": {
+      "name": "John Waterman",
+      "master_last": "Waterman*",
+      "master_first": "John",
+      "directory_only": true,
+      "roster_cohort_pid": "00333",
+      "in_roster": true,
+      "roster_matches": 1
+    }
+  }
+}

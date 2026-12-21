@@ -1,0 +1,31 @@
+{
+  "_meta": {
+    "purpose": "External data releases loaded into data/, with the version of each. A release is loaded only through its import script, which compares versions first (scripts/import_secondgen.py, PART 189; scripts/import_premeyer.py, PART 255)."
+  },
+  "SECONDGEN_meyer_people": {
+    "version": "1.2.3",
+    "generated": "2026-10-15",
+    "supersedes": "1.2.2 (2026-10-15, 131 records)",
+    "loaded": "2026-10-15",
+    "record_count": 131,
+    "headline_count": 82,
+    "files": {
+      "SECONDGEN_meyer_people.json": "150e0459e0ffe851c6bf67e7456e2230b3252d02172f248d5047afc66975c233",
+      "SECONDGEN_meyer_people.csv": "a1355067b22bfab8c28edb6a7a22347a759e7154595a2013794a12ef6a0e5d4d",
+      "SECONDGEN_meyer_people_README.md": "a5cd2be3f8de3b1463c9a73d042e44b6935a81ef1bd5e9f22e13c04fc1c07b1f"
+    }
+  },
+  "PREMEYER_people": {
+    "version": "1.0.0",
+    "generated": "2026-10-16",
+    "supersedes": null,
+    "loaded": "2026-10-16",
+    "record_count": 52,
+    "counted": 14,
+    "files": {
+      "PREMEYER_people.json": "729a4362b620dbb33d0f95ff48cab2864bf17ccebee0cd71f7b0ecd7ea40e11f",
+      "PREMEYER_people.csv": "531b97a7a35bbefb6dbecc8608cb20633ac0ba201c38e1e607b3ca15e74dae1d",
+      "PREMEYER_people_README.md": "d96b5fe76a84b00f6aaf1b8dc95e631ea5c44559631be5d30d78ae8f76657c36"
+    }
+  }
+}

@@ -1,0 +1,2805 @@
+<!doctype html>
+<html lang="en">
+<head>
+<link rel="icon" href="data:,">   <!-- PART 276: no favicon request (it 404ed on every load) -->
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">   <!-- J-9 (D2): with the cards collapsed under 600 px -->
+<title>The Meyer Correspondence Network — Census of Correspondents</title>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<link rel="stylesheet" href="css/parchment-map.css?v=20261101-part312">
+<link rel="stylesheet" href="css/census-drawer.css?v=20261101-part312">
+<link rel="stylesheet" href="css/floating-map-chrome.css?v=20261101-part312">
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="https://unpkg.com/deck.gl@8.9.35/dist.min.js"></script>
+<script src="js/map_common.js?v=20261101-part312"></script>
+<style>
+  /* PART 196/198 — a name's Details button (opens the shared person drawer in the page) */
+  .pd-details { margin-left: 4px; padding: 0 5px; font: 600 10px/16px system-ui, sans-serif; border: 1px solid #002d72;
+                border-radius: 8px; background: #fff; color: #002d72; cursor: pointer; vertical-align: 1px; }
+  body { margin: 0; font-family: system-ui, -apple-system, sans-serif; background: #f2f2f0; }
+  /* Navy banner (header), legend card (#legend), stats strip (#stats)
+     were extracted to css/floating-map-chrome.css at part-62 so the
+     Institutions map (js/geography.js, hosted in index.html) can use
+     the same shell. The <header>, #legend, #stats elements below
+     carry .map-header/.map-legend/.map-stats classes so the shared
+     rules apply. Census-specific overrides (#filters .cross-dim,
+     .row.s-i pip, row-warning-heavy, filter-summary, trace-status,
+     legend swatch-row/quintile-strip, hover tooltip card) stay
+     inline because they're census-only. */
+  #map-wrap { height: calc(100vh - 62px); }
+  #map { position: absolute; top: 0; left: 0; bottom: 0; right: 0; }
+  #deck-overlay { position: absolute; top: 0; left: 0; bottom: 0; right: 0; pointer-events: none; z-index: 500; }
+  /* On-map trace status pill (part-42). Named which case is active
+     so an unordered trace's "no line" reads as absence-of-evidence
+     rather than a broken feature. Top-centre so it survives drawer/
+     card close and stays legible over any pan or zoom. Toggled with
+     the [hidden] attribute; z-index above legend/filters/stats. */
+  #trace-status[hidden] { display: none !important; }
+  #trace-status {
+    position: absolute; top: 10px; left: 50%; transform: translateX(-50%);
+    z-index: 610;
+    background: rgba(0, 100, 125, 0.96);  /* dark cyan - matches the cyan trace, part-57. Deeper than the trace's own #00B4D8 so the white text (#FDF5F7) reads with adequate contrast. */
+    color: #FDF5F7;
+    padding: 6px 10px 6px 12px; border-radius: 999px;
+    box-shadow: 0 1px 6px rgba(0,0,0,0.20);
+    font-size: 12px; line-height: 1.3;
+    display: flex; flex-direction: column; align-items: center; gap: 2px;
+    max-width: calc(100vw - 40px);
+  }
+  #trace-status .ts-line { display: flex; align-items: center; gap: 6px; }
+  #trace-status .ts-caveat {
+    font-size: 10px; opacity: 0.85; font-style: italic;
+    padding-top: 1px; border-top: 1px solid rgba(255,255,255,0.25);
+    margin-top: 2px; width: 100%; text-align: center;
+  }
+  /* #series-toggle removed part-51: Series moved back INTO the filters
+     panel now that every dimension follows the same one-rule filter
+     semantics (all-on = show everything). */
+
+  /* Filter panel (redesigned Variant C wire-in, part-58). Card-stack
+     shape: each section is its own subtly-elevated rounded card with
+     backdrop-filter blur. Chevron trigger per section (default OPEN);
+     right-aligned mono badges show dual figures where the bases
+     differ; select-all / clear-all live as small muted mini-buttons
+     in the section header for Country + Cluster only; long
+     explanatory text (counting-basis note, Phipps absence caveat,
+     canonicalisation note) tucks behind an info-btn popover per
+     section (click / tap to toggle). The No-cluster-tag 85 % warning
+     stays on a full row inside the cluster section (never behind a
+     tooltip); the AND-narrowing bar sits above the sections. Wired
+     from filter_panel_redesign_variants.html Variant C, minus its
+     section-total badges (dropped per the brief — they sat in the
+     row-badge position but counted list entries, not correspondents,
+     and read as the same kind of number when they weren't). */
+  #filters .panel-head, #filters .cross-dim, #filters .section, #filters .filter-summary {
+    background: rgba(255, 255, 255, 0.85);
+    backdrop-filter: blur(10px) saturate(1.4);
+    -webkit-backdrop-filter: blur(10px) saturate(1.4);
+    border: 1px solid rgba(0, 0, 0, 0.08);
+    border-radius: 10px;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+  }
+  #filters .panel-head {
+    display: flex; align-items: center;
+    padding: 10px 14px;
+  }
+  #filters .panel-title {
+    flex: 1 1 auto;
+    font-weight: 600; font-size: 12.5px; letter-spacing: 0.02em;
+    color: var(--tt-txt, #1A1A1A);
+  }
+  #filters .panel-reset {
+    background: transparent; color: var(--tt-txt-mut, #6B6B6B);
+    border: 0; padding: 3px 8px;
+    font-family: inherit; font-size: 10.5px;
+    border-radius: 5px; cursor: pointer;
+  }
+  #filters .panel-reset:hover { background: rgba(0,0,0,0.05); color: var(--tt-jhu); }
+  #filters .cross-dim {
+    padding: 8px 14px;
+    background: rgba(0, 45, 114, 0.08);
+    border-left: 3px solid var(--tt-jhu);
+    border-radius: 6px;
+    font-size: 10.5px; color: var(--tt-txt-mid, #3A3A3A); line-height: 1.4;
+  }
+  #filters .cross-dim b { color: var(--tt-jhu); }
+  #filters .section-head {
+    display: flex; align-items: center; gap: 6px;
+    padding: 8px 12px 6px;
+    cursor: pointer; user-select: none;
+    position: relative;
+  }
+  #filters .section-head:hover { background: rgba(0,0,0,0.03); border-top-left-radius: 10px; border-top-right-radius: 10px; }
+  #filters .chevron {
+    flex: 0 0 auto;
+    width: 14px; height: 14px;
+    transition: transform 0.15s ease;
+    color: var(--tt-txt-mut, #6B6B6B);
+  }
+  #filters .section[data-open="false"] .chevron { transform: rotate(-90deg); }
+  #filters .section[data-open="false"] .section-body,
+  #filters .section[data-open="false"] .row-warning-heavy { display: none; }
+  #filters .section-title {
+    flex: 1 1 auto;
+    font-weight: 600; font-size: 11.5px;
+    color: var(--tt-jhu-mid, #003D9C);
+    letter-spacing: 0.01em;
+  }
+  #filters .info-btn {
+    flex: 0 0 auto;
+    width: 15px; height: 15px;
+    border: 1px solid rgba(0,0,0,0.15);
+    background: transparent; color: var(--tt-txt-mut, #6B6B6B);
+    border-radius: 50%; cursor: pointer;
+    font-family: var(--tt-font-head); font-size: 10px; font-style: italic;
+    line-height: 1; padding: 0;
+    display: inline-flex; align-items: center; justify-content: center;
+  }
+  #filters .info-btn:hover, #filters .info-btn.on {
+    color: var(--tt-jhu); border-color: var(--tt-jhu);
+    background: rgba(0, 45, 114, 0.05);
+  }
+  #filters .info-popover {
+    position: absolute; top: 32px; right: 8px;
+    z-index: 20;
+    background: #FFFFFF; color: var(--tt-txt-mid, #3A3A3A);
+    border: 1px solid rgba(0,0,0,0.12);
+    border-radius: 6px; padding: 8px 10px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.10);
+    font-size: 10.5px; line-height: 1.45;
+    width: 260px; font-family: var(--tt-font-body);
+  }
+  #filters .info-popover[hidden] { display: none; }
+  #filters .info-popover b { color: var(--tt-txt); }
+  #filters .section-actions {
+    flex: 0 0 auto; display: inline-flex; gap: 4px;
+  }
+  #filters .mini-btn {
+    background: transparent; color: var(--tt-txt-mut, #6B6B6B);
+    border: 1px solid rgba(0,0,0,0.10);
+    border-radius: 5px; padding: 1px 6px;
+    font-family: inherit; font-size: 10px; line-height: 1.3;
+    cursor: pointer;
+  }
+  #filters .mini-btn:hover { background: rgba(0,0,0,0.05); color: var(--tt-jhu); border-color: rgba(0,45,114,0.30); }
+  #filters .section-body { padding: 2px 12px 10px; }
+  #filters .row {
+    display: flex; align-items: center; gap: 8px;
+    padding: 4px 4px; border-radius: 4px;
+  }
+  #filters .row:hover { background: rgba(0,0,0,0.03); }
+  #filters .row input[type=checkbox] { margin: 0; flex: 0 0 auto; }
+  #filters .row .lbl {
+    flex: 1 1 auto; min-width: 0;
+    overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
+    font-size: 11.5px; color: var(--tt-txt);
+  }
+  #filters .row .pip {
+    width: 8px; height: 8px; border-radius: 50%;
+    display: inline-block; flex: 0 0 auto;
+  }
+  #filters .row.s-i   .pip { background: var(--tt-strat-i-bd); }
+  #filters .row.s-ii  .pip { background: var(--tt-strat-ii-bd); }
+  #filters .row.s-iii .pip { background: var(--tt-strat-iii-bd); }
+  #filters .row .badge {
+    flex: 0 0 auto;
+    font-family: var(--tt-font-mono); font-size: 10.5px;
+    color: var(--tt-txt-mid, #3A3A3A);
+    background: rgba(0,0,0,0.04);
+    padding: 1px 6px; border-radius: 4px;
+    white-space: nowrap;
+  }
+  #filters .row .badge .people { color: var(--tt-txt-mut, #6B6B6B); }
+  #filters .row .badge .off { color: #7A5A14; }   /* J-7 (D10): the stylesheet's --strat-ii-fg (#B58820 was 2.6–3.0:1) */
+  #filters .row .view-list {
+    flex: 0 0 auto;
+    background: transparent; color: var(--tt-jhu);
+    border: 1px solid rgba(0,45,114,0.20);
+    border-radius: 5px; padding: 1px 6px;
+    cursor: pointer;
+    font-size: 10px; font-family: inherit; line-height: 1.3;
+  }
+  #filters .row .view-list:hover {
+    background: var(--tt-strat-i-bg); border-color: var(--tt-jhu);
+  }
+  #filters .listbox {
+    max-height: 160px; overflow-y: auto;
+    padding: 2px 0;
+    scrollbar-width: thin;
+  }
+  #filters .listbox::-webkit-scrollbar { width: 6px; }
+  #filters .listbox::-webkit-scrollbar-thumb { background: rgba(0,0,0,0.15); border-radius: 3px; }
+  /* No-cluster-tag warning row: MUST STAY VISIBLE (not behind a tooltip). */
+  #filters .row-warning-heavy {
+    display: flex; align-items: center; gap: 6px;
+    padding: 6px 12px; margin: 4px 0 0;
+    background: rgba(143, 0, 26, 0.06);
+    border: 1px solid rgba(143, 0, 26, 0.20);
+    border-radius: 6px;
+    font-size: 10.5px; color: var(--tt-txt-mid, #3A3A3A);
+    line-height: 1.4;
+  }
+  #filters .row-warning-heavy input[type=checkbox] { flex: 0 0 auto; margin: 0; }
+  #filters .row-warning-heavy .warn-icon {
+    color: #8F001A; font-weight: 700; font-family: var(--tt-font-mono);
+  }
+  #filters .row-warning-heavy b { color: #8F001A; }
+  #filters .row-warning-heavy .warn-text { flex: 1 1 auto; }
+  #filters .row-warning-heavy .badge {
+    flex: 0 0 auto; font-family: var(--tt-font-mono); font-size: 10.5px;
+    background: rgba(143,0,26,0.08); color: #8F001A;
+    padding: 1px 6px; border-radius: 4px;
+  }
+  #filters .row-warning-heavy .view-list {
+    flex: 0 0 auto;
+    background: transparent; color: var(--tt-jhu);
+    border: 1px solid rgba(0,45,114,0.20);
+    border-radius: 5px; padding: 1px 6px;
+    cursor: pointer; font-size: 10px; font-family: inherit; line-height: 1.3;
+  }
+  /* Group drawer (part-53). Reuses the census-drawer chrome — same
+     width, position, header gradient, sticky thead — with an extra
+     Place column, a distinct treatment for "not on the map" rows,
+     and a header that reports N distinct correspondents + M not on
+     the map instead of a place stats row. */
+  .census-drawer.group-drawer .grp-name {
+    font-family: var(--tt-font-head); font-size: 18px; font-weight: 500; color: var(--tt-jhu);
+    line-height: 1.15;
+  }
+  .census-drawer.group-drawer .grp-kind {
+    font-size: 11px; color: var(--tt-txt-mut); text-transform: uppercase; letter-spacing: 0.06em;
+    margin-top: 3px;
+  }
+  .census-drawer.group-drawer .grp-stats {
+    margin-top: 8px; display: flex; gap: 14px;
+    font-family: var(--tt-font-mono); font-size: 11px; color: var(--tt-txt-mid);
+  }
+  .census-drawer.group-drawer .grp-stats .n { color: var(--tt-jhu); font-weight: 600; font-size: 13px; display: block; }
+  .census-drawer.group-drawer .grp-stats .k {
+    display: block; color: var(--tt-txt-mut); font-size: 9.5px;
+    letter-spacing: 0.04em; text-transform: uppercase; font-family: var(--tt-font-body); margin-top: 1px;
+  }
+  .census-drawer.group-drawer .grp-note {
+    margin-top: 6px; font-family: var(--tt-font-body); font-size: 10.5px;
+    color: var(--tt-txt-mut); font-style: italic;
+  }
+  .census-drawer.group-drawer .dw-table col.c-name    { width: auto; }
+  .census-drawer.group-drawer .dw-table col.c-place   { width: 92px; }
+  .census-drawer.group-drawer .dw-table col.c-years   { width: 58px; }
+  .census-drawer.group-drawer .dw-table col.c-folders { width: 44px; }
+  .census-drawer.group-drawer .dw-table col.c-series  { width: 32px; }
+  .census-drawer.group-drawer .dw-place {
+    font-family: var(--tt-font-body); font-size: 10.5px;
+    color: var(--tt-txt-mid);
+    overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
+  }
+  /* Multi-place mark: person appears in more than one row of this drawer */
+  .census-drawer.group-drawer .dw-place.multi::after {
+    content: '+';
+    display: inline-block; margin-left: 3px;
+    color: var(--tt-jhu); font-weight: 700;
+  }
+  /* Not-on-map row: distinct treatment (italic + garnet + no map link) */
+  .census-drawer.group-drawer .dw-row-off {
+    background: #FAF7F2;
+  }
+  .census-drawer.group-drawer .dw-row-off .dw-place {
+    font-style: italic; color: var(--tt-garnet, #8F001A);
+  }
+  #trace-status .ts-label {
+    font-size: 10px; text-transform: uppercase; letter-spacing: 0.06em;
+    opacity: 0.85;
+  }
+  #trace-status .ts-name   { font-weight: 600; }
+  #trace-status .ts-sep    { opacity: 0.55; }
+  #trace-status .ts-detail { opacity: 0.92; }
+  #trace-status .ts-close {
+    background: transparent; border: 0; color: inherit;
+    font-size: 16px; line-height: 1; padding: 0 2px 0 8px; margin-left: 2px;
+    cursor: pointer; opacity: 0.85;
+  }
+  #trace-status .ts-close:hover { opacity: 1; }
+  .swatch-row { display: flex; align-items: center; margin-bottom: 3px; }
+  .swatch { width: 14px; height: 14px; margin-right: 8px; border-radius: 50%; }
+  .swatch-square { border-radius: 2px; }
+  .quintile-strip { display: flex; align-items: center; margin: 4px 0 6px; }
+  .quintile-strip .quintile-box { width: 24px; height: 12px; }
+  .quintile-labels { display: flex; justify-content: space-between; font-size: 10px; color: #555; margin-top: 2px; }
+  .legend-note { font-size: 10px; color: #666; margin-top: 6px; }
+  .legend-bullet { margin-bottom: 3px; }
+  #filters {
+    /* Positioning-only wrapper (part-58); the visual weight lives on
+       the child cards (.panel-head, .cross-dim, .section,
+       .filter-summary). Column-flex with 10 px gap so cards stack. */
+    position: absolute; top: 10px; left: 50px;
+    width: 320px; z-index: 600;
+    max-height: calc(100% - 56px); overflow-y: auto;   /* J-9 (D15): clear of the stats strip (was 100vh - 100px) */
+    z-index: 601;                                      /* and above it, should the strip wrap */
+    display: flex; flex-direction: column; gap: 10px;
+    font-size: 12px; line-height: 1.4;
+    padding: 0;
+  }
+  #filters .filter-summary {
+    padding: 6px 10px;
+    background: rgba(246, 244, 238, 0.92);
+    border-left: 3px solid var(--tt-jhu);
+    font-family: var(--tt-font-mono); font-size: 10px;
+    color: var(--tt-txt-mid, #3A3A3A);
+  }
+  #filters .filter-summary-note { line-height: 1.4; }
+  /* #stats moved to css/floating-map-chrome.css (.map-stats). */
+  #tile-time-marker { position: absolute; top: -9999px; left: -9999px; }
+
+  /* ── Hover card (Variant C from variants.html; picked 2026-09-01) ── */
+  /* Design tokens duplicated inline so the tooltip surface stays
+     self-contained and doesn't take a dependency on css/style.css
+     (which the map pages don't load). Values pulled from
+     docs/DESIGN_AND_MAP_RULES.md - update both if the site palette
+     shifts. */
+  :root {
+    --tt-jhu:       #002D72;
+    --tt-jhu-mid:   #003D9C;
+    --tt-sage:      #4A6741;
+    --tt-txt:       #1A1A1A;
+    --tt-txt-mid:   #3A3A3A;
+    --tt-txt-mut:   #6B6B6B;
+    --tt-border:    #D8D4CC;
+    --tt-border-lt: #ECEAE6;
+    --tt-strat-i-bd:   #002D72;
+    --tt-strat-ii-bd:  #B58820;
+    --tt-strat-iii-bd: #4A6741;
+    --tt-strat-i-bg:   #EAF0F7;
+    --tt-shadow-lg: 0 4px 14px rgba(0,0,0,0.10);
+    --tt-font-head: Georgia, "Times New Roman", serif;
+    --tt-font-body: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    --tt-font-mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+  }
+  /* The map tooltip surface is a Variant C card. Whole card gets
+     pointer-events:auto so the drawer button is clickable and hover-
+     to-tooltip transit doesn't lose the card (leaflet's mousemove
+     doesn't fire while the mouse is over the card). #deck-overlay
+     stays pointer-events:none so panning still works everywhere the
+     card doesn't cover. */
+  #map-tooltip {
+    position: absolute; z-index: 700; display: none;
+    pointer-events: auto;
+    background: #FFFFFF;
+    border: 1px solid var(--tt-border);
+    box-shadow: var(--tt-shadow-lg);
+    border-radius: 4px;
+    padding: 14px 16px;
+    min-width: 240px; max-width: 320px;
+    font-family: var(--tt-font-body); color: var(--tt-txt);
+    line-height: 1.35;
+  }
+  #map-tooltip .corner-icons {
+    position: absolute; top: 12px; right: 12px;
+    display: flex; align-items: center; gap: 6px;
+  }
+  #map-tooltip .icon-link {
+    color: var(--tt-txt-mut); text-decoration: none;
+    display: inline-flex; align-items: center; justify-content: center;
+    width: 16px; height: 16px; border-radius: 50%;
+    transition: color 0.12s linear;
+  }
+  #map-tooltip .icon-link:hover { color: var(--tt-jhu); }
+  #map-tooltip .icon-link svg { display: block; }
+  #map-tooltip .icon-link.section-sign {
+    font-family: var(--tt-font-head); font-size: 14px; line-height: 1;
+    width: 16px; height: 16px; padding-bottom: 1px;
+  }
+  #map-tooltip .anchor {
+    font-family: var(--tt-font-head); font-weight: 500; color: var(--tt-txt);
+    line-height: 1.1; padding-right: 40px;
+  }
+  #map-tooltip .anchor.singleton { font-size: 20px; }
+  #map-tooltip .anchor.multi     { font-size: 30px; letter-spacing: -0.01em; }
+  #map-tooltip .anchor .unit-count-word {
+    display: inline-block; margin-left: 6px;
+    font-family: var(--tt-font-body); font-size: 12px; font-weight: 500;
+    color: var(--tt-txt-mut); text-transform: uppercase; letter-spacing: 0.06em;
+    vertical-align: middle;
+  }
+  #map-tooltip .place-line {
+    font-family: var(--tt-font-body); font-size: 11px; letter-spacing: 0.06em;
+    text-transform: uppercase; color: var(--tt-jhu); font-weight: 500;
+    margin: 4px 0 6px;
+  }
+  /* Per-series breakdown line on the multi tooltip (part-49). Sits
+     between the place-line and the folder / % numbers. Coloured dot
+     per series matches the drawer table's dw-series pill. */
+  #map-tooltip .dw-series-line {
+    display: flex; flex-wrap: wrap; gap: 4px 10px;
+    font-family: var(--tt-font-mono); font-size: 11px;
+    color: var(--tt-txt-mid); margin: 0 0 10px;
+  }
+  #map-tooltip .dw-series-line .ps-cell { display: inline-flex; align-items: center; }
+  #map-tooltip .dw-series-line .ps-cell::before {
+    content: ''; display: inline-block; width: 8px; height: 8px;
+    border-radius: 50%; margin-right: 5px;
+  }
+  #map-tooltip .dw-series-line .ps-cell.s-i::before   { background: var(--tt-strat-i-bd); }
+  #map-tooltip .dw-series-line .ps-cell.s-ii::before  { background: var(--tt-strat-ii-bd); }
+  #map-tooltip .dw-series-line .ps-cell.s-iii::before { background: var(--tt-strat-iii-bd); }
+  #map-tooltip .meta-grid {
+    display: grid; grid-template-columns: max-content 1fr;
+    gap: 5px 12px;
+    font-family: var(--tt-font-mono); font-size: 11px; color: var(--tt-txt-mid);
+  }
+  #map-tooltip .meta-grid .k {
+    color: var(--tt-txt-mut); letter-spacing: 0.04em; text-transform: uppercase;
+    font-size: 9.5px; align-self: center;
+    font-family: var(--tt-font-body);
+  }
+  #map-tooltip .meta-grid .v.series-mark {
+    display: inline-flex; align-items: center; gap: 6px;
+    font-family: var(--tt-font-body);
+  }
+  #map-tooltip .meta-grid .v.series-mark::before {
+    content: ''; display: inline-block; width: 8px; height: 8px; border-radius: 50%;
+  }
+  #map-tooltip .series-mark.s-i::before   { background: var(--tt-strat-i-bd); }
+  #map-tooltip .series-mark.s-ii::before  { background: var(--tt-strat-ii-bd); }
+  #map-tooltip .series-mark.s-iii::before { background: var(--tt-strat-iii-bd); }
+  #map-tooltip .clusters {
+    margin-top: 10px; padding-top: 10px; border-top: 1px dashed var(--tt-border);
+    font-family: var(--tt-font-body); font-size: 11px; color: var(--tt-txt-mut);
+  }
+  #map-tooltip .clusters .k {
+    color: var(--tt-txt-mut); font-size: 9.5px; letter-spacing: 0.06em; text-transform: uppercase;
+    display: block; margin-bottom: 3px;
+  }
+  #map-tooltip .clusters .list { color: var(--tt-sage); font-weight: 500; }
+  #map-tooltip .multi-numbers {
+    display: flex; gap: 14px; margin: 8px 0 4px;
+    font-family: var(--tt-font-mono);
+  }
+  #map-tooltip .multi-numbers .kv .n { color: var(--tt-jhu); font-size: 13px; font-weight: 600; }
+  #map-tooltip .multi-numbers .kv .k {
+    display: block; color: var(--tt-txt-mut); font-size: 9.5px;
+    letter-spacing: 0.04em; text-transform: uppercase; margin-top: 1px;
+    font-family: var(--tt-font-body);
+  }
+  #map-tooltip .multi-numbers .kv .p { color: var(--tt-txt-mut); font-size: 10px; }
+  #map-tooltip .multi-span {
+    font-family: var(--tt-font-mono); font-size: 11px; color: var(--tt-txt-mid);
+    margin-top: 10px; padding-top: 8px; border-top: 1px solid var(--tt-border-lt);
+  }
+  #map-tooltip .multi-span .k {
+    color: var(--tt-txt-mut); text-transform: uppercase; font-size: 9.5px;
+    letter-spacing: 0.04em; font-family: var(--tt-font-body);
+  }
+  #map-tooltip .multi-span .yrs { color: var(--tt-jhu); font-weight: 600; margin-left: 6px; }
+  #map-tooltip .cta-line { margin-top: 10px; }
+  #map-tooltip .drawer-btn {
+    display: inline-flex; align-items: center; gap: 6px;
+    background: transparent; border: 1px solid var(--tt-border); border-radius: 3px;
+    color: var(--tt-jhu); font-family: var(--tt-font-body); font-size: 11px; font-weight: 500;
+    padding: 5px 10px; cursor: pointer;
+  }
+  #map-tooltip .drawer-btn:hover { background: var(--tt-strat-i-bg); border-color: var(--tt-jhu); }
+  #map-tooltip .drawer-btn .caret { font-size: 10px; opacity: 0.7; }
+
+  /* Pinned state. Click a dot pins the card; the pinned copy adds a
+     JHU-navy stripe on the left edge (an unmistakable pin indicator)
+     and a small close 'x' button appears alongside the Wikipedia +
+     section-sign icons at the top-right. */
+  #map-tooltip.pinned {
+    border-left: 3px solid var(--tt-jhu);
+    padding-left: 13px;   /* 16 - 3 so text metrics stay put */
+  }
+  #map-tooltip .close-btn {
+    background: transparent; border: none; padding: 0; margin: 0;
+    color: var(--tt-txt-mut);
+    font-family: var(--tt-font-body);
+    font-size: 20px; line-height: 1;
+    width: 16px; height: 16px;
+    display: inline-flex; align-items: center; justify-content: center;
+    cursor: pointer; border-radius: 50%;
+    transition: color 0.12s linear, background 0.12s linear;
+  }
+  #map-tooltip .close-btn:hover { color: var(--tt-jhu); background: var(--tt-strat-i-bg); }
+
+  /* ── Place drawer (Variant A, chosen 2026-09-01 from drawer_variants.html) ── */
+  /* Right-docked 380 px panel. Opened from the pinned multi-card's
+     'See all N ▸' button. Multiple drawers stack side-by-side, newest
+     rightmost; the map's right edge shrinks to make room (via JS
+     rewriting #map and #deck-overlay right offsets + calling
+     leafletMap.invalidateSize({pan:false})). Fit is height-driven
+     (Rule 4) so width changes do not trigger a re-fit.
+
+     The full .census-drawer chrome (positioning, header, sortable
+     table, sticky thead, cyan .dw-name-highlighted cell, footer) was
+     extracted to css/census-drawer.css at part-61 so the Institutions
+     map (js/geography.js, hosted inside index.html) can share the
+     same drawer without duplicating the CSS. The rules below carry
+     only the census-map-specific overrides that don't apply there. */
+  /* .census-drawer chrome (header/table/close/highlight/footer) now
+     lives in css/census-drawer.css and is linked at the top of this
+     file. Rules kept below are census-map-only surfaces (#map-tooltip
+     trace button state, etc.) that don't belong in the shared file. */
+  #map-tooltip .tt-trace-btn {
+    background: transparent; border: none; padding: 0; margin: 0;
+    color: var(--tt-txt-mut);
+    width: 16px; height: 16px;
+    display: inline-flex; align-items: center; justify-content: center;
+    cursor: pointer; border-radius: 3px;
+    transition: color 0.12s linear, background 0.12s linear;
+  }
+  #map-tooltip .tt-trace-btn:hover { color: #8F001A; background: #F8E4E6; }
+  /* .census-drawer .dw-footer + pagination retirement now live in
+     css/census-drawer.css. */
+</style>
+</head>
+<body>
+<header class="map-header">
+  <h1>The Meyer Correspondence Network — Census of Correspondents</h1>
+  <p>Every place a correspondent is known to have been. A dot's size shows how many correspondents are placed there (eight sizes); its colour shows how many years their folders span there (seven bands). The four filters (series, Phipps cohort, country and cluster) start with everything on; untick a value to remove its records from the map.</p>
+</header>
+<main id="map-wrap" class="parchment-map map-wrap">   <!-- J-9 (D18): the page's main landmark -->
+  <div id="map"></div>
+  <div id="filters" class="map-filters">loading filters…</div>
+  <div id="legend" class="map-legend"></div>
+  <div id="trace-status" hidden></div>
+  <div id="stats" class="map-stats">loading…</div>
+  <span id="tile-time-marker"></span>
+</main>
+<script>
+// PART 297 (list 1 #32, K-12): the legend's technical footnote shows only with ?debug
+const DEBUG = new URLSearchParams(location.search).has('debug');
+// Palette B (span_palette_variants.html, part-39): teal → olive → rust
+// hue rotation at near-constant darkness. Colour now encodes SPAN
+// (latest_year − earliest_year) in seven bands: 0-1, 2-5, 6-10, 11-20,
+// 21-30, 31-40, 41+. Distinct warm-neutral for the 7 places with no
+// parseable year data. Alpha 140 (~0.55) matches the previous release
+// so the on-map dot density reads comparably.
+const SPAN_BAND_COLORS = [
+  [ 59, 111, 101, 140],   // 0-1 yr  #3B6F65  dark teal
+  [ 74, 115,  85, 140],   // 2-5     #4A7355  teal-olive
+  [ 88, 118,  70, 140],   // 6-10    #587646  olive-green
+  [106, 117,  52, 140],   // 11-20   #6A7534  olive
+  [126, 109,  40, 140],   // 21-30   #7E6D28  warm olive
+  [138,  92,  31, 140],   // 31-40   #8A5C1F  dark ochre
+  [143,  58,  23, 140],   // 41+     #8F3A17  deep rust
+];
+const NO_YEAR_COLOR = [139, 136, 120, 140];   // #8B8878 warm neutral
+
+// Multi-location outline REMOVED PART 6.8 (2026-09-08): the heavy near-
+// black outline (previously applied to 220 of 862 places holding
+// multi-location correspondents) occupied the map's most dominant
+// visual channel for a fact that is available in the drawer and is
+// structurally Series I only (Series II and III units never cross
+// places in the corpus). The ghosted-only 22% fill stays; it encodes a
+// different fact — "the correspondent's primary is elsewhere at THIS
+// place" — and is per-place, not per-unit. See docs/DESIGN_AND_MAP_
+// RULES.md "Withdrawn filters and encodings" for the full rationale.
+
+// Scale C (dot_scale_variants.html, part-37): eight binned radii from
+// 2.5 to 12 px, judged at zoom 6.
+const SCALE_C_EDGES = [1, 2, 3, 5, 10, 25, 50, 200];
+const SCALE_C_RADII = [2.5, 3.5, 4.5, 6, 7.5, 9, 10.5, 12];
+function radiusForCount(n) {
+  if (n === 0) return 0;
+  let idx = 0;
+  for (let i = 0; i < SCALE_C_EDGES.length; i++) {
+    if (n >= SCALE_C_EDGES[i]) idx = i; else break;
+  }
+  return SCALE_C_RADII[idx];
+}
+
+// Zoom-adaptive dot multiplier (part-40). Scale-C radii were judged at
+// zoom 6 (city-region); at world zoom the same pixel radii cluster the
+// northeast metropoles into an unreadable blob (NY / Baltimore /
+// Philadelphia / Boston centres are all within ~15 px at zoom 2.5).
+// Doubles per 4 zoom levels either direction, floored at 0.55 so world
+// zoom does not shrink the ramp to nothing; per-dot MIN_VISIBLE_RADIUS
+// floor keeps the smallest bin visible even at the low end.
+//   zoom 2.5 -> mult 0.55  (smallest bin 1.5 px floor, largest 6.6 px)
+//   zoom 4   -> mult 0.71  (1.77 px, 8.49 px)
+//   zoom 6   -> mult 1.0   (2.5 px, 12 px  = the baseline judgement)
+//   zoom 8   -> mult 1.41  (3.54 px, 16.97 px)
+//   zoom 10  -> mult 2.0   (5 px, 24 px)
+const MIN_VISIBLE_RADIUS = 1.5;
+function dotMult(zoom) {
+  return Math.max(0.55, Math.pow(2, (zoom - 6) / 4));
+}
+function scaledRadiusFor(n, zoom) {
+  const base = radiusForCount(n);
+  if (base === 0) return 0;
+  return Math.max(MIN_VISIBLE_RADIUS, base * dotMult(zoom));
+}
+
+function spanBandFor(earliest, latest) {
+  if (earliest == null || latest == null) return -1;
+  const s = latest - earliest;
+  if (s <=  1) return 0;
+  if (s <=  5) return 1;
+  if (s <= 10) return 2;
+  if (s <= 20) return 3;
+  if (s <= 30) return 4;
+  if (s <= 40) return 5;
+  return 6;
+}
+function colorFor(earliest, latest) {
+  const b = spanBandFor(earliest, latest);
+  return b < 0 ? NO_YEAR_COLOR : SPAN_BAND_COLORS[b];
+}
+
+const PAGE_LOAD_START = performance.now();
+
+// Eager-load v5 + its overrides alongside census data (part-53). The
+// cluster / country drawer opener needs the FULL v5 corpus (including
+// the 389 unmapped records) to render its group count and its
+// "not on the map" rows, and we need the counts up-front so the
+// filter panel can display distinct-correspondent totals for cluster
+// and country dimensions instead of place-appearance totals.
+Promise.all([
+  fetch('data/census_map_data.json?v=20261101-part312').then(r => r.json()),
+  fetch('data/meyer_all_series_v5.json?v=20261101-part312').then(r => r.json()),
+  fetch('data/v5_field_overrides.json?v=20261101-part312').then(r => r.json()),
+  // PART 159 — the dashboard's cluster-key aliases (js/app.js applyClusterKeyAliases)
+  fetch('data/cluster_key_aliases.json?v=20261101-part312').then(r => r.json()).catch(() => ({ aliases: {} })),
+  // PART 165 — Series I finding-aid units v5 has no record for (js/app.js MD.v5AddedRecords)
+  fetch('data/v5_added_records.json?v=20261101-part312').then(r => r.json()).catch(() => ({ records: [] })),
+  // PART 185 — members added to clusters at load (js/app.js applyClusterAdditions)
+  fetch('data/cluster_additions.json?v=20261101-part312').then(r => r.json()).catch(() => ({ clusters: {} })),
+]).then(([data, v5raw, overrides, aliasFile, addedFile, additionsFile]) => {
+  // Apply v5 field overrides (app.js parity — see js/app.js:222-232).
+  // Skip meta entries (keys starting with '_') and any patch key
+  // starting with '_' (provenance metadata, not v5 fields).
+  const v5 = v5raw.slice();
+  // PART 165 — the added records join first, as in js/app.js and scripts/v5_loader.py,
+  // so the overrides below reach them too; a unit v5 already has is skipped.
+  const v5Units = new Set(v5.map(r => r.unit));
+  ((addedFile && addedFile.records) || []).forEach(r => { if (!v5Units.has(r.unit)) v5.push(Object.assign({}, r)); });
+  for (const r of v5) {
+    const patches = overrides[r.unit];
+    if (!patches || typeof patches !== 'object') continue;
+    for (const k in patches) {
+      if (k.startsWith('_')) continue;
+      r[k] = patches[k];
+    }
+  }
+  // PART 159 — then the cluster-key aliases, as js/app.js does right after the overrides:
+  // a key split only by separator, case or plural is renamed (a record left with both keeps
+  // one); a people_only alias leaves a Series II/III institution row with the alias key.
+  const CLUSTER_ALIASES = (aliasFile && aliasFile.aliases) || {};
+  for (const r of v5) {
+    const cl = r.tags && r.tags.clusters;
+    if (!Array.isArray(cl) || !cl.some(k => CLUSTER_ALIASES[k])) continue;
+    const isPerson = !r.node_type || r.node_type === 'INDIVIDUAL';
+    r.tags = Object.assign({}, r.tags, { clusters: [...new Set(cl.map(k =>
+      (CLUSTER_ALIASES[k] && (isPerson || !CLUSTER_ALIASES[k].people_only)) ? CLUSTER_ALIASES[k].to : k))] });
+  }
+  const V5_BY_UNIT = new Map(v5.map(r => [r.unit, r]));
+  // PART 204 (task 9) — the same person (data/same_person.json), as scripts/build_census_map.py read it and baked it into
+  // summary.same_person, so this page's drawer and its map agree by construction: a unit merged into its person's is not
+  // a correspondent of its own (its folders and years go to that person), a placed unit takes the clusters of its
+  // person's other records, Phipps follows the person, and a record that is not a person (I/1073a) is dropped.
+  const SAME = (data.summary && data.summary.same_person) || {};
+  const MERGED_UNITS = SAME.merged_units || {};
+  const PHIPPS_UNITS = new Set(SAME.phipps_units || []);
+  const NOT_PEOPLE = new Set(SAME.not_people_dropped || []);
+  Object.entries(MERGED_UNITS).forEach(([a, sv]) => {
+    const r = V5_BY_UNIT.get(a), t = V5_BY_UNIT.get(sv);
+    if (!r || !t) return;
+    t.total_folders = (Number(t.total_folders) || 0) + (Number(r.total_folders) || 0);
+    if (r.date_start != null && (t.date_start == null || +r.date_start < +t.date_start)) t.date_start = r.date_start;
+    if (r.date_end != null && (t.date_end == null || +r.date_end > +t.date_end)) t.date_end = r.date_end;
+  });
+  for (let i = v5.length - 1; i >= 0; i--) if (MERGED_UNITS[v5[i].unit] || NOT_PEOPLE.has(v5[i].unit)) v5.splice(i, 1);
+  // PART 185 — then the members added to clusters, as js/app.js does after the aliases (Series I-III units here)
+  Object.entries((additionsFile && additionsFile.clusters) || {}).forEach(([key, members]) => (members || []).forEach(m => {
+    const r = V5_BY_UNIT.get(m.id);
+    if (!r) return;
+    const cl = (r.tags && Array.isArray(r.tags.clusters)) ? r.tags.clusters : [];
+    if (!cl.includes(key)) r.tags = Object.assign({}, r.tags, { clusters: cl.concat(key) });
+  }));
+  // PART 204 — after the additions: the clusters a unit takes from its person's other records (key contacts, extended
+  // correspondents), and Phipps by person
+  Object.entries(SAME.person_clusters || {}).forEach(([u, cl]) => {
+    const r = V5_BY_UNIT.get(u);
+    if (r) r.tags = Object.assign({}, r.tags, { clusters: [...new Set(((r.tags && r.tags.clusters) || []).concat(cl))] });
+  });
+  v5.forEach(r => { r.__phipps = PHIPPS_UNITS.has(r.unit); });
+  // the cluster members with no place of their own (key contacts, extended correspondents): counted in the cluster
+  // filters and listed in a cluster's drawer as not on the map
+  const OFFMAP_PEOPLE = ((data.summary && data.summary.offmap_people) || []).map(o => ({
+    unit: o.id, display_name: o.n + (o.kind ? ' (' + ({ 'key contact': 'individual in institutions', 'extended correspondent': 'co-named correspondent' }[o.kind] || o.kind) + ')' : ''), series: o.s || '', country: '', __phipps: o.h === 'Yes',
+    tags: { clusters: o.cl || [] }, total_folders: 0, city: '(no place of their own)', __offmap: true }));
+  const places = data.places;
+  // Trajectories: 14 units with a dated chronology from
+  // data/meyer_correspondence_locations.csv (baked into
+  // census_map_data.json by scripts/build_census_map.py). Used by
+  // the trace overlay (part29). Non-loc14 units fall back to
+  // their per-place assignments below.
+  const trajectories = data.trajectories || [];
+  const trajectoryByUnit = new Map(trajectories.map(t => [t.uid, t]));
+  const s = data.summary;
+  // PART 276 (run part G) — the legend's "N of M multi-location correspondents" from the data (it had typed 14 of 354)
+  { const set = (id, v) => { const e = document.getElementById(id); if (e) e.textContent = v.toLocaleString(); };
+    set("trj-ordered", trajectories.length); set("trj-multi", s.multi_location_correspondents);
+    set("trj-rest", s.multi_location_correspondents - trajectories.length); }
+  const dims = s.filter_dimensions || {series: [], countries: [], trained_at_hopkins: [], clusters: []};
+
+  // Radius: scale C (see SCALE_C_EDGES / SCALE_C_RADII above and
+  // radiusForCount() - defined at module scope). Formula stays in pixels
+  // (radiusUnits: 'pixels'), so radius is zoom-invariant.
+
+  // ── Baseline totals (all filters off), computed at runtime under Rule 3
+  const BASE_TOTAL_CORRESP = places.reduce((a,p) => a + p.n_correspondents, 0);
+  const BASE_TOTAL_FOLDERS = places.reduce((a,p) => a + p.n_folders, 0);
+
+  // ── Active-filter state
+  // role_category filter withdrawn PART 6.6 (2026-09-07): the field
+  // follows an institutional-role schema, not a professional one;
+  // 22.4% populated; two categories ("Administrative Leadership" 632,
+  // "Clerical / Support" 313) cover 85% of the populated set and the
+  // specialist labels appear on one record each. Data file untouched;
+  // filter withdrawn pending repopulation. See docs/DESIGN_AND_MAP_RULES.md.
+  // One filter rule for every dimension (part-51): each is a whitelist,
+  // all values start selected, unchecking a value removes its records
+  // from the map, unchecking every value in a dimension shows nothing
+  // for that dimension. Cluster carries a synthetic '__no_cluster__'
+  // value because most units have no cluster tag (the panel's "No cluster
+  // tag" row gives the live share) — without the sentinel, an all-on
+  // cluster whitelist would silently exclude most of the map.
+  const SERIES_ALL       = ['I', 'II', 'III'];
+  const HOPKINS_ALL      = ['Yes', '__not_cohort__'];
+  const NO_CLUSTER_KEY   = '__no_cluster__';
+  const ALL_COUNTRIES    = dims.countries.slice();
+  const ALL_CLUSTERS     = dims.clusters.concat([NO_CLUSTER_KEY]);
+  const filterState = {
+    series:    new Set(SERIES_ALL),
+    countries: new Set(ALL_COUNTRIES),
+    hopkins:   new Set(HOPKINS_ALL),
+    clusters:  new Set(ALL_CLUSTERS),
+  };
+  const DIM_TOTALS = {
+    series:    SERIES_ALL.length,
+    countries: ALL_COUNTRIES.length,
+    hopkins:   HOPKINS_ALL.length,
+    clusters:  ALL_CLUSTERS.length,
+  };
+  // Active = at least one dimension is not all-on.
+  function filtersActive() {
+    return filterState.series.size    !== DIM_TOTALS.series    ||
+           filterState.countries.size !== DIM_TOTALS.countries ||
+           filterState.hopkins.size   !== DIM_TOTALS.hopkins   ||
+           filterState.clusters.size  !== DIM_TOTALS.clusters;
+  }
+
+  function unitMatches(u) {
+    if (!filterState.series.has(u.s))    return false;
+    if (!filterState.countries.has(u.c)) return false;
+    // Hopkins: 'Yes' matches u.h === 'Yes'; '__not_cohort__' matches
+    // everything else (blank OR the single explicit 'No').
+    const hopkinsKey = (u.h === 'Yes') ? 'Yes' : '__not_cohort__';
+    if (!filterState.hopkins.has(hopkinsKey)) return false;
+    // Clusters: a unit with tags passes iff at least one of its tags is
+    // in the whitelist; a unit with no tags passes iff the synthetic
+    // '__no_cluster__' value is in the whitelist.
+    const cls = u.cl || [];
+    if (cls.length === 0) {
+      if (!filterState.clusters.has(NO_CLUSTER_KEY)) return false;
+    } else {
+      if (!cls.some(c => filterState.clusters.has(c))) return false;
+    }
+    return true;
+  }
+
+  // Compute per-place visible counts under active filters.
+  // Returns array of places augmented with n_corresp_v, n_folders_v,
+  // multi_primary_v, multi_ghosted_v, earliest_year_v, latest_year_v.
+  // If no filters active, values equal base.
+  function computeFilteredPlaces() {
+    const active = filtersActive();
+    return places.map(p => {
+      let n_corresp_v, n_folders_v, multi_primary_v = 0, multi_ghosted_v = 0;
+      let earliest_year_v = null, latest_year_v = null;
+      if (!active) {
+        n_corresp_v = p.n_correspondents;
+        n_folders_v = p.n_folders;
+        multi_primary_v = p.multi_primary;
+        multi_ghosted_v = p.multi_ghosted;
+        earliest_year_v = p.earliest_year;
+        latest_year_v   = p.latest_year;
+      } else {
+        n_corresp_v = 0; n_folders_v = 0;
+        for (const u of (p.units || [])) {
+          if (!unitMatches(u)) continue;
+          n_corresp_v++;
+          n_folders_v += u.f;
+          // Filter-aware span (part-52): min/max the matched units' y1/y2
+          // so the dot's colour (via fillFor) agrees with the drawer
+          // header's span (via _dwSpanFromUnits). A place whose matched
+          // units carry no year takes the NO_YEAR_COLOR in colorFor.
+          if (u.y1 != null) earliest_year_v = (earliest_year_v == null) ? u.y1 : Math.min(earliest_year_v, u.y1);
+          if (u.y2 != null) latest_year_v   = (latest_year_v   == null) ? u.y2 : Math.max(latest_year_v,   u.y2);
+        }
+        // Ghosted-only marker under filters: recompute multi_primary_v /
+        // multi_ghosted_v from the matched-unit set (used only by fillFor
+        // to trigger the 22 % tint; the withdrawn multi-loc outline is
+        // gone at part-50 so nothing else consumes these).
+        if (n_corresp_v > 0) {
+          const matchingUnitIds = new Set((p.units || []).filter(unitMatches).map(u => u.u));
+          for (const u of (p.units || [])) {
+            if (!matchingUnitIds.has(u.u)) continue;
+            // We treat as multi if the unit is at multiple places in the raw data.
+            // We can't recompute cross-place membership here; use a heuristic:
+            // if a unit appears at 2+ places (checked via a precomputed set),
+            // count as multi_primary or multi_ghosted based on u.p.
+            if (window._unitAtMulti && window._unitAtMulti.has(u.u)) {
+              if (u.p) multi_primary_v++; else multi_ghosted_v++;
+            }
+          }
+        }
+      }
+      return { ...p, n_corresp_v, n_folders_v, multi_primary_v, multi_ghosted_v,
+               earliest_year_v, latest_year_v };
+    });
+  }
+
+  // Precompute: which unit ids appear at 2+ places?
+  // Also expose the raw per-unit place count for the drawer's trace-
+  // button title ('Trace across N places'), and a unit -> places[]
+  // index for the trace-overlay fallback (units without a loc14
+  // chronology plot their trace at each place they're assigned to).
+  {
+    const counts = {};
+    const byUnit = {};
+    for (const p of places) {
+      for (const u of (p.units || [])) {
+        counts[u.u] = (counts[u.u] || 0) + 1;
+        (byUnit[u.u] ||= []).push({lat: p.lat, lon: p.lon, label: p.label, earliest: p.earliest_year, primary: !!u.p, nc: p.n_correspondents});
+      }
+    }
+    window._unitPlaceCount = counts;
+    window._unitAtMulti = new Set(Object.entries(counts).filter(([,v]) => v >= 2).map(([k]) => k));
+    window._unitPlaces = byUnit;
+  }
+
+  // ── Leaflet base map
+  const parseHash = () => {
+    const h = location.hash.slice(1);
+    if (!h) return null;
+    const q = Object.fromEntries(h.split('&').map(kv => kv.split('=')));
+    const lng = parseFloat(q.lng), lat = parseFloat(q.lat), zoom = parseFloat(q.zoom);
+    if (isNaN(lng) || isNaN(lat) || isNaN(zoom)) return null;
+    return { center: [lat, lng], zoom };
+  };
+  const initial = parseHash() || { center: [40, -30], zoom: 2 };
+
+  // World-clamp constants. WORLD_BOUNDS is the fit-view rectangle used
+  // at load zoom (Antarctica cropped + Dunedin in-frame). PAN_BOUNDS
+  // is the pan clamp for the whole exploratory lifecycle (part33
+  // alwaysPannable); NOT the Mercator tile-valid range, because
+  // Leaflet's _limitCenter needs room for the VIEWPORT RECTANGLE
+  // around the desired centre to fit inside the bounds. Half-viewport
+  // at fit-zoom is ~180 deg of longitude and ~1.985 y-units of
+  // Mercator latitude, so bounds pegged to +/-180 / +/-85 prevent the
+  // center from moving off the world edge and the map snaps back to
+  // centre when the researcher tries to hold Hawaii / Sydney / Dunedin
+  // at the middle.
+  //
+  // Widened part34:
+  //   Latitude  +/-90 (4.95 deg past tile-valid +/-85.05). Covers
+  //     Dunedin's fullscreen requirement (bounds.south <= -83.6) with
+  //     6.4 deg margin.
+  //   Longitude +/-540 (one full world width of pan-past on each side).
+  //     Covers Hawaii west (bounds.west <= -337.8) with 202 deg margin,
+  //     Dunedin east (bounds.east >= +350.5) with 189 deg margin.
+  const WORLD_BOUNDS = L.latLngBounds([[-60, -180], [78, 180]]);
+  const PAN_BOUNDS   = L.latLngBounds([[-90, -540], [90, 540]]);
+  const TARGET_LAT_SOUTH = -57;
+  const TARGET_LAT_NORTH = 69;
+  const CENTER_LNG = 0;
+
+  // Leaflet map: fit-locked at load zoom, free-panning past that. The
+  // ctor sets maxBounds to WORLD_BOUNDS so the initial view honours the
+  // world-lock, but installParchmentFit swaps that for PAN_BOUNDS on
+  // zoomend (via panBounds:PAN_BOUNDS below) and drops elastic snap-back
+  // (via panViscosity:0). At load / minZoom the fit lifecycle still
+  // clears maxBounds and disables dragging - unchanged from before.
+  //
+  // Diffusion is unaffected: it doesn't pass panBounds/panViscosity to
+  // installParchmentFit, so both fall back to (worldBounds,
+  // ctor-declared viscosity) and it keeps its single-world lock.
+  const leafletMap = window._leaflet = MD.map.createLeafletMap('map', {
+    center: initial.center, zoom: initial.zoom,
+    worldCopyJump: false,
+    maxBounds: WORLD_BOUNDS,
+    maxBoundsViscosity: 0,
+    // zoomSnap 0 = continuous zoom (wheel + pinch land on any
+    //   fractional level, no snap-back to a quantum).
+    // zoomDelta 0.5 = the step used by zoom buttons and keyboard
+    //   +/-. Kept distinct from the wheel's continuous glide: a
+    //   button click is a decisive half-level hop with animation.
+    // wheelPxPerZoomLevel 80: a typical 100 px wheel notch advances
+    //   ~1.25 zoom levels, matching browser-user expectations.
+    // wheelDebounceTime 20 (down from 40): flushes fire ~50 Hz
+    //   instead of 25 Hz. Combined with the smooth-wheel patch in
+    //   MD.map.createLeafletMap (which snaps each flush instantly
+    //   with {animate: false}), continuous scroll reads as a
+    //   glide instead of a queue of animated hops.
+    // scrollWheelZoom true: wheel zooms toward the cursor so the
+    //   point of interest stays under the mouse.
+    zoomSnap: 0, zoomDelta: 0.5,
+    wheelPxPerZoomLevel: 80,
+    wheelDebounceTime: 20,
+    scrollWheelZoom: true,
+    trackResize: false,
+  });
+  const tileLayer = MD.map.addPositronTiles(leafletMap, { noWrap: true });
+  // Fullscreen toggle - targets #map-wrap so the filters panel,
+  // legend, stats, tooltip, drawers, and pinned cards all stay
+  // inside the fullscreen viewport (they're absolute-positioned
+  // children of #map-wrap).
+  MD.map.addFullscreenControl(leafletMap, document.getElementById('map-wrap'));
+  window.__firstTilePaintedMs = null;
+  tileLayer.on('load', () => {
+    if (window.__firstTilePaintedMs === null) {
+      window.__firstTilePaintedMs = performance.now() - PAGE_LOAD_START;
+    }
+  });
+
+  // Deck.gl class handles pulled out of the global namespace for local
+  // factory functions. Overlay div + leafletToDeckViewState + move-sync
+  // move into MD.map.attachDeckOverlay below.
+  //
+  // PathLayer and PathStyleExtension are used by the trace overlay
+  // (part30) - moved from Leaflet layers to deck.gl so pan and zoom
+  // keep the trace and the census dots locked together (both flow
+  // through the same viewState sync). PathStyleExtension gives us
+  // the dashed line for the unordered / no-chronology case. If for
+  // any reason PathStyleExtension is missing from the umd bundle,
+  // the fallback is a solid low-opacity line - the trace still
+  // renders, just without the dash cue.
+  const {ScatterplotLayer, PathLayer} = deck;
+  const _HAS_PATH_STYLE = typeof deck.PathStyleExtension === 'function';
+
+  function fillFor(pl) {
+    // Filter-aware span colour (part-52): read the recomputed
+    // earliest_year_v / latest_year_v that computeFilteredPlaces sets
+    // from the matched-unit set, not the raw place-level fields, so
+    // the dot's colour agrees with the drawer header's span. Under an
+    // all-on default the _v fields equal the raw fields (see
+    // computeFilteredPlaces's !active branch), so nothing changes for
+    // the unfiltered view.
+    const base = colorFor(pl.earliest_year_v, pl.latest_year_v);
+    // PART 298 (list 1 #35, H-4): faded only where every correspondent placed here is a visitor (main place elsewhere);
+    // a place where anyone lives, a single-place correspondent included, keeps its full colour
+    if (pl.multi_ghosted_v > 0 && pl.multi_primary_v === 0 && pl.multi_ghosted_v === pl.n_corresp_v) {
+      // Ghosted-only (the correspondent's primary is elsewhere): tint
+      // the dot with the span colour at ~22% opacity instead of the
+      // pre-part-43 fully-transparent fill that made Prangins / Cologne
+      // read as "no data" rings. The tint conveys "the correspondent's
+      // primary is elsewhere, but the span-band at this place is still
+      // X" - a low-opacity dot that still carries the span colour. The
+      // multi_ghosted_v / multi_primary_v fields (via _unitAtMulti) are
+      // used only for this ghosted-only check now that the heavy
+      // multi-loc outline is withdrawn (part-50).
+      return [base[0], base[1], base[2], 56];
+    }
+    return base;
+  }
+  // Constant stroke for every dot now (part-50). Standard black alpha
+  // 180 at 0.5 px; the multi-location branch that used a heavier near-
+  // black stroke is withdrawn (see MULTI_OUTLINE comment at module
+  // scope). Kept HIGHER than fill alpha (140) per the rule "stroke more
+  // opaque than fill so small dots stay visible" — a single-corresp
+  // place with a low-alpha 2.5 px dot would otherwise disappear.
+  const DOT_STROKE_COLOR = [0, 0, 0, 180];
+  const DOT_STROKE_WIDTH = 0.5;
+  function makeScatter(filteredPlaces, zoom) {
+    return new ScatterplotLayer({
+      id: 'places', data: filteredPlaces,
+      getPosition: d => [d.lon, d.lat],
+      // Zoom-adaptive: base scale-C radii × dotMult(zoom), floored at
+      // MIN_VISIBLE_RADIUS so the smallest bin never disappears. See
+      // scaledRadiusFor at module scope.
+      getRadius: (pl) => scaledRadiusFor(pl.n_corresp_v, zoom),
+      radiusUnits: 'pixels',
+      getFillColor: fillFor,
+      stroked: true, getLineColor: DOT_STROKE_COLOR, getLineWidth: DOT_STROKE_WIDTH,
+      lineWidthUnits: 'pixels',
+      pickable: true, autoHighlight: true,
+      updateTriggers: {
+        // getRadius depends on both filter state (n_corresp_v changes)
+        // and zoom (dotMult changes). Array-form comparison ensures
+        // deck re-runs the accessor when either flips. Line colour /
+        // width are now constants (part-50); no updateTrigger needed.
+        getRadius: [filtersActive(), zoom],
+        getFillColor: filtersActive(),
+      },
+    });
+  }
+
+  let currentFilteredPlaces = computeFilteredPlaces();
+
+  // Trace state must be declared BEFORE attachDeckOverlay - the layersFn
+  // closure below reads it every time deck syncs (including at
+  // construction time). Null = no active trace; the layersFn spreads
+  // an empty array in that case. See _traceLayers() further down for
+  // the render body; showTrace/clearTrace mutate this and re-syncDeck.
+  let traceState = null;
+
+  // Name-highlight state (part-54). Set when the researcher clicks a
+  // correspondent's name in ANY drawer (place drawer or group drawer).
+  // The highlight draws a bright ring around every dot where that
+  // person appears — filter-independent so hidden places still show
+  // the ring, matching the trace's "shows all places" semantics. A
+  // click anywhere on the map area or drawer background clears it.
+  // Distinct from the trace feature: no connecting line, no status
+  // pill, no persistence, applies to every correspondent (not only the
+  // 14 with a dated chronology). See _highlightLayers() below and the
+  // #map-wrap document click handler further down.
+  //   HIGHLIGHT_FILL   — bright cyan; shared with the trace at part-57
+  //                      so the two person-scoped surfaces read as one
+  //                      visual family. Distinct from palette B
+  //                      (teal→olive→rust, muted L~40-45).
+  //   HIGHLIGHT_STROKE — thin dark outline so the cyan dot reads on
+  //                      the parchment tiles as well as on the muted
+  //                      palette-B fills underneath.
+  //   HIGHLIGHT_R_PX   — small, tight fixed radius; independent of the
+  //                      underlying place's dot size.
+  const HIGHLIGHT_FILL   = [  0, 180, 216, 240];   // #00B4D8 bright cyan
+  const HIGHLIGHT_STROKE = [ 30,  30,  30, 240];   // near-black outline
+  const HIGHLIGHT_R_PX   = 3;
+  let highlightedUnit = null;   // { unitId, name } | null
+
+  // Deck.gl overlay + viewport sync from MD.map.attachDeckOverlay. layersFn
+  // returns [scatter, ...traceLayers, ...highlightLayers]. The trajectory
+  // PathLayer removed on 2026-08-31 was a background layer (all 14 loc14
+  // trajectories); the trace layers here are a foreground overlay for
+  // one deliberately chosen person, drawn from the drawer trace button
+  // (part29-30). Highlight sits on top of both (part-54).
+  // deckInstance is preserved on window._deck for pickObject tooltips.
+  const _deckBundle = MD.map.attachDeckOverlay(
+    leafletMap,
+    document.getElementById('map-wrap'),
+    // layersFn: called on every deck sync (including during zoom
+    // animation via the RAF-batched move handler in
+    // MD.map.attachDeckOverlay). Building makeScatter fresh with the
+    // current zoom lets dotMult flow into getRadius; deck.gl's
+    // updateTriggers array comparison keeps buffer reuse when the
+    // zoom hasn't actually changed frame-over-frame.
+    () => [makeScatter(currentFilteredPlaces, leafletMap.getZoom()),
+           ..._traceLayers(),
+           ..._highlightLayers()]
+  );
+  const deckInstance = window._deck = _deckBundle.deck;
+
+  // Install the same fit + snap-back + minZoom-locks-load-zoom lifecycle
+  // the diffusion map uses (js/map_common.js). Overlays the census map
+  // doesn't have (title-overlay, controls) fall back to 0 padding, so
+  // available_h = viewport_h and the fit is a pure height-driven world
+  // view. The URL-hash parser is passed in so a user-shared view still
+  // pins the map exactly as before.
+  MD.map.installParchmentFit(leafletMap, document.getElementById('map'), {
+    latSouth:        TARGET_LAT_SOUTH,
+    latNorth:        TARGET_LAT_NORTH,
+    centerLng:       CENTER_LNG,
+    worldBounds:     WORLD_BOUNDS,
+    // Free-panning when zoomed past fit: PAN_BOUNDS opens the clamp
+    // to the whole Mercator-valid range; panViscosity=0 removes the
+    // elastic snap-back at world edges.
+    panBounds:       PAN_BOUNDS,
+    panViscosity:    0,
+    // snapBackAtMin intentionally NOT passed (defaults to false):
+    // the census map is exploratory, and the moveend snap-back guard
+    // fought free panning even with the drag latch (part25) and
+    // interaction audit (part26). Removed for census (part27).
+    // alwaysPannable (part33): drop the atMin dragging toggle + the
+    // atMin maxBounds swap + their zoomend listener. Setup is fixed
+    // once at install (dragging.enable + maxBounds=PAN_BOUNDS +
+    // viscosity=0) and holds at every zoom, so the map never goes
+    // dead at fit and fitBounds cannot land the researcher in a
+    // non-draggable frame.
+    alwaysPannable:  true,
+    // minZoomBelowFit=1 lets fitBounds zoom out one level below fit
+    // so a very wide trace (Vladivostok - Chicago, etc.) can frame
+    // itself. USA - Australia fits AT fit-zoom on typical viewports;
+    // wider spans need the extra room.
+    minZoomBelowFit: 1,
+    titleEl:         null,
+    controlsEl:      null,
+    parseHash:       parseHash,
+  });
+
+  // Custom tooltip — Leaflet mouse events drive deck.pickObject.
+  // Variant C card (see variants.html; chosen 2026-09-01). Card has
+  // pointer-events:auto so the cursor can reach the drawer button
+  // without the tooltip disappearing; deck-overlay stays pointer-
+  // events:none for pan/zoom pass-through everywhere else.
+  const tooltipEl = document.createElement('div');
+  tooltipEl.id = 'map-tooltip';
+  document.getElementById('map-wrap').appendChild(tooltipEl);
+
+  // Wikipedia + section-sign icons. Wikipedia is a stylized W in a
+  // circle; the section-sign uses a Georgia glyph so the pilcrow
+  // adjacency reads as an authority mark rather than a bullet. Both
+  // are inline SVGs / spans to avoid an external asset dependency.
+  const _WIKI_ICON = `<svg viewBox="0 0 20 20" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><circle cx="10" cy="10" r="8.4"/><text x="10" y="14.2" fill="currentColor" stroke="none" text-anchor="middle" font-family="Georgia,serif" font-size="10.5" font-weight="500">W</text></svg>`;
+
+  // Series display: short code + a short expansion. Full descriptions
+  // live in js/utils.js MD.SERIES_DESCRIPTIONS; the tooltip is not
+  // the place for the full text.
+  const SERIES_SHORT = { 'I': 'Individual', 'II': 'Societies and organizations', 'III': 'Corporate' };
+  const SERIES_CSS   = { 'I': 's-i',        'II': 's-ii',              'III': 's-iii' };
+  function _seriesCell(s) {
+    const label = SERIES_SHORT[s] ? `${s} · ${SERIES_SHORT[s]}` : (s || '—');
+    const cls   = SERIES_CSS[s] || '';
+    return `<span class="v series-mark ${cls}">${_esc(label)}</span>`;
+  }
+  function _esc(s) {
+    return String(s == null ? '' : s)
+      .replace(/&/g, '&amp;').replace(/</g, '&lt;')
+      .replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+  }
+  // Year rendering fallbacks (part-43): a null y1 + null y2 is legitimate
+  // absence (~1.7% of unit records - see report), NOT a rendering error.
+  // Read 'n.d.' (nulla dies, standard archival convention) rather than
+  // '—' or empty string, so an unseasoned reader does not confuse the
+  // absence-of-data marker with a broken range formatter. A single year
+  // (y1 === y2) IS the correct semantic when a correspondent's dated
+  // folders all fall in one year - shown as-is (e.g. "1930") and
+  // supplemented by the folder count in the adjacent column so the
+  // reader can distinguish "one-shot in 1930" from "concentrated in 1930".
+  function _fmtYearRun(y1, y2) {
+    if (y1 == null && y2 == null) return 'n.d.';
+    if (y1 === y2 || y2 == null) return String(y1);
+    if (y1 == null) return String(y2);
+    return `${y1}–${y2}`;
+  }
+  function _fmtSpan(y1, y2) {
+    if (y1 == null && y2 == null) return 'n.d.';
+    if (y1 === y2 || y2 == null) return String(y1);
+    if (y1 == null) return String(y2);
+    return `${y1} – ${y2}`;
+  }
+  function _fmtCluster(c) {
+    // Cluster display-name mapping (part-51): the same map used in the
+    // filter panel labels. Falls back to snake_case → title-case for any
+    // cluster that is not in the canonical map (rare — non-canonical
+    // sub-cluster tags on individual units).
+    return (typeof prettyCluster === 'function') ? prettyCluster(c) : c.replace(/_/g, ' ');
+  }
+  function _placeCountry(place) {
+    // Place records don't carry country directly (v5 stores it per
+    // unit). Use the mode across matching units under the active
+    // filter set so a filtered New York view shows the country of
+    // the survivors, not always the majority overall.
+    const units = filtersActive()
+      ? (place.units || []).filter(unitMatches)
+      : (place.units || []);
+    const counts = {};
+    for (const u of units) {
+      const c = (u.c || '').trim();
+      if (c) counts[c] = (counts[c] || 0) + 1;
+    }
+    let best = '', bestN = 0;
+    for (const c in counts) {
+      if (counts[c] > bestN) { best = c; bestN = counts[c]; }
+    }
+    return best;
+  }
+  function _placeLine(place) {
+    // "City · State · Country" — state and country only when known.
+    const parts = [_esc(place.label)];
+    if (place.state)          parts.push(_esc(place.state));
+    const country = _placeCountry(place);
+    if (country)              parts.push(_esc(country));
+    return parts.join(' · ');
+  }
+  function _cornerIcons(unit, pinned) {
+    // Wikipedia icon from unit.w; section-sign icon from unit.src.
+    // Rendered only when the field is present per the tooltip spec.
+    // Trace icon is a NEW addition (part29): shows on singleton
+    // cards when the person appears at 2+ places, so the trace can
+    // be started from the card as well as from the drawer. Pinned
+    // state also gets a close button.
+    const parts = [];
+    if (unit && window._unitAtMulti && window._unitAtMulti.has(unit.u)) {
+      const nPlaces = window._unitPlaceCount?.[unit.u] || 0;
+      const hasLoc14 = trajectoryByUnit.has(unit.u);
+      const label = hasLoc14
+        ? `Trace dated chronology across ${nPlaces} places`
+        : `Trace ${nPlaces} assigned places (no dated chronology)`;
+      parts.push(`<button class="tt-trace-btn" data-unit="${_esc(unit.u)}" data-name="${_esc(unit.n || '')}" title="${_esc(label)}" aria-label="${_esc(label)}">
+        <svg viewBox="0 0 16 16" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="3" cy="3" r="1.6"/>
+          <circle cx="13" cy="13" r="1.6"/>
+          <path d="M4.5 4.5 Q 8 8 11.5 11.5"/>
+        </svg>
+      </button>`);
+    }
+    if (unit && unit.w) {
+      parts.push(`<a class="icon-link" href="${_esc(unit.w)}" target="_blank" rel="noopener noreferrer" title="Wikipedia entry">${_WIKI_ICON}</a>`);
+    }
+    if (unit && unit.src) {
+      const nm = unit.src_name ? `${unit.src_name} entry` : 'Authority entry';
+      parts.push(`<a class="icon-link section-sign" href="${_esc(unit.src)}" target="_blank" rel="noopener noreferrer" title="${_esc(nm)}">§</a>`);
+    }
+    if (pinned) {
+      parts.push(`<button class="close-btn" title="Close pinned card" aria-label="Close">×</button>`);
+    }
+    return parts.length ? `<div class="corner-icons">${parts.join('')}</div>` : '';
+  }
+
+  function _renderSingleton(place, unit, pinned) {
+    const yearRun = _fmtYearRun(unit.y1, unit.y2);
+    const yearsRow = yearRun ? `<span class="k">Years</span><span class="v">${_esc(yearRun)}</span>` : '';
+    const folderRow = unit.u ? `<span class="k">Folder</span><span class="v">${_esc(unit.u)}</span>` : '';
+    const seriesRow = unit.s ? `<span class="k">Series</span>${_seriesCell(unit.s)}` : '';
+    const clusters = (unit.cl || []).map(_fmtCluster);
+    const clusterBlock = clusters.length
+      ? `<div class="clusters"><span class="k">Clusters</span><span class="list">${_esc(clusters.join(', '))}</span></div>`
+      : '';
+    return `
+      ${_cornerIcons(unit, pinned)}
+      <div class="anchor singleton">${_esc((unit.n || '').trim() || '(unnamed)')}</div>
+      <div class="place-line">${_placeLine(place)}</div>
+      <div class="meta-grid">${yearsRow}${folderRow}${seriesRow}</div>
+      ${clusterBlock}
+    `;
+  }
+
+  function _renderMulti(place, visibleCounts, matchedUnits, active, pinned) {
+    // visibleCounts = the filter-aware counts already used by stats
+    // and the legacy tooltip. The card shows both percentages so the
+    // researcher can compare a small place's share of the whole map.
+    const nC = visibleCounts.nC;
+    const nF = visibleCounts.nF;
+    const totC = visibleCounts.totC || 1;
+    const totF = visibleCounts.totF || 1;
+    const pctC = (nC / totC * 100).toFixed(2);
+    const pctF = (nF / totF * 100).toFixed(2);
+    // Filter-aware span (part-52): recompute from matchedUnits under an
+    // active filter so this card agrees with the drawer header AND with
+    // the recoloured dot (see fillFor + computeFilteredPlaces below).
+    let earliestY = place.earliest_year, latestY = place.latest_year;
+    if (active) {
+      earliestY = null; latestY = null;
+      for (const u of matchedUnits) {
+        if (u.y1 != null) earliestY = (earliestY == null) ? u.y1 : Math.min(earliestY, u.y1);
+        if (u.y2 != null) latestY   = (latestY   == null) ? u.y2 : Math.max(latestY,   u.y2);
+      }
+    }
+    const span = _fmtSpan(earliestY, latestY);
+    const spanBlock = span
+      ? `<div class="multi-span"><span class="k">span</span><span class="yrs">${_esc(span)}</span></div>`
+      : '';
+    // Per-series breakdown (part-49). Reused from the drawer-header helper.
+    // Under an active series selection, shows only the selected series.
+    const seriesLineHtml = _perSeriesLineHtml(place, matchedUnits, active);
+    return `
+      ${_cornerIcons(null, pinned)}
+      <div class="anchor multi">${nC.toLocaleString()}<span class="unit-count-word">correspondents</span></div>
+      <div class="place-line">${_placeLine(place)}</div>
+      ${seriesLineHtml}
+      <div class="multi-numbers">
+        <div class="kv"><span class="n">${nF.toLocaleString()}</span> <span class="p">(${pctF}%)</span><span class="k">folders</span></div>
+        <div class="kv"><span class="n">${pctC}%</span><span class="k">of corresp.</span></div>
+      </div>
+      ${spanBlock}
+      <div class="cta-line"><button class="drawer-btn" data-place="${_esc(place.label)}" data-lat="${place.lat}" data-lon="${place.lon}">See all ${nC.toLocaleString()} <span class="caret">▸</span></button></div>
+    `;
+  }
+
+  function tooltipHtmlFor(place, pinned) {
+    // Filter-aware counts + matching units (mirrors the legacy tooltip
+    // + updateStats behaviour so filters are respected in the card).
+    const active = filtersActive();
+    const totC = currentFilteredPlaces.reduce((a,p) => a + p.n_corresp_v, 0);
+    const totF = currentFilteredPlaces.reduce((a,p) => a + p.n_folders_v, 0);
+    const matchingUnits = active
+      ? (place.units || []).filter(unitMatches)
+      : (place.units || []);
+    const visibleCounts = {
+      nC: active ? matchingUnits.length : place.n_correspondents,
+      nF: active ? matchingUnits.reduce((a,u) => a + (u.f || 0), 0) : place.n_folders,
+      totC, totF,
+    };
+    // No matches under an active filter → return null so the caller can
+    // unpin / hide instead of rendering an excluded unit's name via the
+    // former place.units[0] fallback (part-52 fix). The dot itself is
+    // already invisible in this state (n_corresp_v = 0 → radius 0), so
+    // there is no map surface pointing at this place anyway.
+    if (active && matchingUnits.length === 0) return null;
+    if (visibleCounts.nC <= 1) {
+      // Singleton — exactly one matching unit under the active filter,
+      // OR the unfiltered place has a single unit. The former place.units
+      // fallback for the "no matches" case is gone (part-52).
+      const unit = active ? matchingUnits[0] : (matchingUnits[0] || (place.units || [])[0] || {});
+      return _renderSingleton(place, unit, pinned);
+    }
+    return _renderMulti(place, visibleCounts, matchingUnits, active, pinned);
+  }
+
+  function showTooltip(pageX, pageY, html) {
+    tooltipEl.innerHTML = html;
+    tooltipEl.style.display = 'block';
+    const mwRect = document.getElementById('map-wrap').getBoundingClientRect();
+    // Position tooltip 12 px right and below cursor, relative to map-wrap
+    tooltipEl.style.left = (pageX - mwRect.left + 12) + 'px';
+    tooltipEl.style.top  = (pageY - mwRect.top  + 12) + 'px';
+  }
+  function hideTooltip() {
+    tooltipEl.style.display = 'none';
+    if (_hideTimer) { clearTimeout(_hideTimer); _hideTimer = null; }
+  }
+  // Small delay before hide gives the cursor time to cross the gap
+  // between marker and tooltip without losing hover state. Cancelled
+  // when a new picked object appears OR when the mouse enters the
+  // tooltip itself. Without this, moving from marker to drawer
+  // button would blink the tooltip away mid-transit.
+  let _hideTimer = null;
+  function scheduleHide() {
+    if (_hideTimer) clearTimeout(_hideTimer);
+    _hideTimer = setTimeout(hideTooltip, 160);
+  }
+  function cancelHide() {
+    if (_hideTimer) { clearTimeout(_hideTimer); _hideTimer = null; }
+  }
+  tooltipEl.addEventListener('mouseenter', () => { if (!pinnedPlace) cancelHide(); });
+  tooltipEl.addEventListener('mouseleave', () => { if (!pinnedPlace) hideTooltip(); });
+
+  // Pin state. A pinned card stays open until the user dismisses it
+  // (× button OR click on empty map OR click another marker to
+  // transfer the pin). While pinned, hover is suppressed so the
+  // researcher can move away from the marker without the card
+  // rerendering under a different place.
+  //
+  // The pinned card is a re-render of the same tooltipHtmlFor with
+  // pinned=true, which adds a JHU-navy left stripe (via .pinned class
+  // on tooltipEl) and a close × button in the corner-icons slot.
+  let pinnedPlace = null;
+
+  function pinAt(place, pageX, pageY) {
+    const html = tooltipHtmlFor(place, true);
+    if (html == null) { unpinAndHide(); return; }
+    pinnedPlace = place;
+    cancelHide();
+    tooltipEl.classList.add('pinned');
+    showTooltip(pageX, pageY, html);
+  }
+  function unpinAndHide() {
+    pinnedPlace = null;
+    tooltipEl.classList.remove('pinned');
+    hideTooltip();
+  }
+
+  // Event-delegated tooltip clicks: close-btn dismisses pin; drawer-btn
+  // opens the place drawer (Variant A, part28); tt-trace-btn on a
+  // singleton card toggles that person's trace (part29).
+  tooltipEl.addEventListener('click', (ev) => {
+    if (ev.target.closest('.close-btn')) {
+      unpinAndHide();
+      return;
+    }
+    const trace = ev.target.closest('.tt-trace-btn[data-unit]');
+    if (trace) {
+      showTrace(trace.dataset.unit, trace.dataset.name);
+      return;
+    }
+    const btn = ev.target.closest('.drawer-btn');
+    if (!btn) return;
+    const label = btn.dataset.place;
+    const lat = parseFloat(btn.dataset.lat);
+    const lon = parseFloat(btn.dataset.lon);
+    const place = places.find(p => p.label === label
+                                && Math.abs(p.lat - lat) < 1e-6
+                                && Math.abs(p.lon - lon) < 1e-6);
+    if (place) openDrawer(place);
+  });
+
+  // ── Trajectory trace overlay (part30) ───────────────────────────
+  // Renders as DECK.GL layers so pan and zoom keep the trace and the
+  // census dots locked together (both flow through the same viewState
+  // sync in attachDeckOverlay). Previously the trace was a Leaflet
+  // L.polyline + L.circleMarker layer group (part29) which drifted
+  // during animation because Leaflet's map pane transforms on every
+  // frame via CSS while deck.gl updates once per RAF via setProps -
+  // separate coordinate systems, visible slip.
+  //
+  // Path source per person:
+  //   - unit is in data.trajectories (dated loc14 chronology, 14
+  //     units total) -> ORDERED PathLayer + endpoint-emphasised dots
+  //   - unit is NOT in loc14
+  //     -> DASHED PathLayer (via PathStyleExtension if available in
+  //        the umd bundle; otherwise low-opacity solid) + uniform
+  //        dots. The dash cue signals 'known places, order unknown'.
+  //
+  // Fits to trace bounds only when any waypoint is outside the
+  // current view; leaves the camera alone otherwise.
+  // Trace recoloured cyan (part-57) — same #00B4D8 as the name-click
+  // highlight so the two "person-scoped" surfaces read as one visual
+  // family. Halo stays dark (dark cyan/teal shadow) for tile contrast;
+  // dot outline stays near-black to match the highlight dot's stroke.
+  const _TRACE_MAIN     = [  0, 180, 216, 217];   // cyan, 0.85 opacity
+  const _TRACE_MAIN_LO  = [  0, 180, 216, 130];   // cyan dashed-fallback
+  const _TRACE_HALO     = [  0,  40,  50,  90];   // dark cyan/teal halo
+  const _TRACE_DOT_FILL = [  0, 180, 216, 230];
+  const _TRACE_DOT_LINE = [ 30,  30,  30, 240];
+  // traceState declared earlier (above the attachDeckOverlay call so
+  // its layersFn can read it at construction time).
+
+  function _traceWaypoints(unitId) {
+    const traj = trajectoryByUnit.get(unitId);
+    if (traj && Array.isArray(traj.path) && traj.path.length >= 1) {
+      // earliest/latest years come from data/meyer_correspondence_locations.csv
+      // via scripts/build_census_map.py - min(from_year), max(to_year)
+      // across this person's documented segments. Consumed by the
+      // trace-status pill (part-42).
+      return { ordered: true,
+               points: traj.path.map(p => ({lat: p.lat, lon: p.lon})),
+               earliest: traj.earliest_year,
+               latest:   traj.latest_year,
+               source: 'loc14' };
+    }
+    const placeList = window._unitPlaces?.[unitId] || [];
+    // Carry nc through so unordered trace dots can size themselves
+    // as base_radius + margin - dot always reads as 'larger than
+    // the census dot at this place', regardless of whether the
+    // place is tiny (Gallipolis, 1) or huge (New York, 722).
+    return { ordered: false,
+             points: placeList.map(p => ({lat: p.lat, lon: p.lon, label: p.label, nc: p.nc || 1})),
+             source: 'place-assignments' };
+  }
+
+  function clearTrace() {
+    traceState = null;
+    syncDeck();
+    _refreshTraceButtonStates();
+    _updateTraceStatus();
+  }
+
+  function showTrace(unitId, unitName) {
+    if (traceState && traceState.unitId === unitId) { clearTrace(); return; }
+    const wp = _traceWaypoints(unitId);
+    if (!wp.points.length) return;
+    traceState = { unitId, name: unitName, points: wp.points, ordered: wp.ordered,
+                   earliest: wp.earliest, latest: wp.latest };
+    syncDeck();
+    _updateTraceStatus();
+
+    // Fit-to-trace only if any point falls outside the current view.
+    // Rationale: the researcher explicitly asked to see this person's
+    // trace, so making it visible wins - but don't disturb a view
+    // that already covers all waypoints, so the researcher stays in
+    // the geographic context they set.
+    const bounds = leafletMap.getBounds();
+    const allInside = wp.points.every(p => bounds.contains([p.lat, p.lon]));
+    if (!allInside) {
+      const trBounds = L.latLngBounds(wp.points.map(p => [p.lat, p.lon]));
+      leafletMap.fitBounds(trBounds.pad(0.15), { animate: true });
+    }
+    _refreshTraceButtonStates();
+  }
+
+  // On-map trace status pill. Small caption at the top of the map that
+  // reads out which of the two cases the active trace is - so the
+  // "no line" of an unordered trace does not look like a broken feature
+  // but as an absence of evidence.
+  //   ORDERED   (loc14):  "Tracing: <name> · N stops, y1-y2 · order documented"
+  //   UNORDERED (other):  "Tracing: <name> · N places · order not documented"
+  // Hidden when no trace is active. Sits at top-centre of #map-wrap so
+  // it survives the drawer / card being closed and remains legible over
+  // any zoom or pan. × button calls clearTrace().
+  function _updateTraceStatus() {
+    const el = document.getElementById('trace-status');
+    if (!el) return;
+    if (!traceState) { el.hidden = true; el.innerHTML = ''; return; }
+    const { name, points, ordered, earliest, latest } = traceState;
+    const nm = name || 'This correspondent';
+    let detail;
+    if (ordered) {
+      const yr = (earliest != null && latest != null)
+        ? (earliest === latest ? String(earliest) : `${earliest}–${latest}`)
+        : null;
+      detail = `${points.length} stops` + (yr ? `, ${yr}` : '') + ' · order documented';
+    } else {
+      detail = `${points.length} places · order not documented`;
+    }
+    // ts-line wraps the tracing detail; ts-caveat notes that the trace
+    // deliberately ignores active filters (a filtered map may hide some
+    // of the person's places as dots, but the trace still shows them).
+    el.innerHTML =
+      `<div class="ts-line">` +
+        `<span class="ts-label">Tracing:</span> ` +
+        `<span class="ts-name">${_esc(nm)}</span> ` +
+        `<span class="ts-sep">·</span> ` +
+        `<span class="ts-detail">${_esc(detail)}</span>` +
+        `<button class="ts-close" type="button" title="Clear trace" aria-label="Clear trace">×</button>` +
+      `</div>` +
+      `<div class="ts-caveat">shows all of this person's places regardless of active filters</div>`;
+    el.hidden = false;
+  }
+  // × on the pill dismisses the trace. Attached once (idempotent) via
+  // delegation so the handler survives innerHTML re-renders inside
+  // #trace-status.
+  document.getElementById('trace-status').addEventListener('click', (ev) => {
+    if (ev.target.closest('.ts-close')) clearTrace();
+  });
+
+  function _refreshTraceButtonStates() {
+    // Sync every open drawer's trace buttons + the pinned card's
+    // trace button so the ACTIVE unit reads as pressed.
+    const active = traceState?.unitId;
+    document.querySelectorAll('.dw-trace-btn[data-unit], .tt-trace-btn[data-unit]').forEach(btn => {
+      btn.classList.toggle('is-active', btn.dataset.unit === active);
+    });
+  }
+
+  // Trace layer factory - consumed by layersFn below.
+  //
+  // Two shapes (recoloured cyan at part-57):
+  //   ORDERED   (loc14, 14 units) - solid cyan PathLayer +
+  //             darker halo + small waypoint dots with endpoint
+  //             emphasis. Chronology is documented; the LINE is
+  //             the primary visual and the dots subtitle it.
+  //   UNORDERED (340 units, no chronology) - NO PATH. Only
+  //             highlighted dots at each assigned place, sized
+  //             LARGER than the census base dot at that place
+  //             (base_radius + 3 px, ~8-26 px depending on how
+  //             big the underlying place is). Cyan fill + dark
+  //             stroke reads clearly against the palette B span
+  //             scatter (teal → rust, part-39).
+  //
+  // Distinguishable without a legend: ORDERED has a LINE, UNORDERED
+  // has none. That is the only rule the viewer needs.
+  function _traceLayers() {
+    if (!traceState) return [];
+    const {points, ordered} = traceState;
+    const layers = [];
+    if (ordered) {
+      const path = points.map(p => [p.lon, p.lat]);
+      if (points.length >= 2) {
+        // Halo underneath for contrast against tiles + borders.
+        layers.push(new PathLayer({
+          id: 'trace-halo',
+          data: [{path}],
+          getPath: d => d.path,
+          getColor: _TRACE_HALO,
+          getWidth: 6, widthUnits: 'pixels',
+          pickable: false, parameters: {depthTest: false},
+        }));
+        // Main solid garnet line.
+        layers.push(new PathLayer({
+          id: 'trace-line',
+          data: [{path}],
+          getPath: d => d.path,
+          getColor: _TRACE_MAIN,
+          getWidth: 3, widthUnits: 'pixels',
+          pickable: false, parameters: {depthTest: false},
+        }));
+      }
+      // Ordered waypoint dots: small uniform 5 px, endpoints 7 px.
+      layers.push(new ScatterplotLayer({
+        id: 'trace-dots-ordered',
+        data: points.map((p, i) => ({...p, _idx: i})),
+        getPosition: p => [p.lon, p.lat],
+        getRadius: (p) => (p._idx === 0 || p._idx === points.length - 1) ? 7 : 5,
+        radiusUnits: 'pixels',
+        getFillColor: _TRACE_DOT_FILL,
+        stroked: true,
+        getLineColor: _TRACE_DOT_LINE,
+        getLineWidth: 1.5, lineWidthUnits: 'pixels',
+        pickable: false, parameters: {depthTest: false},
+      }));
+      return layers;
+    }
+    // Unordered: dots only, sized off each place's own n_correspondents
+    // so the trace dot always sits proud of the census dot beneath it.
+    // Uses the same zoom-adaptive scaledRadiusFor as the census scatter
+    // + a 3 px margin so the trace dot reads a consistent 3 px larger
+    // than the base at EVERY zoom - not just at zoom 6. Trigger keyed
+    // on zoom so deck re-runs getRadius when the user zooms.
+    const _zoomForTrace = leafletMap.getZoom();
+    layers.push(new ScatterplotLayer({
+      id: 'trace-dots-unordered',
+      data: points,
+      getPosition: p => [p.lon, p.lat],
+      getRadius: (p) => scaledRadiusFor(p.nc || 1, _zoomForTrace) + 3,
+      radiusUnits: 'pixels',
+      getFillColor: _TRACE_DOT_FILL,
+      stroked: true,
+      getLineColor: _TRACE_DOT_LINE,
+      getLineWidth: 1.5, lineWidthUnits: 'pixels',
+      updateTriggers: { getRadius: _zoomForTrace },
+      pickable: false, parameters: {depthTest: false},
+    }));
+    return layers;
+  }
+
+  // ── Name-highlight layer (part-54) ──────────────────────────────
+  //
+  // Reads highlightedUnit + window._unitPlaces (the raw per-unit place
+  // index precomputed alongside _unitAtMulti). Renders a small, tight
+  // cyan dot on top of every place the person is assigned to
+  // (part-56; the yellow trial at part-55 has been reverted to cyan).
+  // Filter-independent by design — like the trace, the
+  // highlight names one person and shows every place they belong to,
+  // regardless of whether the map dot at that place is currently
+  // visible under the active filter. The dot is a fixed size,
+  // independent of the underlying place's scaled-C radius.
+  function _highlightLayers() {
+    if (!highlightedUnit) return [];
+    const places = (window._unitPlaces && window._unitPlaces[highlightedUnit.unitId]) || [];
+    if (!places.length) return [];
+    return [
+      new ScatterplotLayer({
+        id: 'highlight-dot',
+        data: places,
+        getPosition: d => [d.lon, d.lat],
+        getRadius: HIGHLIGHT_R_PX,
+        radiusUnits: 'pixels',
+        filled: true, stroked: true,
+        getFillColor: HIGHLIGHT_FILL,
+        getLineColor: HIGHLIGHT_STROKE,
+        getLineWidth: 0.75, lineWidthUnits: 'pixels',
+        pickable: false, parameters: {depthTest: false},
+      }),
+    ];
+  }
+  // Sync every open drawer's name cells with the current highlight
+  // (drawer HTML uses .highlighted class on the .dw-name td, keyed
+  // by data-unit).
+  function _refreshHighlightedNames() {
+    document.querySelectorAll('.dw-name.dw-name-highlighted').forEach(n =>
+      n.classList.remove('dw-name-highlighted'));
+    if (!highlightedUnit) return;
+    const sel = `.dw-name[data-unit="${(window.CSS && CSS.escape)
+      ? CSS.escape(highlightedUnit.unitId)
+      : highlightedUnit.unitId.replace(/"/g, '\\"')}"]`;
+    document.querySelectorAll(sel).forEach(n => n.classList.add('dw-name-highlighted'));
+  }
+  function setHighlightUnit(unitId, name) {
+    if (highlightedUnit && highlightedUnit.unitId === unitId) {
+      // Re-click same name → clear (toggle).
+      highlightedUnit = null;
+    } else {
+      highlightedUnit = { unitId, name: name || unitId };
+    }
+    syncDeck();
+    _refreshHighlightedNames();
+  }
+  function clearHighlightUnit() {
+    if (!highlightedUnit) return;
+    highlightedUnit = null;
+    syncDeck();
+    _refreshHighlightedNames();
+  }
+  // PART 196/198 — a name's Details button asks the page to open the shared person drawer; it is caught before the
+  // highlight below
+  document.addEventListener('click', ev => {
+    const b = ev.target.closest('.pd-details[data-unit]');
+    if (!b) return;
+    ev.stopPropagation(); ev.preventDefault();
+    if (window.parent && window.parent !== window) window.parent.postMessage({ type: 'md-open-person', unit: b.dataset.unit }, window.location.origin);
+  }, true);
+  // Document-level click routing (part-54). Delegated so late-added
+  // drawers still work. A click on any .dw-name[data-unit] sets or
+  // toggles the highlight; a click on anything OUTSIDE #filters and
+  // #legend clears it (filter chrome is exempt so toggling a filter
+  // does not cost the highlight).
+  document.addEventListener('click', ev => {
+    const nameCell = ev.target.closest('.dw-name[data-unit]');
+    if (nameCell) {
+      ev.stopPropagation();
+      setHighlightUnit(nameCell.dataset.unit, nameCell.dataset.name || nameCell.textContent.trim());
+      return;
+    }
+    // Preserve highlight during filter / legend interactions.
+    if (ev.target.closest('#filters')) return;
+    if (ev.target.closest('#legend'))  return;
+    clearHighlightUnit();
+  });
+
+  // ── Place drawer (Variant A) ─────────────────────────────────────
+  // Right-docked 380 px panels. Newest opens at right:0; existing
+  // drawers shift 380 px to the left. #map and #deck-overlay squeeze
+  // via `right: N*380`. Fit is height-driven (Rule 4) so opening a
+  // drawer does NOT re-fit - the researcher's zoom + centre are
+  // preserved; only invalidateSize({pan:false}) tells Leaflet to
+  // re-measure the container for tile placement and hit-testing.
+  const DRAWER_WIDTH = 380;
+  const openDrawersList = [];   // [{ place, el, state }] oldest -> newest
+  const mapEl = document.getElementById('map');
+  const overlayEl = document.getElementById('deck-overlay');
+
+  function layoutDrawersAndMap() {
+    const N = openDrawersList.length;
+    openDrawersList.forEach((d, i) => {
+      d.el.style.right = ((N - 1 - i) * DRAWER_WIDTH) + 'px';
+    });
+    const total = N * DRAWER_WIDTH;
+    mapEl.style.right = total + 'px';
+    overlayEl.style.right = total + 'px';
+    leafletMap.invalidateSize({ pan: false });
+  }
+
+  function openDrawer(place) {
+    // If already open for this place, no-op (bring to front conceptually
+    // by no action — its position stays where it is).
+    const existing = openDrawersList.find(d => d.place === place);
+    if (existing) { existing.el.animate?.([{outline:'2px solid var(--tt-jhu)'},{outline:'none'}], 400); return; }
+    const el = document.createElement('div');
+    el.className = 'census-drawer';
+    document.getElementById('map-wrap').appendChild(el);
+    const state = { sortKey: 'alpha', sortDir: 'asc' };   // pagination retired part29
+    openDrawersList.push({ place, el, state });
+    layoutDrawersAndMap();
+    renderDrawer(place, el, state);
+    MD.map.drawerOpened(el, place.label, closeDrawer);   // J-4 (D6): named, Escape closes, focus in
+  }
+
+  function closeDrawer(el) {
+    const idx = openDrawersList.findIndex(d => d.el === el);
+    if (idx < 0) return;
+    const hadFocus = el.contains(document.activeElement);
+    openDrawersList[idx].el.remove();
+    openDrawersList.splice(idx, 1);
+    layoutDrawersAndMap();
+    MD.map.drawerClosed(el, hadFocus, openDrawersList.map(d => d.el));   // J-4: focus back to the opener
+  }
+
+  // ── Group drawer (cluster / country opener — part-53) ────────────
+  //
+  // Adapts the place drawer's chrome to a group of correspondents. A
+  // group is identified by {kind, key} where kind is 'cluster' or
+  // 'country'. Rows are one per (person, place) pair on the map plus
+  // one per v5 record whose group matches but has no geocoded place
+  // — those get the .dw-row-off styling and a "not on map" chip.
+  //
+  // openDrawersList entries for group drawers carry `.group = {kind,
+  // key}` where place drawers carry `.place`. Both are handled by the
+  // same close, layout, and reapplyFilters plumbing (reapplyFilters
+  // branches on `.group` vs `.place`).
+  function _v5ToUnitShape(r) {
+    return {
+      u:  r.unit,
+      n:  r.display_name || r.primary_institution || r.unit,
+      s:  r.series || '',
+      h:  r.__phipps ? 'Yes' : '',              // PART 204: Phipps follows the person
+      c:  r.country || '',
+      cl: (r.tags && r.tags.clusters) || [],
+      y1: (r.date_start != null) ? Number(r.date_start) : null,
+      y2: (r.date_end   != null) ? Number(r.date_end)   : null,
+      f:  Number(r.total_folders) || 0,
+      p:  1,   // primary — unmapped v5 records aren't ghosted
+    };
+  }
+  // Filter check that IGNORES the drawer's own dimension so opening
+  // "Progressive Reform" (cluster) with cluster whitelist = {refugee_
+  // scholars} still returns Progressive Reform rows (the opener is the
+  // user's explicit request to see that group). Series, Phipps, and
+  // the non-opener geography dim still apply.
+  function unitMatchesForGroup(u, kind) {
+    if (!filterState.series.has(u.s)) return false;
+    if (kind !== 'country' && !filterState.countries.has(u.c)) return false;
+    const hopkinsKey = (u.h === 'Yes') ? 'Yes' : '__not_cohort__';
+    if (!filterState.hopkins.has(hopkinsKey)) return false;
+    if (kind !== 'cluster') {
+      const cls = u.cl || [];
+      if (cls.length === 0) {
+        if (!filterState.clusters.has(NO_CLUSTER_KEY)) return false;
+      } else {
+        if (!cls.some(c => filterState.clusters.has(c))) return false;
+      }
+    }
+    return true;
+  }
+  function openGroupDrawer(kind, key) {
+    // Dedupe by (kind, key). Re-clicking the same opener flashes the
+    // existing drawer instead of stacking a second copy.
+    const existing = openDrawersList.find(d => d.group
+      && d.group.kind === kind && d.group.key === key);
+    if (existing) {
+      existing.el.animate?.([{outline:'2px solid var(--tt-jhu)'},{outline:'none'}], 400);
+      return;
+    }
+    const el = document.createElement('div');
+    el.className = 'census-drawer group-drawer';
+    document.getElementById('map-wrap').appendChild(el);
+    const state = { sortKey: 'folders', sortDir: 'desc' };  // group drawers default to biggest-first
+    const group = { kind, key };
+    openDrawersList.push({ group, el, state });
+    layoutDrawersAndMap();
+    renderGroupDrawer(group, el, state);
+    MD.map.drawerOpened(el, kind === 'cluster' ? prettyCluster(key) : key, closeDrawer);   // J-4 (D6)
+  }
+  function renderGroupDrawer(group, el, state) {
+    const { kind, key } = group;
+    const displayName = kind === 'cluster' ? prettyCluster(key) : (key === 'Not Listed' ? 'No country recorded' : key);
+    const kindLabel   = kind.toUpperCase();
+    const groupIdx    = kind === 'cluster'
+      ? V5_GROUP_INDEX.clusters[key]
+      : V5_GROUP_INDEX.countries[key];
+    const allInGroup  = (groupIdx && groupIdx.all) || [];
+    const groupUnitIds = new Set(allInGroup.map(r => r.unit));
+    // Mapped rows: every place-appearance whose unit is in the group.
+    // Build all raw candidate rows first (mapped + unmapped), then run
+    // unitMatchesForGroup once so mapped and unmapped are filtered
+    // consistently under the active filter set.
+    const rawMapped = [];
+    for (const p of places) for (const u of (p.units || [])) {
+      if (!groupUnitIds.has(u.u)) continue;
+      // Extra check for clusters: u.cl holds the same (aliased, deduped)
+      // keys as the group index (PART 159), so membership by unit id is
+      // sufficient.
+      rawMapped.push({ ...u, __place: p.label, __state: p.state, __off: false });
+    }
+    // Unmapped rows: every v5 record in the group whose unit id does
+    // not appear at any place. Convert to the same unit shape so the
+    // renderer, sort, and filter can share code.
+    const mappedUnitSet = V5_GROUP_INDEX.mappedUnits;
+    const rawUnmapped = [];
+    for (const r of allInGroup) {
+      if (mappedUnitSet.has(r.unit)) continue;
+      const u = _v5ToUnitShape(r);
+      rawUnmapped.push({ ...u, __place: r.city || '(no place)', __state: r.state || '', __off: true });
+    }
+    const allRaw = rawMapped.concat(rawUnmapped);
+
+    const active = filtersActive();
+    const filteredRows = active ? allRaw.filter(u => unitMatchesForGroup(u, kind)) : allRaw;
+
+    // Distinct-count reporting: distinct correspondents in the group
+    // total, distinct after filter, and off-map count within the
+    // filtered set so the header always agrees with the visible body.
+    const distinctTotal      = groupUnitIds.size;
+    const distinctFiltered   = new Set(filteredRows.map(r => r.u)).size;
+    const offInFiltered      = filteredRows.filter(r => r.__off).length;
+    // Multi-place mark: a person that appears in more than one row of
+    // the FILTERED set gets the "+" mark on every one of their rows.
+    const multiById = {};
+    for (const r of filteredRows) multiById[r.u] = (multiById[r.u] || 0) + 1;
+
+    const rows = _dwSortRows(filteredRows, state.sortKey, state.sortDir);
+    const arrow = k => state.sortKey === k ? (state.sortDir === 'asc' ? '▲' : '▼') : '';
+    const cls   = k => state.sortKey === k ? 'sort-active' : '';
+
+    // Header notes:
+    //  - always show distinct-total (127-style figure) and the map-off count
+    //  - when a filter narrows the visible set, add "N of M match…"
+    const filterNote = (active && distinctFiltered !== distinctTotal)
+      ? `<div class="grp-note">${distinctFiltered.toLocaleString()} of ${distinctTotal.toLocaleString()} correspondents match the active filters (${filteredRows.length.toLocaleString()} rows shown, ${offInFiltered.toLocaleString()} not on the map).</div>`
+      : `<div class="grp-note">${distinctTotal.toLocaleString()} distinct correspondents; one row per (person, place) — a correspondent at two places shows as two rows marked with <span style="color:var(--tt-jhu);font-weight:700">+</span>. Rows shaded warm cream are records with no geocoded place.</div>`;
+
+    el.innerHTML = `
+      <div class="dw-header">
+        <div class="title-block">
+          <div class="grp-name">${_esc(displayName)}</div>
+          <div class="grp-kind">${kindLabel}</div>
+          <div class="grp-stats">
+            <span><span class="n">${distinctTotal.toLocaleString()}</span><span class="k">correspondents</span></span>
+            <span><span class="n">${(groupIdx?.unmapped || 0).toLocaleString()}</span><span class="k">not on the map</span></span>
+            <span><span class="n">${filteredRows.length.toLocaleString()}</span><span class="k">rows shown</span></span>
+          </div>
+          ${filterNote}
+        </div>
+        <button class="dw-close" title="Close drawer" aria-label="Close drawer">×</button>
+      </div>
+      <div class="dw-table-wrap">
+        <table class="dw-table">
+          <colgroup>
+            <col class="c-name"><col class="c-place"><col class="c-years"><col class="c-folders"><col class="c-series">
+          </colgroup>
+          <thead><tr>
+            <th data-key="alpha"   class="${cls('alpha')}">Name <span class="arrow">${arrow('alpha')}</span></th>
+            <th>Place</th>
+            <th data-key="span"    class="${cls('span')}">Years <span class="arrow">${arrow('span')}</span></th>
+            <th data-key="folders" class="${cls('folders')}">F <span class="arrow">${arrow('folders')}</span></th>
+            <th>S</th>
+          </tr></thead>
+          <tbody>
+            ${rows.map(u => {
+              const isOff  = u.__off;
+              const trCls  = isOff ? 'dw-row-off' : '';
+              const placeTxt = isOff
+                ? (u.__place && u.__place !== '(no place)' && u.__place !== 'Not Listed'
+                    ? `${_esc(u.__place)} — not on map` : 'not on map')
+                : _esc(u.__place);
+              const placeCls = 'dw-place' + (!isOff && multiById[u.u] > 1 ? ' multi' : '');
+              const yrs = _dwYearRun(u);
+              const seriesCls = 's-' + (u.s || '').toLowerCase();
+              return `
+                <tr class="${trCls}">
+                  <td class="dw-name" title="${_esc(u.n || '')} — click to highlight on the map" data-unit="${_esc(u.u || '')}" data-name="${_esc(u.n || '')}">${_esc(u.n || '')} <button type="button" class="pd-details" data-unit="${_esc(u.u || '')}">Details</button></td>
+                  <td class="${placeCls}" title="${_esc(u.__place || '')}${!isOff && multiById[u.u] > 1 ? ' (person appears at other places too)' : ''}">${placeTxt}</td>
+                  <td class="dw-years">${_esc(yrs)}</td>
+                  <td class="dw-folder" title="${(u.f || 0)} folders${/^I{1,3}\//.test(u.u || '') ? ' · ' + _esc(u.u) : ''}">${(u.f || 0)}</td>
+                  <td><span class="dw-series ${seriesCls}">${_esc(u.s || '')}</span></td>
+                </tr>`;
+            }).join('')}
+          </tbody>
+        </table>
+      </div>
+    `;
+    // Sort header + close wiring (matches renderDrawer).
+    el.querySelectorAll('thead th[data-key]').forEach(th => {
+      th.addEventListener('click', () => {
+        const k = th.dataset.key;
+        if (state.sortKey === k) state.sortDir = (state.sortDir === 'asc' ? 'desc' : 'asc');
+        else { state.sortKey = k; state.sortDir = (k === 'folders' ? 'desc' : 'asc'); }
+        renderGroupDrawer(group, el, state);
+      });
+    });
+    el.querySelector('.dw-close')?.addEventListener('click', () => closeDrawer(el));
+    _refreshHighlightedNames();
+  }
+
+  function _dwSortRows(rows, key, dir) {
+    const d = dir === 'desc' ? -1 : 1;
+    const spanLen = (u) => (u.y1 == null || u.y2 == null) ? -1 : (u.y2 - u.y1);
+    const cmp = {
+      alpha:   (a, b) => (a.n || '').localeCompare(b.n || '') * d,
+      folders: (a, b) => ((a.f || 0) - (b.f || 0)) * d,
+      span:    (a, b) => (spanLen(a) - spanLen(b)) * d,
+    }[key] || (() => 0);
+    return rows.slice().sort(cmp);
+  }
+  function _dwYearRun(u) {
+    if (u.y1 == null && u.y2 == null) return 'n.d.';
+    if (u.y1 === u.y2 || u.y2 == null) return String(u.y1);
+    if (u.y1 == null) return String(u.y2);
+    return `${u.y1}–${u.y2}`;
+  }
+  function _dwSpan(p) {
+    if (p.earliest_year == null && p.latest_year == null) return 'n.d.';
+    if (p.earliest_year === p.latest_year || p.latest_year == null) return String(p.earliest_year);
+    if (p.earliest_year == null) return String(p.latest_year);
+    return `${p.earliest_year} – ${p.latest_year}`;
+  }
+  // Filter-aware span (part-49): recomputes earliest/latest from a
+  // matched-unit subset. Returns "n.d." when no unit carries a year.
+  function _dwSpanFromUnits(units) {
+    let lo = null, hi = null;
+    for (const u of units) {
+      if (u.y1 != null) lo = (lo == null) ? u.y1 : Math.min(lo, u.y1);
+      if (u.y2 != null) hi = (hi == null) ? u.y2 : Math.max(hi, u.y2);
+    }
+    if (lo == null && hi == null) return 'n.d.';
+    if (lo === hi || hi == null)  return String(lo);
+    if (lo == null)               return String(hi);
+    return `${lo} – ${hi}`;
+  }
+  // Per-series breakdown line (part-49). Renders "I 599 · II 69 · III 48".
+  // Under an active series selection, shows only the selected series
+  // (recounted from the matched-unit set so the counts agree with the
+  // header nCorresp). place.series_counts is baked on every place and
+  // used as the unfiltered source of truth.
+  function _perSeriesLineHtml(place, matchedUnits, active) {
+    const base = place.series_counts || {};
+    let counts;
+    if (active) {
+      // Recount from the matched-unit set so the numbers agree with the
+      // nCorresp header above. Under an active series selection, series
+      // whose checkbox is off will naturally have zero count here and
+      // will not render below (filter on parts.length).
+      counts = { I: 0, II: 0, III: 0 };
+      for (const u of matchedUnits) {
+        if (u.s in counts) counts[u.s]++;
+      }
+    } else {
+      counts = { I: base.I || 0, II: base.II || 0, III: base.III || 0 };
+    }
+    const parts = SERIES_ALL.filter(s => counts[s] > 0).map(s =>
+      `<span class="ps-cell s-${s.toLowerCase()}">${counts[s].toLocaleString()}&nbsp;${s}</span>`
+    );
+    if (!parts.length) return '';
+    return `<div class="dw-series-line" title="Per-series breakdown">${parts.join(' · ')}</div>`;
+  }
+  function _dwCountry(place) {
+    const counts = {};
+    for (const u of (place.units || [])) {
+      const c = (u.c || '').trim();
+      if (c) counts[c] = (counts[c] || 0) + 1;
+    }
+    let best = '', bestN = 0;
+    for (const c in counts) if (counts[c] > bestN) { best = c; bestN = counts[c]; }
+    return best;
+  }
+
+  function renderDrawer(place, el, state) {
+    // Straight render of every row. Chose straight render over
+    // virtualisation because 722 rows (NY, the worst case) at ~13
+    // DOM nodes per row is ~9 400 nodes per drawer - the browser
+    // handles that in a single frame and scrolling stays at 60 fps
+    // in practice. Virtualisation would add complexity (scroll
+    // listener, spacer div, transform math, sort-invalidation of
+    // the window) with no observable benefit here. If a place ever
+    // grows past ~5 000 correspondents this decision should be
+    // revisited.
+    // Filter-aware (part-49): the drawer now respects the active filter
+    // state for both the row list AND the header stats, so it agrees
+    // with the tooltip. When no filters are active, the filtered set
+    // equals place.units and the totals equal the pre-filter values.
+    const active = filtersActive();
+    const allUnits = place.units || [];
+    const matchedUnits = active ? allUnits.filter(unitMatches) : allUnits;
+    const rows = _dwSortRows(matchedUnits, state.sortKey, state.sortDir);
+    const total = rows.length;
+    const arrow = k => state.sortKey === k ? (state.sortDir === 'asc' ? '▲' : '▼') : '';
+    const cls   = k => state.sortKey === k ? 'sort-active' : '';
+    const subtitle = [place.state, _dwCountry(place)].filter(Boolean).join(' · ');
+    const nMulti = matchedUnits.filter(u => window._unitAtMulti?.has(u.u)).length;
+    // Header stats derived from the matched set — mirrors tooltip logic.
+    const nCorresp = active ? matchedUnits.length : place.n_correspondents;
+    const nFolders = active ? matchedUnits.reduce((a,u) => a + (u.f || 0), 0) : place.n_folders;
+    const spanText = active
+      ? _dwSpanFromUnits(matchedUnits)
+      : _dwSpan(place);
+    // Per-series line (part-49). Under an active series selection, show
+    // only the selected series' counts; otherwise show the full breakdown.
+    const seriesLineHtml = _perSeriesLineHtml(place, matchedUnits, active);
+    const filterNoteHtml = active && matchedUnits.length !== allUnits.length
+      ? `<div class="dw-filter-note" title="Filtered by the active series toggle / filters">${matchedUnits.length.toLocaleString()} of ${allUnits.length.toLocaleString()} rows match the active filters</div>`
+      : '';
+
+    el.innerHTML = `
+      <div class="dw-header">
+        <div class="title-block">
+          <div class="place">${_esc(place.label)}</div>
+          <div class="subtitle">${_esc(subtitle)}</div>
+          <div class="stats">
+            <span><span class="n">${nCorresp.toLocaleString()}</span><span class="k">correspondents</span></span>
+            <span><span class="n">${nFolders.toLocaleString()}</span><span class="k">folders</span></span>
+            <span><span class="n">${_esc(spanText)}</span><span class="k">span</span></span>
+          </div>
+          ${seriesLineHtml}
+          ${filterNoteHtml}
+        </div>
+        <button class="dw-close" title="Close drawer" aria-label="Close drawer">×</button>
+      </div>
+      <div class="dw-table-wrap">
+        <table class="dw-table">
+          <colgroup>
+            <col class="c-name"><col class="c-years"><col class="c-folders"><col class="c-series"><col class="c-trace">
+          </colgroup>
+          <thead><tr>
+            <th data-key="alpha"   class="${cls('alpha')}">Name <span class="arrow">${arrow('alpha')}</span></th>
+            <th data-key="span"    class="${cls('span')}">Years <span class="arrow">${arrow('span')}</span></th>
+            <th data-key="folders" class="${cls('folders')}">Folders <span class="arrow">${arrow('folders')}</span></th>
+            <th>Series</th>
+            <th class="trace-cell" title="Trace trajectory (multi-location only)">→</th>
+          </tr></thead>
+          <tbody>
+            ${rows.map(u => {
+              const multi = window._unitAtMulti && window._unitAtMulti.has(u.u);
+              const nPlaces = window._unitPlaceCount ? window._unitPlaceCount[u.u] : 0;
+              const hasLoc14 = trajectoryByUnit.has(u.u);
+              const traceTitle = multi
+                ? (hasLoc14
+                    ? `Trace dated chronology across ${nPlaces} places`
+                    : `Trace ${nPlaces} assigned places (no dated chronology)`)
+                : 'Single-location correspondent';
+              return `
+                <tr>
+                  <td class="dw-name" title="${_esc(u.n || '')} — click to highlight on the map" data-unit="${_esc(u.u || '')}" data-name="${_esc(u.n || '')}">${_esc(u.n || '')} <button type="button" class="pd-details" data-unit="${_esc(u.u || '')}">Details</button></td>
+                  <td class="dw-years">${_esc(_dwYearRun(u))}</td>
+                  <td class="dw-folder" title="${(u.f || 0)} · ${_esc(u.u)}">${(u.f || 0)}<span class="code">${_esc(u.u)}</span></td>
+                  <td><span class="dw-series s-${(u.s || '').toLowerCase()}">${_esc(u.s || '')}</span></td>
+                  <td class="trace-cell">
+                    ${multi
+                      ? `<button class="dw-trace-btn" data-unit="${_esc(u.u)}" data-name="${_esc(u.n || '')}" title="${_esc(traceTitle)}" aria-label="${_esc(traceTitle)}">
+                           <svg viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                             <circle cx="3" cy="3" r="1.6"/>
+                             <circle cx="13" cy="13" r="1.6"/>
+                             <path d="M4.5 4.5 Q 8 8 11.5 11.5"/>
+                           </svg>
+                         </button>`
+                      : `<span class="dw-trace-btn stub" title="Single-location correspondent"></span>`}
+                  </td>
+                </tr>`;
+            }).join('')}
+          </tbody>
+        </table>
+      </div>
+      <div class="dw-footer">
+        <span class="range">${total.toLocaleString()} correspondents · ${nMulti} multi-location</span>
+      </div>
+    `;
+    el.querySelectorAll('thead th[data-key]').forEach(th => {
+      th.addEventListener('click', () => {
+        const k = th.dataset.key;
+        if (state.sortKey === k) state.sortDir = (state.sortDir === 'asc' ? 'desc' : 'asc');
+        else { state.sortKey = k; state.sortDir = (k === 'folders' ? 'desc' : 'asc'); }
+        renderDrawer(place, el, state);
+      });
+    });
+    el.querySelector('.dw-close')?.addEventListener('click', () => closeDrawer(el));
+    // Trace button click: toggle trace for that unit. Handled by event
+    // delegation on the tbody so re-renders (from sort) don't need
+    // to re-attach listeners per row.
+    el.querySelector('tbody')?.addEventListener('click', (ev) => {
+      const btn = ev.target.closest('.dw-trace-btn[data-unit]');
+      if (!btn) return;
+      showTrace(btn.dataset.unit, btn.dataset.name);
+    });
+    _refreshTraceButtonStates();
+    _refreshHighlightedNames();
+  }
+
+  leafletMap.on('mousemove', e => {
+    if (pinnedPlace) return;   // hover suppressed while pinned
+    const cx = e.containerPoint.x, cy = e.containerPoint.y;
+    const picked = deckInstance.pickObject({x: cx, y: cy, radius: 6});
+    if (picked?.object) {
+      const html = tooltipHtmlFor(picked.object, false);
+      // Null return means "no matching units under active filter" — a
+      // 0-radius dot is unpickable so this branch is unreachable in
+      // practice; guard defensively (part-52).
+      if (html == null) { scheduleHide(); return; }
+      cancelHide();
+      showTooltip(e.originalEvent.pageX, e.originalEvent.pageY, html);
+    } else {
+      scheduleHide();
+    }
+  });
+  leafletMap.on('mouseout', () => { if (!pinnedPlace) scheduleHide(); });
+  leafletMap.on('click', e => {
+    const picked = deckInstance.pickObject({x: e.containerPoint.x, y: e.containerPoint.y, radius: 6});
+    if (picked?.object) {
+      // Click a marker (even one already pinned to something else)
+      // pins the newly clicked place.
+      pinAt(picked.object, e.originalEvent.pageX, e.originalEvent.pageY);
+    } else if (pinnedPlace) {
+      // Empty-map click while pinned dismisses. If not pinned, empty
+      // clicks stay no-ops (as before) so the map is not chatty.
+      unpinAndHide();
+    }
+  });
+
+  // syncDeck comes from the module bundle. It runs the same layersFn as
+  // the ctor above and applies viewState from leafletToDeckViewState.
+  // Callers (reapplyFilters, etc.) invoke syncDeck() after mutating
+  // currentFilteredPlaces - the closure in layersFn rebuilds the
+  // ScatterplotLayer fresh with the current places + zoom.
+  const syncDeck = _deckBundle.syncDeck;
+  syncDeck();
+
+  // ── Recompute + repaint under new filter state
+  function reapplyFilters() {
+    currentFilteredPlaces = computeFilteredPlaces();
+    syncDeck();
+    updateStats();
+    updateFilterSummary();
+    // Re-render open drawers so their row list and header stats stay in
+    // sync with the active filter set (part-49). Also re-render the
+    // pinned tooltip if one is open, so its per-series line and counts
+    // update immediately. When the pinned place has no matches under
+    // the new filter, tooltipHtmlFor returns null (part-52) — unpin and
+    // hide so an excluded unit's name never leaks into the card.
+    openDrawersList.forEach(d => {
+      if (d.group)      renderGroupDrawer(d.group, d.el, d.state);
+      else if (d.place) renderDrawer(d.place, d.el, d.state);
+    });
+    if (pinnedPlace) {
+      const html = tooltipHtmlFor(pinnedPlace, true);
+      if (html == null) unpinAndHide();
+      else              tooltipEl.innerHTML = html;
+    }
+    // Restore the name-highlight visual on the freshly-rendered rows
+    // (part-54). Re-rendering rebuilds the HTML so the class is lost.
+    _refreshHighlightedNames();
+  }
+
+  function updateStats() {
+    const visiblePlaces = currentFilteredPlaces.filter(p => p.n_corresp_v > 0).length;
+    const totalCorresp = currentFilteredPlaces.reduce((a,p) => a + p.n_corresp_v, 0);
+    const totalFolders = currentFilteredPlaces.reduce((a,p) => a + p.n_folders_v, 0);
+    const stat = document.getElementById('stats');
+    if (filtersActive()) {
+      stat.innerHTML =
+        `<b>Filters active</b> · ${visiblePlaces} of ${places.length} places · ` +
+        `${totalCorresp.toLocaleString()} correspondents (of ${BASE_TOTAL_CORRESP.toLocaleString()}) · ` +
+        `${totalFolders.toLocaleString()} folders (of ${BASE_TOTAL_FOLDERS.toLocaleString()})`;
+    } else {
+      stat.innerHTML =
+        `${s.distinct_places} places · ${s.total_correspondents_placed.toLocaleString()} correspondents placed · ` +
+        `${s.multi_location_correspondents} at 2+ locations · ${s.excluded_records} not on the map (no place found)`;
+    }
+  }
+
+  function updateFilterSummary() {
+    const el = document.getElementById('filter-summary');
+    if (!el) return;
+    // Compact per-dim readout — only constrained dims contribute a factor
+    // (part-55). Combined with the match count from the current filtered
+    // places, this reads out as e.g. "3 of 50 countries × 3 of 19 clusters
+    // → 1 correspondent" so the researcher can see WHERE the narrowing
+    // came from without opening any menu.
+    const factors = [];
+    const notes   = [];
+    const seriesN = filterState.series.size;
+    if (seriesN !== DIM_TOTALS.series) {
+      factors.push(seriesN === 0
+        ? `<b>0 of ${DIM_TOTALS.series} series</b>`
+        : `<b>${seriesN} of ${DIM_TOTALS.series} series</b> (${SERIES_ALL.filter(x => filterState.series.has(x)).join(', ')})`);
+    }
+    const hopkinsN = filterState.hopkins.size;
+    if (hopkinsN !== DIM_TOTALS.hopkins) {
+      const labels = HOPKINS_ALL.filter(x => filterState.hopkins.has(x)).map(v =>
+        v === 'Yes' ? 'Phipps cohort' : 'Not in cohort'
+      );
+      factors.push(hopkinsN === 0
+        ? `<b>0 of ${DIM_TOTALS.hopkins} Phipps</b>`
+        : `<b>${hopkinsN} of ${DIM_TOTALS.hopkins} Phipps</b> (${labels.join(', ')})`);
+    }
+    const countryN = filterState.countries.size;
+    if (countryN !== DIM_TOTALS.countries) {
+      factors.push(`<b>${countryN} of ${DIM_TOTALS.countries} countries</b>`);
+    }
+    const clusterN = filterState.clusters.size;
+    if (clusterN !== DIM_TOTALS.clusters) {
+      factors.push(`<b>${clusterN} of ${DIM_TOTALS.clusters} clusters</b>`);
+      // The "No cluster tag" row is a heavy silent hitter (85 % of the
+      // corpus). Call it out in the summary whenever it is off.
+      if (!filterState.clusters.has(NO_CLUSTER_KEY)) {
+        notes.push(`<span style="color:#8F001A">&#9888; “No cluster tag” off — removes ${_NC.toLocaleString()} records (${_NCpct}% of corpus)</span>`);
+      }
+    }
+    if (factors.length === 0) {
+      el.innerHTML = '(no filters active)';
+      return;
+    }
+    const totalCorresp = currentFilteredPlaces.reduce((a,p) => a + p.n_corresp_v, 0);
+    const rhs = totalCorresp.toLocaleString() + ' correspondent' + (totalCorresp === 1 ? '' : 's');
+    const arrow = ' &nbsp;<span style="color:#666">&rarr;</span>&nbsp; ';
+    const factorLine = factors.join(' &nbsp;<span style="color:#999">&times;</span>&nbsp; ') + arrow +
+      `<span style="color:${totalCorresp === 0 ? '#8F001A' : '#002D72'};font-weight:600">${rhs}</span>`;
+    const notesLine = notes.length ? `<div class="filter-summary-note" style="margin-top:4px;font-size:10px">${notes.join(' · ')}</div>` : '';
+    el.innerHTML = `<div>${factorLine}</div>${notesLine}`;
+  }
+
+  // Per-value place-appearance counts. Series + Phipps stay on this
+  // basis (sums to every place-appearance across each). Country + cluster switched to
+  // distinct-v5-record basis at part-53 so the panel figure matches
+  // the drawer opener's total (including the 389 records with no
+  // geocoded place — see V5_GROUP_INDEX below). The APPEARANCE_COUNTS
+  // country + cluster maps are retained for use in per-place recounts
+  // where a place-appearance basis is still meaningful.
+  const APPEARANCE_COUNTS = (() => {
+    const out = {
+      series:    { I: 0, II: 0, III: 0 },
+      hopkins:   { Yes: 0, __not_cohort__: 0 },
+      countries: {},
+      clusters:  { [NO_CLUSTER_KEY]: 0 },
+    };
+    for (const p of places) for (const u of (p.units || [])) {
+      if (u.s in out.series) out.series[u.s]++;
+      const hk = (u.h === 'Yes') ? 'Yes' : '__not_cohort__';
+      out.hopkins[hk]++;
+      if (u.c) out.countries[u.c] = (out.countries[u.c] || 0) + 1;
+      const cls = u.cl || [];
+      if (cls.length === 0) out.clusters[NO_CLUSTER_KEY]++;
+      else for (const c of cls) out.clusters[c] = (out.clusters[c] || 0) + 1;
+    }
+    return out;
+  })();
+
+  // Distinct-mapped counterparts for the dual-figure badges in the
+  // redesigned panel (part-58). Series and Phipps rows show both the
+  // appearance count AND the distinct-people count where they differ.
+  // Also compute v5-distinct for Phipps so the "Yes" row can surface
+  // the 12 cohort records whose city is unmappable.
+  const SERIES_DIST_MAPPED  = { I: 0, II: 0, III: 0 };
+  const HOPKINS_DIST_MAPPED = { Yes: 0, __not_cohort__: 0 };
+  (() => {
+    const seenSeries  = { I: new Set(), II: new Set(), III: new Set() };
+    const seenHopkins = { Yes: new Set(), __not_cohort__: new Set() };
+    for (const p of places) for (const u of (p.units || [])) {
+      if (u.s in seenSeries)  seenSeries[u.s].add(u.u);
+      const hk = (u.h === 'Yes') ? 'Yes' : '__not_cohort__';
+      seenHopkins[hk].add(u.u);
+    }
+    for (const s in seenSeries)  SERIES_DIST_MAPPED[s]  = seenSeries[s].size;
+    for (const k in seenHopkins) HOPKINS_DIST_MAPPED[k] = seenHopkins[k].size;
+  })();
+  const HOPKINS_V5_DISTINCT = { Yes: 0, __not_cohort__: 0 };
+  for (const r of v5) {
+    const hk = r.__phipps ? 'Yes' : '__not_cohort__';     // PART 204: Phipps follows the person
+    HOPKINS_V5_DISTINCT[hk]++;
+  }
+
+  // Distinct-v5-record group index (part-53). Reads the full v5 corpus
+  // — including the 389 records whose city is "Not Listed" or blank
+  // and therefore never made it into places[].units[]. Cluster keys are
+  // those left by the aliases applied above (PART 159, the dashboard's
+  // rule; before, every key was lowercased and hyphen→underscore),
+  // deduped within a single record.
+  const V5_GROUP_INDEX = (() => {
+    const mappedUnits = new Set();
+    for (const p of places) for (const u of (p.units || [])) mappedUnits.add(u.u);
+    const clusters  = {};   // key -> { all: [v5rec…], mapped: n, unmapped: n }
+    const countries = {};   // same shape
+    const noClusterBucket = { all: [], mapped: 0, unmapped: 0 };
+    for (const r of v5.concat(OFFMAP_PEOPLE)) {           // PART 204: and the cluster members with no place of their own
+      const isMapped = mappedUnits.has(r.unit);
+      const country = r.country || '';
+      if (country) {
+        if (!countries[country]) countries[country] = { all: [], mapped: 0, unmapped: 0 };
+        countries[country].all.push(r);
+        if (isMapped) countries[country].mapped++; else countries[country].unmapped++;
+      }
+      const rawTags = (r.tags && r.tags.clusters) || [];
+      const canon = new Set(rawTags);
+      if (canon.size === 0) {
+        noClusterBucket.all.push(r);
+        if (isMapped) noClusterBucket.mapped++; else noClusterBucket.unmapped++;
+      } else {
+        for (const c of canon) {
+          if (!clusters[c]) clusters[c] = { all: [], mapped: 0, unmapped: 0 };
+          clusters[c].all.push(r);
+          if (isMapped) clusters[c].mapped++; else clusters[c].unmapped++;
+        }
+      }
+    }
+    clusters[NO_CLUSTER_KEY] = noClusterBucket;
+    return { clusters, countries, mappedUnits };
+  })();
+  window._v5GroupIndex = V5_GROUP_INDEX;   // exposed for diagnostics
+  window._v5ByUnit     = V5_BY_UNIT;
+
+  // Cluster display-name mapping (part-51). Applied at render only; the
+  // underlying tags.clusters strings on v5 records are untouched.
+  // JHU stays uppercase (Johns Hopkins University); APA stays uppercase
+  // (American Psychiatric Association); pre-1900 keeps a hyphen and a
+  // lowercase 'pre'. Every other cluster is title-cased word-by-word.
+  const CLUSTER_LABELS = {
+    progressive_reform:        'Progressive Reform',
+    canadian_branch:           'Canadian Connections',
+    refugee_scholars:          'Immigrant & Refugee Scholars',
+    mental_hygiene_movement:   'Mental Hygiene Movement',
+    jhu_contemporaries:        'JHU Contemporaries',
+    medical_luminaries:        'Medical Luminaries',
+    problematic_figures:       'Problematic Figures',
+    psychologists:             'Psychologists',
+    apa_presidents:            'APA Presidents',
+    jhu_founding_generation:   'JHU Founding Generation',
+    scientific_luminaries:     'Scientific Luminaries',
+    worcester_era:             'Worcester Era',
+    'women-pioneers':          'Women Pioneers',      // PART 159 — keys as in the data now
+    cultural_figures:          'Cultural Figures',
+    'JHU-pre-1900':            'JHU pre-1900',
+    politicians:               'Politicians',
+    legal_scholars_judges:     'Legal Scholars / Judges',
+    new_york_years:            'New York Years',
+    nobel_laureates:           'Nobel Laureates',
+    psychical_research:        'Psychical Research',    // PART 185
+    g2_lineage:                '2nd Generation Lineage', // PART 189
+    heterodox_movements:       'Heterodox Movements',   // PART 185
+    pre_hopkins:               'Pre-Hopkins Staff & Trainees', // PART 256
+    [NO_CLUSTER_KEY]:          'No cluster tag',
+  };
+  function prettyCluster(key) {
+    if (key in CLUSTER_LABELS) return CLUSTER_LABELS[key];
+    // PART 159 — an alias key left on a record (people_only: a Series II row tagged
+    // progressive-reform) is a tag, not the cluster: shown as written, never as its label.
+    if (CLUSTER_ALIASES[key]) return key;
+    // Fallback (should not fire for canonical keys, but guards against
+    // future additions): title-case each token; JHU / APA stay caps.
+    // PART 159 — keys keep their hyphens and case now; for display only,
+    // read them as before (lowercase, hyphen→underscore), so labels match.
+    return key.replace(/-/g, '_').toLowerCase().split('_').map(w =>
+      ['jhu','apa','who','wwi','wwii','us','uk','usa','nyc'].includes(w)
+        ? w.toUpperCase()
+        : w.charAt(0).toUpperCase() + w.slice(1)
+    ).join(' ');
+  }
+
+  // ── Build the filter UI (Variant C wire-in, part-58)
+  const fp = document.getElementById('filters');
+
+  // Inline SVG chevron (rotated -90° when the section is closed).
+  const CHEVRON_SVG = `<svg class="chevron" viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M3 4l3 3 3-3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
+
+  // Badge renderers — dual figures where the bases differ; single number
+  // where they agree. Preserves the gold ·N off-map suffix.
+  function _seriesBadge(s) {
+    const pa = APPEARANCE_COUNTS.series[s] || 0;
+    const d  = SERIES_DIST_MAPPED[s] || 0;
+    if (pa === d) return `<span class="badge">${pa.toLocaleString()}</span>`;
+    return `<span class="badge">${pa.toLocaleString()}<span class="people"> · ${d.toLocaleString()}</span></span>`;
+  }
+  function _phippsBadge(key) {
+    const pa = APPEARANCE_COUNTS.hopkins[key] || 0;
+    const d  = HOPKINS_DIST_MAPPED[key] || 0;
+    const v5N = HOPKINS_V5_DISTINCT[key] || 0;
+    const offCohort = v5N - d;
+    if (key === 'Yes' && offCohort > 0) {
+      return `<span class="badge">${pa.toLocaleString()}<span class="people"> · ${d.toLocaleString()}</span><span class="off"> ·${offCohort}</span></span>`;
+    }
+    if (pa === d) return `<span class="badge">${pa.toLocaleString()}</span>`;
+    return `<span class="badge">${pa.toLocaleString()}<span class="people"> · ${d.toLocaleString()}</span></span>`;
+  }
+  function _distinctBadge(total, off) {
+    let s = `${total.toLocaleString()}`;
+    if (off) s += `<span class="off"> ·${off}</span>`;
+    return `<span class="badge">${s}</span>`;
+  }
+
+  // Info-btn factory. Popover text passes through with only its own <b> intact.
+  function _infoButton(id, aria, html) {
+    return `<button type="button" class="info-btn" aria-label="${_esc(aria)}" aria-expanded="false" aria-controls="pop-${id}">i</button>
+      <div class="info-popover" id="pop-${id}" hidden role="tooltip">${html}</div>`;
+  }
+
+  const _NC = V5_GROUP_INDEX.clusters[NO_CLUSTER_KEY]?.all.length || 0;
+  const _NCpct = Math.round(_NC / v5.length * 100);                 // PART 204: of the records the page holds (was 4,965 fixed)
+  // PART 204 — the info pop-ups' figures, live (they were fixed numbers)
+  const _apprI = (APPEARANCE_COUNTS.series.I || 0).toLocaleString(), _distI = (SERIES_DIST_MAPPED.I || 0).toLocaleString();
+  const _phippsOff = Math.max(0, (HOPKINS_V5_DISTINCT.Yes || 0) - (HOPKINS_DIST_MAPPED.Yes || 0));
+  const _unmapped = v5.filter(r => !V5_GROUP_INDEX.mappedUnits.has(r.unit)).length;
+
+  const _seriesInfo = `Series counts show <b>place-appearances · distinct people</b> where they differ. A correspondent placed at three cities contributes three to the appearance count. Series I diverges most (${_apprI} appearances from ${_distI} people); II and III have no cross-place duplication.`;
+  const _phippsInfo = `“Phipps cohort” is the researcher's cohort roster; “Not in cohort” is everyone else. Not being on the roster is <b>not evidence</b> that someone did not train at the Phipps. Phipps follows the person: a correspondent whose records include a roster entry counts. The gold <span style="color:#7A5A14">·${_phippsOff}</span> on the “Phipps cohort” row counts ${_phippsOff} roster members whose city cannot be mapped (they never enter the appearance count).`;
+  const _countryInfo = `Country counts are <b>correspondents, each counted once</b>, including the ${_unmapped.toLocaleString()} with no place on the map. The gold <span style="color:#7A5A14">·N</span> after a country's count is the not-on-map subset — click <b>view list ›</b> to see them.`;
+  const _clusterInfo = `Cluster counts are <b>people</b>, each counted once; the individuals in institutions and co-named correspondents in a cluster who have no place of their own are counted and listed as not on the map. The clusters are the dashboard's. The gold <span style="color:#7A5A14">·N</span> is the not-on-map subset. “No cluster tag” is called out on its own row because unchecking it removes ${_NCpct}% of the corpus.`;
+
+  fp.innerHTML = `
+    <div class="panel-head">
+      <span class="panel-title">Filters</span>
+      <button type="button" class="panel-reset" id="f-reset" title="Restore every dimension to all-on">Reset</button>
+    </div>
+    <div class="cross-dim">Selections across dimensions <b>narrow</b> — a record must match every constrained dimension.</div>
+
+    <div class="section" data-section="series" data-open="true">
+      <div class="section-head">
+        <button type="button" class="section-toggle" aria-expanded="true">${CHEVRON_SVG}<span class="section-title">Series</span></button>
+        ${_infoButton('series', 'About Series counts', _seriesInfo)}
+      </div>
+      <div class="section-body" id="f-series">
+        ${SERIES_ALL.map(s => `
+          <div class="row s-${s.toLowerCase()}">
+            <input type="checkbox" data-dim="series" value="${s}" aria-label="Series ${s}" checked>
+            <span class="pip"></span>
+            <span class="lbl">Series ${s}</span>
+            ${_seriesBadge(s)}
+          </div>`).join('')}
+      </div>
+    </div>
+
+    <div class="section" data-section="phipps" data-open="true">
+      <div class="section-head">
+        <button type="button" class="section-toggle" aria-expanded="true">${CHEVRON_SVG}<span class="section-title">Phipps cohort</span></button>
+        ${_infoButton('phipps', 'About Phipps cohort counts', _phippsInfo)}
+      </div>
+      <div class="section-body" id="f-hopkins">
+        ${[
+          { value: 'Yes',            label: 'Phipps cohort' },
+          { value: '__not_cohort__', label: 'Not in cohort' },
+        ].map(r => `
+          <div class="row">
+            <input type="checkbox" data-dim="hopkins" value="${r.value}" aria-label="${_esc(r.label)}" checked>
+            <span class="lbl">${_esc(r.label)}</span>
+            ${_phippsBadge(r.value)}
+          </div>`).join('')}
+      </div>
+    </div>
+
+    <div class="section" data-section="countries" data-open="true">
+      <div class="section-head">
+        <button type="button" class="section-toggle" aria-expanded="true">${CHEVRON_SVG}<span class="section-title">Country</span></button>
+        ${_infoButton('countries', 'About Country counts', _countryInfo)}
+        <span class="section-actions">
+          <button type="button" class="mini-btn" data-bulk="all"   data-dim="countries">all</button>
+          <button type="button" class="mini-btn" data-bulk="clear" data-dim="countries">clear</button>
+        </span>
+      </div>
+      <div class="section-body">
+        <div class="listbox" id="f-countries">
+          ${ALL_COUNTRIES.map(x => {
+            const g = V5_GROUP_INDEX.countries[x] || { all: [], unmapped: 0 };
+            return `<div class="row" data-dim="countries" data-val="${_esc(x)}">
+              <input type="checkbox" data-dim="countries" value="${_esc(x)}" checked title="Toggle ${_esc(x)}">
+              <span class="lbl" title="${_esc(x === 'Not Listed' ? 'No country recorded' : x)}${g.unmapped ? ` — ${g.unmapped} not on the map` : ''}">${_esc(x === 'Not Listed' ? 'No country recorded' : x)}</span>
+              ${_distinctBadge(g.all.length, g.unmapped)}
+              <button type="button" class="view-list" data-open="country" data-key="${_esc(x)}" title="View every correspondent ${x === 'Not Listed' ? 'with no country recorded' : 'in ' + _esc(x)}" aria-label="View list: ${x === 'Not Listed' ? 'no country recorded' : _esc(x)}">view list &rsaquo;</button>
+            </div>`;
+          }).join('')}
+        </div>
+      </div>
+    </div>
+
+    <div class="section" data-section="clusters" data-open="true">
+      <div class="section-head">
+        <button type="button" class="section-toggle" aria-expanded="true">${CHEVRON_SVG}<span class="section-title">Cluster</span></button>
+        ${_infoButton('clusters', 'About Cluster counts', _clusterInfo)}
+        <span class="section-actions">
+          <button type="button" class="mini-btn" data-bulk="all"   data-dim="clusters">all</button>
+          <button type="button" class="mini-btn" data-bulk="clear" data-dim="clusters">clear</button>
+        </span>
+      </div>
+      <div class="section-body">
+        <div class="listbox" id="f-clusters">
+          ${ALL_CLUSTERS.filter(x => x !== NO_CLUSTER_KEY).map(x => {
+            const g = V5_GROUP_INDEX.clusters[x] || { all: [], unmapped: 0 };
+            const label = prettyCluster(x);
+            return `<div class="row" data-dim="clusters" data-val="${_esc(x)}">
+              <input type="checkbox" data-dim="clusters" value="${_esc(x)}" checked title="Toggle ${_esc(label)}">
+              <span class="lbl" title="${_esc(label)}${g.unmapped ? ` — ${g.unmapped} not on the map` : ''}">${_esc(label)}</span>
+              ${_distinctBadge(g.all.length, g.unmapped)}
+              <button type="button" class="view-list" data-open="cluster" data-key="${_esc(x)}" title="View every ${_esc(label)} correspondent" aria-label="View list: ${_esc(label)}">view list &rsaquo;</button>
+            </div>`;
+          }).join('')}
+        </div>
+        <div class="row-warning-heavy" data-dim="clusters" data-val="${NO_CLUSTER_KEY}">
+          <input type="checkbox" data-dim="clusters" value="${NO_CLUSTER_KEY}" checked title="Toggle No cluster tag — unchecking removes ${_NC.toLocaleString()} records (${_NCpct}% of corpus)">
+          <span class="warn-icon">&#9888;</span>
+          <span class="warn-text"><b>No cluster tag</b> — ${_NC.toLocaleString()} records (${_NCpct}%). Unchecking removes ${_NCpct}% of the corpus regardless of every other selection.</span>
+          <span class="badge">${_NC.toLocaleString()}</span>
+          <button type="button" class="view-list" data-open="cluster" data-key="${NO_CLUSTER_KEY}" title="View every untagged correspondent" aria-label="View list: no cluster tag">view list &rsaquo;</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="filter-summary" id="filter-summary">(no filters active)</div>
+  `;
+
+  // Checkbox handler: any dim, add on check, remove on uncheck.
+  fp.querySelectorAll('input[type="checkbox"]').forEach(cb => {
+    cb.addEventListener('change', () => {
+      const dim = cb.dataset.dim;
+      const val = cb.value;
+      const set = filterState[dim];
+      if (cb.checked) set.add(val); else set.delete(val);
+      reapplyFilters();
+    });
+  });
+  // Country + cluster listboxes carry input[type=checkbox][data-dim]
+  // — checkbox changes route through the shared handler above. The
+  // No-cluster-tag warning row's checkbox is a sibling of the listbox
+  // (not inside it) but also carries data-dim="clusters", so the same
+  // handler covers it.
+
+  // Select-all / clear-all for country + cluster. In the redesigned
+  // panel (part-58) these are .mini-btn inside .section-actions. Bulk
+  // clear on clusters must include the No-cluster-tag warning-row
+  // checkbox, which lives OUTSIDE the listbox as a sibling.
+  fp.querySelectorAll('.mini-btn[data-bulk]').forEach(btn => {
+    btn.addEventListener('click', ev => {
+      ev.preventDefault(); ev.stopPropagation();
+      const dim  = btn.dataset.dim;
+      const kind = btn.dataset.bulk;
+      const set  = filterState[dim];
+      set.clear();
+      // Sweep every checkbox in this dimension's section, including the
+      // warning row's checkbox for the cluster dim (data-dim="clusters"
+      // on both the listbox rows and the warning row).
+      const section = fp.querySelector(`.section[data-section="${dim}"]`);
+      section.querySelectorAll(`input[type=checkbox][data-dim="${dim}"]`).forEach(cb => {
+        cb.checked = (kind === 'all');
+        if (kind === 'all') set.add(cb.value);
+      });
+      reapplyFilters();
+    });
+  });
+
+  // "View list ›" openers for cluster + country rows. Event-delegated
+  // on #filters so late-added rows still work; the click never reaches
+  // the row's checkbox (the button is a sibling flex item, not a
+  // wrapping label).
+  fp.addEventListener('click', ev => {
+    const btn = ev.target.closest('.view-list[data-open]');
+    if (!btn) return;
+    ev.preventDefault(); ev.stopPropagation();
+    const kind = btn.dataset.open;   // 'cluster' | 'country'
+    const key  = btn.dataset.key;
+    openGroupDrawer(kind, key);
+  });
+
+  // Section chevron toggle + info-btn popover (part-58). One delegated
+  // click handler on #filters. Info button toggles its popover on
+  // click / tap (works on mouse, trackpad, touchscreen); a click
+  // anywhere else inside #filters closes any open popover. Section
+  // headers collapse the section, except when the click hits the
+  // section's own controls (info btn, mini-btn, or popover body).
+  fp.addEventListener('click', ev => {
+    // Info-btn toggle
+    const info = ev.target.closest('.info-btn');
+    if (info) {
+      ev.preventDefault(); ev.stopPropagation();
+      const popId = info.getAttribute('aria-controls');
+      const pop   = document.getElementById(popId);
+      const nowOpen = pop.hasAttribute('hidden');
+      // Close any other open popover
+      fp.querySelectorAll('.info-popover:not([hidden])').forEach(p => { if (p !== pop) p.hidden = true; });
+      fp.querySelectorAll('.info-btn.on').forEach(b => {
+        if (b !== info) { b.classList.remove('on'); b.setAttribute('aria-expanded','false'); }
+      });
+      if (nowOpen) { pop.hidden = false; info.classList.add('on'); info.setAttribute('aria-expanded','true'); }
+      else         { pop.hidden = true;  info.classList.remove('on'); info.setAttribute('aria-expanded','false'); }
+      return;
+    }
+    // Any other filter-panel click closes any open popover
+    if (!ev.target.closest('.info-popover')) {
+      fp.querySelectorAll('.info-popover:not([hidden])').forEach(p => p.hidden = true);
+      fp.querySelectorAll('.info-btn.on').forEach(b => { b.classList.remove('on'); b.setAttribute('aria-expanded','false'); });
+    }
+    // Section-head → toggle collapse. Ignore clicks on any control
+    // inside the header (info-btn, mini-btn, popover). Checkboxes are
+    // in the body, not the header, so no conflict.
+    const head = ev.target.closest('.section-head');
+    if (head
+        && !ev.target.closest('.mini-btn')
+        && !ev.target.closest('.info-btn')
+        && !ev.target.closest('.info-popover')) {
+      const sec = head.parentElement;
+      const open = sec.getAttribute('data-open') === 'true';
+      sec.setAttribute('data-open', open ? 'false' : 'true');
+      head.querySelector('.section-toggle')?.setAttribute('aria-expanded', open ? 'false' : 'true');   // J-9 (D5)
+    }
+  });
+  // Global outside-click closes any popover — a click on the map or a
+  // drawer, not inside #filters, dismisses.
+  document.addEventListener('click', ev => {
+    if (ev.target.closest('#filters')) return;
+    fp.querySelectorAll('.info-popover:not([hidden])').forEach(p => p.hidden = true);
+    fp.querySelectorAll('.info-btn.on').forEach(b => { b.classList.remove('on'); b.setAttribute('aria-expanded','false'); });
+  });
+
+  document.getElementById('f-reset').addEventListener('click', () => {
+    // One rule now (part-51): every dimension resets to all-on.
+    filterState.series.clear();    SERIES_ALL.forEach(x    => filterState.series.add(x));
+    filterState.hopkins.clear();   HOPKINS_ALL.forEach(x   => filterState.hopkins.add(x));
+    filterState.countries.clear(); ALL_COUNTRIES.forEach(x => filterState.countries.add(x));
+    filterState.clusters.clear();  ALL_CLUSTERS.forEach(x  => filterState.clusters.add(x));
+    fp.querySelectorAll('input[type="checkbox"]').forEach(cb => cb.checked = true);
+    reapplyFilters();
+  });
+
+  // Legend. Two encoded variables:
+  //   Size   = correspondents-at-place, binned to 8 sizes (scale C).
+  //   Colour = span in years (latest_year − earliest_year), 7 bands
+  //            (palette B) + a warm-neutral for no-year places.
+  // The multi-location outline is withdrawn (part-50). Multi-location
+  // fact now lives only in the drawer's trace column (per-row buttons)
+  // and in the drawer footer's "N multi-location" count.
+  const _SIZE_KEY_SWATCH_COLOR = `rgb(${SPAN_BAND_COLORS[3][0]},${SPAN_BAND_COLORS[3][1]},${SPAN_BAND_COLORS[3][2]})`;
+  // Task 14: the places drawn with the ghosted-only fill, counted from the data by the same rule as the map (fillFor):
+  // ghosted mentions and no primary one (91). The legend used to print the summary's hybrid_places, which counts places
+  // with both (58), a different set
+  const _GHOSTED_ONLY_PLACES = places.filter(p => p.multi_ghosted > 0 && p.multi_ghosted === p.n_correspondents).length;   // PART 298 (#35)
+  // Bin labels match the scale-C edges [1, 2, 3, 5, 10, 25, 50, 200]
+  // exactly. En-dash for ranges. "50–199" is the widest (6 chars);
+  // at font-size 9.5 in an 8-column grid of ~34 px each it fits
+  // without wrap.
+  const _SIZE_KEY_LABELS = ['1', '2', '3–4', '5–9', '10–24', '25–49', '50–199', '200+'];
+  // Bottom-baselined circles: viewBox 30x30, but each circle drawn at
+  // cy = 30 - r - 0.5 so its bottom edge sits at y=29.5 REGARDLESS of
+  // r. That makes the eight swatches share a baseline instead of
+  // being centred at different heights (the previous version had a
+  // 2.5-px circle floating in the top of its cell while the 12-px
+  // one filled it, so they looked like inconsistent offsets).
+  const _SIZE_KEY_SWATCHES = SCALE_C_RADII.map((r) => `
+      <svg width="30" height="30" viewBox="0 0 30 30" style="display:block;margin:0 auto">
+        <circle cx="15" cy="${(30 - r - 0.5).toFixed(2)}" r="${r}" fill="${_SIZE_KEY_SWATCH_COLOR}" fill-opacity="0.55"
+                stroke="rgba(0,0,0,0.75)" stroke-width="0.5"/>
+      </svg>`).join('');
+  const _SIZE_KEY_LABEL_ROW = _SIZE_KEY_LABELS.map(l =>
+      `<span style="text-align:center;white-space:nowrap;font-size:9.5px;color:#555">${l}</span>`).join('');
+  const _SPAN_LABELS = ['0–1','2–5','6–10','11–20','21–30','31–40','41+'];
+  const _SPAN_BAND_ROW  = SPAN_BAND_COLORS.map(c =>
+      `<span style="height:14px;background:rgb(${c[0]},${c[1]},${c[2]});border:1px solid rgba(0,0,0,0.08)"></span>`).join('');
+  const _SPAN_LABEL_ROW = _SPAN_LABELS.map(l =>
+      `<span style="text-align:center;white-space:nowrap;font-size:9.5px;color:#555">${l}</span>`).join('');
+  // Defensive wrap: any runtime error inside the template literal or
+  // its interpolations would leave the legend div empty and the map
+  // usable but unlabelled. Catch and render a fallback so at minimum
+  // something is always visible.
+  try {
+  document.getElementById('legend').innerHTML = `
+    <div style="display:flex;justify-content:space-between;align-items:center">
+      <h2 style="margin:0">Reading the dots</h2>
+      <button data-panel="legend-body" class="panel-toggle" title="Collapse/expand" aria-label="Collapse/expand" aria-expanded="true" style="background:transparent;border:1px solid #999;border-radius:2px;cursor:pointer;font-size:10px;padding:1px 6px;color:#333">−</button>
+    </div>
+    <div id="legend-body" style="margin-top:6px">
+
+    <h3 class="sub" style="margin-top:2px">Size — correspondents at place</h3>
+    <div style="display:grid;grid-template-columns:repeat(8, 1fr);gap:0;padding:4px 0 0;align-items:end">
+      ${_SIZE_KEY_SWATCHES}
+    </div>
+    <div style="display:grid;grid-template-columns:repeat(8, 1fr);gap:0;padding:2px 0 2px">
+      ${_SIZE_KEY_LABEL_ROW}
+    </div>
+    <div class="legend-note" style="margin-top:2px">
+      Swatches shown at zoom 6 (city-region). On the map, dots scale
+      with zoom — smaller at world zoom, larger when zoomed in.
+    </div>
+
+    <h3 class="sub">Colour — span in years</h3>
+    <div style="display:grid;grid-template-columns:repeat(7, 1fr);gap:0;margin:4px 0 0">
+      ${_SPAN_BAND_ROW}
+    </div>
+    <div style="display:grid;grid-template-columns:repeat(7, 1fr);gap:0;margin-top:3px">
+      ${_SPAN_LABEL_ROW}
+    </div>
+    <div class="swatch-row" style="margin-top:8px">
+      <span class="swatch swatch-square" style="background:rgb(${NO_YEAR_COLOR[0]},${NO_YEAR_COLOR[1]},${NO_YEAR_COLOR[2]})"></span>
+      <span>No readable folder year (${s.no_year_places} places)</span>
+    </div>
+
+    <!-- Multi-location outline swatch REMOVED PART 6.8 (2026-09-08).
+         The heavy near-black outline is withdrawn; multi-location fact
+         now lives only in the drawer trace column. -->
+    <h3 class="sub">Visitors only</h3>
+    <div class="swatch-row">
+      <svg width="22" height="22" viewBox="-11 -11 22 22" style="margin-right:8px">
+        <circle cx="0" cy="0" r="7" fill="${_SIZE_KEY_SWATCH_COLOR}" fill-opacity="0.22"
+                stroke="rgba(0,0,0,0.71)" stroke-width="0.5"/>
+      </svg>
+      <span>Faded fill: every correspondent placed here is a visitor, with their main place elsewhere. The span colour is shown at about 22% opacity. ${_GHOSTED_ONLY_PLACES.toLocaleString("en-US")} places.</span>
+    </div>
+
+    <h3 class="sub">Tracing a correspondent</h3>
+    <div class="legend-note">
+      Tracing a correspondent highlights every place they are associated with in cyan. A connecting line is drawn only where the order of their moves is documented (the researcher's dated list of locations) — <b><span id="trj-ordered">14</span> of <span id="trj-multi">356</span> multi-location correspondents</b>. The other <span id="trj-rest">342</span> show as dots alone; that means their places are known but the sequence is not.
+    </div>
+    <h3 class="sub">Country labels</h3>
+    <div class="legend-note">
+      The map keeps the sources' country labels even where they differ from modern borders: Twillingate under Newfoundland; Moscow, Leningrad (St. Petersburg) and Kharkov under U.S.S.R.
+    </div>
+    <h3 class="sub">Coverage</h3>
+    <div class="legend-note">
+      <b>A correspondent's folders are counted at each location the map places them.
+      The totals therefore exceed the ${(s.collection_folders || 0).toLocaleString("en-US")} folders in the three series.</b><br><br>
+      ${s.excluded_records} records are not on the map (no place found).
+      ${s.no_year_places} places have no readable folder year.
+      Three dates misprinted in the finding aid are corrected: I/2417 (1989 → 1897), I/4121 (1891–1993 → 1891–1901), I/4145 (2023 → 1923).
+      ${DEBUG ? `<br><br>Tail-only date parser; I/3688 folder is n.d.; II/520 F2-3 excluded (report content).
+      Rule 3 attribution: place membership = primary ∪ secondary_city ∪ alternate_locations ∪ loc14 segments.
+      Geocode lookup: exact-tuple first; unique-name rescue on (city, "", country) and (city, state, "")
+      when exactly one candidate exists; ambiguous cases left unresolved (12 city-names such as
+      Rochester, Portland, Springfield have multiple US-state candidates after the New York/New Jersey
+      spurious geocode row was removed on 2026-07-30).
+      Cluster keys follow the dashboard's aliases (data/cluster_key_aliases.json): keys split only by separator, case or plural are joined — Progressive Reform for people only, so the 25 Series II rows tagged progressive-reform stay out of it.` : ''}
+    </div>
+    </div><!-- /legend-body -->
+  `;
+    // PART 282 — the legend is written here, after the PART 276 fill above ran, so fill its trace counts again
+    { const set = (id, v) => { const e = document.getElementById(id); if (e) e.textContent = v.toLocaleString(); };
+      set("trj-ordered", trajectories.length); set("trj-multi", s.multi_location_correspondents);
+      set("trj-rest", s.multi_location_correspondents - trajectories.length); }
+  } catch (e) {
+    console.error('Legend render failed:', e);
+    document.getElementById('legend').innerHTML =
+      '<h2 style="margin:0">Reading the dots</h2>' +
+      '<div class="legend-note" style="color:#a83232">Legend render failed. See console for details.</div>';
+  }
+
+  // Panel-collapse wiring for both #filters and #legend. Uses the
+  // same "−" / "+" toggle pattern as the diffusion map's legend
+  // toggle: click the button, body hides/shows, glyph flips.
+  document.querySelectorAll('.panel-toggle').forEach(btn => {
+    btn.addEventListener('click', function () {
+      const body = document.getElementById(this.dataset.panel);
+      if (!body) return;
+      const collapsed = body.style.display === 'none';
+      body.style.display = collapsed ? '' : 'none';
+      this.textContent = collapsed ? '−' : '+';
+      this.setAttribute('aria-expanded', String(collapsed));
+    });
+  });
+
+  // J-9 (D2) — on a narrow screen (the page now has width=device-width) the filter sections and the
+  // legend start collapsed, so the map shows; each opens from its own button
+  if (window.matchMedia && matchMedia('(max-width: 600px)').matches) {
+    document.querySelectorAll('#filters .section').forEach(sec => {
+      sec.setAttribute('data-open', 'false');
+      sec.querySelector('.section-toggle')?.setAttribute('aria-expanded', 'false');
+    });
+    const lb = document.getElementById('legend-body'), lt = document.querySelector('#legend .panel-toggle');
+    if (lb && lt) { lb.style.display = 'none'; lt.textContent = '+'; lt.setAttribute('aria-expanded', 'false'); }
+  }
+
+  updateStats();
+  updateFilterSummary();
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,1204 @@
+{
+  "_meta": {
+    "purpose": "PART 204 (task 9) — one list of the records that are the same person, read at load by every tab (js/same_person.js, through js/app.js and map_census.html) and by the Python builders (scripts/v5_loader.py load_same_person). It replaces the five link lists: SERIES1_SAME_PERSON and KC_SAME_PERSON (js/series23_band.js), WALL_SAME_PERSON (js/charts.js), SAME_PERSON (scripts/build_roster_passports.py) and the superseded_by entries for KC_172 and EXT/1579 in data/v5_field_overrides.json, and the synthetic records' naming rule. No v5 file changes. v5's own links (the roster's v5_crosswalk and synthetic_unit_reference, the extended correspondents' match_unit_id and superseded_by) are folded into the same index at load.",
+    "survivor_rule": [
+      "A Series I unit, the person's own correspondence unit in the finding aid.",
+      "Between two Series I units: more folders; then the Wikipedia link and enrichment; then cluster tags; then the name as the person used it (right spelling, fuller name); then the earlier unit.",
+      "With no Series I unit: the synthetic record (the researcher's hand-made record), then the key contact, then the extended record, then the roster entry. B13 keeps the roster entry, as the review set out.",
+      "Between two key contacts: the right name, then more folders, then the earlier id."
+    ],
+    "what_merged_means": "The survivor stands for the person everywhere: one Individuals row (a synthetic survivor is shown by its first other record), one dot on the Correspondents chart (two Series I units: folders added, dates spanned), one passport with every stamp, one correspondent on the census map at all their records' places, one drawer. Phipps follows the person: any roster record makes the person Phipps. The other records are kept, read by the drawer.",
+    "fields": {
+      "survivor": "the record that stands for the person",
+      "also": "the records it absorbs",
+      "group": "the review's group (G1-G7 known pairs, B1-B13 candidates)",
+      "records": "id: name as the record gives it",
+      "basis": "the evidence",
+      "ruling": "the ruling that approved it"
+    },
+    "history": {
+      "2026-10-15_part204": "Created from the researcher's task 9 rulings: the 38 known joins (G1-G7) and the 37 strong candidates (B1-B13). P1-P9 held (held_for_check); Robert Gaupp ruled two men (kept_apart).",
+      "2026-10-16_part258_sanford": "PART 258: I/3393 and EXT/2238 joined (Edmund C. Sanford), the researcher's ruling."
+    }
+  },
+  "people": [
+    {
+      "survivor": "KC_157",
+      "also": [
+        "KC_216"
+      ],
+      "group": "G1",
+      "name": "Homer Folks",
+      "records": {
+        "KC_157": "Homer Folks",
+        "KC_216": "Homer Folks"
+      },
+      "basis": "Homer Folks: two key-contact records (II/367, II/488), one person; drawn once on the Correspondents chart since PART 105.",
+      "ruling": "PART 204 (2026-10-15), the researcher's task 9 ruling 5: merge all the known joins (docs/DUPLICATES_REVIEW_2026-10-15.html §2)"
+    },
+    {
+      "survivor": "KC_096",
+      "also": [
+        "KC_154"
+      ],
+      "group": "G1",
+      "name": "H. Edmund Bullis",
+      "records": {
+        "KC_096": "H. Edmund Bullis",
+        "KC_154": "H. Edmund Bullis"
+      },
+      "basis": "H. Edmund Bullis: KC_154 is the same name with the finding aid's subject (\"re research\"), II/217 and II/354.",
+      "ruling": "PART 204 (2026-10-15), the researcher's task 9 ruling 5: merge all the known joins (docs/DUPLICATES_REVIEW_2026-10-15.html §2)"
+    },
+    {
+      "survivor": "KC_130",
+      "also": [
+        "KC_010"
+      ],
+      "group": "G1",
+      "name": "Richmond P. Hobson",
+      "records": {
+        "KC_130": "Richmond P. Hobson",
+        "KC_010": "Richard P. Hobson"
+      },
+      "basis": "Richmond P. Hobson: KC_010 reads \"Richard P.\" (a misreading; js/charts.js 3.j-r5).",
+      "ruling": "PART 204 (2026-10-15), the researcher's task 9 ruling 5: merge all the known joins (docs/DUPLICATES_REVIEW_2026-10-15.html §2)"
+    },
+    {
+      "survivor": "I/1818",
+      "also": [
+        "KC_013"
+      ],
+      "group": "G2",
+      "name": "G. Carl Huber",
+      "records": {
+        "I/1818": "G. Carl Huber",
+        "KC_013": "G. Carl Huber"
+      },
+      "basis": "G. Carl Huber: the same full name in the key-contact record and the Series I record, checked by hand in PART 105.",
+      "ruling": "PART 204 (2026-10-15), the researcher's task 9 ruling 5: merge all the known joins (docs/DUPLICATES_REVIEW_2026-10-15.html §2)"
+    },
+    {
+      "survivor": "I/3701",
+      "also": [
+        "KC_014"
+      ],
+      "group": "G2",
+      "name": "Charles R. Stockard",
+      "records": {
+        "I/3701": "Charles R. Stockard",
+        "KC_014": "Charles R. Stockard"
+      },
+      "basis": "Charles R. Stockard: the same full name in the key-contact record and the Series I record, checked by hand in PART 105.",
+      "ruling": "PART 204 (2026-10-15), the researcher's task 9 ruling 5: merge all the known joins (docs/DUPLICATES_REVIEW_2026-10-15.html §2)"
+    },
+    {
+      "survivor": "I/4014",
+      "also": [
+        "KC_080"
+      ],
+      "group": "G2",
+      "name": "William Morton Wheeler",
+      "records": {
+        "I/4014": "William Morton Wheeler",
+        "KC_080": "William Morton Wheeler"
+      },
+      "basis": "William Morton Wheeler: the same full name in the key-contact record and the Series I record, checked by hand in PART 105.",
+      "ruling": "PART 204 (2026-10-15), the researcher's task 9 ruling 5: merge all the known joins (docs/DUPLICATES_REVIEW_2026-10-15.html §2)"
+    },
+    {
+      "survivor": "I/363",
+      "also": [
+        "KC_113"
+      ],
+      "group": "G2",
+      "name": "Franz Boas",
+      "records": {
+        "I/363": "Franz Boas",
+        "KC_113": "Franz Boas"
+      },
+      "basis": "Franz Boas: the same full name in the key-contact record and the Series I record, checked by hand in PART 105.",
+      "ruling": "PART 204 (2026-10-15), the researcher's task 9 ruling 5: merge all the known joins (docs/DUPLICATES_REVIEW_2026-10-15.html §2)"
+    },
+    {
+      "survivor": "I/197",
+      "also": [
+        "KC_137"
+      ],
+      "group": "G2",
+      "name": "George E. Barnett",
+      "records": {
+        "I/197": "George E. Barnett",
+        "KC_137": "George E. Barnett"
+      },
+      "basis": "George E. Barnett: the same full name in the key-contact record and the Series I record, checked by hand in PART 105.",
+      "ruling": "PART 204 (2026-10-15), the researcher's task 9 ruling 5: merge all the known joins (docs/DUPLICATES_REVIEW_2026-10-15.html §2)"
+    },
+    {
+      "survivor": "I/2970",
+      "also": [
+        "KC_143"
+      ],
+      "group": "G2",
+      "name": "Winfred Overholser",
+      "records": {
+        "I/2970": "Winfred Overholser",
+        "KC_143": "Winfred Overholser"
+      },
+      "basis": "Winfred Overholser: the same full name in the key-contact record and the Series I record, checked by hand in PART 105.",
+      "ruling": "PART 204 (2026-10-15), the researcher's task 9 ruling 5: merge all the known joins (docs/DUPLICATES_REVIEW_2026-10-15.html §2)"
+    },
+    {
+      "survivor": "I/913",
+      "also": [
+        "KC_145"
+      ],
+      "group": "G2",
+      "name": "Lydia Allen DeVilbiss",
+      "records": {
+        "I/913": "Lydia Allen DeVilbiss",
+        "KC_145": "Lydia Allen DeVilbiss"
+      },
+      "basis": "Lydia Allen DeVilbiss: the same full name in the key-contact record and the Series I record, checked by hand in PART 105.",
+      "ruling": "PART 204 (2026-10-15), the researcher's task 9 ruling 5: merge all the known joins (docs/DUPLICATES_REVIEW_2026-10-15.html §2)"
+    },
+    {
+      "survivor": "I/272",
+      "also": [
+        "KC_166"
+      ],
+      "group": "G2",
+      "name": "I. Madison Bentley",
+      "records": {
+        "I/272": "I. Madison Bentley",
+        "KC_166": "I. Madison Bentley"
+      },
+      "basis": "I. Madison Bentley: the same full name in the key-contact record and the Series I record, checked by hand in PART 105.",
+      "ruling": "PART 204 (2026-10-15), the researcher's task 9 ruling 5: merge all the known joins (docs/DUPLICATES_REVIEW_2026-10-15.html §2)"
+    },
+    {
+      "survivor": "I/1545",
+      "also": [
+        "KC_168"
+      ],
+      "group": "G2",
+      "name": "G.V. Hamilton",
+      "records": {
+        "I/1545": "G.V. Hamilton",
+        "KC_168": "G.V. Hamilton"
+      },
+      "basis": "G.V. Hamilton: the same full name in the key-contact record and the Series I record, checked by hand in PART 105.",
+      "ruling": "PART 204 (2026-10-15), the researcher's task 9 ruling 5: merge all the known joins (docs/DUPLICATES_REVIEW_2026-10-15.html §2)"
+    },
+    {
+      "survivor": "I/3375",
+      "also": [
+        "KC_198"
+      ],
+      "group": "G2",
+      "name": "William L. Russell",
+      "records": {
+        "I/3375": "William L. Russell",
+        "KC_198": "William L. Russell"
+      },
+      "basis": "William L. Russell: the same full name in the key-contact record and the Series I record, checked by hand in PART 105.",
+      "ruling": "PART 204 (2026-10-15), the researcher's task 9 ruling 5: merge all the known joins (docs/DUPLICATES_REVIEW_2026-10-15.html §2)"
+    },
+    {
+      "survivor": "I/2174",
+      "also": [
+        "KC_200"
+      ],
+      "group": "G2",
+      "name": "Paul O. Komora",
+      "records": {
+        "I/2174": "Paul O. Komora",
+        "KC_200": "Paul O. Komora"
+      },
+      "basis": "Paul O. Komora: the same full name in the key-contact record and the Series I record, checked by hand in PART 105.",
+      "ruling": "PART 204 (2026-10-15), the researcher's task 9 ruling 5: merge all the known joins (docs/DUPLICATES_REVIEW_2026-10-15.html §2)"
+    },
+    {
+      "survivor": "I/907",
+      "also": [
+        "KC_217"
+      ],
+      "group": "G2",
+      "name": "Raymond de Saussure",
+      "records": {
+        "I/907": "Raymond de Saussure",
+        "KC_217": "Raymond de Saussure"
+      },
+      "basis": "Raymond de Saussure: the same full name in the key-contact record and the Series I record, checked by hand in PART 105.",
+      "ruling": "PART 204 (2026-10-15), the researcher's task 9 ruling 5: merge all the known joins (docs/DUPLICATES_REVIEW_2026-10-15.html §2)"
+    },
+    {
+      "survivor": "I/1012",
+      "also": [
+        "KC_245"
+      ],
+      "group": "G2",
+      "name": "William Rush Dunton Jr.",
+      "records": {
+        "I/1012": "William Rush Dunton Jr.",
+        "KC_245": "William Rush Dunton Jr."
+      },
+      "basis": "William Rush Dunton Jr.: the same full name in the key-contact record and the Series I record, checked by hand in PART 105.",
+      "ruling": "PART 204 (2026-10-15), the researcher's task 9 ruling 5: merge all the known joins (docs/DUPLICATES_REVIEW_2026-10-15.html §2)"
+    },
+    {
+      "survivor": "I/245a",
+      "also": [
+        "KC_172"
+      ],
+      "group": "G2",
+      "name": "Charles E. Beevor",
+      "records": {
+        "I/245a": "Charles E. Beevor",
+        "KC_172": "Charles E. Beevor"
+      },
+      "basis": "Charles E. Beevor: the key contact is the Series I correspondent of the lettered sub-unit I/245a (PART 165, DRIFT_WATCH §D4; until PART 204 a superseded_by entry in data/v5_field_overrides.json).",
+      "ruling": "PART 204 (2026-10-15), the researcher's task 9 ruling 5: merge all the known joins (docs/DUPLICATES_REVIEW_2026-10-15.html §2)"
+    },
+    {
+      "survivor": "I/1257",
+      "also": [
+        "I/3591"
+      ],
+      "group": "G3",
+      "name": "Frank Fremont-Smith",
+      "records": {
+        "I/1257": "Frank Fremont-Smith",
+        "I/3591": "Frank Fremont Smith"
+      },
+      "basis": "Frank Fremont-Smith: the finding aid files his second unit as \"Smith, Frank Fremont, Cambridge, Massachusetts\" (1925) beside \"Fremont-Smith, Frank, Boston\" (1924). I/1257 carries the Wikipedia link and the clusters.",
+      "ruling": "PART 204 (2026-10-15), the researcher's task 9 ruling 5: merge all the known joins (docs/DUPLICATES_REVIEW_2026-10-15.html §2)"
+    },
+    {
+      "survivor": "I/2610",
+      "also": [
+        "I/3692",
+        "COHORT/00190"
+      ],
+      "group": "G3",
+      "name": "Vera G. Mather",
+      "records": {
+        "I/2610": "Vera G. Mather",
+        "I/3692": "Vera Mather Stevenson",
+        "COHORT/00190": "Vera Gertrude Mather (Eiden/Behrendt)"
+      },
+      "basis": "Vera Gertrude Mather: I/3692 is \"Stevenson, Vera Mather\" (New Haven, 1941-1942), her married name; the roster's 00190 \"Mather (Eiden/Behrendt)\" (the researcher's ruling, PART 199). I/2610 has more folders (2).",
+      "ruling": "PART 204 (2026-10-15), the researcher's task 9 ruling 5: merge all the known joins (docs/DUPLICATES_REVIEW_2026-10-15.html §2)"
+    },
+    {
+      "survivor": "I/4000",
+      "also": [
+        "COHORT/00302"
+      ],
+      "group": "G4",
+      "name": "F.I. Wertham",
+      "records": {
+        "I/4000": "F.I. Wertham",
+        "COHORT/00302": "Frederick Ignace Wertheimer (Wertham)"
+      },
+      "basis": "Fredric Wertham: the roster's \"Frederick Ignace Wertheimer (Wertham)\", the Series I \"F.I. Wertham\" (PART 142); the roster's matcher missed the unit.",
+      "ruling": "PART 204 (2026-10-15), the researcher's task 9 ruling 5: merge all the known joins (docs/DUPLICATES_REVIEW_2026-10-15.html §2)"
+    },
+    {
+      "survivor": "I/176",
+      "also": [
+        "COHORT/00012"
+      ],
+      "group": "G4",
+      "name": "Nicholas Ballich",
+      "records": {
+        "I/176": "Nicholas Ballich",
+        "COHORT/00012": "Nicholas L. Ballich Jr."
+      },
+      "basis": "Nicholas L. Ballich Jr.: the roster name has \"Jr.\", v5's does not (PART 143); the roster's matcher missed the unit.",
+      "ruling": "PART 204 (2026-10-15), the researcher's task 9 ruling 5: merge all the known joins (docs/DUPLICATES_REVIEW_2026-10-15.html §2)"
+    },
+    {
+      "survivor": "I/3860",
+      "also": [
+        "COHORT/00288"
+      ],
+      "group": "G4",
+      "name": "John D. Trawick",
+      "records": {
+        "I/3860": "John D. Trawick",
+        "COHORT/00288": "John D. Trawick Jr."
+      },
+      "basis": "John D. Trawick Jr. (PART 143); the roster's matcher missed the unit.",
+      "ruling": "PART 204 (2026-10-15), the researcher's task 9 ruling 5: merge all the known joins (docs/DUPLICATES_REVIEW_2026-10-15.html §2)"
+    },
+    {
+      "survivor": "I/2736",
+      "also": [
+        "COHORT/00200"
+      ],
+      "group": "G4",
+      "name": "James P. Molloy",
+      "records": {
+        "I/2736": "James P. Molloy",
+        "COHORT/00200": "James P. Molloy Jr."
+      },
+      "basis": "James P. Molloy Jr. (PART 143); the roster's matcher missed the unit.",
+      "ruling": "PART 204 (2026-10-15), the researcher's task 9 ruling 5: merge all the known joins (docs/DUPLICATES_REVIEW_2026-10-15.html §2)"
+    },
+    {
+      "survivor": "I/86",
+      "also": [
+        "COHORT/00006"
+      ],
+      "group": "G4",
+      "name": "Margaret Rioch Anthonisen",
+      "records": {
+        "I/86": "Margaret Rioch Anthonisen",
+        "COHORT/00006": "Margaret C. Anthonisen (Rioch)"
+      },
+      "basis": "Margaret C. Anthonisen (Rioch): \"Anthonisen, Margaret Rioch\" (PART 199); the roster's matcher missed the unit.",
+      "ruling": "PART 204 (2026-10-15), the researcher's task 9 ruling 5: merge all the known joins (docs/DUPLICATES_REVIEW_2026-10-15.html §2)"
+    },
+    {
+      "survivor": "I/817",
+      "also": [
+        "COHORT/00063"
+      ],
+      "group": "G4",
+      "name": "Mary McKinnis Cushing",
+      "records": {
+        "I/817": "Mary McKinnis Cushing",
+        "COHORT/00063": "Mary E. Cushing (McKinnis)"
+      },
+      "basis": "Mary E. Cushing (McKinnis): \"Cushing, Mary McKinnis\" (PART 199); the roster's matcher missed the unit.",
+      "ruling": "PART 204 (2026-10-15), the researcher's task 9 ruling 5: merge all the known joins (docs/DUPLICATES_REVIEW_2026-10-15.html §2)"
+    },
+    {
+      "survivor": "I/1263",
+      "also": [
+        "COHORT/00096"
+      ],
+      "group": "G4",
+      "name": "Ethel Friedman-Buchman",
+      "records": {
+        "I/1263": "Ethel Friedman-Buchman",
+        "COHORT/00096": "Ethel H. Friedman"
+      },
+      "basis": "Ethel H. Friedman (Buchman): \"Friedman-Buchman, Ethel\" (PART 199); the roster's matcher missed the unit.",
+      "ruling": "PART 204 (2026-10-15), the researcher's task 9 ruling 5: merge all the known joins (docs/DUPLICATES_REVIEW_2026-10-15.html §2)"
+    },
+    {
+      "survivor": "I/1378",
+      "also": [
+        "COHORT/00105"
+      ],
+      "group": "G4",
+      "name": "Cesarea Goduco",
+      "records": {
+        "I/1378": "Cesarea Goduco",
+        "COHORT/00105": "Cesarea Mendoza Goduco-Aguilar"
+      },
+      "basis": "Cesarea Mendoza Goduco-Aguilar: \"Goduco, Cesarea\" (PART 199); the roster's matcher missed the unit.",
+      "ruling": "PART 204 (2026-10-15), the researcher's task 9 ruling 5: merge all the known joins (docs/DUPLICATES_REVIEW_2026-10-15.html §2)"
+    },
+    {
+      "survivor": "I/1739",
+      "also": [
+        "COHORT/00128"
+      ],
+      "group": "G4",
+      "name": "W. Christie Hoffman",
+      "records": {
+        "I/1739": "W. Christie Hoffman",
+        "COHORT/00128": "Wilhelm Christie Hoffmann"
+      },
+      "basis": "Wilhelm Christie Hoffmann: \"Hoffman, W. Christie\" (PART 199); the roster's matcher missed the unit.",
+      "ruling": "PART 204 (2026-10-15), the researcher's task 9 ruling 5: merge all the known joins (docs/DUPLICATES_REVIEW_2026-10-15.html §2)"
+    },
+    {
+      "survivor": "I/2917",
+      "also": [
+        "COHORT/00208"
+      ],
+      "group": "G4",
+      "name": "Ornulv Odegard",
+      "records": {
+        "I/2917": "Ornulv Odegard",
+        "COHORT/00208": "Oernulv Oedegaard"
+      },
+      "basis": "Oernulv Oedegaard: \"Odegard, Ornulv\" (PART 199); the roster's matcher missed the unit.",
+      "ruling": "PART 204 (2026-10-15), the researcher's task 9 ruling 5: merge all the known joins (docs/DUPLICATES_REVIEW_2026-10-15.html §2)"
+    },
+    {
+      "survivor": "I/1191",
+      "also": [
+        "COHORT/00089"
+      ],
+      "group": "G4",
+      "name": "Henri Flournoy",
+      "records": {
+        "I/1191": "Henri Flournoy",
+        "COHORT/00089": "Henry Fleurnoy"
+      },
+      "basis": "Henry Fleurnoy: \"Flournoy, Henri\" (PART 199); the roster's matcher missed the unit.",
+      "ruling": "PART 204 (2026-10-15), the researcher's task 9 ruling 5: merge all the known joins (docs/DUPLICATES_REVIEW_2026-10-15.html §2)"
+    },
+    {
+      "survivor": "I/2680",
+      "also": [
+        "COHORT/00197"
+      ],
+      "group": "G4",
+      "name": "Edith S. Michael",
+      "records": {
+        "I/2680": "Edith S. Michael",
+        "COHORT/00197": "Edith S. Michael (Buyer)"
+      },
+      "basis": "Edith S. Michael (Buyer): \"Michael, Edith S.\", not I/574 \"Buyer, Mrs. Samuel\" (PART 199); the roster's matcher missed the unit.",
+      "ruling": "PART 204 (2026-10-15), the researcher's task 9 ruling 5: merge all the known joins (docs/DUPLICATES_REVIEW_2026-10-15.html §2)"
+    },
+    {
+      "survivor": "SYNTH/Greenacre",
+      "also": [
+        "COHORT/00108",
+        "EXT/0695"
+      ],
+      "group": "G5",
+      "name": "Phyllis Greenacre",
+      "records": {
+        "SYNTH/Greenacre": "Phyllis Greenacre",
+        "COHORT/00108": "Phyllis Greenacre",
+        "EXT/0695": "Phyllis Greenacre"
+      },
+      "basis": "Phyllis Greenacre: her passport is her hand-made synthetic record (the researcher's ruling, PART 198); EXT/0695 is her name in other people's folders (B12; the roster review, PART 198).",
+      "ruling": "PART 204 (2026-10-15), the researcher's task 9 ruling 5: merge all the known joins (docs/DUPLICATES_REVIEW_2026-10-15.html §2); PART 204 (2026-10-15), the researcher's task 9 ruling 6: link the strong candidates B1-B13 (docs/DUPLICATES_REVIEW_2026-10-15.html §3)"
+    },
+    {
+      "survivor": "SYNTH/Richter_co_archival",
+      "also": [
+        "COHORT/00233",
+        "EXT/0559"
+      ],
+      "group": "G5",
+      "name": "Curt Richter",
+      "records": {
+        "SYNTH/Richter_co_archival": "Curt Richter",
+        "COHORT/00233": "Curt P. Richter",
+        "EXT/0559": "Curt P Richter"
+      },
+      "basis": "Curt P. Richter: the synthetic record (PART 199); EXT/0559 is his name in other people's folders (B12).",
+      "ruling": "PART 204 (2026-10-15), the researcher's task 9 ruling 5: merge all the known joins (docs/DUPLICATES_REVIEW_2026-10-15.html §2); PART 204 (2026-10-15), the researcher's task 9 ruling 6: link the strong candidates B1-B13 (docs/DUPLICATES_REVIEW_2026-10-15.html §3)"
+    },
+    {
+      "survivor": "SYNTH/Muncie_co_archival",
+      "also": [
+        "COHORT/00202",
+        "EXT/0537"
+      ],
+      "group": "G5",
+      "name": "Wendell Muncie",
+      "records": {
+        "SYNTH/Muncie_co_archival": "Wendell Muncie",
+        "COHORT/00202": "Wendell Stanley Muncie",
+        "EXT/0537": "Wendell Muncie"
+      },
+      "basis": "Wendell Stanley Muncie: the synthetic record (PART 199); EXT/0537 is his name in other people's folders (B12).",
+      "ruling": "PART 204 (2026-10-15), the researcher's task 9 ruling 5: merge all the known joins (docs/DUPLICATES_REVIEW_2026-10-15.html §2); PART 204 (2026-10-15), the researcher's task 9 ruling 6: link the strong candidates B1-B13 (docs/DUPLICATES_REVIEW_2026-10-15.html §3)"
+    },
+    {
+      "survivor": "SYNTH/Beers_KC_028",
+      "also": [
+        "KC_028"
+      ],
+      "group": "G6",
+      "name": "Clifford W. Beers",
+      "records": {
+        "SYNTH/Beers_KC_028": "Clifford W. Beers",
+        "KC_028": "Clifford W. Beers"
+      },
+      "basis": "Clifford W. Beers: the synthetic row made for the key contact KC_028.",
+      "ruling": "PART 204 (2026-10-15), the researcher's task 9 ruling 5: merge all the known joins (docs/DUPLICATES_REVIEW_2026-10-15.html §2)"
+    },
+    {
+      "survivor": "SYNTH/Laughlin_KC_103",
+      "also": [
+        "KC_103"
+      ],
+      "group": "G6",
+      "name": "Harry H. Laughlin",
+      "records": {
+        "SYNTH/Laughlin_KC_103": "Harry H. Laughlin",
+        "KC_103": "Harry H. Laughlin"
+      },
+      "basis": "Harry H. Laughlin: the synthetic row made for the key contact KC_103.",
+      "ruling": "PART 204 (2026-10-15), the researcher's task 9 ruling 5: merge all the known joins (docs/DUPLICATES_REVIEW_2026-10-15.html §2)"
+    },
+    {
+      "survivor": "KC_064",
+      "also": [
+        "EXT/1579"
+      ],
+      "group": "G7",
+      "name": "O.H. Clarke?",
+      "records": {
+        "KC_064": "O.H. Clarke?",
+        "EXT/1579": "O.H. Clarke? (?)"
+      },
+      "basis": "EXT/1579 is the key contact KC_064 (PART 79; until PART 204 a superseded_by entry in data/v5_field_overrides.json).",
+      "ruling": "PART 204 (2026-10-15), the researcher's task 9 ruling 5: merge all the known joins (docs/DUPLICATES_REVIEW_2026-10-15.html §2)"
+    },
+    {
+      "survivor": "I/3833",
+      "also": [
+        "COHORT/00268"
+      ],
+      "group": "B1",
+      "name": "Mildred Squires Titley",
+      "records": {
+        "I/3833": "Mildred Squires Titley",
+        "COHORT/00268": "Mildred T. Squires"
+      },
+      "basis": "Mildred T. Squires: the finding aid files her under her married name, \"Titley, Mildred Squires, The Henry Phipps Psychiatric Clinic and New York Hospital Psychiatric Clinic\" (12 folders, 1927-1942); the roster's matcher missed her.",
+      "ruling": "PART 204 (2026-10-15), the researcher's task 9 ruling 6: link the strong candidates B1-B13 (docs/DUPLICATES_REVIEW_2026-10-15.html §3)"
+    },
+    {
+      "survivor": "KC_056",
+      "also": [
+        "COHORT/00290"
+      ],
+      "group": "B2",
+      "name": "Isadore Tuerk",
+      "records": {
+        "KC_056": "Isadore Tuerk",
+        "COHORT/00290": "Isadore Tuerke"
+      },
+      "basis": "Isadore Tuerk (the roster spells him \"Tuerke\"): the key contact, secretary of the Baltimore City Medical Society (II/113), later of Spring Grove State Hospital.",
+      "ruling": "PART 204 (2026-10-15), the researcher's task 9 ruling 6: link the strong candidates B1-B13 (docs/DUPLICATES_REVIEW_2026-10-15.html §3)"
+    },
+    {
+      "survivor": "I/4013",
+      "also": [
+        "I/1155"
+      ],
+      "group": "B3",
+      "name": "Theodora (Mrs. W.P. Finney) Wheeler",
+      "records": {
+        "I/4013": "Theodora (Mrs. W.P. Finney) Wheeler",
+        "I/1155": "Theodora Wheeler Finney"
+      },
+      "basis": "Theodora Wheeler: the heading reads \"Wheeler, Theodora (Mrs. W.P. Finney)\"; I/1155 is \"Finney, Theodora Wheeler\". I/4013 has more folders (3).",
+      "ruling": "PART 204 (2026-10-15), the researcher's task 9 ruling 6: link the strong candidates B1-B13 (docs/DUPLICATES_REVIEW_2026-10-15.html §3)"
+    },
+    {
+      "survivor": "I/4081",
+      "also": [
+        "I/705"
+      ],
+      "group": "B4",
+      "name": "Florence Clothier Wislocki",
+      "records": {
+        "I/4081": "Florence Clothier Wislocki",
+        "I/705": "Florence Clothier"
+      },
+      "basis": "Florence Clothier Wislocki: both headings name the New England Home for Little Wanderers, Boston (1936, 1937). I/4081 carries the clusters.",
+      "ruling": "PART 204 (2026-10-15), the researcher's task 9 ruling 6: link the strong candidates B1-B13 (docs/DUPLICATES_REVIEW_2026-10-15.html §3)"
+    },
+    {
+      "survivor": "I/1966",
+      "also": [
+        "I/1964"
+      ],
+      "group": "B5",
+      "name": "Harry C. Jones",
+      "records": {
+        "I/1966": "Harry C. Jones",
+        "I/1964": "H.C. Jones"
+      },
+      "basis": "Harry Clary Jones, the Johns Hopkins chemist: \"Jones, H.C., The Johns Hopkins University\" (1911). I/1966 carries the Wikipedia link.",
+      "ruling": "PART 204 (2026-10-15), the researcher's task 9 ruling 6: link the strong candidates B1-B13 (docs/DUPLICATES_REVIEW_2026-10-15.html §3)"
+    },
+    {
+      "survivor": "I/2254",
+      "also": [
+        "I/2309"
+      ],
+      "group": "B6",
+      "name": "Karl Langenbeck",
+      "records": {
+        "I/2254": "Karl Langenbeck",
+        "I/2309": "Karl Lengenbeck"
+      },
+      "basis": "Karl Langenbeck: both Washington, D.C., 1912; \"Lengenbeck\" is probably a misspelling.",
+      "ruling": "PART 204 (2026-10-15), the researcher's task 9 ruling 6: link the strong candidates B1-B13 (docs/DUPLICATES_REVIEW_2026-10-15.html §3)"
+    },
+    {
+      "survivor": "I/1750",
+      "also": [
+        "I/1515"
+      ],
+      "group": "B7",
+      "name": "Ward A. Holden",
+      "records": {
+        "I/1750": "Ward A. Holden",
+        "I/1515": "Ward A. Halden"
+      },
+      "basis": "Ward A. Holden: both New York; \"Halden\" is probably a misspelling.",
+      "ruling": "PART 204 (2026-10-15), the researcher's task 9 ruling 6: link the strong candidates B1-B13 (docs/DUPLICATES_REVIEW_2026-10-15.html §3)"
+    },
+    {
+      "survivor": "I/1613",
+      "also": [
+        "I/1612"
+      ],
+      "group": "B8",
+      "name": "Istar A. Haupt",
+      "records": {
+        "I/1613": "Istar A. Haupt",
+        "I/1612": "Istar Haupt"
+      },
+      "basis": "Istar A. Haupt: a rare name; Baltimore 1918-1919, then the New York State Psychiatric Institute (1942). I/1613 gives the fuller name.",
+      "ruling": "PART 204 (2026-10-15), the researcher's task 9 ruling 6: link the strong candidates B1-B13 (docs/DUPLICATES_REVIEW_2026-10-15.html §3)"
+    },
+    {
+      "survivor": "I/303",
+      "also": [
+        "KC_111"
+      ],
+      "group": "B9",
+      "name": "George Bijour",
+      "records": {
+        "I/303": "George Bijour",
+        "KC_111": "George Bijur"
+      },
+      "basis": "George Bijour: \"Director, Bureau of Economic Research, Newark\" (1934); the key contact \"George Bijur\", director of the First Choosing-a-Career Conference (II/245, 1934).",
+      "ruling": "PART 204 (2026-10-15), the researcher's task 9 ruling 6: link the strong candidates B1-B13 (docs/DUPLICATES_REVIEW_2026-10-15.html §3)"
+    },
+    {
+      "survivor": "KC_037",
+      "also": [
+        "EXT/1448"
+      ],
+      "group": "B10",
+      "name": "A.H. Pierce",
+      "records": {
+        "KC_037": "A.H. Pierce",
+        "EXT/1448": "A.H. Pierce"
+      },
+      "basis": "A.H. Pierce: the extended record is the key contact's own name in folders, mostly the key contact's own Series II/III folders, in the same years; the extended matcher missed it over punctuation. PART 288 (2026-10-23), the researcher's ruling on docs/DECISIONS_PLAIN.html, Q2: EXT/1448's two U.S. Veterans Bureau references (III/135 folders 3-4) are taken off it and given to Appleton H. Pierce (I/3088); the join keeps the Secretary's American Psychological Association and Psychological Review folders.",
+      "ruling": "PART 204 (2026-10-15), the researcher's task 9 ruling 6: link the strong candidates B1-B13 (docs/DUPLICATES_REVIEW_2026-10-15.html §3)"
+    },
+    {
+      "survivor": "KC_165",
+      "also": [
+        "EXT/1009"
+      ],
+      "group": "B10",
+      "name": "T.H. Weisenburg",
+      "records": {
+        "KC_165": "T.H. Weisenburg",
+        "EXT/1009": "T.H Weisenburg"
+      },
+      "basis": "T.H. Weisenburg: the extended record is the key contact's own name in folders, mostly the key contact's own Series II/III folders, in the same years; the extended matcher missed it over punctuation.",
+      "ruling": "PART 204 (2026-10-15), the researcher's task 9 ruling 6: link the strong candidates B1-B13 (docs/DUPLICATES_REVIEW_2026-10-15.html §3)"
+    },
+    {
+      "survivor": "KC_133",
+      "also": [
+        "EXT/1799"
+      ],
+      "group": "B10",
+      "name": "Albert Moll",
+      "records": {
+        "KC_133": "Albert Moll",
+        "EXT/1799": "Albert Moll"
+      },
+      "basis": "Albert Moll: the extended record is the key contact's own name in folders, mostly the key contact's own Series II/III folders, in the same years; the extended matcher missed it over punctuation.",
+      "ruling": "PART 204 (2026-10-15), the researcher's task 9 ruling 6: link the strong candidates B1-B13 (docs/DUPLICATES_REVIEW_2026-10-15.html §3)"
+    },
+    {
+      "survivor": "KC_271",
+      "also": [
+        "EXT/0791"
+      ],
+      "group": "B10",
+      "name": "Joseph H. Globus",
+      "records": {
+        "KC_271": "Joseph H. Globus",
+        "EXT/0791": "Joseph H Globus"
+      },
+      "basis": "Joseph H. Globus: the extended record is the key contact's own name in folders, mostly the key contact's own Series II/III folders, in the same years; the extended matcher missed it over punctuation.",
+      "ruling": "PART 204 (2026-10-15), the researcher's task 9 ruling 6: link the strong candidates B1-B13 (docs/DUPLICATES_REVIEW_2026-10-15.html §3)"
+    },
+    {
+      "survivor": "KC_233",
+      "also": [
+        "EXT/1104"
+      ],
+      "group": "B10",
+      "name": "Harry C. Burgan",
+      "records": {
+        "KC_233": "Harry C. Burgan",
+        "EXT/1104": "Harry C Burgan"
+      },
+      "basis": "Harry C. Burgan: the extended record is the key contact's own name in folders, mostly the key contact's own Series II/III folders, in the same years; the extended matcher missed it over punctuation.",
+      "ruling": "PART 204 (2026-10-15), the researcher's task 9 ruling 6: link the strong candidates B1-B13 (docs/DUPLICATES_REVIEW_2026-10-15.html §3)"
+    },
+    {
+      "survivor": "KC_248",
+      "also": [
+        "EXT/1056"
+      ],
+      "group": "B10",
+      "name": "Seth F.H. Howes",
+      "records": {
+        "KC_248": "Seth F.H. Howes",
+        "EXT/1056": "Seth F.H Howes"
+      },
+      "basis": "Seth F.H. Howes: the extended record is the key contact's own name in folders, mostly the key contact's own Series II/III folders, in the same years; the extended matcher missed it over punctuation.",
+      "ruling": "PART 204 (2026-10-15), the researcher's task 9 ruling 6: link the strong candidates B1-B13 (docs/DUPLICATES_REVIEW_2026-10-15.html §3)"
+    },
+    {
+      "survivor": "KC_050",
+      "also": [
+        "EXT/1515"
+      ],
+      "group": "B10",
+      "name": "Mrs. Edward Cornish",
+      "records": {
+        "KC_050": "Mrs. Edward Cornish",
+        "EXT/1515": "Mrs. Edward Cornish"
+      },
+      "basis": "Mrs. Edward Cornish: the extended record is the key contact's own name in folders, mostly the key contact's own Series II/III folders, in the same years; the extended matcher missed it over punctuation.",
+      "ruling": "PART 204 (2026-10-15), the researcher's task 9 ruling 6: link the strong candidates B1-B13 (docs/DUPLICATES_REVIEW_2026-10-15.html §3)"
+    },
+    {
+      "survivor": "KC_162",
+      "also": [
+        "EXT/1991"
+      ],
+      "group": "B10",
+      "name": "Robert Hoppock",
+      "records": {
+        "KC_162": "Robert Hoppock",
+        "EXT/1991": "Robert Hoppock"
+      },
+      "basis": "Robert Hoppock: the extended record is the key contact's own name in folders, mostly the key contact's own Series II/III folders, in the same years; the extended matcher missed it over punctuation.",
+      "ruling": "PART 204 (2026-10-15), the researcher's task 9 ruling 6: link the strong candidates B1-B13 (docs/DUPLICATES_REVIEW_2026-10-15.html §3)"
+    },
+    {
+      "survivor": "KC_227",
+      "also": [
+        "EXT/2234"
+      ],
+      "group": "B10",
+      "name": "Marcus Neustadter",
+      "records": {
+        "KC_227": "Marcus Neustadter",
+        "EXT/2234": "Marcus Neustadter"
+      },
+      "basis": "Marcus Neustadter: the extended record is the key contact's own name in folders, mostly the key contact's own Series II/III folders, in the same years; the extended matcher missed it over punctuation.",
+      "ruling": "PART 204 (2026-10-15), the researcher's task 9 ruling 6: link the strong candidates B1-B13 (docs/DUPLICATES_REVIEW_2026-10-15.html §3)"
+    },
+    {
+      "survivor": "KC_269",
+      "also": [
+        "EXT/2532"
+      ],
+      "group": "B10",
+      "name": "A.P.H.A. de Kleyn",
+      "records": {
+        "KC_269": "A.P.H.A. de Kleyn",
+        "EXT/2532": "A.P.H.A de Kleyn"
+      },
+      "basis": "A.P.H.A. de Kleyn: the extended record is the key contact's own name in folders, mostly the key contact's own Series II/III folders, in the same years; the extended matcher missed it over punctuation.",
+      "ruling": "PART 204 (2026-10-15), the researcher's task 9 ruling 6: link the strong candidates B1-B13 (docs/DUPLICATES_REVIEW_2026-10-15.html §3)"
+    },
+    {
+      "survivor": "KC_141",
+      "also": [
+        "EXT/1630"
+      ],
+      "group": "B10",
+      "name": "H. Wirt Steele",
+      "records": {
+        "KC_141": "H. Wirt Steele",
+        "EXT/1630": "H. Wirt Steele"
+      },
+      "basis": "H. Wirt Steele: the extended record is the key contact's own name in folders, mostly the key contact's own Series II/III folders, in the same years; the extended matcher missed it over punctuation.",
+      "ruling": "PART 204 (2026-10-15), the researcher's task 9 ruling 6: link the strong candidates B1-B13 (docs/DUPLICATES_REVIEW_2026-10-15.html §3)"
+    },
+    {
+      "survivor": "I/890",
+      "also": [
+        "EXT/0546"
+      ],
+      "group": "B11",
+      "name": "Leonora K. DeHoff",
+      "records": {
+        "I/890": "Leonora K. DeHoff",
+        "EXT/0546": "Leonora K De Hoff"
+      },
+      "basis": "Leonora K. DeHoff: the extended record is the same person named in other people's folders, as \"De Hoff\".",
+      "ruling": "PART 204 (2026-10-15), the researcher's task 9 ruling 6: link the strong candidates B1-B13 (docs/DUPLICATES_REVIEW_2026-10-15.html §3)"
+    },
+    {
+      "survivor": "I/2157",
+      "also": [
+        "EXT/1258"
+      ],
+      "group": "B11",
+      "name": "J.H. Mason Knox Jr.",
+      "records": {
+        "I/2157": "J.H. Mason Knox Jr.",
+        "EXT/1258": "J.H. Mason Knox Jr"
+      },
+      "basis": "J.H. Mason Knox Jr.: the extended record is the same person named in other people's folders.",
+      "ruling": "PART 204 (2026-10-15), the researcher's task 9 ruling 6: link the strong candidates B1-B13 (docs/DUPLICATES_REVIEW_2026-10-15.html §3)"
+    },
+    {
+      "survivor": "I/3771",
+      "also": [
+        "EXT/1353"
+      ],
+      "group": "B11",
+      "name": "E.W. Taylor",
+      "records": {
+        "I/3771": "E.W. Taylor",
+        "EXT/1353": "E.W. Taylor"
+      },
+      "basis": "E.W. Taylor: the extended record is the same person named in other people's folders.",
+      "ruling": "PART 204 (2026-10-15), the researcher's task 9 ruling 6: link the strong candidates B1-B13 (docs/DUPLICATES_REVIEW_2026-10-15.html §3)"
+    },
+    {
+      "survivor": "I/2397",
+      "also": [
+        "EXT/0391"
+      ],
+      "group": "B11",
+      "name": "Hans Loewenbach",
+      "records": {
+        "I/2397": "Hans Loewenbach",
+        "EXT/0391": "Hans Lowenbach"
+      },
+      "basis": "Hans Loewenbach: the extended record is the same person named in other people's folders, as \"Lowenbach\".",
+      "ruling": "PART 204 (2026-10-15), the researcher's task 9 ruling 6: link the strong candidates B1-B13 (docs/DUPLICATES_REVIEW_2026-10-15.html §3)"
+    },
+    {
+      "survivor": "I/3103",
+      "also": [
+        "EXT/0707"
+      ],
+      "group": "B11",
+      "name": "Felix Plaut",
+      "records": {
+        "I/3103": "Felix Plaut",
+        "EXT/0707": "Felix Plant"
+      },
+      "basis": "Felix Plaut: the extended record is the same person named in other people's folders, as \"Plant\", a misreading.",
+      "ruling": "PART 204 (2026-10-15), the researcher's task 9 ruling 6: link the strong candidates B1-B13 (docs/DUPLICATES_REVIEW_2026-10-15.html §3)"
+    },
+    {
+      "survivor": "I/2958",
+      "also": [
+        "EXT/0146"
+      ],
+      "group": "B11",
+      "name": "Leslie A. Osborn",
+      "records": {
+        "I/2958": "Leslie A. Osborn",
+        "EXT/0146": "Leslie A Osborne"
+      },
+      "basis": "Leslie A. Osborn: the extended record is the same person named in other people's folders, as \"Osborne\".",
+      "ruling": "PART 204 (2026-10-15), the researcher's task 9 ruling 6: link the strong candidates B1-B13 (docs/DUPLICATES_REVIEW_2026-10-15.html §3)"
+    },
+    {
+      "survivor": "I/2975",
+      "also": [
+        "EXT/1576"
+      ],
+      "group": "B11",
+      "name": "F.H. Packard",
+      "records": {
+        "I/2975": "F.H. Packard",
+        "EXT/1576": "F.H. Packard"
+      },
+      "basis": "F.H. Packard: the extended record is the same person named in other people's folders.",
+      "ruling": "PART 204 (2026-10-15), the researcher's task 9 ruling 6: link the strong candidates B1-B13 (docs/DUPLICATES_REVIEW_2026-10-15.html §3)"
+    },
+    {
+      "survivor": "I/1461",
+      "also": [
+        "EXT/1360"
+      ],
+      "group": "B11",
+      "name": "John M. Grimes",
+      "records": {
+        "I/1461": "John M. Grimes",
+        "EXT/1360": "John M. Grimes"
+      },
+      "basis": "John M. Grimes: the extended record is the same person named in other people's folders.",
+      "ruling": "PART 204 (2026-10-15), the researcher's task 9 ruling 6: link the strong candidates B1-B13 (docs/DUPLICATES_REVIEW_2026-10-15.html §3)"
+    },
+    {
+      "survivor": "I/2033",
+      "also": [
+        "EXT/0877"
+      ],
+      "group": "B11",
+      "name": "Hugh E. Keene",
+      "records": {
+        "I/2033": "Hugh E. Keene",
+        "EXT/0877": "Hugh E Kiene"
+      },
+      "basis": "Hugh E. Keene: the extended record is the same person named in other people's folders, as \"Kiene\".",
+      "ruling": "PART 204 (2026-10-15), the researcher's task 9 ruling 6: link the strong candidates B1-B13 (docs/DUPLICATES_REVIEW_2026-10-15.html §3)"
+    },
+    {
+      "survivor": "I/3306",
+      "also": [
+        "EXT/2242"
+      ],
+      "group": "B11",
+      "name": "John Rogers Jr.",
+      "records": {
+        "I/3306": "John Rogers Jr.",
+        "EXT/2242": "John Rogers Jr"
+      },
+      "basis": "John Rogers Jr.: the extended record is the same person named in other people's folders.",
+      "ruling": "PART 204 (2026-10-15), the researcher's task 9 ruling 6: link the strong candidates B1-B13 (docs/DUPLICATES_REVIEW_2026-10-15.html §3)"
+    },
+    {
+      "survivor": "COHORT/00099",
+      "also": [
+        "EXT/0152"
+      ],
+      "group": "B13",
+      "name": "William Horsley Gantt",
+      "records": {
+        "COHORT/00099": "William Horsley Gantt",
+        "EXT/0152": "William Horsley Gantt"
+      },
+      "basis": "William Horsley Gantt: the extended record is the roster-only person's name in other people's folders (listed in the roster review, PART 198). The roster entry survives, as the review's table set out: its passport is the fuller record.",
+      "ruling": "PART 204 (2026-10-15), the researcher's task 9 ruling 6: link the strong candidates B1-B13 (docs/DUPLICATES_REVIEW_2026-10-15.html §3)"
+    },
+    {
+      "survivor": "COHORT/00166",
+      "also": [
+        "EXT/0770"
+      ],
+      "group": "B13",
+      "name": "Dorothea Cross Leighton",
+      "records": {
+        "COHORT/00166": "Dorothea Cross Leighton",
+        "EXT/0770": "Dorothea Leighton"
+      },
+      "basis": "Dorothea Cross Leighton: the extended record is the roster-only person's name in other people's folders (listed in the roster review, PART 198). The roster entry survives, as the review's table set out: its passport is the fuller record.",
+      "ruling": "PART 204 (2026-10-15), the researcher's task 9 ruling 6: link the strong candidates B1-B13 (docs/DUPLICATES_REVIEW_2026-10-15.html §3)"
+    },
+    {
+      "survivor": "COHORT/00258",
+      "also": [
+        "EXT/0222"
+      ],
+      "group": "B13",
+      "name": "Robert Victor Seliger",
+      "records": {
+        "COHORT/00258": "Robert Victor Seliger",
+        "EXT/0222": "Robert V Seliger"
+      },
+      "basis": "Robert Victor Seliger: the extended record is the roster-only person's name in other people's folders (listed in the roster review, PART 198). The roster entry survives, as the review's table set out: its passport is the fuller record.",
+      "ruling": "PART 204 (2026-10-15), the researcher's task 9 ruling 6: link the strong candidates B1-B13 (docs/DUPLICATES_REVIEW_2026-10-15.html §3)"
+    },
+    {
+      "survivor": "COHORT/00234",
+      "also": [
+        "EXT/1524"
+      ],
+      "group": "B13",
+      "name": "Bernard S. Robbins",
+      "records": {
+        "COHORT/00234": "Bernard S. Robbins",
+        "EXT/1524": "Bernard S. Robbins"
+      },
+      "basis": "Bernard S. Robbins: the extended record is the roster-only person's name in other people's folders (listed in the roster review, PART 198). The roster entry survives, as the review's table set out: its passport is the fuller record.",
+      "ruling": "PART 204 (2026-10-15), the researcher's task 9 ruling 6: link the strong candidates B1-B13 (docs/DUPLICATES_REVIEW_2026-10-15.html §3)"
+    },
+    {
+      "survivor": "I/3393",
+      "also": [
+        "EXT/2238"
+      ],
+      "group": "B14",
+      "name": "Edmund C. Sanford",
+      "records": {
+        "I/3393": "Edmund C. Sanford",
+        "EXT/2238": "Professor Edmund C. Sanford"
+      },
+      "basis": "Edmund C. Sanford: the extended record is the same person named in Clark University's file (III/3, folder 14, 1910-1913) as \"Professor Edmund C. Sanford\"; his own unit is I/3393 (Clark University, Psychological Laboratory), and EXT/2237 \"Edmund C. Sanford\" (III/3, folder 8) is already joined to it.",
+      "ruling": "PART 258 (2026-10-16), the researcher's ruling on the Pre-Hopkins evidence review: join Edmund C. Sanford's two records through the same-person file"
+    },
+    {
+      "survivor": "I/2326",
+      "also": [
+        "I/2308"
+      ],
+      "group": "P8",
+      "name": "Harry B. Levey",
+      "records": {
+        "I/2326": "Harry B. Levey",
+        "I/2308": "Harry B. Leney"
+      },
+      "basis": "Harry B. Levey: the 1941 psychiatric directory's \"Levey, Harry Barney\" (Institute for Juvenile Research 1926-29; New Orleans Child Guidance Clinic 1929-32) covers both headings and years; \"Leney\" is a slip.",
+      "ruling": "PART 288 (2026-10-23), the researcher's ruling on docs/DECISIONS_PLAIN.html, Q1: join all five pairs (docs/archive/REVIEW_2026-10-18.html, part D)"
+    },
+    {
+      "survivor": "I/770",
+      "also": [
+        "I/3957"
+      ],
+      "group": "P3",
+      "name": "Mildred Warden Couch",
+      "records": {
+        "I/770": "Mildred Warden Couch",
+        "I/3957": "Mildred Warden"
+      },
+      "basis": "Mildred Warden Couch: Mildred Warden (Minneapolis, 1919-1927) and Mildred Warden Couch (Cromwell Hall, Connecticut, 1933): her maiden and married names.",
+      "ruling": "PART 288 (2026-10-23), the researcher's ruling on docs/DECISIONS_PLAIN.html, Q1: join all five pairs (docs/archive/REVIEW_2026-10-18.html, part D)"
+    },
+    {
+      "survivor": "I/1601",
+      "also": [
+        "I/1602"
+      ],
+      "group": "P1",
+      "name": "Samuel W. Hartwell",
+      "records": {
+        "I/1601": "Samuel W. Hartwell",
+        "I/1602": "S. Willard Hartwell"
+      },
+      "basis": "Samuel W. Hartwell: Samuel W. Hartwell (Hoboken, 1923) and S. Willard Hartwell (New Sharon, Iowa, 1925); the finding aid's own 1930s folders call him Samuel W. Hartwell.",
+      "ruling": "PART 288 (2026-10-23), the researcher's ruling on docs/DECISIONS_PLAIN.html, Q1: join all five pairs (docs/archive/REVIEW_2026-10-18.html, part D)"
+    },
+    {
+      "survivor": "I/584",
+      "also": [
+        "I/1813"
+      ],
+      "group": "P4",
+      "name": "Helen Hubbert Caldwell",
+      "records": {
+        "I/584": "Helen Hubbert Caldwell",
+        "I/1813": "Helen B. Hubbert"
+      },
+      "basis": "Helen Hubbert Caldwell: Helen B. Hubbert (Johns Hopkins, psychology, 1913-1917) and Helen Hubbert Caldwell (Wisconsin, from 1919; \"Caldwell, Helen H.\" in the Coghill folder): maiden and married names.",
+      "ruling": "PART 288 (2026-10-23), the researcher's ruling on docs/DECISIONS_PLAIN.html, Q1: join all five pairs (docs/archive/REVIEW_2026-10-18.html, part D)"
+    },
+    {
+      "survivor": "I/3470",
+      "also": [
+        "I/3476"
+      ],
+      "group": "P7",
+      "name": "Adrian Scolten",
+      "records": {
+        "I/3470": "Adrian Scolten",
+        "I/3476": "Adrian Scotten"
+      },
+      "basis": "Adrian Scolten: Adrian Scolten (St. Louis and Portland, Maine, 1930-1935) and Adrian Scotten (Madison, Wisconsin, 1928); the spelling is not settled, so the earlier unit, I/3470, stands.",
+      "ruling": "PART 288 (2026-10-23), the researcher's ruling on docs/DECISIONS_PLAIN.html, Q1: join all five pairs (docs/archive/REVIEW_2026-10-18.html, part D)"
+    },
+    {
+      "survivor": "I/249",
+      "also": [
+        "I/212"
+      ],
+      "group": "P6",
+      "name": "Katharine Barton Belches",
+      "records": {
+        "I/249": "Katharine Barton (Mrs. Edward) Belches",
+        "I/212": "Katharine K. Barton"
+      },
+      "basis": "Katharine Barton Belches: Katharine K. Barton (Johns Hopkins Hospital, an undated letter) and Katharine Barton (Mrs. Edward) Belches (Great Barrington, Massachusetts, 1932), her maiden and married names; one folder each, so the fuller name stands. The review could not tell (the undated letter would date it); joined by the researcher's ruling.",
+      "ruling": "PART 298 (2026-10-24), the researcher's ruling on docs/DECISIONS_PLAIN.html: join items 11-14 (docs/archive/REVIEW_2026-10-18.html, part D, which could not tell)"
+    },
+    {
+      "survivor": "I/844",
+      "also": [
+        "I/1664"
+      ],
+      "group": "P5",
+      "name": "Isabel Davenport",
+      "records": {
+        "I/844": "Isabel Davenport",
+        "I/1664": "Isabel Davenport Henning"
+      },
+      "basis": "Isabel Davenport: Isabel Davenport (Kankakee and Peoria, Illinois, 1896-1917, four folders) and Isabel Davenport Henning (Chicago, 1908-1915, one folder); the unit with more folders stands. The review could not tell (the folder dates overlap, and a 1917 Davenport folder follows the Henning one); joined by the researcher's ruling.",
+      "ruling": "PART 298 (2026-10-24), the researcher's ruling on docs/DECISIONS_PLAIN.html: join items 11-14 (docs/archive/REVIEW_2026-10-18.html, part D, which could not tell)"
+    },
+    {
+      "survivor": "EXT/2589",
+      "also": [
+        "EXT/0827"
+      ],
+      "group": "P9",
+      "name": "William S. Carter",
+      "records": {
+        "EXT/2589": "William S. Carter",
+        "EXT/0827": "W.S Carter"
+      },
+      "basis": "William S. Carter: W.S. Carter (named among the enclosures of Hans W. Maier's folder, 1928-1931) and William S. Carter (the Rockefeller Foundation's file, 1924-1925 and 1930-1940); the fuller name stands. The review leaned to the same man but could not tell (the 1933 letter \"from W.S. Carter\" in Maier's folder would settle it); joined by the researcher's ruling.",
+      "ruling": "PART 298 (2026-10-24), the researcher's ruling on docs/DECISIONS_PLAIN.html: join items 11-14 (docs/archive/REVIEW_2026-10-18.html, part D, which could not tell)"
+    },
+    {
+      "survivor": "EXT/2440",
+      "also": [
+        "EXT/0306"
+      ],
+      "group": "P9",
+      "name": "Edward P. Davis",
+      "records": {
+        "EXT/2440": "Edward P. Davis",
+        "EXT/0306": "E.P Davis"
+      },
+      "basis": "Edward P. Davis: E.P. Davis (named with Henry H. Donaldson among the enclosures of Theodore Diller's letters, 1894-1896) and Edward P. Davis (President, Volunteer Medical Service Corps, the Surgeon General's file, 1919); the fuller name stands. The review could not tell (23 years apart; Diller's first folder would settle it); joined by the researcher's ruling.",
+      "ruling": "PART 298 (2026-10-24), the researcher's ruling on docs/DECISIONS_PLAIN.html: join items 11-14 (docs/archive/REVIEW_2026-10-18.html, part D, which could not tell)"
+    }
+  ],
+  "kept_apart": [
+    {
+      "records": [
+        "KC_037",
+        "I/3088"
+      ],
+      "note": "Not linked to Appleton H. Pierce (Series I, I/3088). The initials and dates fit, but the finding aid does not show whether they are the same person, so the two are kept apart.",
+      "ruling": "PART 105"
+    },
+    {
+      "records": [
+        "I/1318",
+        "I/1319"
+      ],
+      "note": "Robert Gaupp of Munich (I/1318) and the Robert Gaupp of Chicago, 1939 (I/1319) are different men; I/1319's Wikipedia link (the Tübingen psychiatrist, 1870-1953) is removed.",
+      "ruling": "PART 204 (2026-10-15), the researcher's task 9 ruling 7"
+    }
+  ],
+  "held_for_check": [
+    {
+      "id": "P9",
+      "records": [
+        "EXT/0995",
+        "KC_133"
+      ],
+      "note": "A.A Moll / Albert Moll."
+    },
+    {
+      "id": "P10",
+      "records": [
+        "EXT/0450",
+        "EXT/2327"
+      ],
+      "note": "Charles B Davenport (EXT/0450: I/1380, II/225, II/231, II/233, II/249, II/389) / Professor Charles B. Davenport (EXT/2327: six references, all III/72): two co-named records, neither joined nor held until now; added for a ruling (PART 288, list 1 #18)."
+    }
+  ]
+}
