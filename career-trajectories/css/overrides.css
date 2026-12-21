@@ -1,0 +1,365 @@
+/* overrides.css: project overrides of kit rules. The kit itself is not changed.
+   1. Highlighted timeline row on Career Paths (kit map.css .census-drawer .dw-name-highlighted): the cyan
+      highlight follows the path colour, now oxblood (Alex, 2026-10-15). Background: the theme's garnet tint
+      (--garnet-bg #F8E4E6); left bar: oxblood #6E1E14 (MD.map.PARCHMENT_PALETTE.HUB). Text keeps the kit's colours.
+      Contrast on #F8E4E6: clickable-row text #003D9C 8.0:1; navy #002D72 10.6:1; oxblood bar 9.3:1. */
+.census-drawer .dw-name-highlighted {
+  background: var(--garnet-bg);
+  box-shadow: inset 3px 0 0 #6E1E14;
+}
+
+/* 2. Reopen button for the hidden timeline drawer on Career Paths (Alex, 2026-10-16): horizontal, top-right corner
+      of the map, kit .btn.btn-primary (theme.css §11). Only placement is added, plus the shadow of the map's
+      play strip (from-spec.css .ink-controls) so it stands off the map. Text #002D72 on #fff: 13.5:1. */
+.drawer-tab {
+  position: absolute; top: 10px; right: 10px; z-index: 650;
+  box-shadow: 0 1px 6px rgba(0,0,0,0.18);
+}
+
+/* 3. "How to read this map" notes on Career Paths (Alex, 2026-10-16): readable paragraphs in their own section
+      card. Line spacing up from the panel's 1.4; space between paragraphs. */
+#cp-legend-notes p { margin: 0 0 8px; line-height: 1.55; }
+#cp-legend-notes p:last-child { margin-bottom: 0; }
+
+/* 4. Short note lines in the Career Paths panel (e.g. "[Name] has no posts in this sector."). Text --txt-mid #3A3A3A
+      on white: 11.4:1. */
+.map-filters .cp-note { font-size: 11px; line-height: 1.45; color: var(--txt-mid); margin: 6px 0; }
+
+/* 5. Held sector on the Overview donut legend (Alex, 2026-10-16): the held row's label in bold. */
+.custom-legend-row.is-held .legend-label { font-weight: 600; }
+
+/* 6. "Show all sectors" on Career Paths (Alex, 2026-10-16): kit .btn.btn-primary at the top of the sector list,
+      shown while a sector is held; full width so it reads as the way back. */
+.cp-show-all { display: block; width: 100%; margin: 4px 0 8px; }
+
+/* 7. Places time controls (Alex, 2026-10-16): a white strip under the map header holding the kit's .seg control
+      (three cells instead of four), the year slider or decade picker, Play and the speed slider. */
+.pl-controls { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; padding: 8px 20px; background: #fff; border-bottom: 1px solid var(--border); font-size: 0.85rem; }
+.pl-controls .control-label { font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.05em; color: var(--txt-mid); }
+.pl-controls .pl-seg { grid-template-columns: repeat(3, 1fr); min-width: 300px; }
+.pl-controls .year-slider { width: 200px; vertical-align: middle; }
+#pl-speed { width: 90px; }
+.pl-controls select { font: inherit; padding: 4px 6px; border: 1px solid var(--border); border-radius: 4px; background: #fff; }
+#pl-filters .panel-head .section-badge { margin-left: 6px; }
+.pl-controls .pl-switch { display: inline-flex; align-items: center; gap: 6px; font-size: 0.82rem; color: var(--txt); cursor: pointer; }
+
+/* 8. Places in fullscreen (Alex, 2026-10-16): the time strip is overlaid along the bottom of the map in the
+      control-strip style of the kit's animated maps (from-spec.css .ink-controls: parchment ground, soft shadow),
+      and the current year (or decade, or "Full span") is shown large at the top centre. */
+.pl-controls.is-fs { position: absolute; left: 60px; right: 10px; bottom: 10px; z-index: 700; border: 0; border-radius: 4px;
+  background: rgba(245, 232, 210, 0.94); box-shadow: 0 1px 6px rgba(0,0,0,0.18); }
+.pl-bigyear { position: absolute; top: 10px; left: 50%; transform: translateX(-50%); z-index: 700; pointer-events: none;
+  font: 600 44px/1 Georgia, "Times New Roman", serif; color: #3b2a1d; text-shadow: 0 0 6px rgba(250,233,211,0.95), 0 0 2px rgba(250,233,211,0.95); }
+.pl-bigyear[hidden] { display: none; }
+
+/* 9. Places "One move at a time" (Alex, 2026-10-16): the two-cell switch (kit .seg), and the current move in a
+      small line under the year (in the strip, and under the large year in fullscreen). Text #3A3A3A: 11.4:1. */
+.pl-controls .pl-seg2 { display: inline-grid; grid-template-columns: 1fr 1fr; min-width: 300px; vertical-align: middle; }
+/* Fixed width, so nothing to its right moves during Play; longer move text is cut with an ellipsis (full text on hover). */
+.pl-yearbox { display: inline-flex; flex-direction: column; vertical-align: middle; line-height: 1.1; width: 230px; flex: 0 0 230px; }
+.pl-move-now { font-size: 0.72rem; color: var(--txt-mid); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; min-height: 1.1em; }
+.pl-bigmove { position: absolute; top: 58px; left: 50%; transform: translateX(-50%); z-index: 700; pointer-events: none;
+  font: 500 15px/1.2 Inter, system-ui, sans-serif; color: #3b2a1d; text-shadow: 0 0 4px rgba(250,233,211,0.95); white-space: nowrap; }
+.pl-bigmove[hidden] { display: none; }
+/* Play/Pause keeps one width, so its label change does not shift the speed controls. */
+#pl-play { width: 66px; text-align: center; }
+
+/* 10. Career Paths people (Alex, 2026-10-20; the chip row above the map was replaced): "People on the map" at the top of
+       the left panel, one kit row per person (colour swatch, name, remove button), "Clear all" in the panel head, then
+       "Add a person" and the search box. Text --txt #1a1a1a / --txt-mid #3A3A3A on white: 17:1 / 11.4:1. */
+.cp-people-card { flex: 0 0 auto; padding-bottom: 10px; }   /* one card for the whole people block */
+.cp-people-card .panel-head { background: none; border: 0; box-shadow: none; backdrop-filter: none; -webkit-backdrop-filter: none; }
+.cp-people-card .cp-people { padding: 0 10px; }
+.cp-people-card .cp-search-box { margin: 0 12px; }
+.cp-people { flex: 0 0 auto; }   /* the panel is a flex column: without this the list shrinks to nothing */
+.cp-people .row { display: flex; align-items: center; gap: 8px; cursor: default; }
+.cp-people .row .pip { width: 10px; height: 10px; border-radius: 50%; flex: 0 0 10px; }
+.cp-people .row .lbl { flex: 1 1 auto; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.cp-people .row button { border: 0; background: none; cursor: pointer; width: 22px; height: 22px; border-radius: 50%; font-size: 15px; line-height: 1;
+  color: var(--txt-mid); padding: 0; flex: 0 0 22px; }
+.cp-people .row button:hover { background: var(--border-lt); color: var(--txt); }
+.cp-people-note { margin: 4px 12px 8px !important; }
+.cp-add-label { display: block; margin: 6px 12px 4px; font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.05em; color: var(--txt-mid); }
+/* Fixed widths in the play strip, so the slider keeps its length while the year and count change during Play. */
+#cp-year { width: 60px; flex: 0 0 60px; min-width: 0; }
+#cp-count { width: 130px; flex: 0 0 130px; min-width: 0; }
+#cp-step-label { width: 34px; flex: 0 0 34px; }
+#cp-play { width: 66px; flex: 0 0 66px; text-align: center; }   /* Play / Pause keeps one width */
+#cp-controls .speed { width: 80px; flex: 0 0 80px; }
+#cp-speed-label { width: 36px; flex: 0 0 36px; min-width: 0; }
+/* Person pip in tooltips, cards and the overlap lists. */
+.cp-tip-pip { display: inline-block; width: 9px; height: 9px; border-radius: 50%; margin-right: 4px; vertical-align: 0; }
+.cp-ov-tip { margin-top: 6px; padding-top: 6px; border-top: 1px solid rgba(0,0,0,0.12); max-width: 420px; white-space: normal; }
+.cp-ov-card { margin-top: 8px; padding-top: 8px; border-top: 1px solid var(--border); font-size: 0.8rem; line-height: 1.45; }
+.cp-ov-card p { margin: 0 0 5px; }
+.cp-ov-head { font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.05em; color: var(--txt-mid); margin: 8px 0 4px; }
+.cp-ov-row input { margin: 0 2px 0 0; }
+.cp-ov-row svg { flex: 0 0 16px; }
+/* Timeline filter (one person only) in the drawer header. */
+.cp-tl-filter { margin-top: 8px; font-size: 0.8rem; color: var(--txt-mid); }
+.cp-tl-filter select { font: inherit; padding: 3px 6px; border: 1px solid var(--border); border-radius: 4px; background: #fff; max-width: 260px; }
+/* Narrow windows (below 1100 px): the play strip shares a map about 480 px wide with the panel, so the slider may
+   shrink further and the step count takes less room; widths stay fixed while playing. */
+@media (max-width: 1100px) {
+  #cp-controls .year-slider { min-width: 60px; }
+  #cp-count { width: 96px; flex-basis: 96px; font-size: 12px; }
+}
+
+/* 11. In Motion (Alex, 2026-10-17): look A1 of preview/glow.html, "umber map by lamplight". CARTO dark tiles washed
+       to brown ink, their light labels to tan (filters as on the preview); ground #1c130b also behind fullscreen.
+       The time strip reuses the Places strip (sections 7 and 8, .pl-controls / .is-fs) with fixed widths, so Play,
+       the year and the speed label never move anything. The large year (fullscreen) is pale tan on the dark map:
+       #e9d2a2 on #1c130b is 12.6:1. Pinned names are kit links (#003D9C on white, 8.6:1). */
+.im-map, .im-map .leaflet-container, .im-map:fullscreen, :fullscreen .im-map { background: #1c130b; }
+.im-map .leaflet-tile-pane { filter: sepia(0.95) saturate(1.5) hue-rotate(-14deg) brightness(1.15) contrast(1.05); }
+.im-map .leaflet-labels-pane { z-index: 450; pointer-events: none; filter: sepia(1) saturate(1.6) hue-rotate(-10deg) brightness(1.25); }
+.im-bigyear { color: #e9d2a2; text-shadow: 0 0 8px rgba(0,0,0,0.9), 0 0 2px rgba(0,0,0,0.9); }
+.im-controls .im-yearlabel { display: inline-block; width: 64px; flex: 0 0 64px; font: 600 26px/1 Georgia, "Times New Roman", serif; color: #3b2a1d; text-align: left; }
+.im-controls .year-slider { flex: 1 1 240px; width: auto; min-width: 160px; }
+#im-play { width: 66px; text-align: center; }
+#im-speed { width: 110px; }
+.im-speed-label { width: 120px; flex: 0 0 120px; margin-left: 0; }
+.im-now { margin-top: 2px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; height: 1.4em; }
+#im-filters { max-height: calc(100% - 20px); overflow-y: auto; }
+/* The kit panel is 85% white, made for the light parchment maps; over this dark ground its grey text fell to 3.9:1
+   (sweep 2026-10-18). 96% white keeps the look and brings "Select all" / "Clear all" (#6B6B6B) to about 4.9:1. */
+#im-filters { background: rgba(255, 255, 255, 0.96); }
+#im-filters .panel-head .section-badge { margin-left: 6px; }
+.im-card-list { max-height: 260px; overflow-y: auto; font-size: 0.82rem; line-height: 1.5; }
+.im-card-list a { display: block; }
+
+/* 12. Overview donut and legend (quality sweep, 2026-10-18): the kit's 75% + 25% columns plus a 16 px gap add up to
+       more than the card, and below about 1000 px the legend's labels overflow it (the page scrolled sideways by 76 px
+       at 860 px). Same proportions in fr units, the legend column never narrower than the legend itself (300 px); unchanged at 1440 px. */
+.donut-legend-split { grid-template-columns: minmax(0, 3fr) minmax(300px, 1fr); }   /* 300 px: the kit legend's own min-width */
+
+/* 13. Moves Over Time play strip (sweep 2026-10-18): the count ("N moves · N so far") grew during Play and squeezed the
+       slider. Since 2026-12-20 it sits on the bar's second row, right of the highlight tools (js/moves-map.js), so it never
+       touches the slider and its full text fits (in its old 165 px box it was cut off); it wraps only if a window is too
+       narrow for one line. */
+#mv-count { flex: 1 1 auto; min-width: 0; margin-left: auto; text-align: right; font-family: monospace; font-size: 12px; }
+/* Below 1000 px the Career Paths strip ran 30 px past its box (the step count was cut off at 860 px; sweep
+   2026-10-18): tighter gaps and padding and a narrower year label make it fit. Wider windows are unchanged. */
+@media (max-width: 1000px) {
+  #cp-controls { gap: 8px; padding-left: 10px; padding-right: 10px; }
+  #cp-year { width: 48px; flex-basis: 48px; }
+  /* The speed control (2026-10-20) does not fit beside the slider here: the strip wraps to two lines, all widths fixed,
+     so nothing moves during Play. */
+  #cp-controls { flex-wrap: wrap; row-gap: 6px; }
+  #cp-count { width: 112px; flex-basis: 112px; white-space: nowrap; }   /* "115 / 115 steps" on one line */
+}
+
+/* 14. People table, Sectors and Name columns (Alex, 2026-10-18): the swatches wrap onto two lines (8 per line, 130 px) instead
+       of one long row. The widest person lists 15 groups. */
+#pp-table td:nth-child(2) { white-space: normal; width: 130px; min-width: 130px; max-width: 130px; line-height: 0; padding-top: 6px; padding-bottom: 6px; }
+#pp-table th:nth-child(2) { width: 130px; }
+/* Long names wrap (Alex, 2026-10-18), so every column fits at 1440 px with the Filters panel open (the table area is
+   1,006 px there). Below about 1100 px the table still scrolls sideways. */
+#pp-table td:first-child { white-space: normal; width: 128px; min-width: 128px; max-width: 128px; line-height: 1.3; padding-top: 5px; padding-bottom: 5px; }
+
+/* 15. Career Paths timeline row whose step is ringed on the map (Alex, 2026-10-20): the kit's hover tint, kept while held. */
+#cp-timeline tr.cp-focus { background: var(--border-lt); }
+/* 16. "Where they crossed paths" (Alex, 2026-10-20, comparison design C): one entry per overlap, on three lines (place and
+       years; institution; people), grouped by level; the focused entry shares the timeline's highlight. "Show sectors" is
+       a checkbox row at the top of the comparison legend. Text --txt on white, 17:1. */
+#cp-cross .cp-cross-row { align-items: flex-start; cursor: pointer; }
+#cp-cross .cp-cross-row .lbl { white-space: normal; overflow: visible; line-height: 1.4; }
+#cp-cross .cp-ov-head:first-child { margin-top: 2px; }
+#cp-cross-list .cp-focus { background: var(--border-lt); }
+#cp-legend .cp-switch { cursor: pointer; margin-bottom: 4px; }
+#cp-legend .cp-switch input { margin: 0; }
+
+/* 17. Career Paths comparison fixes (Alex, 2026-10-23).
+   People on the map stays in view at the top of the left panel (the panel scrolls under it); the comparison's sectors
+   have their own section below it. "Where they crossed paths": one line per place in groups by level (native
+   <details>, the last group closed at first), a small level label on each line, and "x clear" in the section head while
+   a line is held. The sector filter's line sits over the top of the map, so showing it moves nothing.
+   Text: --txt #1a1a1a on white 17:1; level labels #3B2A1D on #f3ead9 12.6:1. */
+#cp-panel-left .cp-people-card { position: sticky; top: 0; z-index: 3; background: rgba(255, 255, 255, 0.97); }
+.cp-cross-group summary { cursor: pointer; font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.05em; color: var(--txt-mid); margin: 8px 0 4px; }
+.cp-lv { display: inline-block; margin-left: 4px; padding: 0 5px; border-radius: 3px; font-size: 10.5px; line-height: 16px; white-space: nowrap;
+         background: #f3ead9; color: #3B2A1D; vertical-align: 1px; }
+.cp-cross-clear { margin-left: auto; margin-right: 8px; }
+.cp-filter-line { position: absolute; z-index: 640; top: 10px; left: 390px; max-width: calc(100% - 420px); padding: 6px 10px;
+                  background: rgba(255, 255, 255, 0.95); border: 1px solid rgba(0, 0, 0, 0.12); border-radius: 8px;
+                  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.06); font-size: 0.82rem; color: var(--txt); }
+.cp-filter-line .panel-reset { margin-left: 8px; }
+/* "Show all" in the filter line and "x clear" in the crossings head: plain text buttons (navy #002D72 on white, 13.6:1). */
+.cp-filter-line button, .cp-cross-clear { border: 0; background: none; padding: 0 2px; font: inherit; font-size: 0.78rem; color: #002D72;
+                                          text-decoration: underline; cursor: pointer; }
+
+/* 18. Show panels, In Motion and Places (Alex, 2026-10-24): an "only" link after each item's count, always visible, and
+       All / None per section. Navy #002D72 on white 13.6:1.
+       In Motion time strip: "All moves each year | One move at a time" (kit .seg), and a fixed-width box holding the year
+       and, one move at a time, the current move ("Name: place → place", cut with an ellipsis), so no control moves. */
+.im-link { border: 0; background: none; padding: 0 2px; font: inherit; font-size: 10.5px; color: #002D72; text-decoration: underline; cursor: pointer; }
+.map-filters .row .im-only { flex: 0 0 auto; margin-left: 2px; }
+.im-sec-tools { font-size: 10.5px; color: var(--txt-mid); margin: 2px 4px 4px; }
+.im-controls .im-yearbox { display: inline-flex; flex-direction: column; justify-content: center; width: 230px; flex: 0 0 230px; line-height: 1.1; }
+.im-controls .im-yearbox .im-yearlabel { width: auto; flex: none; }
+.im-move-now { font-size: 0.72rem; color: var(--txt-mid); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; min-height: 1.1em; }
+.im-controls .im-seg { display: inline-grid; grid-template-columns: 1fr 1fr; min-width: 300px; flex: 0 0 300px; }
+
+/* 19. Keyboard focus (Alex, 2026-10-25): the kit's 2 px gold outline (#F0B323) measured 1.9:1 on white, under the 3:1
+       guideline. Now a two-tone ring: a 2 px dark navy outline (#002D72; 13.6:1 on white, 12.3:1 on the page ground
+       #F2F2F0, 11.7:1 on parchment #fae9d3) with the gold kept as an inner ring (box-shadow in the outline's 2 px gap).
+       Controls drawn straight over In Motion's dark map (#1c130b) take the reverse, a gold outer ring (9.4:1 there) with a
+       navy inner ring. Controls whose kit style removed the outline on focus (search results, the star buttons, the
+       search box, index cards) get the same ring. Map boxes themselves draw it just inside their edge. */
+:focus-visible,
+.search-hit:focus-visible, .star-hit:focus-visible, .index-card:focus-visible, .table-search:focus-visible {
+  outline: 2px solid #002D72; outline-offset: 2px; box-shadow: 0 0 0 2px #F0B323;
+}
+.leaflet-container:focus-visible { outline-offset: -4px; box-shadow: inset 0 0 0 2px #F0B323; }
+.im-map .leaflet-container:focus-visible { outline-color: #F0B323; box-shadow: inset 0 0 0 2px #002D72; }
+/* Drawn just inside, where the ring outside would fall on a dark neighbour: the top tabs (the navy header band below
+   them), the switch segments (the selected one is navy), the map buttons (each touches the next; the In Motion map is
+   dark) and the attribution links. On a navy selected segment the ring is gold (6.9:1 on navy). */
+.tabs a:focus-visible, .tab-link:focus-visible, .seg button:focus-visible, .leaflet-control a:focus-visible,
+.leaflet-control button:focus-visible { outline-offset: -4px; box-shadow: inset 0 0 0 4px #F0B323; }
+.seg button.on:focus-visible { outline-color: #F0B323; box-shadow: inset 0 0 0 4px #002D72; }
+/* The deck.gl overlay box can take focus (it sets outline: none inline): the ring inside its edge. */
+[id="deck-overlay"]:focus-visible { outline: 2px solid #002D72 !important; outline-offset: -4px; }
+.im-map [id="deck-overlay"]:focus-visible { outline-color: #F0B323 !important; }
+/* Links on the navy header band (the companion link): a gold ring, 6.9:1 on navy. */
+.header-hero a:focus-visible { outline-color: #F0B323; box-shadow: none; }
+
+/* 20. Country-level steps (Alex, 2026-10-30): counted, never placed. A small fixed note in each map's top-right corner
+       says how many are not shown; the Career Paths timeline marks them. Text #3A3A3A on white 95%: 11.2:1;
+       the timeline mark --txt-mid on white 11.4:1. */
+.map-country-note { margin: 10px 10px 0 0 !important; padding: 4px 8px; font: 500 11.5px/1.3 Inter, system-ui, sans-serif; color: #3A3A3A;
+  background: rgba(255, 255, 255, 0.95); border: 1px solid rgba(0, 0, 0, 0.12); border-radius: 6px; box-shadow: 0 1px 2px rgba(0, 0, 0, 0.06); max-width: 300px; }
+.map-country-note[hidden] { display: none; }
+.cp-country-note { display: block; color: var(--txt-mid); font-size: 0.78rem; white-space: normal; }   /* its own line under the step */
+
+/* Career Paths "Browse all" and previous / next person (Alex, 2026-11-01) */
+.cp-people .row button.cp-step-person { font-size: 17px; flex: 0 0 22px; }
+.cp-people .row button.cp-step-person:disabled { opacity: 0.3; cursor: default; background: none; }
+.cp-browse-toggle { margin: 4px 12px 6px; padding: 3px 10px; border: 1px solid var(--border-lt); border-radius: 4px; background: var(--bg, #fff);
+  font: inherit; font-size: 12.5px; cursor: pointer; color: var(--txt); }
+.cp-browse-toggle:hover { background: var(--border-lt); }
+.cp-browse-card { margin: 0 12px 8px; }
+.cp-browse { max-height: 240px; overflow-y: auto; }
+.cp-browse .row { display: flex; align-items: center; gap: 6px; width: 100%; text-align: left; border: 0; background: none; cursor: pointer; font: inherit; }
+.cp-browse .row .lbl { flex: 1 1 auto; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.cp-browse .row.is-on { font-weight: 600; }
+.cp-browse .row .badge { flex: 0 0 auto; font-size: 11px; }
+
+/* Findings tab (2026-12-17): contents page and views. Layout only; colours are kit variables. */
+.fd-back { margin: 0 0 6px; font-size: 0.88rem; }
+.fd-multiples { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px 18px; }
+.fd-panel { border: 1px solid var(--border-lt); border-radius: 4px; padding: 8px 8px 0; }
+.fd-panel-head { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; margin: 0 4px 2px; }
+.fd-panel-title { font-family: var(--font-head); font-weight: bold; font-size: 0.95rem; color: var(--jhu); }
+.fd-peaks { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); gap: 24px; align-items: start; }
+.fd-names h4 { font-family: var(--font-head); font-size: 1rem; color: var(--jhu); margin: 6px 0 8px; }
+.fd-name-list { columns: 2; column-gap: 20px; margin: 0 0 12px; padding: 0; list-style: none; font-size: 0.88rem; line-height: 1.75; }
+.fd-name-list a { color: var(--txt); }
+.fd-name-list a:hover { color: var(--jhu); }
+.fd-name-actions { margin: 0; }
+.fd-tiles { grid-template-columns: repeat(2, minmax(0, 1fr)); margin: 0 0 14px; }
+.fd-tiles .fd-of { font-family: var(--font-body, Inter, sans-serif); font-size: 0.8rem; font-weight: 500; color: var(--txt-muted); }
+.fd-tile-btn { font: inherit; color: inherit; background: none; border: 0; border-bottom: 2px dotted currentColor; padding: 0; cursor: pointer; }
+.fd-tile-btn:focus-visible { outline: 2px solid var(--jhu); outline-offset: 2px; }
+/* Findings menu (Alex, 20 Dec 2026: pick C1 of preview/findings-menu.html): the kit index card as a column, title alone on top,
+   the summary, the report letters in a small muted line at the foot (cards in a row share one height); the cards under
+   headings in the kit heading font and navy, each with a line saying why its cards belong together. */
+#fd-index .fd-card { display: flex; flex-direction: column; align-items: stretch; gap: 6px; }
+#fd-index .fd-card .name { line-height: 1.25; }
+#fd-index .fd-card .line { white-space: normal; overflow: visible; }
+#fd-index .fd-card .fd-reports { margin-top: auto; padding-top: 6px; font-size: 0.72rem; color: var(--txt-muted); letter-spacing: 0.02em; }
+#fd-index .fd-group { font-family: var(--font-head); font-size: 1.2rem; font-weight: 600; color: var(--jhu); margin: 24px 0 2px; }
+#fd-index .fd-group:first-child { margin-top: 0; }
+#fd-index .fd-group-why { margin: 0 0 10px; font-size: 0.88rem; color: var(--txt-mid); }
+#fd-index .fd-rest { margin-top: 24px; }
+/* Report A page (Alex, 20 Dec 2026, preview/report-a.html): the kinds-per-career histogram beside two stat tiles; two small lines;
+   the trend-test line, its p values in the hover of the dotted words. */
+.fd-a-split { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); gap: 18px; align-items: center; }
+.fd-a-split .overview-stats { grid-template-columns: 1fr; margin: 0; }
+.fd-multiples.fd-two { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.fd-a-tested { font-size: 0.9rem; color: var(--txt-mid); margin: 16px 0 0; }
+.fd-a-tested span { border-bottom: 1px dotted currentColor; cursor: help; }
+
+/* Places, Findings layer (2026-12-17): while a layer is on, its menu stays and the time controls and Show panel go. */
+.pl-layer-group { display: inline-flex; align-items: center; gap: 8px; margin-left: auto; }
+#pl-layer-zooms { display: inline-flex; align-items: center; gap: 6px; }
+#pl-panel.has-layer #pl-controls > :not(.pl-layer-group) { display: none !important; }
+#pl-panel.has-layer #pl-filters { display: none; }
+#pl-panel.has-layer .pl-layer-group { margin-left: 0; }
+.fd-map-link { align-self: center; font-size: 0.9rem; color: var(--txt-mid); line-height: 1.6; }
+
+/* Findings, Getting ahead (Reports B, C, O, AC) */
+.fd-even { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+.fd-quiet { margin-top: 18px; }
+.fd-quiet .md-table { color: var(--txt-muted); font-size: 0.88rem; }
+.fd-quiet caption { text-align: left; font-weight: 600; color: var(--txt-muted); padding-bottom: 6px; }
+.fd-names h5 { font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.04em; color: var(--txt-muted); margin: 10px 0 4px; }
+@media (max-width: 900px) { .fd-even { grid-template-columns: minmax(0, 1fr); } }
+
+/* Findings layer drawer: a short note after a name (e.g. "head of psychiatry", Report AJ) */
+.census-drawer .dw-note { font-size: 0.75rem; color: var(--txt-muted); font-style: italic; }
+/* Findings, Fields of work: the field picker */
+.fd-field-pick { display: flex; align-items: center; gap: 10px; margin: 0 0 16px; }
+.fd-field-pick select { font-size: 1rem; padding: 4px 8px; }
+#fl-card-places .fd-map-link { margin-top: 14px; }
+
+/* Field-template tables (Report AN): plain reading tables, text wraps, no sorting cues */
+.fl-extra .md-table tbody td, .pv-card .md-table tbody td { white-space: normal; max-width: none; height: auto; padding: 9px 12px; }
+.fl-extra .md-table thead th, .fl-extra .md-table tbody tr, .pv-card .md-table thead th, .pv-card .md-table tbody tr { cursor: default; }
+.fl-extra .md-table thead th:hover, .pv-card .md-table thead th:hover { color: var(--txt-muted); }
+
+/* Panel views (js/findings-views.js): the map button under a card's footnote */
+.pv-card .fd-map-link { margin-top: 12px; }
+.pv-card .fd-pick-label { display: block; margin: 4px 0 14px; font-size: 0.9rem; }
+.pv-card .fd-pick { margin-left: 8px; max-width: 100%; padding: 4px 6px; }
+.pv-card .fd-muted { color: var(--txt-muted); font-size: 0.85em; }
+
+/* Report AQ: records strip (Home) and profile cards (People) */
+.aq-records .stat-sub a { font-style: normal; }
+.aq-profiles-card > summary { cursor: pointer; list-style: revert; }
+.aq-profiles-card > summary h3 { display: inline; }
+.aq-profiles { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 12px; margin-top: 10px; }
+.aq-axis { display: flex; justify-content: space-between; font-size: 0.68rem; color: var(--txt-muted); margin: -4px 0 6px; }
+.aq-card { border: 1px solid var(--border, #e2e0da); border-radius: 6px; padding: 10px 12px; background: #fff; }
+.aq-name { font-weight: 600; }
+.aq-years { font-weight: 400; color: var(--txt-muted); font-size: 0.85em; }
+.aq-bar { position: relative; height: 12px; margin: 8px 0 6px; background: #f4f3ef; border-radius: 2px; }
+.aq-life { position: absolute; top: 5px; height: 2px; background: #9a988f; }
+.aq-hop { position: absolute; top: 0; height: 12px; background: #002D72; border-radius: 2px; }
+.aq-meta, .aq-facts { font-size: 0.8rem; color: var(--txt-muted); line-height: 1.4; }
+
+/* Map labels (js/map-labels.js; Alex's pick e of preview/map-labels.html, 20 Dec 2026): the maps' own names over
+   CARTO's no-labels basemap. Places in kit ink #3B2A1D, haloed in the land colour; countries and states or provinces in the
+   muted sepia uppercase the basemap used. Fonts and spacing match MCT.STYLE.MAP_LABEL_*, which the collision check measures. */
+.mct-labels { position: absolute; inset: 0; z-index: 550; pointer-events: none; overflow: hidden; }
+.mct-label { position: absolute; transform: translateY(-50%); white-space: nowrap; line-height: 1; pointer-events: none;
+  font-family: Inter, system-ui, sans-serif; text-shadow: 0 0 2px #fdf8ee, 0 0 2px #fdf8ee, 0 0 3px #fdf8ee, 0 0 4px #fdf8ee; }
+.mct-label-place { font-size: 11px; font-weight: 500; color: #3B2A1D; }
+.mct-label-country { font-size: 10px; font-weight: 600; letter-spacing: 1.2px; color: #7A6248; }
+.mct-label-region { font-size: 9px; font-weight: 500; letter-spacing: 0.9px; color: #9a8468; }
+/* In Motion's dark map: the same labels in pale tan on the dark ground (the tan its CARTO names were filtered to). */
+.mct-labels-dark .mct-label { text-shadow: 0 0 2px #1c130b, 0 0 2px #1c130b, 0 0 3px #1c130b, 0 0 4px #1c130b; }
+.mct-labels-dark .mct-label-place { color: #eadcc2; }
+.mct-labels-dark .mct-label-country { color: #bfa37e; }
+.mct-labels-dark .mct-label-region { color: #8f7a5e; }
+
+/* Place highlight (js/map-highlight.js; Alex's pick C of preview/highlight-places.html, 20 Dec 2026): the kit filter
+   chip and the kit search box in a map's controls strip; the box's suggestions drop down in a kit listbox card. */
+.mh-search { position: relative; display: inline-block; }
+.mh-search .table-search { width: 190px; }
+.mh-search .mh-hits { position: absolute; left: 0; top: calc(100% + 4px); z-index: 1100; min-width: 220px; max-height: 260px; overflow-y: auto; display: block; }
+.mh-search .mh-hits[hidden] { display: none; }
+.mh-search.mh-up .mh-hits { top: auto; bottom: calc(100% + 4px); }
+.mh-tools { display: inline-flex; align-items: center; gap: 8px; }
+/* In the ink bars at the foot of Career Paths and Moves Over Time the two tools take a row of their own, and the chip keeps
+   the kit chip look (the bar styles every button as a dark ink button). */
+.ink-controls { flex-wrap: wrap; row-gap: 6px; }
+.ink-controls .mh-tools { flex: 0 0 100%; font-family: Inter, system-ui, sans-serif; }
+.ink-controls button.mh-toggle { background: var(--card); color: var(--txt-mid); border: 1px solid var(--border); border-radius: 999px;
+  padding: 5px 12px; font-size: 0.75rem; min-width: 0; }
+.ink-controls button.mh-toggle:hover { background: var(--card); border-color: var(--jhu); color: var(--jhu); }
+.ink-controls button.mh-toggle.is-active { background: var(--jhu); border-color: var(--jhu); color: white; }
+.ink-controls .mh-hits .row { background: none; color: inherit; border-radius: 0; min-width: 0; padding: 6px 10px; font-size: 0.8rem; }
+.ink-controls .mh-hits .row:hover { background: var(--gold-bg); }
+.mh-search .mh-hits .listbox { display: block; }
+.mh-search .mh-hits .row { display: flex; width: 100%; text-align: left; }

@@ -1,0 +1,253 @@
+{
+ "source": "statistical_reports/AG/code/data/AG_cases.csv",
+ "involved": 12,
+ "opponents": 2,
+ "cols": [
+  "Organisations",
+  "Publications",
+  "Government boards and legislation",
+  "Addresses",
+  "Heredity research",
+  "Programme participation"
+ ],
+ "rows": [
+  {
+   "pid": "00004",
+   "name": "Androp, Serge",
+   "status": "Yes",
+   "period": "1930-41",
+   "nationality": "Russia (Ukraine)",
+   "cells": [
+    "Eugenics Research Association (Member)",
+    "The Probability of Commitment for a Mental Disorder of Any Kind Based on the Individual's Family History (Eugenics Research Association monograph, 1935)",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "opposition": "",
+   "dates": ""
+  },
+  {
+   "pid": "00010",
+   "name": "Baker, Grace",
+   "status": "Yes",
+   "period": "1920-29",
+   "nationality": "Canada",
+   "cells": [
+    "",
+    "Obstetrics Clinic Survey Report",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "opposition": "",
+   "dates": ""
+  },
+  {
+   "pid": "00021",
+   "name": "Bender, Lauretta",
+   "status": "Yes",
+   "period": "1920-29",
+   "nationality": "United States of America",
+   "cells": [
+    "American Eugenics Society (Member, 1974)",
+    "Mental Illness in Childhood and Heredity (1963)",
+    "",
+    "",
+    "Childhood mental illness (1963)",
+    ""
+   ],
+   "opposition": "",
+   "dates": "1963–1974"
+  },
+  {
+   "pid": "00089",
+   "name": "Farrar, Clarence",
+   "status": "Yes",
+   "period": "1908-19",
+   "nationality": "United States of America",
+   "cells": [
+    "Eugenics Society of Canada (Member)",
+    "Sterilization and Mental Hygiene (1931)",
+    "British Columbia Royal Commission on Mental Hygiene (1928)",
+    "",
+    "",
+    ""
+   ],
+   "opposition": "",
+   "dates": ""
+  },
+  {
+   "pid": "00108",
+   "name": "Gillespie, Robert",
+   "status": "Yes",
+   "period": "1920-29",
+   "nationality": "United Kingdom",
+   "cells": [
+    "Eugenics Society of Great Britain (Council member, 1933)",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "opposition": "",
+   "dates": "1933–1934"
+  },
+  {
+   "pid": "00129",
+   "name": "Henderson, David",
+   "status": "Yes",
+   "period": "1908-19",
+   "nationality": "United Kingdom",
+   "cells": [
+    "",
+    "",
+    "",
+    "Psychiatry and Race Betterment (Edinburgh, 1934)",
+    "",
+    ""
+   ],
+   "opposition": "",
+   "dates": "1934–1934"
+  },
+  {
+   "pid": "00178",
+   "name": "Lewis*, Aubrey",
+   "status": "Yes",
+   "period": "1920-29",
+   "nationality": "Australia",
+   "cells": [
+    "Eugenics Society of Great Britain (AGM speaker; journal contributor, 1931)",
+    "Eugenics Review (1931-64); Annals of Eugenics (1936); Eugenics Quarterly (1959)",
+    "",
+    "Inheritance of Mental Disorders (1933)",
+    "Inheritance of mental disorders; fertility",
+    ""
+   ],
+   "opposition": "",
+   "dates": "1931–1964"
+  },
+  {
+   "pid": "00198",
+   "name": "Mathers*, Alvin",
+   "status": "Yes",
+   "period": "1908-19",
+   "nationality": "Canada",
+   "cells": [
+    "",
+    "",
+    "Manitoba Mental Deficiency Act (1933)",
+    "",
+    "",
+    ""
+   ],
+   "opposition": "",
+   "dates": "1918–1933"
+  },
+  {
+   "pid": "00208",
+   "name": "Miller, Wilbur",
+   "status": "Yes",
+   "period": "1930-41",
+   "nationality": "United States of America",
+   "cells": [
+    "Iowa State Board of Eugenics (Secretary)",
+    "",
+    "Secretary, Iowa State Board of Eugenics",
+    "",
+    "",
+    ""
+   ],
+   "opposition": "",
+   "dates": ""
+  },
+  {
+   "pid": "00227",
+   "name": "Paton, Stewart",
+   "status": "Yes",
+   "period": "1908-19",
+   "nationality": "United States of America",
+   "cells": [
+    "Eugenics Research Association (President (1919-20), 1919); Second International Congress of Eugenics (General Committee, 1921); American Eugenics Society (Advisory Council, 1923)",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "opposition": "",
+   "dates": "1919–1935"
+  },
+  {
+   "pid": "00333",
+   "name": "Waterman*, John",
+   "status": "Yes",
+   "period": "1930-41",
+   "nationality": "United States of America",
+   "cells": [
+    "",
+    "Selective Sterilization (1930)",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "opposition": "",
+   "dates": "1930–1930"
+  },
+  {
+   "pid": "00328",
+   "name": "Wuth, Otto",
+   "status": "Yes",
+   "period": "1920-29",
+   "nationality": "Germany",
+   "cells": [
+    "Aktion T4 (Participant)",
+    "",
+    "",
+    "",
+    "",
+    "Aktion T4; defended the killings"
+   ],
+   "opposition": "",
+   "dates": ""
+  },
+  {
+   "pid": "00149",
+   "name": "Kanner, Leo",
+   "status": "Opponent",
+   "period": "1920-29",
+   "nationality": "Austro-Hungarian Monarchy",
+   "cells": [
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "opposition": "Exoneration of the Feebleminded (1942)",
+   "dates": "1942–1942"
+  },
+  {
+   "pid": "00314",
+   "name": "Wertheimer (Wertham), Frederick",
+   "status": "Opponent",
+   "period": "1920-29",
+   "nationality": "Germany",
+   "cells": [
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "opposition": "A Sign for Cain (1966)",
+   "dates": "1966–1966"
+  }
+ ]
+}

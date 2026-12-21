@@ -1,0 +1,116 @@
+{
+ "source": "statistical_reports/Z/code/data/Z_people.csv and Z_schools.json",
+ "with_md": 295,
+ "hopkins": 69,
+ "no_school": 32,
+ "countries": [
+  [
+   "United States",
+   219
+  ],
+  [
+   "Canada",
+   22
+  ],
+  [
+   "United Kingdom",
+   19
+  ],
+  [
+   "Germany",
+   11
+  ],
+  [
+   "Switzerland",
+   8
+  ],
+  [
+   "Austria",
+   4
+  ],
+  [
+   "Norway",
+   2
+  ],
+  [
+   "Chile",
+   2
+  ],
+  [
+   "China",
+   2
+  ],
+  [
+   "Hungary",
+   1
+  ],
+  [
+   "Ukraine",
+   1
+  ],
+  [
+   "Brazil",
+   1
+  ],
+  [
+   "Philippines",
+   1
+  ],
+  [
+   "Australia",
+   1
+  ],
+  [
+   "Thailand",
+   1
+  ]
+ ],
+ "women": [
+  19,
+  54
+ ],
+ "men": [
+  50,
+  241
+ ],
+ "p_gender": 0.032050347995491134,
+ "gap": 3.0,
+ "periods": [
+  "1908-19",
+  "1920-29",
+  "1930-41"
+ ],
+ "n": [
+  53,
+  79,
+  156
+ ],
+ "cats": [
+  "Johns Hopkins",
+  "Other United States",
+  "Canada",
+  "Outside North America"
+ ],
+ "stack": {
+  "Johns Hopkins": [
+   23,
+   21,
+   25
+  ],
+  "Other United States": [
+   22,
+   35,
+   88
+  ],
+  "Canada": [
+   3,
+   11,
+   6
+  ],
+  "Outside North America": [
+   5,
+   12,
+   37
+  ]
+ }
+}

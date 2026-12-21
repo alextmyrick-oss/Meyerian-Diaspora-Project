@@ -1,0 +1,113 @@
+{
+ "source": "statistical_reports/AH/code/data/AH_posts.csv and AH_summary.json; cohort women/men from O_summary.json",
+ "rule": "holding: distinct people holding a post in the year; a post with no end year counts in its start year only; undated posts left out",
+ "years": [
+  1910,
+  1915,
+  1920,
+  1925,
+  1930,
+  1935,
+  1940,
+  1945,
+  1950,
+  1955,
+  1960,
+  1965
+ ],
+ "holding": [
+  1,
+  3,
+  14,
+  24,
+  45,
+  71,
+  108,
+  98,
+  117,
+  85,
+  89,
+  12
+ ],
+ "people": 239,
+ "posts": 647,
+ "med_posts": 475,
+ "heads": 33,
+ "head_people": 29,
+ "inst_people": [
+  [
+   "Cornell University Medical College",
+   24
+  ],
+  [
+   "Columbia University College of Physicians and Surgeons",
+   19
+  ],
+  [
+   "University of Maryland School of Medicine",
+   17
+  ],
+  [
+   "Yale University School of Medicine",
+   16
+  ],
+  [
+   "New York University School of Medicine",
+   11
+  ],
+  [
+   "Unknown",
+   9
+  ],
+  [
+   "Harvard Medical School",
+   9
+  ],
+  [
+   "Duke University School of Medicine",
+   9
+  ],
+  [
+   "University of Minnesota Medical School",
+   7
+  ],
+  [
+   "George Washington University School of Medicine",
+   6
+  ],
+  [
+   "New York Medical College",
+   6
+  ],
+  [
+   "State University of Iowa College of Medicine",
+   5
+  ]
+ ],
+ "gender": [
+  {
+   "label": "Held a university post",
+   "women": [
+    46,
+    66
+   ],
+   "men": [
+    193,
+    261
+   ],
+   "of": "of all cohort women and men"
+  },
+  {
+   "label": "Full professor at a medical school",
+   "women": [
+    5,
+    27
+   ],
+   "men": [
+    61,
+    175
+   ],
+   "of": "of those with a medical-school post"
+  }
+ ]
+}

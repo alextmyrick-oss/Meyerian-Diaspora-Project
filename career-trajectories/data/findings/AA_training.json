@@ -1,0 +1,408 @@
+{
+ "source": "statistical_reports/AA/code/data/AA_people.csv, AA_posts.csv and AA_summary.json",
+ "posts": 860,
+ "outside": 494,
+ "people": 296,
+ "na": 241,
+ "europe": 48,
+ "canadian": 9,
+ "by_period": [
+  [
+   13,
+   48
+  ],
+  [
+   19,
+   67
+  ],
+  [
+   14,
+   119
+  ]
+ ],
+ "eu_inst": [
+  [
+   "National Hospital for Neurology and Neurosurgery, Queen Square",
+   30
+  ],
+  [
+   "Maudsley Hospital",
+   6
+  ],
+  [
+   "Guy's Hospital",
+   4
+  ],
+  [
+   "University of Vienna",
+   4
+  ],
+  [
+   "Psychiatric Clinic of the University of Munich",
+   3
+  ],
+  [
+   "Dikemark Sykehus",
+   2
+  ],
+  [
+   "Vienna",
+   2
+  ],
+  [
+   "Bethlem Royal Hospital",
+   2
+  ],
+  [
+   "University of Cambridge",
+   2
+  ]
+ ],
+ "rows": [
+  {
+   "key": "prof",
+   "label": "Full professor",
+   "a": [
+    21,
+    48
+   ],
+   "b": [
+    41,
+    193
+   ],
+   "p": 0.0027541079545519783
+  },
+  {
+   "key": "trainer",
+   "label": "Trained later psychiatrists",
+   "a": [
+    18,
+    48
+   ],
+   "b": [
+    24,
+    193
+   ],
+   "p": 0.0001681928195083304
+  },
+  {
+   "key": "lead",
+   "label": "Head-level post",
+   "a": [
+    38,
+    48
+   ],
+   "b": [
+    129,
+    193
+   ],
+   "p": 0.11638600355066306
+  },
+  {
+   "key": "founder",
+   "label": "Founder",
+   "a": [
+    10,
+    48
+   ],
+   "b": [
+    27,
+    193
+   ],
+   "p": 0.2642388763928013
+  },
+  {
+   "key": "fel",
+   "label": "APA Fellow or higher",
+   "a": [
+    29,
+    48
+   ],
+   "b": [
+    111,
+    193
+   ],
+   "p": 0.7464189479570222
+  }
+ ],
+ "europe_people": [
+  {
+   "pid": "00016",
+   "name": "Barraclough*, William"
+  },
+  {
+   "pid": "00019",
+   "name": "Beck, Gilbert"
+  },
+  {
+   "pid": "00020",
+   "name": "Beckmann, Joseph"
+  },
+  {
+   "pid": "00021",
+   "name": "Bender, Lauretta"
+  },
+  {
+   "pid": "00024",
+   "name": "Berkley, Henry"
+  },
+  {
+   "pid": "00045",
+   "name": "Burrow, Trigant"
+  },
+  {
+   "pid": "00053",
+   "name": "Cobb, Stanley"
+  },
+  {
+   "pid": "00055",
+   "name": "Cohen, Roger"
+  },
+  {
+   "pid": "00062",
+   "name": "Crispell*, Raymond"
+  },
+  {
+   "pid": "00069",
+   "name": "Dewan*, John"
+  },
+  {
+   "pid": "00075",
+   "name": "Drewry Jr., Patrick"
+  },
+  {
+   "pid": "00083",
+   "name": "Eidson, Joseph"
+  },
+  {
+   "pid": "00089",
+   "name": "Farrar, Clarence"
+  },
+  {
+   "pid": "00095",
+   "name": "Foster*, Ruth"
+  },
+  {
+   "pid": "00099",
+   "name": "Freedom*, Leon"
+  },
+  {
+   "pid": "00101",
+   "name": "Friedman*, Maurice"
+  },
+  {
+   "pid": "00103",
+   "name": "Gantt, William"
+  },
+  {
+   "pid": "00117",
+   "name": "Hall, Roscoe"
+  },
+  {
+   "pid": "00121",
+   "name": "Harrington*, G."
+  },
+  {
+   "pid": "00128",
+   "name": "Helfand*, Max"
+  },
+  {
+   "pid": "00131",
+   "name": "Hershey*, Lynn"
+  },
+  {
+   "pid": "00134",
+   "name": "Hohman, Leslie"
+  },
+  {
+   "pid": "00147",
+   "name": "Jones, Robert"
+  },
+  {
+   "pid": "00151",
+   "name": "Keller, William"
+  },
+  {
+   "pid": "00161",
+   "name": "Kraines, Samuel"
+  },
+  {
+   "pid": "00162",
+   "name": "Kubie, Lawrence"
+  },
+  {
+   "pid": "00168",
+   "name": "Langworthy*, Orthello"
+  },
+  {
+   "pid": "00175",
+   "name": "Levine, Maurice"
+  },
+  {
+   "pid": "00179",
+   "name": "Lewis*, Edmund"
+  },
+  {
+   "pid": "00180",
+   "name": "Lewis, Nolan"
+  },
+  {
+   "pid": "00183",
+   "name": "Lidz, Theodore"
+  },
+  {
+   "pid": "00189",
+   "name": "Luton, Frank"
+  },
+  {
+   "pid": "00191",
+   "name": "Lyman, Richard"
+  },
+  {
+   "pid": "00198",
+   "name": "Mathers*, Alvin"
+  },
+  {
+   "pid": "00201",
+   "name": "McCausland*, Archibald"
+  },
+  {
+   "pid": "00208",
+   "name": "Miller, Wilbur"
+  },
+  {
+   "pid": "00211",
+   "name": "Morphy*, Arthur"
+  },
+  {
+   "pid": "00215",
+   "name": "Mussen, Aubrey"
+  },
+  {
+   "pid": "00217",
+   "name": "O'Brien, Daniel"
+  },
+  {
+   "pid": "00237",
+   "name": "Raphael, Theophile"
+  },
+  {
+   "pid": "00259",
+   "name": "Russell, Ernest"
+  },
+  {
+   "pid": "00260",
+   "name": "Ryan, Charles"
+  },
+  {
+   "pid": "00269",
+   "name": "Scott, W."
+  },
+  {
+   "pid": "00278",
+   "name": "Spear, Irving"
+  },
+  {
+   "pid": "00291",
+   "name": "Taylor*, Wesley"
+  },
+  {
+   "pid": "00319",
+   "name": "Williams*, Harold"
+  },
+  {
+   "pid": "00325",
+   "name": "Wolff, Harold"
+  },
+  {
+   "pid": "00329",
+   "name": "Yorshis*, Morris"
+  }
+ ],
+ "countries": [
+  [
+   "United States",
+   298
+  ],
+  [
+   "United Kingdom",
+   74
+  ],
+  [
+   "Germany",
+   34
+  ],
+  [
+   "Austria",
+   24
+  ],
+  [
+   "France",
+   10
+  ],
+  [
+   "Switzerland",
+   10
+  ],
+  [
+   "Canada",
+   7
+  ],
+  [
+   "Norway",
+   6
+  ],
+  [
+   "Europe",
+   5
+  ],
+  [
+   "Netherlands",
+   3
+  ],
+  [
+   "China",
+   3
+  ],
+  [
+   "Italy",
+   1
+  ],
+  [
+   "not specified",
+   1
+  ],
+  [
+   "Switzerland and England",
+   1
+  ],
+  [
+   "Spain",
+   1
+  ],
+  [
+   "Poland",
+   1
+  ],
+  [
+   "Russia",
+   1
+  ],
+  [
+   "Vienna and Germany",
+   1
+  ],
+  [
+   "Germany and elsewhere in Europe",
+   1
+  ],
+  [
+   "Lithuania",
+   1
+  ],
+  [
+   "Thailand",
+   1
+  ]
+ ]
+}

@@ -1,0 +1,2676 @@
+{
+ "source": "statistical_reports/Q/code/data/Q_summary.json and Q_people.csv",
+ "members": 270,
+ "memberships": 1237,
+ "societies": 472,
+ "specialist": 363,
+ "shared": 79,
+ "in_net": 194,
+ "women_soc": 2,
+ "men_soc": 3,
+ "women_net": [
+  33,
+  66
+ ],
+ "men_net": [
+  161,
+  261
+ ],
+ "hubs": [
+  [
+   "Kubie, Lawrence",
+   115
+  ],
+  [
+   "Levine, Maurice",
+   107
+  ],
+  [
+   "Patry, Fred",
+   105
+  ],
+  [
+   "Bartemeier*, Leo",
+   99
+  ],
+  [
+   "Ziegler, Lloyd",
+   99
+  ]
+ ],
+ "socs": [
+  {
+   "name": "American Orthopsychiatric Association",
+   "women": 14,
+   "men": 43,
+   "people": [
+    {
+     "pid": "00003",
+     "name": "Allen, Frederick"
+    },
+    {
+     "pid": "00006",
+     "name": "Anthonisen (Rioch), Margaret"
+    },
+    {
+     "pid": "00017",
+     "name": "Bartemeier*, Leo"
+    },
+    {
+     "pid": "00021",
+     "name": "Bender, Lauretta"
+    },
+    {
+     "pid": "00026",
+     "name": "Bieber, Irving"
+    },
+    {
+     "pid": "00031",
+     "name": "Booth, Marion"
+    },
+    {
+     "pid": "00047",
+     "name": "Cameron, Eugenia"
+    },
+    {
+     "pid": "00051",
+     "name": "Challman, S."
+    },
+    {
+     "pid": "00058",
+     "name": "Conn, Jacob"
+    },
+    {
+     "pid": "00060",
+     "name": "Corson, Harold"
+    },
+    {
+     "pid": "00065",
+     "name": "Cushing (McKinnis), Mary"
+    },
+    {
+     "pid": "00073",
+     "name": "Donley-Dowd, Dorothy"
+    },
+    {
+     "pid": "00074",
+     "name": "Doyle, Iracy"
+    },
+    {
+     "pid": "00086",
+     "name": "Ewerhardt, Paul"
+    },
+    {
+     "pid": "00089",
+     "name": "Farrar, Clarence"
+    },
+    {
+     "pid": "00091",
+     "name": "Firor*, Marion"
+    },
+    {
+     "pid": "00098",
+     "name": "Frankl, Georg"
+    },
+    {
+     "pid": "00112",
+     "name": "Greenacre, Phyllis"
+    },
+    {
+     "pid": "00120",
+     "name": "Harms, Herbert"
+    },
+    {
+     "pid": "00141",
+     "name": "Ivey*, Evelyn"
+    },
+    {
+     "pid": "00144",
+     "name": "Jenkins, Richard"
+    },
+    {
+     "pid": "00145",
+     "name": "Johnson, Adelaide"
+    },
+    {
+     "pid": "00149",
+     "name": "Kanner, Leo"
+    },
+    {
+     "pid": "00151",
+     "name": "Keller, William"
+    },
+    {
+     "pid": "00157",
+     "name": "King*, S."
+    },
+    {
+     "pid": "00162",
+     "name": "Kubie, Lawrence"
+    },
+    {
+     "pid": "00163",
+     "name": "Kundert*, Elizabeth"
+    },
+    {
+     "pid": "00170",
+     "name": "LaVallee*, Joseph"
+    },
+    {
+     "pid": "00167",
+     "name": "Langford, William"
+    },
+    {
+     "pid": "00169",
+     "name": "Larson, John"
+    },
+    {
+     "pid": "00175",
+     "name": "Levine, Maurice"
+    },
+    {
+     "pid": "00177",
+     "name": "Lewin, Bertram"
+    },
+    {
+     "pid": "00183",
+     "name": "Lidz, Theodore"
+    },
+    {
+     "pid": "00184",
+     "name": "Lion*, Ernest"
+    },
+    {
+     "pid": "00188",
+     "name": "Luehrs, Leslie"
+    },
+    {
+     "pid": "00194",
+     "name": "Marshall, Berry"
+    },
+    {
+     "pid": "00208",
+     "name": "Miller, Wilbur"
+    },
+    {
+     "pid": "00228",
+     "name": "Patry, Fred"
+    },
+    {
+     "pid": "00234",
+     "name": "Preston, George"
+    },
+    {
+     "pid": "00237",
+     "name": "Raphael, Theophile"
+    },
+    {
+     "pid": "00242",
+     "name": "Reynolds, Chester"
+    },
+    {
+     "pid": "00253",
+     "name": "Ross, Mabel"
+    },
+    {
+     "pid": "00265",
+     "name": "Schneider, Wilmot"
+    },
+    {
+     "pid": "00267",
+     "name": "Schumacher*, Henry"
+    },
+    {
+     "pid": "00273",
+     "name": "Shirley, Hale"
+    },
+    {
+     "pid": "00274",
+     "name": "Siewers, Albert"
+    },
+    {
+     "pid": "00279",
+     "name": "Spiegel*, Herbert"
+    },
+    {
+     "pid": "00284",
+     "name": "Stevenson, George"
+    },
+    {
+     "pid": "00287",
+     "name": "Suitt, Robert"
+    },
+    {
+     "pid": "00292",
+     "name": "Tenney*, Luman"
+    },
+    {
+     "pid": "00297",
+     "name": "Tiebout, Harry"
+    },
+    {
+     "pid": "00301",
+     "name": "Truitt, Ralph"
+    },
+    {
+     "pid": "00303",
+     "name": "Uhler, Claude"
+    },
+    {
+     "pid": "00333",
+     "name": "Waterman*, John"
+    },
+    {
+     "pid": "00313",
+     "name": "Welsch, Exie"
+    },
+    {
+     "pid": "00326",
+     "name": "Wortis, Joseph"
+    },
+    {
+     "pid": "00332",
+     "name": "Ziegler, Lloyd"
+    }
+   ]
+  },
+  {
+   "name": "American Psychoanalytic Association",
+   "women": 11,
+   "men": 25,
+   "people": [
+    {
+     "pid": "00005",
+     "name": "Anthonisen, Niels"
+    },
+    {
+     "pid": "00010",
+     "name": "Baker, Grace"
+    },
+    {
+     "pid": "00017",
+     "name": "Bartemeier*, Leo"
+    },
+    {
+     "pid": "00045",
+     "name": "Burrow, Trigant"
+    },
+    {
+     "pid": "00049",
+     "name": "Cameron, Norman"
+    },
+    {
+     "pid": "00054",
+     "name": "Cohen, Robert"
+    },
+    {
+     "pid": "00065",
+     "name": "Cushing (McKinnis), Mary"
+    },
+    {
+     "pid": "00085",
+     "name": "Evans, B."
+    },
+    {
+     "pid": "00096",
+     "name": "Fox, Henry"
+    },
+    {
+     "pid": "00097",
+     "name": "Frank, Jerome"
+    },
+    {
+     "pid": "00112",
+     "name": "Greenacre, Phyllis"
+    },
+    {
+     "pid": "00121",
+     "name": "Harrington*, G."
+    },
+    {
+     "pid": "00123",
+     "name": "Hart, Henry"
+    },
+    {
+     "pid": "00124",
+     "name": "Hartz, Jerome"
+    },
+    {
+     "pid": "00127",
+     "name": "Hayman*, Max"
+    },
+    {
+     "pid": "00145",
+     "name": "Johnson, Adelaide"
+    },
+    {
+     "pid": "00159",
+     "name": "Klein, Henriette"
+    },
+    {
+     "pid": "00162",
+     "name": "Kubie, Lawrence"
+    },
+    {
+     "pid": "00175",
+     "name": "Levine, Maurice"
+    },
+    {
+     "pid": "00176",
+     "name": "Levy, Norman"
+    },
+    {
+     "pid": "00177",
+     "name": "Lewin, Bertram"
+    },
+    {
+     "pid": "00182",
+     "name": "Lidz, Ruth"
+    },
+    {
+     "pid": "00183",
+     "name": "Lidz, Theodore"
+    },
+    {
+     "pid": "00192",
+     "name": "Macfarlane, Donald"
+    },
+    {
+     "pid": "00196",
+     "name": "Masserman, Jules"
+    },
+    {
+     "pid": "00222",
+     "name": "Owen, Joseph"
+    },
+    {
+     "pid": "00224",
+     "name": "Pappenheim, Else"
+    },
+    {
+     "pid": "00229",
+     "name": "Pavenstedt, Eleanor"
+    },
+    {
+     "pid": "00245",
+     "name": "Robbins, Bernard"
+    },
+    {
+     "pid": "00250",
+     "name": "Rosen, Victor"
+    },
+    {
+     "pid": "00254",
+     "name": "Rothschild, Lippman"
+    },
+    {
+     "pid": "00289",
+     "name": "Tauber, Edward"
+    },
+    {
+     "pid": "00295",
+     "name": "Thompson, Clara"
+    },
+    {
+     "pid": "00312",
+     "name": "Watters, Theodore"
+    },
+    {
+     "pid": "00318",
+     "name": "Wilkin, Mabel"
+    },
+    {
+     "pid": "00323",
+     "name": "Wolfe, Theodore"
+    }
+   ]
+  },
+  {
+   "name": "Association for Research in Nervous and Mental Disease",
+   "women": 1,
+   "men": 32,
+   "people": [
+    {
+     "pid": "00005",
+     "name": "Anthonisen, Niels"
+    },
+    {
+     "pid": "00021",
+     "name": "Bender, Lauretta"
+    },
+    {
+     "pid": "00023",
+     "name": "Bennett*, Abram"
+    },
+    {
+     "pid": "00028",
+     "name": "Billings, Edward"
+    },
+    {
+     "pid": "00040",
+     "name": "Brush, Nathaniel"
+    },
+    {
+     "pid": "00053",
+     "name": "Cobb, Stanley"
+    },
+    {
+     "pid": "00060",
+     "name": "Corson, Harold"
+    },
+    {
+     "pid": "00062",
+     "name": "Crispell*, Raymond"
+    },
+    {
+     "pid": "00070",
+     "name": "Dickel, Herman"
+    },
+    {
+     "pid": "00072",
+     "name": "Diethelm, Oskar"
+    },
+    {
+     "pid": "00082",
+     "name": "Ebaugh, Franklin"
+    },
+    {
+     "pid": "00149",
+     "name": "Kanner, Leo"
+    },
+    {
+     "pid": "00153",
+     "name": "Kempf, Edward"
+    },
+    {
+     "pid": "00162",
+     "name": "Kubie, Lawrence"
+    },
+    {
+     "pid": "00168",
+     "name": "Langworthy*, Orthello"
+    },
+    {
+     "pid": "00174",
+     "name": "Levin, Max"
+    },
+    {
+     "pid": "00175",
+     "name": "Levine, Maurice"
+    },
+    {
+     "pid": "00184",
+     "name": "Lion*, Ernest"
+    },
+    {
+     "pid": "00185",
+     "name": "Loewenbach, Hans"
+    },
+    {
+     "pid": "00189",
+     "name": "Luton, Frank"
+    },
+    {
+     "pid": "00196",
+     "name": "Masserman, Jules"
+    },
+    {
+     "pid": "00228",
+     "name": "Patry, Fred"
+    },
+    {
+     "pid": "00237",
+     "name": "Raphael, Theophile"
+    },
+    {
+     "pid": "00256",
+     "name": "Rubinstein*, Hyman"
+    },
+    {
+     "pid": "00300",
+     "name": "Trawick Jr., John"
+    },
+    {
+     "pid": "00314",
+     "name": "Wertheimer (Wertham), Frederick"
+    },
+    {
+     "pid": "00319",
+     "name": "Williams*, Harold"
+    },
+    {
+     "pid": "00322",
+     "name": "Wilson*, David"
+    },
+    {
+     "pid": "00325",
+     "name": "Wolff, Harold"
+    },
+    {
+     "pid": "00326",
+     "name": "Wortis, Joseph"
+    },
+    {
+     "pid": "00327",
+     "name": "Wortis, S."
+    },
+    {
+     "pid": "00329",
+     "name": "Yorshis*, Morris"
+    },
+    {
+     "pid": "00332",
+     "name": "Ziegler, Lloyd"
+    }
+   ]
+  },
+  {
+   "name": "American Neurological Association",
+   "women": 1,
+   "men": 21,
+   "people": [
+    {
+     "pid": "00009",
+     "name": "Bagley Jr., Charles"
+    },
+    {
+     "pid": "00021",
+     "name": "Bender, Lauretta"
+    },
+    {
+     "pid": "00023",
+     "name": "Bennett*, Abram"
+    },
+    {
+     "pid": "00050",
+     "name": "Campbell, Charles"
+    },
+    {
+     "pid": "00053",
+     "name": "Cobb, Stanley"
+    },
+    {
+     "pid": "00072",
+     "name": "Diethelm, Oskar"
+    },
+    {
+     "pid": "00082",
+     "name": "Ebaugh, Franklin"
+    },
+    {
+     "pid": "00103",
+     "name": "Gantt, William"
+    },
+    {
+     "pid": "00125",
+     "name": "Hausman, Louis"
+    },
+    {
+     "pid": "00134",
+     "name": "Hohman, Leslie"
+    },
+    {
+     "pid": "00150",
+     "name": "Katzenelbogen, Solomon"
+    },
+    {
+     "pid": "00162",
+     "name": "Kubie, Lawrence"
+    },
+    {
+     "pid": "00168",
+     "name": "Langworthy*, Orthello"
+    },
+    {
+     "pid": "00180",
+     "name": "Lewis, Nolan"
+    },
+    {
+     "pid": "00227",
+     "name": "Paton, Stewart"
+    },
+    {
+     "pid": "00237",
+     "name": "Raphael, Theophile"
+    },
+    {
+     "pid": "00249",
+     "name": "Rose, Jerzy"
+    },
+    {
+     "pid": "00314",
+     "name": "Wertheimer (Wertham), Frederick"
+    },
+    {
+     "pid": "00322",
+     "name": "Wilson*, David"
+    },
+    {
+     "pid": "00325",
+     "name": "Wolff, Harold"
+    },
+    {
+     "pid": "00327",
+     "name": "Wortis, S."
+    },
+    {
+     "pid": "00332",
+     "name": "Ziegler, Lloyd"
+    }
+   ]
+  },
+  {
+   "name": "American Psychopathological Association",
+   "women": 0,
+   "men": 22,
+   "people": [
+    {
+     "pid": "00045",
+     "name": "Burrow, Trigant"
+    },
+    {
+     "pid": "00046",
+     "name": "Cameron, Donald"
+    },
+    {
+     "pid": "00049",
+     "name": "Cameron, Norman"
+    },
+    {
+     "pid": "00050",
+     "name": "Campbell, Charles"
+    },
+    {
+     "pid": "00097",
+     "name": "Frank, Jerome"
+    },
+    {
+     "pid": "00103",
+     "name": "Gantt, William"
+    },
+    {
+     "pid": "00117",
+     "name": "Hall, Roscoe"
+    },
+    {
+     "pid": "00134",
+     "name": "Hohman, Leslie"
+    },
+    {
+     "pid": "00150",
+     "name": "Katzenelbogen, Solomon"
+    },
+    {
+     "pid": "00153",
+     "name": "Kempf, Edward"
+    },
+    {
+     "pid": "00171",
+     "name": "Leighton, Alexander"
+    },
+    {
+     "pid": "00180",
+     "name": "Lewis, Nolan"
+    },
+    {
+     "pid": "00185",
+     "name": "Loewenbach, Hans"
+    },
+    {
+     "pid": "00212",
+     "name": "Muncie, Wendell"
+    },
+    {
+     "pid": "00216",
+     "name": "Neymann, Clarence"
+    },
+    {
+     "pid": "00231",
+     "name": "Peck, Martin"
+    },
+    {
+     "pid": "00240",
+     "name": "Rennie, Thomas"
+    },
+    {
+     "pid": "00270",
+     "name": "Seliger, Robert"
+    },
+    {
+     "pid": "00288",
+     "name": "Syz, Hans"
+    },
+    {
+     "pid": "00294",
+     "name": "Thompson, Charles"
+    },
+    {
+     "pid": "00323",
+     "name": "Wolfe, Theodore"
+    },
+    {
+     "pid": "00327",
+     "name": "Wortis, S."
+    }
+   ]
+  },
+  {
+   "name": "American Psychosomatic Society",
+   "women": 3,
+   "men": 18,
+   "people": [
+    {
+     "pid": "00058",
+     "name": "Conn, Jacob"
+    },
+    {
+     "pid": "00082",
+     "name": "Ebaugh, Franklin"
+    },
+    {
+     "pid": "00103",
+     "name": "Gantt, William"
+    },
+    {
+     "pid": "00117",
+     "name": "Hall, Roscoe"
+    },
+    {
+     "pid": "00145",
+     "name": "Johnson, Adelaide"
+    },
+    {
+     "pid": "00159",
+     "name": "Klein, Henriette"
+    },
+    {
+     "pid": "00162",
+     "name": "Kubie, Lawrence"
+    },
+    {
+     "pid": "00175",
+     "name": "Levine, Maurice"
+    },
+    {
+     "pid": "00176",
+     "name": "Levy, Norman"
+    },
+    {
+     "pid": "00177",
+     "name": "Lewin, Bertram"
+    },
+    {
+     "pid": "00183",
+     "name": "Lidz, Theodore"
+    },
+    {
+     "pid": "00184",
+     "name": "Lion*, Ernest"
+    },
+    {
+     "pid": "00189",
+     "name": "Luton, Frank"
+    },
+    {
+     "pid": "00192",
+     "name": "Macfarlane, Donald"
+    },
+    {
+     "pid": "00228",
+     "name": "Patry, Fred"
+    },
+    {
+     "pid": "00229",
+     "name": "Pavenstedt, Eleanor"
+    },
+    {
+     "pid": "00250",
+     "name": "Rosen, Victor"
+    },
+    {
+     "pid": "00256",
+     "name": "Rubinstein*, Hyman"
+    },
+    {
+     "pid": "00267",
+     "name": "Schumacher*, Henry"
+    },
+    {
+     "pid": "00279",
+     "name": "Spiegel*, Herbert"
+    },
+    {
+     "pid": "00312",
+     "name": "Watters, Theodore"
+    }
+   ]
+  },
+  {
+   "name": "Central Neuropsychiatric Association",
+   "women": 0,
+   "men": 19,
+   "people": [
+    {
+     "pid": "00017",
+     "name": "Bartemeier*, Leo"
+    },
+    {
+     "pid": "00019",
+     "name": "Beck, Gilbert"
+    },
+    {
+     "pid": "00023",
+     "name": "Bennett*, Abram"
+    },
+    {
+     "pid": "00028",
+     "name": "Billings, Edward"
+    },
+    {
+     "pid": "00082",
+     "name": "Ebaugh, Franklin"
+    },
+    {
+     "pid": "00093",
+     "name": "Foertmeyer*, Adolphus"
+    },
+    {
+     "pid": "00105",
+     "name": "Gardner, Robert"
+    },
+    {
+     "pid": "00113",
+     "name": "Greist, John"
+    },
+    {
+     "pid": "00121",
+     "name": "Harrington*, G."
+    },
+    {
+     "pid": "00189",
+     "name": "Luton, Frank"
+    },
+    {
+     "pid": "00198",
+     "name": "Mathers*, Alvin"
+    },
+    {
+     "pid": "00216",
+     "name": "Neymann, Clarence"
+    },
+    {
+     "pid": "00237",
+     "name": "Raphael, Theophile"
+    },
+    {
+     "pid": "00267",
+     "name": "Schumacher*, Henry"
+    },
+    {
+     "pid": "00276",
+     "name": "Smith*, E."
+    },
+    {
+     "pid": "00284",
+     "name": "Stevenson, George"
+    },
+    {
+     "pid": "00312",
+     "name": "Watters, Theodore"
+    },
+    {
+     "pid": "00330",
+     "name": "Young, Richard"
+    },
+    {
+     "pid": "00332",
+     "name": "Ziegler, Lloyd"
+    }
+   ]
+  },
+  {
+   "name": "Southern Psychiatric Association",
+   "women": 1,
+   "men": 16,
+   "people": [
+    {
+     "pid": "00001",
+     "name": "Adler, Justin"
+    },
+    {
+     "pid": "00012",
+     "name": "Ballich, Nicholas"
+    },
+    {
+     "pid": "00033",
+     "name": "Bradley, John"
+    },
+    {
+     "pid": "00062",
+     "name": "Crispell*, Raymond"
+    },
+    {
+     "pid": "00089",
+     "name": "Farrar, Clarence"
+    },
+    {
+     "pid": "00116",
+     "name": "Gundry, Rachel"
+    },
+    {
+     "pid": "00134",
+     "name": "Hohman, Leslie"
+    },
+    {
+     "pid": "00151",
+     "name": "Keller, William"
+    },
+    {
+     "pid": "00152",
+     "name": "Kemp, Malcolm"
+    },
+    {
+     "pid": "00189",
+     "name": "Luton, Frank"
+    },
+    {
+     "pid": "00200",
+     "name": "Mays*, John"
+    },
+    {
+     "pid": "00270",
+     "name": "Seliger, Robert"
+    },
+    {
+     "pid": "00287",
+     "name": "Suitt, Robert"
+    },
+    {
+     "pid": "00300",
+     "name": "Trawick Jr., John"
+    },
+    {
+     "pid": "00303",
+     "name": "Uhler, Claude"
+    },
+    {
+     "pid": "00312",
+     "name": "Watters, Theodore"
+    },
+    {
+     "pid": "00321",
+     "name": "Willie, James"
+    }
+   ]
+  },
+  {
+   "name": "American Academy of Neurology",
+   "women": 1,
+   "men": 13,
+   "people": [
+    {
+     "pid": "00062",
+     "name": "Crispell*, Raymond"
+    },
+    {
+     "pid": "00101",
+     "name": "Friedman*, Maurice"
+    },
+    {
+     "pid": "00103",
+     "name": "Gantt, William"
+    },
+    {
+     "pid": "00160",
+     "name": "Kozol, Harry"
+    },
+    {
+     "pid": "00168",
+     "name": "Langworthy*, Orthello"
+    },
+    {
+     "pid": "00220",
+     "name": "Olsen*, Clarence"
+    },
+    {
+     "pid": "00224",
+     "name": "Pappenheim, Else"
+    },
+    {
+     "pid": "00248",
+     "name": "Rogowski, Bernhard"
+    },
+    {
+     "pid": "00250",
+     "name": "Rosen, Victor"
+    },
+    {
+     "pid": "00256",
+     "name": "Rubinstein*, Hyman"
+    },
+    {
+     "pid": "00314",
+     "name": "Wertheimer (Wertham), Frederick"
+    },
+    {
+     "pid": "00322",
+     "name": "Wilson*, David"
+    },
+    {
+     "pid": "00326",
+     "name": "Wortis, Joseph"
+    },
+    {
+     "pid": "00329",
+     "name": "Yorshis*, Morris"
+    }
+   ]
+  },
+  {
+   "name": "American Association on Mental Deficiency",
+   "women": 2,
+   "men": 10,
+   "people": [
+    {
+     "pid": "00073",
+     "name": "Donley-Dowd, Dorothy"
+    },
+    {
+     "pid": "00146",
+     "name": "Jones*, Kenneth"
+    },
+    {
+     "pid": "00149",
+     "name": "Kanner, Leo"
+    },
+    {
+     "pid": "00185",
+     "name": "Loewenbach, Hans"
+    },
+    {
+     "pid": "00189",
+     "name": "Luton, Frank"
+    },
+    {
+     "pid": "00232",
+     "name": "Philbrook, Anna"
+    },
+    {
+     "pid": "00270",
+     "name": "Seliger, Robert"
+    },
+    {
+     "pid": "00284",
+     "name": "Stevenson, George"
+    },
+    {
+     "pid": "00287",
+     "name": "Suitt, Robert"
+    },
+    {
+     "pid": "00333",
+     "name": "Waterman*, John"
+    },
+    {
+     "pid": "00326",
+     "name": "Wortis, Joseph"
+    },
+    {
+     "pid": "00327",
+     "name": "Wortis, S."
+    }
+   ]
+  },
+  {
+   "name": "Group for the Advancement of Psychiatry",
+   "women": 2,
+   "men": 9,
+   "people": [
+    {
+     "pid": "00017",
+     "name": "Bartemeier*, Leo"
+    },
+    {
+     "pid": "00028",
+     "name": "Billings, Edward"
+    },
+    {
+     "pid": "00049",
+     "name": "Cameron, Norman"
+    },
+    {
+     "pid": "00097",
+     "name": "Frank, Jerome"
+    },
+    {
+     "pid": "00113",
+     "name": "Greist, John"
+    },
+    {
+     "pid": "00165",
+     "name": "Lambert, John"
+    },
+    {
+     "pid": "00167",
+     "name": "Langford, William"
+    },
+    {
+     "pid": "00171",
+     "name": "Leighton, Alexander"
+    },
+    {
+     "pid": "00229",
+     "name": "Pavenstedt, Eleanor"
+    },
+    {
+     "pid": "00240",
+     "name": "Rennie, Thomas"
+    },
+    {
+     "pid": "00313",
+     "name": "Welsch, Exie"
+    }
+   ]
+  },
+  {
+   "name": "American Geriatrics Society",
+   "women": 1,
+   "men": 9,
+   "people": [
+    {
+     "pid": "00001",
+     "name": "Adler, Justin"
+    },
+    {
+     "pid": "00012",
+     "name": "Ballich, Nicholas"
+    },
+    {
+     "pid": "00044",
+     "name": "Burdick, Dorothy"
+    },
+    {
+     "pid": "00046",
+     "name": "Cameron, Donald"
+    },
+    {
+     "pid": "00082",
+     "name": "Ebaugh, Franklin"
+    },
+    {
+     "pid": "00143",
+     "name": "Jahrreiss, Walter"
+    },
+    {
+     "pid": "00187",
+     "name": "Lovell, Harold"
+    },
+    {
+     "pid": "00228",
+     "name": "Patry, Fred"
+    },
+    {
+     "pid": "00270",
+     "name": "Seliger, Robert"
+    },
+    {
+     "pid": "00300",
+     "name": "Trawick Jr., John"
+    }
+   ]
+  },
+  {
+   "name": "Royal Medico-Psychological Association",
+   "women": 0,
+   "men": 10,
+   "people": [
+    {
+     "pid": "00046",
+     "name": "Cameron, Donald"
+    },
+    {
+     "pid": "00063",
+     "name": "Curran, Desmond"
+    },
+    {
+     "pid": "00129",
+     "name": "Henderson, David"
+    },
+    {
+     "pid": "00154",
+     "name": "Kennedy, Alexander"
+    },
+    {
+     "pid": "00178",
+     "name": "Lewis*, Aubrey"
+    },
+    {
+     "pid": "00193",
+     "name": "MacNiven, Angus"
+    },
+    {
+     "pid": "00225",
+     "name": "Partridge, Maurice"
+    },
+    {
+     "pid": "00226",
+     "name": "Paterson, Arthur"
+    },
+    {
+     "pid": "00246",
+     "name": "Rodger, Thomas"
+    },
+    {
+     "pid": "00269",
+     "name": "Scott, W."
+    }
+   ]
+  },
+  {
+   "name": "American Public Health Association",
+   "women": 2,
+   "men": 7,
+   "people": [
+    {
+     "pid": "00052",
+     "name": "Clark, Dean"
+    },
+    {
+     "pid": "00078",
+     "name": "Duncan*, Ralph"
+    },
+    {
+     "pid": "00084",
+     "name": "Enright*, James"
+    },
+    {
+     "pid": "00173",
+     "name": "Lemkau, Paul"
+    },
+    {
+     "pid": "00228",
+     "name": "Patry, Fred"
+    },
+    {
+     "pid": "00243",
+     "name": "Richards, Esther"
+    },
+    {
+     "pid": "00253",
+     "name": "Ross, Mabel"
+    },
+    {
+     "pid": "00267",
+     "name": "Schumacher*, Henry"
+    },
+    {
+     "pid": "00326",
+     "name": "Wortis, Joseph"
+    }
+   ]
+  },
+  {
+   "name": "Royal Society of Medicine",
+   "women": 0,
+   "men": 9,
+   "people": [
+    {
+     "pid": "00053",
+     "name": "Cobb, Stanley"
+    },
+    {
+     "pid": "00103",
+     "name": "Gantt, William"
+    },
+    {
+     "pid": "00129",
+     "name": "Henderson, David"
+    },
+    {
+     "pid": "00178",
+     "name": "Lewis*, Aubrey"
+    },
+    {
+     "pid": "00199",
+     "name": "Matte, Ignacio"
+    },
+    {
+     "pid": "00216",
+     "name": "Neymann, Clarence"
+    },
+    {
+     "pid": "00225",
+     "name": "Partridge, Maurice"
+    },
+    {
+     "pid": "00226",
+     "name": "Paterson, Arthur"
+    },
+    {
+     "pid": "00269",
+     "name": "Scott, W."
+    }
+   ]
+  },
+  {
+   "name": "American Psychological Association",
+   "women": 0,
+   "men": 8,
+   "people": [
+    {
+     "pid": "00045",
+     "name": "Burrow, Trigant"
+    },
+    {
+     "pid": "00049",
+     "name": "Cameron, Norman"
+    },
+    {
+     "pid": "00097",
+     "name": "Frank, Jerome"
+    },
+    {
+     "pid": "00153",
+     "name": "Kempf, Edward"
+    },
+    {
+     "pid": "00199",
+     "name": "Matte, Ignacio"
+    },
+    {
+     "pid": "00288",
+     "name": "Syz, Hans"
+    },
+    {
+     "pid": "00294",
+     "name": "Thompson, Charles"
+    },
+    {
+     "pid": "00327",
+     "name": "Wortis, S."
+    }
+   ]
+  },
+  {
+   "name": "Society of Biological Psychiatry",
+   "women": 0,
+   "men": 8,
+   "people": [
+    {
+     "pid": "00023",
+     "name": "Bennett*, Abram"
+    },
+    {
+     "pid": "00103",
+     "name": "Gantt, William"
+    },
+    {
+     "pid": "00115",
+     "name": "Gross, Martin"
+    },
+    {
+     "pid": "00134",
+     "name": "Hohman, Leslie"
+    },
+    {
+     "pid": "00220",
+     "name": "Olsen*, Clarence"
+    },
+    {
+     "pid": "00228",
+     "name": "Patry, Fred"
+    },
+    {
+     "pid": "00326",
+     "name": "Wortis, Joseph"
+    },
+    {
+     "pid": "00327",
+     "name": "Wortis, S."
+    }
+   ]
+  },
+  {
+   "name": "American Academy of Child Psychiatry",
+   "women": 3,
+   "men": 4,
+   "people": [
+    {
+     "pid": "00003",
+     "name": "Allen, Frederick"
+    },
+    {
+     "pid": "00047",
+     "name": "Cameron, Eugenia"
+    },
+    {
+     "pid": "00058",
+     "name": "Conn, Jacob"
+    },
+    {
+     "pid": "00091",
+     "name": "Firor*, Marion"
+    },
+    {
+     "pid": "00098",
+     "name": "Frankl, Georg"
+    },
+    {
+     "pid": "00267",
+     "name": "Schumacher*, Henry"
+    },
+    {
+     "pid": "00313",
+     "name": "Welsch, Exie"
+    }
+   ]
+  },
+  {
+   "name": "American Association of Child Psychiatry",
+   "women": 2,
+   "men": 5,
+   "people": [
+    {
+     "pid": "00149",
+     "name": "Kanner, Leo"
+    },
+    {
+     "pid": "00165",
+     "name": "Lambert, John"
+    },
+    {
+     "pid": "00167",
+     "name": "Langford, William"
+    },
+    {
+     "pid": "00229",
+     "name": "Pavenstedt, Eleanor"
+    },
+    {
+     "pid": "00253",
+     "name": "Ross, Mabel"
+    },
+    {
+     "pid": "00273",
+     "name": "Shirley, Hale"
+    },
+    {
+     "pid": "00284",
+     "name": "Stevenson, George"
+    }
+   ]
+  },
+  {
+   "name": "New England Society of Psychiatry",
+   "women": 2,
+   "men": 5,
+   "people": [
+    {
+     "pid": "00005",
+     "name": "Anthonisen, Niels"
+    },
+    {
+     "pid": "00060",
+     "name": "Corson, Harold"
+    },
+    {
+     "pid": "00163",
+     "name": "Kundert*, Elizabeth"
+    },
+    {
+     "pid": "00231",
+     "name": "Peck, Martin"
+    },
+    {
+     "pid": "00266",
+     "name": "Schultz, Kathryn"
+    },
+    {
+     "pid": "00319",
+     "name": "Williams*, Harold"
+    },
+    {
+     "pid": "00321",
+     "name": "Willie, James"
+    }
+   ]
+  },
+  {
+   "name": "Academy of Religion and Mental Health",
+   "women": 0,
+   "men": 6,
+   "people": [
+    {
+     "pid": "00143",
+     "name": "Jahrreiss, Walter"
+    },
+    {
+     "pid": "00166",
+     "name": "Lambert, Richard"
+    },
+    {
+     "pid": "00242",
+     "name": "Reynolds, Chester"
+    },
+    {
+     "pid": "00292",
+     "name": "Tenney*, Luman"
+    },
+    {
+     "pid": "00321",
+     "name": "Willie, James"
+    },
+    {
+     "pid": "00322",
+     "name": "Wilson*, David"
+    }
+   ]
+  },
+  {
+   "name": "Canadian Psychiatric Association",
+   "women": 0,
+   "men": 6,
+   "people": [
+    {
+     "pid": "00046",
+     "name": "Cameron, Donald"
+    },
+    {
+     "pid": "00069",
+     "name": "Dewan*, John"
+    },
+    {
+     "pid": "00147",
+     "name": "Jones, Robert"
+    },
+    {
+     "pid": "00201",
+     "name": "McCausland*, Archibald"
+    },
+    {
+     "pid": "00269",
+     "name": "Scott, W."
+    },
+    {
+     "pid": "00283",
+     "name": "Stevenson*, George"
+    }
+   ]
+  },
+  {
+   "name": "American Anthropological Association",
+   "women": 1,
+   "men": 4,
+   "people": [
+    {
+     "pid": "00045",
+     "name": "Burrow, Trigant"
+    },
+    {
+     "pid": "00171",
+     "name": "Leighton, Alexander"
+    },
+    {
+     "pid": "00172",
+     "name": "Leighton, Dorothea"
+    },
+    {
+     "pid": "00308",
+     "name": "Wang, Richard"
+    },
+    {
+     "pid": "00327",
+     "name": "Wortis, S."
+    }
+   ]
+  },
+  {
+   "name": "American Physiological Society",
+   "women": 0,
+   "men": 5,
+   "people": [
+    {
+     "pid": "00103",
+     "name": "Gantt, William"
+    },
+    {
+     "pid": "00168",
+     "name": "Langworthy*, Orthello"
+    },
+    {
+     "pid": "00185",
+     "name": "Loewenbach, Hans"
+    },
+    {
+     "pid": "00249",
+     "name": "Rose, Jerzy"
+    },
+    {
+     "pid": "00327",
+     "name": "Wortis, S."
+    }
+   ]
+  },
+  {
+   "name": "British Psychological Society",
+   "women": 0,
+   "men": 5,
+   "people": [
+    {
+     "pid": "00108",
+     "name": "Gillespie, Robert"
+    },
+    {
+     "pid": "00178",
+     "name": "Lewis*, Aubrey"
+    },
+    {
+     "pid": "00226",
+     "name": "Paterson, Arthur"
+    },
+    {
+     "pid": "00246",
+     "name": "Rodger, Thomas"
+    },
+    {
+     "pid": "00269",
+     "name": "Scott, W."
+    }
+   ]
+  },
+  {
+   "name": "Maryland Psychiatric Society",
+   "women": 1,
+   "men": 4,
+   "people": [
+    {
+     "pid": "00024",
+     "name": "Berkley, Henry"
+    },
+    {
+     "pid": "00090",
+     "name": "Ferris, Charles"
+    },
+    {
+     "pid": "00173",
+     "name": "Lemkau, Paul"
+    },
+    {
+     "pid": "00183",
+     "name": "Lidz, Theodore"
+    },
+    {
+     "pid": "00266",
+     "name": "Schultz, Kathryn"
+    }
+   ]
+  },
+  {
+   "name": "National Committee for Mental Hygiene",
+   "women": 2,
+   "men": 3,
+   "people": [
+    {
+     "pid": "00025",
+     "name": "Betz, Barbara"
+    },
+    {
+     "pid": "00040",
+     "name": "Brush, Nathaniel"
+    },
+    {
+     "pid": "00141",
+     "name": "Ivey*, Evelyn"
+    },
+    {
+     "pid": "00147",
+     "name": "Jones, Robert"
+    },
+    {
+     "pid": "00297",
+     "name": "Tiebout, Harry"
+    }
+   ]
+  },
+  {
+   "name": "New York Neurological Society",
+   "women": 0,
+   "men": 5,
+   "people": [
+    {
+     "pid": "00026",
+     "name": "Bieber, Irving"
+    },
+    {
+     "pid": "00222",
+     "name": "Owen, Joseph"
+    },
+    {
+     "pid": "00250",
+     "name": "Rosen, Victor"
+    },
+    {
+     "pid": "00271",
+     "name": "Sharp, Lewis"
+    },
+    {
+     "pid": "00327",
+     "name": "Wortis, S."
+    }
+   ]
+  },
+  {
+   "name": "North Carolina Neuropsychiatric Association",
+   "women": 0,
+   "men": 5,
+   "people": [
+    {
+     "pid": "00033",
+     "name": "Bradley, John"
+    },
+    {
+     "pid": "00152",
+     "name": "Kemp, Malcolm"
+    },
+    {
+     "pid": "00185",
+     "name": "Loewenbach, Hans"
+    },
+    {
+     "pid": "00287",
+     "name": "Suitt, Robert"
+    },
+    {
+     "pid": "00291",
+     "name": "Taylor*, Wesley"
+    }
+   ]
+  },
+  {
+   "name": "Royal College of Psychiatrists",
+   "women": 0,
+   "men": 5,
+   "people": [
+    {
+     "pid": "00013",
+     "name": "Barbour, Robert"
+    },
+    {
+     "pid": "00038",
+     "name": "Brown, Felix"
+    },
+    {
+     "pid": "00063",
+     "name": "Curran, Desmond"
+    },
+    {
+     "pid": "00193",
+     "name": "MacNiven, Angus"
+    },
+    {
+     "pid": "00305",
+     "name": "Valentine, James"
+    }
+   ]
+  },
+  {
+   "name": "American Association of Anatomists",
+   "women": 0,
+   "men": 4,
+   "people": [
+    {
+     "pid": "00009",
+     "name": "Bagley Jr., Charles"
+    },
+    {
+     "pid": "00125",
+     "name": "Hausman, Louis"
+    },
+    {
+     "pid": "00168",
+     "name": "Langworthy*, Orthello"
+    },
+    {
+     "pid": "00249",
+     "name": "Rose, Jerzy"
+    }
+   ]
+  },
+  {
+   "name": "American Association of University Professors",
+   "women": 0,
+   "men": 4,
+   "people": [
+    {
+     "pid": "00149",
+     "name": "Kanner, Leo"
+    },
+    {
+     "pid": "00183",
+     "name": "Lidz, Theodore"
+    },
+    {
+     "pid": "00185",
+     "name": "Loewenbach, Hans"
+    },
+    {
+     "pid": "00322",
+     "name": "Wilson*, David"
+    }
+   ]
+  },
+  {
+   "name": "American Group Psychotherapy Association",
+   "women": 1,
+   "men": 3,
+   "people": [
+    {
+     "pid": "00037",
+     "name": "Bross, Rachel"
+    },
+    {
+     "pid": "00097",
+     "name": "Frank, Jerome"
+    },
+    {
+     "pid": "00290",
+     "name": "Taylor*, Charles"
+    },
+    {
+     "pid": "00292",
+     "name": "Tenney*, Luman"
+    }
+   ]
+  },
+  {
+   "name": "American Philosophical Society",
+   "women": 0,
+   "men": 4,
+   "people": [
+    {
+     "pid": "00171",
+     "name": "Leighton, Alexander"
+    },
+    {
+     "pid": "00178",
+     "name": "Lewis*, Aubrey"
+    },
+    {
+     "pid": "00227",
+     "name": "Paton, Stewart"
+    },
+    {
+     "pid": "00244",
+     "name": "Richter, Curt"
+    }
+   ]
+  },
+  {
+   "name": "Association for the Advancement of Psychotherapy",
+   "women": 2,
+   "men": 2,
+   "people": [
+    {
+     "pid": "00074",
+     "name": "Doyle, Iracy"
+    },
+    {
+     "pid": "00091",
+     "name": "Firor*, Marion"
+    },
+    {
+     "pid": "00314",
+     "name": "Wertheimer (Wertham), Frederick"
+    },
+    {
+     "pid": "00321",
+     "name": "Willie, James"
+    }
+   ]
+  },
+  {
+   "name": "International Psychoanalytical Association",
+   "women": 2,
+   "men": 2,
+   "people": [
+    {
+     "pid": "00175",
+     "name": "Levine, Maurice"
+    },
+    {
+     "pid": "00176",
+     "name": "Levy, Norman"
+    },
+    {
+     "pid": "00182",
+     "name": "Lidz, Ruth"
+    },
+    {
+     "pid": "00229",
+     "name": "Pavenstedt, Eleanor"
+    }
+   ]
+  },
+  {
+   "name": "Massachusetts Psychiatric Society",
+   "women": 0,
+   "men": 4,
+   "people": [
+    {
+     "pid": "00005",
+     "name": "Anthonisen, Niels"
+    },
+    {
+     "pid": "00050",
+     "name": "Campbell, Charles"
+    },
+    {
+     "pid": "00231",
+     "name": "Peck, Martin"
+    },
+    {
+     "pid": "00329",
+     "name": "Yorshis*, Morris"
+    }
+   ]
+  },
+  {
+   "name": "New York Psychoanalytic Society",
+   "women": 1,
+   "men": 3,
+   "people": [
+    {
+     "pid": "00123",
+     "name": "Hart, Henry"
+    },
+    {
+     "pid": "00162",
+     "name": "Kubie, Lawrence"
+    },
+    {
+     "pid": "00224",
+     "name": "Pappenheim, Else"
+    },
+    {
+     "pid": "00254",
+     "name": "Rothschild, Lippman"
+    }
+   ]
+  },
+  {
+   "name": "New York Society of Clinical Psychiatry",
+   "women": 1,
+   "men": 3,
+   "people": [
+    {
+     "pid": "00044",
+     "name": "Burdick, Dorothy"
+    },
+    {
+     "pid": "00123",
+     "name": "Hart, Henry"
+    },
+    {
+     "pid": "00222",
+     "name": "Owen, Joseph"
+    },
+    {
+     "pid": "00289",
+     "name": "Tauber, Edward"
+    }
+   ]
+  },
+  {
+   "name": "Pennsylvania Psychiatric Society",
+   "women": 1,
+   "men": 3,
+   "people": [
+    {
+     "pid": "00003",
+     "name": "Allen, Frederick"
+    },
+    {
+     "pid": "00100",
+     "name": "Friedman (Buchman)*, Ethel"
+    },
+    {
+     "pid": "00118",
+     "name": "Hammers, James"
+    },
+    {
+     "pid": "00303",
+     "name": "Uhler, Claude"
+    }
+   ]
+  },
+  {
+   "name": "Sigma Xi",
+   "women": 2,
+   "men": 2,
+   "people": [
+    {
+     "pid": "00065",
+     "name": "Cushing (McKinnis), Mary"
+    },
+    {
+     "pid": "00145",
+     "name": "Johnson, Adelaide"
+    },
+    {
+     "pid": "00208",
+     "name": "Miller, Wilbur"
+    },
+    {
+     "pid": "00332",
+     "name": "Ziegler, Lloyd"
+    }
+   ]
+  },
+  {
+   "name": "Academy of Psychoanalysis",
+   "women": 1,
+   "men": 2,
+   "people": [
+    {
+     "pid": "00026",
+     "name": "Bieber, Irving"
+    },
+    {
+     "pid": "00289",
+     "name": "Tauber, Edward"
+    },
+    {
+     "pid": "00318",
+     "name": "Wilkin, Mabel"
+    }
+   ]
+  },
+  {
+   "name": "American Academy of Pediatrics",
+   "women": 0,
+   "men": 3,
+   "people": [
+    {
+     "pid": "00003",
+     "name": "Allen, Frederick"
+    },
+    {
+     "pid": "00149",
+     "name": "Kanner, Leo"
+    },
+    {
+     "pid": "00167",
+     "name": "Langford, William"
+    }
+   ]
+  },
+  {
+   "name": "American Association for Research in Nervous and Mental Disease",
+   "women": 0,
+   "men": 3,
+   "people": [
+    {
+     "pid": "00270",
+     "name": "Seliger, Robert"
+    },
+    {
+     "pid": "00284",
+     "name": "Stevenson, George"
+    },
+    {
+     "pid": "00287",
+     "name": "Suitt, Robert"
+    }
+   ]
+  },
+  {
+   "name": "American Association of Neuropathologists",
+   "women": 0,
+   "men": 3,
+   "people": [
+    {
+     "pid": "00053",
+     "name": "Cobb, Stanley"
+    },
+    {
+     "pid": "00314",
+     "name": "Wertheimer (Wertham), Frederick"
+    },
+    {
+     "pid": "00319",
+     "name": "Williams*, Harold"
+    }
+   ]
+  },
+  {
+   "name": "American Board of Psychiatry and Neurology",
+   "women": 0,
+   "men": 3,
+   "people": [
+    {
+     "pid": "00040",
+     "name": "Brush, Nathaniel"
+    },
+    {
+     "pid": "00082",
+     "name": "Ebaugh, Franklin"
+    },
+    {
+     "pid": "00327",
+     "name": "Wortis, S."
+    }
+   ]
+  },
+  {
+   "name": "American Group Therapy Association",
+   "women": 1,
+   "men": 2,
+   "people": [
+    {
+     "pid": "00141",
+     "name": "Ivey*, Evelyn"
+    },
+    {
+     "pid": "00188",
+     "name": "Luehrs, Leslie"
+    },
+    {
+     "pid": "00265",
+     "name": "Schneider, Wilmot"
+    }
+   ]
+  },
+  {
+   "name": "National Association for Mental Health",
+   "women": 0,
+   "men": 3,
+   "people": [
+    {
+     "pid": "00189",
+     "name": "Luton, Frank"
+    },
+    {
+     "pid": "00228",
+     "name": "Patry, Fred"
+    },
+    {
+     "pid": "00242",
+     "name": "Reynolds, Chester"
+    }
+   ]
+  },
+  {
+   "name": "Society for Clinical and Experimental Hypnosis",
+   "women": 0,
+   "men": 3,
+   "people": [
+    {
+     "pid": "00001",
+     "name": "Adler, Justin"
+    },
+    {
+     "pid": "00058",
+     "name": "Conn, Jacob"
+    },
+    {
+     "pid": "00226",
+     "name": "Paterson, Arthur"
+    }
+   ]
+  },
+  {
+   "name": "Washington Psychoanalytic Society",
+   "women": 1,
+   "men": 2,
+   "people": [
+    {
+     "pid": "00054",
+     "name": "Cohen, Robert"
+    },
+    {
+     "pid": "00080",
+     "name": "Dunn, Miriam"
+    },
+    {
+     "pid": "00289",
+     "name": "Tauber, Edward"
+    }
+   ]
+  },
+  {
+   "name": "American Academy of Arts and Sciences",
+   "women": 0,
+   "men": 2,
+   "people": [
+    {
+     "pid": "00052",
+     "name": "Clark, Dean"
+    },
+    {
+     "pid": "00244",
+     "name": "Richter, Curt"
+    }
+   ]
+  },
+  {
+   "name": "American Academy of Psychoanalysis",
+   "women": 0,
+   "men": 2,
+   "people": [
+    {
+     "pid": "00256",
+     "name": "Rubinstein*, Hyman"
+    },
+    {
+     "pid": "00279",
+     "name": "Spiegel*, Herbert"
+    }
+   ]
+  },
+  {
+   "name": "American Chemical Society",
+   "women": 0,
+   "men": 2,
+   "people": [
+    {
+     "pid": "00066",
+     "name": "Danziger, Lewis"
+    },
+    {
+     "pid": "00180",
+     "name": "Lewis, Nolan"
+    }
+   ]
+  },
+  {
+   "name": "American Epilepsy Society",
+   "women": 0,
+   "men": 2,
+   "people": [
+    {
+     "pid": "00228",
+     "name": "Patry, Fred"
+    },
+    {
+     "pid": "00248",
+     "name": "Rogowski, Bernhard"
+    }
+   ]
+  },
+  {
+   "name": "American Legion",
+   "women": 0,
+   "men": 2,
+   "people": [
+    {
+     "pid": "00004",
+     "name": "Androp, Serge"
+    },
+    {
+     "pid": "00155",
+     "name": "Keyser, Tedrow"
+    }
+   ]
+  },
+  {
+   "name": "American Pediatric Society",
+   "women": 0,
+   "men": 2,
+   "people": [
+    {
+     "pid": "00167",
+     "name": "Langford, William"
+    },
+    {
+     "pid": "00273",
+     "name": "Shirley, Hale"
+    }
+   ]
+  },
+  {
+   "name": "American Psychiatric Association",
+   "women": 0,
+   "men": 2,
+   "people": [
+    {
+     "pid": "00024",
+     "name": "Berkley, Henry"
+    },
+    {
+     "pid": "00327",
+     "name": "Wortis, S."
+    }
+   ]
+  },
+  {
+   "name": "American Society for Pharmacology and Experimental Therapeutics",
+   "women": 1,
+   "men": 1,
+   "people": [
+    {
+     "pid": "00103",
+     "name": "Gantt, William"
+    },
+    {
+     "pid": "00230",
+     "name": "Pearce, Louise"
+    }
+   ]
+  },
+  {
+   "name": "American Society of Medical Psychiatry",
+   "women": 0,
+   "men": 2,
+   "people": [
+    {
+     "pid": "00166",
+     "name": "Lambert, Richard"
+    },
+    {
+     "pid": "00228",
+     "name": "Patry, Fred"
+    }
+   ]
+  },
+  {
+   "name": "American Sociological Association",
+   "women": 1,
+   "men": 1,
+   "people": [
+    {
+     "pid": "00172",
+     "name": "Leighton, Dorothea"
+    },
+    {
+     "pid": "00308",
+     "name": "Wang, Richard"
+    }
+   ]
+  },
+  {
+   "name": "Association of Military Surgeons",
+   "women": 0,
+   "men": 2,
+   "people": [
+    {
+     "pid": "00028",
+     "name": "Billings, Edward"
+    },
+    {
+     "pid": "00078",
+     "name": "Duncan*, Ralph"
+    }
+   ]
+  },
+  {
+   "name": "Baltimore-Washington Psychoanalytic Society",
+   "women": 2,
+   "men": 0,
+   "people": [
+    {
+     "pid": "00065",
+     "name": "Cushing (McKinnis), Mary"
+    },
+    {
+     "pid": "00182",
+     "name": "Lidz, Ruth"
+    }
+   ]
+  },
+  {
+   "name": "British Psycho-Analytical Society",
+   "women": 0,
+   "men": 2,
+   "people": [
+    {
+     "pid": "00199",
+     "name": "Matte, Ignacio"
+    },
+    {
+     "pid": "00269",
+     "name": "Scott, W."
+    }
+   ]
+  },
+  {
+   "name": "Harvey Society",
+   "women": 0,
+   "men": 2,
+   "people": [
+    {
+     "pid": "00227",
+     "name": "Paton, Stewart"
+    },
+    {
+     "pid": "00240",
+     "name": "Rennie, Thomas"
+    }
+   ]
+  },
+  {
+   "name": "History of Science Society",
+   "women": 0,
+   "men": 2,
+   "people": [
+    {
+     "pid": "00089",
+     "name": "Farrar, Clarence"
+    },
+    {
+     "pid": "00149",
+     "name": "Kanner, Leo"
+    }
+   ]
+  },
+  {
+   "name": "International League Against Epilepsy",
+   "women": 0,
+   "men": 2,
+   "people": [
+    {
+     "pid": "00149",
+     "name": "Kanner, Leo"
+    },
+    {
+     "pid": "00228",
+     "name": "Patry, Fred"
+    }
+   ]
+  },
+  {
+   "name": "Maryland Neuropsychiatric Society",
+   "women": 1,
+   "men": 1,
+   "people": [
+    {
+     "pid": "00025",
+     "name": "Betz, Barbara"
+    },
+    {
+     "pid": "00183",
+     "name": "Lidz, Theodore"
+    }
+   ]
+  },
+  {
+   "name": "Medical and Chirurgical Faculty of Maryland",
+   "women": 1,
+   "men": 1,
+   "people": [
+    {
+     "pid": "00065",
+     "name": "Cushing (McKinnis), Mary"
+    },
+    {
+     "pid": "00171",
+     "name": "Leighton, Alexander"
+    }
+   ]
+  },
+  {
+   "name": "Medical and Chirurgical Faculty of the State of Maryland",
+   "women": 0,
+   "men": 2,
+   "people": [
+    {
+     "pid": "00090",
+     "name": "Ferris, Charles"
+    },
+    {
+     "pid": "00115",
+     "name": "Gross, Martin"
+    }
+   ]
+  },
+  {
+   "name": "National Association of Private Psychiatric Hospitals",
+   "women": 0,
+   "men": 2,
+   "people": [
+    {
+     "pid": "00028",
+     "name": "Billings, Edward"
+    },
+    {
+     "pid": "00078",
+     "name": "Duncan*, Ralph"
+    }
+   ]
+  },
+  {
+   "name": "New York Psychiatric Society",
+   "women": 0,
+   "men": 2,
+   "people": [
+    {
+     "pid": "00297",
+     "name": "Tiebout, Harry"
+    },
+    {
+     "pid": "00332",
+     "name": "Ziegler, Lloyd"
+    }
+   ]
+  },
+  {
+   "name": "New York Society for Clinical Psychiatry",
+   "women": 0,
+   "men": 2,
+   "people": [
+    {
+     "pid": "00228",
+     "name": "Patry, Fred"
+    },
+    {
+     "pid": "00240",
+     "name": "Rennie, Thomas"
+    }
+   ]
+  },
+  {
+   "name": "Phi Beta Kappa",
+   "women": 0,
+   "men": 2,
+   "people": [
+    {
+     "pid": "00207",
+     "name": "Miller, Sydney"
+    },
+    {
+     "pid": "00332",
+     "name": "Ziegler, Lloyd"
+    }
+   ]
+  },
+  {
+   "name": "Royal Society of Edinburgh",
+   "women": 0,
+   "men": 2,
+   "people": [
+    {
+     "pid": "00193",
+     "name": "MacNiven, Angus"
+    },
+    {
+     "pid": "00213",
+     "name": "Munro, Thomas"
+    }
+   ]
+  },
+  {
+   "name": "Society for Applied Anthropology",
+   "women": 0,
+   "men": 2,
+   "people": [
+    {
+     "pid": "00171",
+     "name": "Leighton, Alexander"
+    },
+    {
+     "pid": "00308",
+     "name": "Wang, Richard"
+    }
+   ]
+  },
+  {
+   "name": "Society for Research in Psychosomatic Problems",
+   "women": 0,
+   "men": 2,
+   "people": [
+    {
+     "pid": "00097",
+     "name": "Frank, Jerome"
+    },
+    {
+     "pid": "00240",
+     "name": "Rennie, Thomas"
+    }
+   ]
+  },
+  {
+   "name": "Society for the Psychological Study of Social Issues",
+   "women": 0,
+   "men": 2,
+   "people": [
+    {
+     "pid": "00097",
+     "name": "Frank, Jerome"
+    },
+    {
+     "pid": "00171",
+     "name": "Leighton, Alexander"
+    }
+   ]
+  },
+  {
+   "name": "Society on the Theory of Personality",
+   "women": 0,
+   "men": 2,
+   "people": [
+    {
+     "pid": "00279",
+     "name": "Spiegel*, Herbert"
+    },
+    {
+     "pid": "00289",
+     "name": "Tauber, Edward"
+    }
+   ]
+  },
+  {
+   "name": "World Federation for Mental Health",
+   "women": 1,
+   "men": 1,
+   "people": [
+    {
+     "pid": "00176",
+     "name": "Levy, Norman"
+    },
+    {
+     "pid": "00224",
+     "name": "Pappenheim, Else"
+    }
+   ]
+  }
+ ]
+}

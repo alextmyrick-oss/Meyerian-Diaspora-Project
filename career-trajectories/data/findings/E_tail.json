@@ -1,0 +1,22 @@
+{
+ "source": "statistical_reports/E/code/data/E_posts.csv",
+ "rule": "distinct pid per institution_group, kind = Federal service excluded (CODE_REPORT_E V4)",
+ "bins": [
+  {
+   "members": "1",
+   "institutions": 722
+  },
+  {
+   "members": "2",
+   "institutions": 110
+  },
+  {
+   "members": "3–4",
+   "institutions": 64
+  },
+  {
+   "members": "5 or more",
+   "institutions": 42
+  }
+ ]
+}

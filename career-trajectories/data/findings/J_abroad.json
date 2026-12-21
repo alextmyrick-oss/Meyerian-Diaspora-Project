@@ -1,0 +1,570 @@
+{
+ "source": "statistical_reports/J/code/data/J_people.csv and J_summary.json",
+ "n": 96,
+ "returners": 41,
+ "stayers": 47,
+ "americans": 218,
+ "groups": [
+  "United Kingdom",
+  "Canada",
+  "Continental Europe",
+  "Asia, Latin America and Australia"
+ ],
+ "by_group": {
+  "United Kingdom": [
+   18,
+   6,
+   3
+  ],
+  "Canada": [
+   10,
+   11,
+   0
+  ],
+  "Continental Europe": [
+   5,
+   26,
+   4
+  ],
+  "Asia, Latin America and Australia": [
+   8,
+   4,
+   1
+  ]
+ },
+ "p_ukce": 1.9817582249437124e-05,
+ "by_period": {
+  "1908-19": [
+   4,
+   2
+  ],
+  "1920-29": [
+   12,
+   16
+  ],
+  "1930-41": [
+   23,
+   29
+  ]
+ },
+ "rows": [
+  {
+   "key": "Head-level leadership post",
+   "label": "Head-level post",
+   "ret": [
+    32,
+    41
+   ],
+   "stay": [
+    31,
+    47
+   ],
+   "am": [
+    148,
+    218
+   ],
+   "q_rs": 0.283139327431053,
+   "q_sa": 1.0
+  },
+  {
+   "key": "Full professor",
+   "label": "Full professor",
+   "ret": [
+    12,
+    41
+   ],
+   "stay": [
+    12,
+    47
+   ],
+   "am": [
+    59,
+    218
+   ],
+   "q_rs": 0.8113507617782293,
+   "q_sa": 1.0
+  },
+  {
+   "key": "Founder (Report V, 57 named)",
+   "label": "Founder",
+   "ret": [
+    13,
+    41
+   ],
+   "stay": [
+    4,
+    47
+   ],
+   "am": [
+    37,
+    218
+   ],
+   "q_rs": 0.012753442438083913,
+   "q_sa": 0.42955638427931314
+  },
+  {
+   "key": "Worked in an asylum or state hospital",
+   "label": "Asylum or state hospital",
+   "ret": [
+    16,
+    41
+   ],
+   "stay": [
+    28,
+    47
+   ],
+   "am": [
+    77,
+    218
+   ],
+   "q_rs": 0.12148535268548857,
+   "q_sa": 0.02016610319074249
+  },
+  {
+   "key": "Private practice",
+   "label": "Private practice",
+   "ret": [
+    18,
+    41
+   ],
+   "stay": [
+    36,
+    47
+   ],
+   "am": [
+    150,
+    218
+   ],
+   "q_rs": 0.005077041154364757,
+   "q_sa": 0.5312587058568691
+  },
+  {
+   "key": "APA member",
+   "label": "APA member",
+   "ret": [
+    15,
+    41
+   ],
+   "stay": [
+    43,
+    47
+   ],
+   "am": [
+    177,
+    218
+   ],
+   "q_rs": 4.1914465913683864e-07,
+   "q_sa": 0.42955638427931314
+  },
+  {
+   "key": "APA Fellow or higher",
+   "label": "APA Fellow or higher",
+   "ret": [
+    11,
+    41
+   ],
+   "stay": [
+    31,
+    47
+   ],
+   "am": [
+    123,
+    218
+   ],
+   "q_rs": 0.001024723840543117,
+   "q_sa": 0.44919012482005294
+  }
+ ],
+ "people": {
+  "home": [
+   {
+    "pid": "00007",
+    "name": "Arcaya, Amparo"
+   },
+   {
+    "pid": "00013",
+    "name": "Barbour, Robert"
+   },
+   {
+    "pid": "00016",
+    "name": "Barraclough*, William"
+   },
+   {
+    "pid": "00038",
+    "name": "Brown, Felix"
+   },
+   {
+    "pid": "00048",
+    "name": "Cameron, Kenneth"
+   },
+   {
+    "pid": "00063",
+    "name": "Curran, Desmond"
+   },
+   {
+    "pid": "00067",
+    "name": "Davidson, Susannah"
+   },
+   {
+    "pid": "00069",
+    "name": "Dewan*, John"
+   },
+   {
+    "pid": "00074",
+    "name": "Doyle, Iracy"
+   },
+   {
+    "pid": "00092",
+    "name": "Fleurnoy, Henry"
+   },
+   {
+    "pid": "00108",
+    "name": "Gillespie, Robert"
+   },
+   {
+    "pid": "00109",
+    "name": "Goduco-Aguilar*, Cesarea"
+   },
+   {
+    "pid": "00114",
+    "name": "Griffiths, Gwenvron"
+   },
+   {
+    "pid": "00129",
+    "name": "Henderson, David"
+   },
+   {
+    "pid": "00133",
+    "name": "Hoffmann, Wilhelm"
+   },
+   {
+    "pid": "00147",
+    "name": "Jones, Robert"
+   },
+   {
+    "pid": "00154",
+    "name": "Kennedy, Alexander"
+   },
+   {
+    "pid": "00179",
+    "name": "Lewis*, Edmund"
+   },
+   {
+    "pid": "00190",
+    "name": "Lutz, Jacob"
+   },
+   {
+    "pid": "00193",
+    "name": "MacNiven, Angus"
+   },
+   {
+    "pid": "00198",
+    "name": "Mathers*, Alvin"
+   },
+   {
+    "pid": "00199",
+    "name": "Matte, Ignacio"
+   },
+   {
+    "pid": "00201",
+    "name": "McCausland*, Archibald"
+   },
+   {
+    "pid": "00211",
+    "name": "Morphy*, Arthur"
+   },
+   {
+    "pid": "00213",
+    "name": "Munro, Thomas"
+   },
+   {
+    "pid": "00214",
+    "name": "Musgrove*, Wilfred"
+   },
+   {
+    "pid": "00218",
+    "name": "Oedegaard, Oernulv"
+   },
+   {
+    "pid": "00225",
+    "name": "Partridge, Maurice"
+   },
+   {
+    "pid": "00226",
+    "name": "Paterson, Arthur"
+   },
+   {
+    "pid": "00246",
+    "name": "Rodger, Thomas"
+   },
+   {
+    "pid": "00247",
+    "name": "Rogerson, Cuthbert"
+   },
+   {
+    "pid": "00252",
+    "name": "Ross, Charles"
+   },
+   {
+    "pid": "00269",
+    "name": "Scott, W."
+   },
+   {
+    "pid": "00283",
+    "name": "Stevenson*, George"
+   },
+   {
+    "pid": "00286",
+    "name": "Suh, Tsung-Hwa"
+   },
+   {
+    "pid": "00298",
+    "name": "Tooth, Geoffrey"
+   },
+   {
+    "pid": "00305",
+    "name": "Valentine, James"
+   },
+   {
+    "pid": "00307",
+    "name": "Wang, Ging-Hsi"
+   },
+   {
+    "pid": "00309",
+    "name": "Wang, Robert"
+   },
+   {
+    "pid": "00310",
+    "name": "Watana*, Arie"
+   },
+   {
+    "pid": "00328",
+    "name": "Wuth, Otto"
+   }
+  ],
+  "us": [
+   {
+    "pid": "00001",
+    "name": "Adler, Justin"
+   },
+   {
+    "pid": "00004",
+    "name": "Androp, Serge"
+   },
+   {
+    "pid": "00006",
+    "name": "Anthonisen (Rioch), Margaret"
+   },
+   {
+    "pid": "00005",
+    "name": "Anthonisen, Niels"
+   },
+   {
+    "pid": "00010",
+    "name": "Baker, Grace"
+   },
+   {
+    "pid": "00014",
+    "name": "Barbu, Valer"
+   },
+   {
+    "pid": "00034",
+    "name": "Branscombe*, Grace"
+   },
+   {
+    "pid": "00036",
+    "name": "Brogden, Wilfred"
+   },
+   {
+    "pid": "00037",
+    "name": "Bross, Rachel"
+   },
+   {
+    "pid": "00047",
+    "name": "Cameron, Eugenia"
+   },
+   {
+    "pid": "00049",
+    "name": "Cameron, Norman"
+   },
+   {
+    "pid": "00050",
+    "name": "Campbell, Charles"
+   },
+   {
+    "pid": "00072",
+    "name": "Diethelm, Oskar"
+   },
+   {
+    "pid": "00098",
+    "name": "Frankl, Georg"
+   },
+   {
+    "pid": "00100",
+    "name": "Friedman (Buchman)*, Ethel"
+   },
+   {
+    "pid": "00101",
+    "name": "Friedman*, Maurice"
+   },
+   {
+    "pid": "00115",
+    "name": "Gross, Martin"
+   },
+   {
+    "pid": "00123",
+    "name": "Hart, Henry"
+   },
+   {
+    "pid": "00127",
+    "name": "Hayman*, Max"
+   },
+   {
+    "pid": "00128",
+    "name": "Helfand*, Max"
+   },
+   {
+    "pid": "00139",
+    "name": "Hurst*, Daniel"
+   },
+   {
+    "pid": "00141",
+    "name": "Ivey*, Evelyn"
+   },
+   {
+    "pid": "00142",
+    "name": "Ivimey, Rhoda"
+   },
+   {
+    "pid": "00143",
+    "name": "Jahrreiss, Walter"
+   },
+   {
+    "pid": "00149",
+    "name": "Kanner, Leo"
+   },
+   {
+    "pid": "00150",
+    "name": "Katzenelbogen, Solomon"
+   },
+   {
+    "pid": "00157",
+    "name": "King*, S."
+   },
+   {
+    "pid": "00158",
+    "name": "Klein, Elmer"
+   },
+   {
+    "pid": "00169",
+    "name": "Larson, John"
+   },
+   {
+    "pid": "00174",
+    "name": "Levin, Max"
+   },
+   {
+    "pid": "00182",
+    "name": "Lidz, Ruth"
+   },
+   {
+    "pid": "00185",
+    "name": "Loewenbach, Hans"
+   },
+   {
+    "pid": "00196",
+    "name": "Masserman, Jules"
+   },
+   {
+    "pid": "00197",
+    "name": "Mather (Stevenson/Behrendt/Eiden), Vera"
+   },
+   {
+    "pid": "00215",
+    "name": "Mussen, Aubrey"
+   },
+   {
+    "pid": "00224",
+    "name": "Pappenheim, Else"
+   },
+   {
+    "pid": "00228",
+    "name": "Patry, Fred"
+   },
+   {
+    "pid": "00233",
+    "name": "Prager, Helmut"
+   },
+   {
+    "pid": "00240",
+    "name": "Rennie, Thomas"
+   },
+   {
+    "pid": "00249",
+    "name": "Rose, Jerzy"
+   },
+   {
+    "pid": "00256",
+    "name": "Rubinstein*, Hyman"
+   },
+   {
+    "pid": "00261",
+    "name": "Salmond*, Paul"
+   },
+   {
+    "pid": "00288",
+    "name": "Syz, Hans"
+   },
+   {
+    "pid": "00308",
+    "name": "Wang, Richard"
+   },
+   {
+    "pid": "00314",
+    "name": "Wertheimer (Wertham), Frederick"
+   },
+   {
+    "pid": "00323",
+    "name": "Wolfe, Theodore"
+   },
+   {
+    "pid": "00331",
+    "name": "Yu, Poe-Eng"
+   }
+  ],
+  "other": [
+   {
+    "pid": "00008",
+    "name": "Ashford, George"
+   },
+   {
+    "pid": "00022",
+    "name": "Benjamin, Erich"
+   },
+   {
+    "pid": "00046",
+    "name": "Cameron, Donald"
+   },
+   {
+    "pid": "00068",
+    "name": "Dawson*, William"
+   },
+   {
+    "pid": "00119",
+    "name": "Harken, A."
+   },
+   {
+    "pid": "00126",
+    "name": "Hausmann, Max"
+   },
+   {
+    "pid": "00178",
+    "name": "Lewis*, Aubrey"
+   },
+   {
+    "pid": "00299",
+    "name": "Traugott, Karl"
+   }
+  ]
+ }
+}

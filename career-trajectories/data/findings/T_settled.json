@@ -1,0 +1,1638 @@
+{
+ "source": "statistical_reports/T/code/data/T_people.csv and T_final_cities.json",
+ "settled": 217,
+ "n": 327,
+ "med_years": 24,
+ "med_age": 36,
+ "abroad": 33,
+ "uk": 11,
+ "canada": 10,
+ "top_cities": [
+  [
+   "New York City, United States",
+   37
+  ],
+  [
+   "Baltimore, United States",
+   30
+  ],
+  [
+   "Washington, United States",
+   12
+  ],
+  [
+   "Boston, United States",
+   8
+  ],
+  [
+   "Toronto, Canada",
+   4
+  ],
+  [
+   "New Haven, United States",
+   4
+  ],
+  [
+   "Los Angeles, United States",
+   4
+  ],
+  [
+   "London, United Kingdom",
+   4
+  ]
+ ],
+ "tenure": [
+  {
+   "pid": "00244",
+   "name": "Richter, Curt",
+   "years": 60,
+   "inst": "Johns Hopkins University School of Medicine"
+  },
+  {
+   "pid": "00181",
+   "name": "Liberles, Lucille",
+   "years": 54,
+   "inst": "Park School"
+  },
+  {
+   "pid": "00149",
+   "name": "Kanner, Leo",
+   "years": 51,
+   "inst": "Johns Hopkins University School of Medicine"
+  },
+  {
+   "pid": "00103",
+   "name": "Gantt, William",
+   "years": 49,
+   "inst": "Johns Hopkins University School of Medicine"
+  },
+  {
+   "pid": "00094",
+   "name": "Ford, Frank",
+   "years": 48,
+   "inst": "Johns Hopkins University School of Medicine"
+  },
+  {
+   "pid": "00107",
+   "name": "Germann, Hildegarde",
+   "years": 46,
+   "inst": "Blessing Hospital"
+  },
+  {
+   "pid": "00024",
+   "name": "Berkley, Henry",
+   "years": 45,
+   "inst": "Johns Hopkins University School of Medicine"
+  },
+  {
+   "pid": "00053",
+   "name": "Cobb, Stanley",
+   "years": 45,
+   "inst": "Harvard Medical School"
+  },
+  {
+   "pid": "00009",
+   "name": "Bagley Jr., Charles",
+   "years": 43,
+   "inst": "Baltimore City Hospitals"
+  },
+  {
+   "pid": "00007",
+   "name": "Arcaya, Amparo",
+   "years": 42,
+   "inst": "Liga Contra la Epilepsia de Valparaiso"
+  }
+ ],
+ "periods": [
+  "1908-19",
+  "1920-29",
+  "1930-41"
+ ],
+ "settled_by_period": [
+  [
+   35,
+   56
+  ],
+  [
+   65,
+   91
+  ],
+  [
+   115,
+   173
+  ]
+ ],
+ "age_medians": [
+  44.0,
+  37.0,
+  35.0
+ ],
+ "ages": [
+  {
+   "pid": "00001",
+   "name": "Adler, Justin",
+   "period": "1930-41",
+   "age": 30.0,
+   "city": "Memphis, United States"
+  },
+  {
+   "pid": "00003",
+   "name": "Allen, Frederick",
+   "period": "1920-29",
+   "age": 35.0,
+   "city": "Philadelphia, United States"
+  },
+  {
+   "pid": "00005",
+   "name": "Anthonisen, Niels",
+   "period": "1920-29",
+   "age": 49.0,
+   "city": "Hanover, United States"
+  },
+  {
+   "pid": "00006",
+   "name": "Anthonisen (Rioch), Margaret",
+   "period": "1920-29",
+   "age": 51.0,
+   "city": "Hanover, United States"
+  },
+  {
+   "pid": "00007",
+   "name": "Arcaya, Amparo",
+   "period": "1930-41",
+   "age": 56.0,
+   "city": "Valparaíso, Chile"
+  },
+  {
+   "pid": "00009",
+   "name": "Bagley Jr., Charles",
+   "period": "1908-19",
+   "age": 24.0,
+   "city": "Baltimore, United States"
+  },
+  {
+   "pid": "00010",
+   "name": "Baker, Grace",
+   "period": "1920-29",
+   "age": 48.0,
+   "city": "New York City, United States"
+  },
+  {
+   "pid": "00011",
+   "name": "Ball, Josephine",
+   "period": "1920-29",
+   "age": 57.0,
+   "city": "Perry Point, United States"
+  },
+  {
+   "pid": "00012",
+   "name": "Ballich, Nicholas",
+   "period": "1930-41",
+   "age": 26.0,
+   "city": "Baltimore, United States"
+  },
+  {
+   "pid": "00013",
+   "name": "Barbour, Robert",
+   "period": "1930-41",
+   "age": 40.0,
+   "city": "Bristol, United Kingdom"
+  },
+  {
+   "pid": "00014",
+   "name": "Barbu, Valer",
+   "period": "1930-41",
+   "age": 44.0,
+   "city": "New York City, United States"
+  },
+  {
+   "pid": "00016",
+   "name": "Barraclough*, William",
+   "period": "1920-29",
+   "age": 37.0,
+   "city": "Toronto, Canada"
+  },
+  {
+   "pid": "00017",
+   "name": "Bartemeier*, Leo",
+   "period": "1920-29",
+   "age": 59.0,
+   "city": "Baltimore, United States"
+  },
+  {
+   "pid": "00018",
+   "name": "Beall*, Charles",
+   "period": "1920-29",
+   "age": 33.0,
+   "city": "Atlanta, United States"
+  },
+  {
+   "pid": "00019",
+   "name": "Beck, Gilbert",
+   "period": "1920-29",
+   "age": 31.0,
+   "city": "Buffalo, United States"
+  },
+  {
+   "pid": "00020",
+   "name": "Beckmann, Joseph",
+   "period": "1920-29",
+   "age": 32.0,
+   "city": "New York City, United States"
+  },
+  {
+   "pid": "00021",
+   "name": "Bender, Lauretta",
+   "period": "1920-29",
+   "age": 33.0,
+   "city": "New York City, United States"
+  },
+  {
+   "pid": "00023",
+   "name": "Bennett*, Abram",
+   "period": "1920-29",
+   "age": 44.0,
+   "city": "Berkeley, United States"
+  },
+  {
+   "pid": "00024",
+   "name": "Berkley, Henry",
+   "period": "1908-19",
+   "age": 36.0,
+   "city": "Baltimore, United States"
+  },
+  {
+   "pid": "00025",
+   "name": "Betz, Barbara",
+   "period": "1930-41",
+   "age": 30.0,
+   "city": "Baltimore, United States"
+  },
+  {
+   "pid": "00026",
+   "name": "Bieber, Irving",
+   "period": "1930-41",
+   "age": 26.0,
+   "city": "New York City, United States"
+  },
+  {
+   "pid": "00027",
+   "name": "Bigalow, Rena",
+   "period": "1920-29",
+   "age": 37.0,
+   "city": "New York City, United States"
+  },
+  {
+   "pid": "00028",
+   "name": "Billings, Edward",
+   "period": "1930-41",
+   "age": 29.0,
+   "city": "Denver, United States"
+  },
+  {
+   "pid": "00029",
+   "name": "Blanton, Smiley",
+   "period": "1908-19",
+   "age": 59.0,
+   "city": "Nashville, United States"
+  },
+  {
+   "pid": "00031",
+   "name": "Booth, Marion",
+   "period": "1930-41",
+   "age": 42.0,
+   "city": "Northampton, United States"
+  },
+  {
+   "pid": "00033",
+   "name": "Bradley, John",
+   "period": "1930-41",
+   "age": 36.0,
+   "city": "Asheville, United States"
+  },
+  {
+   "pid": "00034",
+   "name": "Branscombe*, Grace",
+   "period": "1930-41",
+   "age": 38.0,
+   "city": "Cambridge, United States"
+  },
+  {
+   "pid": "00036",
+   "name": "Brogden, Wilfred",
+   "period": "1930-41",
+   "age": 27.0,
+   "city": "Madison, United States"
+  },
+  {
+   "pid": "00044",
+   "name": "Burdick, Dorothy",
+   "period": "1920-29",
+   "age": 35.0,
+   "city": "White Plains, United States"
+  },
+  {
+   "pid": "00045",
+   "name": "Burrow, Trigant",
+   "period": "1908-19",
+   "age": 52.0,
+   "city": "Westport, United States"
+  },
+  {
+   "pid": "00046",
+   "name": "Cameron, Donald",
+   "period": "1920-29",
+   "age": 42.0,
+   "city": "Montréal, Canada"
+  },
+  {
+   "pid": "00047",
+   "name": "Cameron, Eugenia",
+   "period": "1930-41",
+   "age": 50.0,
+   "city": "New Haven, United States"
+  },
+  {
+   "pid": "00049",
+   "name": "Cameron, Norman",
+   "period": "1930-41",
+   "age": 57.0,
+   "city": "New Haven, United States"
+  },
+  {
+   "pid": "00050",
+   "name": "Campbell, Charles",
+   "period": "1908-19",
+   "age": 44.0,
+   "city": "Boston, United States"
+  },
+  {
+   "pid": "00051",
+   "name": "Challman, S.",
+   "period": "1930-41",
+   "age": 36.0,
+   "city": "Golden Valley, United States"
+  },
+  {
+   "pid": "00052",
+   "name": "Clark, Dean",
+   "period": "1930-41",
+   "age": 57.0,
+   "city": "Pittsburgh, United States"
+  },
+  {
+   "pid": "00053",
+   "name": "Cobb, Stanley",
+   "period": "1908-19",
+   "age": 32.0,
+   "city": "Boston, United States"
+  },
+  {
+   "pid": "00058",
+   "name": "Conn, Jacob",
+   "period": "1930-41",
+   "age": 27.0,
+   "city": "Baltimore, United States"
+  },
+  {
+   "pid": "00059",
+   "name": "Cornell, William",
+   "period": "1908-19",
+   "age": 48.0,
+   "city": "Menands, United States"
+  },
+  {
+   "pid": "00060",
+   "name": "Corson, Harold",
+   "period": "1920-29",
+   "age": 38.0,
+   "city": "Stockbridge, United States"
+  },
+  {
+   "pid": "00065",
+   "name": "Cushing (McKinnis), Mary",
+   "period": "1930-41",
+   "age": 33.0,
+   "city": "Baltimore, United States"
+  },
+  {
+   "pid": "00066",
+   "name": "Danziger, Lewis",
+   "period": "1930-41",
+   "age": 35.0,
+   "city": "Milwaukee, United States"
+  },
+  {
+   "pid": "00068",
+   "name": "Dawson*, William",
+   "period": "1920-29",
+   "age": 36.0,
+   "city": "Sydney, Australia"
+  },
+  {
+   "pid": "00070",
+   "name": "Dickel, Herman",
+   "period": "1930-41",
+   "age": 30.0,
+   "city": "Portland, United States"
+  },
+  {
+   "pid": "00072",
+   "name": "Diethelm, Oskar",
+   "period": "1920-29",
+   "age": 39.0,
+   "city": "New York City, United States"
+  },
+  {
+   "pid": "00073",
+   "name": "Donley-Dowd, Dorothy",
+   "period": "1930-41",
+   "age": 39.0,
+   "city": "Washington, United States"
+  },
+  {
+   "pid": "00074",
+   "name": "Doyle, Iracy",
+   "period": "1930-41",
+   "age": 24.0,
+   "city": "Rio de Janeiro, Brazil"
+  },
+  {
+   "pid": "00075",
+   "name": "Drewry Jr., Patrick",
+   "period": "1930-41",
+   "age": 33.0,
+   "city": "Richmond, United States"
+  },
+  {
+   "pid": "00077",
+   "name": "Duncan, Herbert",
+   "period": "1930-41",
+   "age": 38.0,
+   "city": "Pasadena, United States"
+  },
+  {
+   "pid": "00078",
+   "name": "Duncan*, Ralph",
+   "period": "1908-19",
+   "age": 55.0,
+   "city": "Kansas City, United States"
+  },
+  {
+   "pid": "00080",
+   "name": "Dunn, Miriam",
+   "period": "1930-41",
+   "age": 33.0,
+   "city": "Washington, United States"
+  },
+  {
+   "pid": "00081",
+   "name": "Dunton Jr., William",
+   "period": "1908-19",
+   "age": 71.0,
+   "city": "Laurel, United States"
+  },
+  {
+   "pid": "00082",
+   "name": "Ebaugh, Franklin",
+   "period": "1908-19",
+   "age": 39.0,
+   "city": "Washington, United States"
+  },
+  {
+   "pid": "00083",
+   "name": "Eidson, Joseph",
+   "period": "1908-19",
+   "age": 35.0,
+   "city": "New York City, United States"
+  },
+  {
+   "pid": "00086",
+   "name": "Ewerhardt, Paul",
+   "period": "1920-29",
+   "age": 40.0,
+   "city": "Washington, United States"
+  },
+  {
+   "pid": "00087",
+   "name": "Fairbank, Ruth",
+   "period": "1908-19",
+   "age": 51.0,
+   "city": "South Hadley, United States"
+  },
+  {
+   "pid": "00089",
+   "name": "Farrar, Clarence",
+   "period": "1908-19",
+   "age": 51.0,
+   "city": "Toronto, Canada"
+  },
+  {
+   "pid": "00091",
+   "name": "Firor*, Marion",
+   "period": "1920-29",
+   "age": 33.0,
+   "city": "Los Angeles, United States"
+  },
+  {
+   "pid": "00094",
+   "name": "Ford, Frank",
+   "period": "1920-29",
+   "age": 31.0,
+   "city": "Baltimore, United States"
+  },
+  {
+   "pid": "00095",
+   "name": "Foster*, Ruth",
+   "period": "1930-41",
+   "age": 46.0,
+   "city": "New York City, United States"
+  },
+  {
+   "pid": "00096",
+   "name": "Fox, Henry",
+   "period": "1930-41",
+   "age": 39.0,
+   "city": "Boston, United States"
+  },
+  {
+   "pid": "00097",
+   "name": "Frank, Jerome",
+   "period": "1930-41",
+   "age": 31.0,
+   "city": "Baltimore, United States"
+  },
+  {
+   "pid": "00099",
+   "name": "Freedom*, Leon",
+   "period": "1920-29",
+   "age": 31.0,
+   "city": "Baltimore, United States"
+  },
+  {
+   "pid": "00100",
+   "name": "Friedman (Buchman)*, Ethel",
+   "period": "1930-41",
+   "age": 48.0,
+   "city": "Washington, United States"
+  },
+  {
+   "pid": "00101",
+   "name": "Friedman*, Maurice",
+   "period": "1930-41",
+   "age": 34.0,
+   "city": "Youngstown, United States"
+  },
+  {
+   "pid": "00103",
+   "name": "Gantt, William",
+   "period": "1920-29",
+   "age": 38.0,
+   "city": "Baltimore, United States"
+  },
+  {
+   "pid": "00105",
+   "name": "Gardner, Robert",
+   "period": "1930-41",
+   "age": 50.0,
+   "city": "Sykesville, United States"
+  },
+  {
+   "pid": "00106",
+   "name": "Gay, James",
+   "period": "1930-41",
+   "age": 47.0,
+   "city": "Albuquerque, United States"
+  },
+  {
+   "pid": "00107",
+   "name": "Germann, Hildegarde",
+   "period": "1908-19",
+   "age": 47.0,
+   "city": "Quincy, United States"
+  },
+  {
+   "pid": "00108",
+   "name": "Gillespie, Robert",
+   "period": "1920-29",
+   "age": 29.0,
+   "city": "London, United Kingdom"
+  },
+  {
+   "pid": "00109",
+   "name": "Goduco-Aguilar*, Cesarea",
+   "period": "1930-41",
+   "age": 30.0,
+   "city": "Manila, Philippines"
+  },
+  {
+   "pid": "00111",
+   "name": "Gratwick, Mitchell",
+   "period": "1930-41",
+   "age": 50.0,
+   "city": "Riverdale, United States"
+  },
+  {
+   "pid": "00112",
+   "name": "Greenacre, Phyllis",
+   "period": "1908-19",
+   "age": 38.0,
+   "city": "New York City, United States"
+  },
+  {
+   "pid": "00113",
+   "name": "Greist, John",
+   "period": "1930-41",
+   "age": 29.0,
+   "city": "Indianapolis, United States"
+  },
+  {
+   "pid": "00115",
+   "name": "Gross, Martin",
+   "period": "1930-41",
+   "age": 49.0,
+   "city": "Sykesville, United States"
+  },
+  {
+   "pid": "00116",
+   "name": "Gundry, Rachel",
+   "period": "1930-41",
+   "age": 26.0,
+   "city": "Baltimore, United States"
+  },
+  {
+   "pid": "00117",
+   "name": "Hall, Roscoe",
+   "period": "1908-19",
+   "age": 29.0,
+   "city": "Washington, United States"
+  },
+  {
+   "pid": "00118",
+   "name": "Hammers, James",
+   "period": "1908-19",
+   "age": 56.0,
+   "city": "Rossmere, United States"
+  },
+  {
+   "pid": "00120",
+   "name": "Harms, Herbert",
+   "period": "1930-41",
+   "age": 36.0,
+   "city": "Oakland, United States"
+  },
+  {
+   "pid": "00121",
+   "name": "Harrington*, G.",
+   "period": "1908-19",
+   "age": 45.0,
+   "city": "Kansas City, United States"
+  },
+  {
+   "pid": "00123",
+   "name": "Hart, Henry",
+   "period": "1920-29",
+   "age": 32.0,
+   "city": "New York City, United States"
+  },
+  {
+   "pid": "00124",
+   "name": "Hartz, Jerome",
+   "period": "1930-41",
+   "age": 26.0,
+   "city": "Baltimore, United States"
+  },
+  {
+   "pid": "00125",
+   "name": "Hausman, Louis",
+   "period": "1920-29",
+   "age": 54.0,
+   "city": "New York City, United States"
+  },
+  {
+   "pid": "00127",
+   "name": "Hayman*, Max",
+   "period": "1930-41",
+   "age": 38.0,
+   "city": "Los Angeles, United States"
+  },
+  {
+   "pid": "00128",
+   "name": "Helfand*, Max",
+   "period": "1930-41",
+   "age": 35.0,
+   "city": "New York City, United States"
+  },
+  {
+   "pid": "00129",
+   "name": "Henderson, David",
+   "period": "1908-19",
+   "age": 48.0,
+   "city": "Edinburgh, United Kingdom"
+  },
+  {
+   "pid": "00133",
+   "name": "Hoffmann, Wilhelm",
+   "period": "1930-41",
+   "age": 44.0,
+   "city": "Oslo, Norway"
+  },
+  {
+   "pid": "00134",
+   "name": "Hohman, Leslie",
+   "period": "1908-19",
+   "age": 52.0,
+   "city": "Durham, United States"
+  },
+  {
+   "pid": "00139",
+   "name": "Hurst*, Daniel",
+   "period": "1930-41",
+   "age": 36.0,
+   "city": "Detroit, United States"
+  },
+  {
+   "pid": "00140",
+   "name": "Hutchens, Wendell",
+   "period": "1930-41",
+   "age": 25.0,
+   "city": "Portland, United States"
+  },
+  {
+   "pid": "00141",
+   "name": "Ivey*, Evelyn",
+   "period": "1930-41",
+   "age": 32.0,
+   "city": "Morristown, United States"
+  },
+  {
+   "pid": "00142",
+   "name": "Ivimey, Rhoda",
+   "period": "1920-29",
+   "age": 38.0,
+   "city": "New York City, United States"
+  },
+  {
+   "pid": "00143",
+   "name": "Jahrreiss, Walter",
+   "period": "1930-41",
+   "age": 40.0,
+   "city": "Baltimore, United States"
+  },
+  {
+   "pid": "00147",
+   "name": "Jones, Robert",
+   "period": "1930-41",
+   "age": 27.0,
+   "city": "Halifax, Canada"
+  },
+  {
+   "pid": "00149",
+   "name": "Kanner, Leo",
+   "period": "1920-29",
+   "age": 35.0,
+   "city": "Baltimore, United States"
+  },
+  {
+   "pid": "00150",
+   "name": "Katzenelbogen, Solomon",
+   "period": "1920-29",
+   "age": 48.0,
+   "city": "Washington, United States"
+  },
+  {
+   "pid": "00151",
+   "name": "Keller, William",
+   "period": "1930-41",
+   "age": 33.0,
+   "city": "Louisville, United States"
+  },
+  {
+   "pid": "00152",
+   "name": "Kemp, Malcolm",
+   "period": "1930-41",
+   "age": 38.0,
+   "city": "Pinebluff, United States"
+  },
+  {
+   "pid": "00157",
+   "name": "King*, S.",
+   "period": "1920-29",
+   "age": 46.0,
+   "city": "New York City, United States"
+  },
+  {
+   "pid": "00158",
+   "name": "Klein, Elmer",
+   "period": "1920-29",
+   "age": 40.0,
+   "city": "Washington, United States"
+  },
+  {
+   "pid": "00159",
+   "name": "Klein, Henriette",
+   "period": "1930-41",
+   "age": 34.0,
+   "city": "New York City, United States"
+  },
+  {
+   "pid": "00160",
+   "name": "Kozol, Harry",
+   "period": "1930-41",
+   "age": 30.0,
+   "city": "Boston, United States"
+  },
+  {
+   "pid": "00161",
+   "name": "Kraines, Samuel",
+   "period": "1930-41",
+   "age": 27.0,
+   "city": "Chicago, United States"
+  },
+  {
+   "pid": "00164",
+   "name": "Lachman, Sander",
+   "period": "1930-41",
+   "age": 37.0,
+   "city": "Washington, United States"
+  },
+  {
+   "pid": "00165",
+   "name": "Lambert, John",
+   "period": "1930-41",
+   "age": 32.0,
+   "city": "New York City, United States"
+  },
+  {
+   "pid": "00166",
+   "name": "Lambert, Richard",
+   "period": "1930-41",
+   "age": 33.0,
+   "city": "Santa Barbara, United States"
+  },
+  {
+   "pid": "00167",
+   "name": "Langford, William",
+   "period": "1930-41",
+   "age": 29.0,
+   "city": "New York City, United States"
+  },
+  {
+   "pid": "00168",
+   "name": "Langworthy*, Orthello",
+   "period": "1930-41",
+   "age": 50.0,
+   "city": "Washington, United States"
+  },
+  {
+   "pid": "00170",
+   "name": "LaVallee*, Joseph",
+   "period": "1930-41",
+   "age": 43.0,
+   "city": "Cincinnati, United States"
+  },
+  {
+   "pid": "00171",
+   "name": "Leighton, Alexander",
+   "period": "1930-41",
+   "age": 38.0,
+   "city": "New York City, United States"
+  },
+  {
+   "pid": "00173",
+   "name": "Lemkau, Paul",
+   "period": "1930-41",
+   "age": 27.0,
+   "city": "Baltimore, United States"
+  },
+  {
+   "pid": "00174",
+   "name": "Levin, Max",
+   "period": "1920-29",
+   "age": 45.0,
+   "city": "New York City, United States"
+  },
+  {
+   "pid": "00175",
+   "name": "Levine, Maurice",
+   "period": "1920-29",
+   "age": 30.0,
+   "city": "Cincinnati, United States"
+  },
+  {
+   "pid": "00176",
+   "name": "Levy, Norman",
+   "period": "1930-41",
+   "age": 42.0,
+   "city": "Los Angeles, United States"
+  },
+  {
+   "pid": "00177",
+   "name": "Lewin, Bertram",
+   "period": "1920-29",
+   "age": 26.0,
+   "city": "New York City, United States"
+  },
+  {
+   "pid": "00178",
+   "name": "Lewis*, Aubrey",
+   "period": "1920-29",
+   "age": 36.0,
+   "city": "London, United Kingdom"
+  },
+  {
+   "pid": "00179",
+   "name": "Lewis*, Edmund",
+   "period": "1920-29",
+   "age": 36.0,
+   "city": "Toronto, Canada"
+  },
+  {
+   "pid": "00180",
+   "name": "Lewis, Nolan",
+   "period": "1908-19",
+   "age": 47.0,
+   "city": "New York City, United States"
+  },
+  {
+   "pid": "00181",
+   "name": "Liberles, Lucille",
+   "period": "1920-29",
+   "age": 35.0,
+   "city": "Baltimore, United States"
+  },
+  {
+   "pid": "00182",
+   "name": "Lidz, Ruth",
+   "period": "1930-41",
+   "age": 26.0,
+   "city": "Baltimore, United States"
+  },
+  {
+   "pid": "00183",
+   "name": "Lidz, Theodore",
+   "period": "1930-41",
+   "age": 41.0,
+   "city": "New Haven, United States"
+  },
+  {
+   "pid": "00184",
+   "name": "Lion*, Ernest",
+   "period": "1930-41",
+   "age": 34.0,
+   "city": "San Francisco, United States"
+  },
+  {
+   "pid": "00185",
+   "name": "Loewenbach, Hans",
+   "period": "1930-41",
+   "age": 35.0,
+   "city": "Durham, United States"
+  },
+  {
+   "pid": "00186",
+   "name": "Loucks, Roger",
+   "period": "1930-41",
+   "age": 33.0,
+   "city": "Seattle, United States"
+  },
+  {
+   "pid": "00187",
+   "name": "Lovell, Harold",
+   "period": "1930-41",
+   "age": 38.0,
+   "city": "New York City, United States"
+  },
+  {
+   "pid": "00188",
+   "name": "Luehrs, Leslie",
+   "period": "1920-29",
+   "age": 33.0,
+   "city": "New York City, United States"
+  },
+  {
+   "pid": "00189",
+   "name": "Luton, Frank",
+   "period": "1920-29",
+   "age": 29.0,
+   "city": "Nashville, United States"
+  },
+  {
+   "pid": "00190",
+   "name": "Lutz, Jacob",
+   "period": "1930-41",
+   "age": 26.0,
+   "city": "Zürich, Switzerland"
+  },
+  {
+   "pid": "00191",
+   "name": "Lyman, Richard",
+   "period": "1920-29",
+   "age": 49.0,
+   "city": "Durham, United States"
+  },
+  {
+   "pid": "00193",
+   "name": "MacNiven, Angus",
+   "period": "1920-29",
+   "age": 32.0,
+   "city": "Glasgow, United Kingdom"
+  },
+  {
+   "pid": "00194",
+   "name": "Marshall, Berry",
+   "period": "1920-29",
+   "age": 39.0,
+   "city": "Baltimore, United States"
+  },
+  {
+   "pid": "00195",
+   "name": "Masotti, George",
+   "period": "1930-41",
+   "age": 25.0,
+   "city": "Buffalo, United States"
+  },
+  {
+   "pid": "00196",
+   "name": "Masserman, Jules",
+   "period": "1930-41",
+   "age": 30.0,
+   "city": "Chicago, United States"
+  },
+  {
+   "pid": "00197",
+   "name": "Mather (Stevenson/Behrendt/Eiden), Vera",
+   "period": "1930-41",
+   "age": 41.0,
+   "city": "Providence, United States"
+  },
+  {
+   "pid": "00198",
+   "name": "Mathers*, Alvin",
+   "period": "1908-19",
+   "age": 31.0,
+   "city": "Winnipeg, Canada"
+  },
+  {
+   "pid": "00199",
+   "name": "Matte, Ignacio",
+   "period": "1930-41",
+   "age": 41.0,
+   "city": "Santiago, Chile"
+  },
+  {
+   "pid": "00201",
+   "name": "McCausland*, Archibald",
+   "period": "1908-19",
+   "age": 41.0,
+   "city": "London, Canada"
+  },
+  {
+   "pid": "00210",
+   "name": "Moore, Joseph",
+   "period": "1908-19",
+   "age": 27.0,
+   "city": "Baltimore, United States"
+  },
+  {
+   "pid": "00211",
+   "name": "Morphy*, Arthur",
+   "period": "1920-29",
+   "age": 51.0,
+   "city": "Montréal, Canada"
+  },
+  {
+   "pid": "00212",
+   "name": "Muncie, Wendell",
+   "period": "1920-29",
+   "age": 32.0,
+   "city": "Baltimore, United States"
+  },
+  {
+   "pid": "00213",
+   "name": "Munro, Thomas",
+   "period": "1930-41",
+   "age": 50.0,
+   "city": "Edinburgh, United Kingdom"
+  },
+  {
+   "pid": "00215",
+   "name": "Mussen, Aubrey",
+   "period": "1908-19",
+   "age": 47.0,
+   "city": "Baltimore, United States"
+  },
+  {
+   "pid": "00217",
+   "name": "O'Brien, Daniel",
+   "period": "1920-29",
+   "age": 32.0,
+   "city": "Paris, France"
+  },
+  {
+   "pid": "00218",
+   "name": "Oedegaard, Oernulv",
+   "period": "1920-29",
+   "age": 37.0,
+   "city": "Oslo, Norway"
+  },
+  {
+   "pid": "00219",
+   "name": "Oliver, John",
+   "period": "1908-19",
+   "age": 45.0,
+   "city": "Baltimore, United States"
+  },
+  {
+   "pid": "00220",
+   "name": "Olsen*, Clarence",
+   "period": "1930-41",
+   "age": 31.0,
+   "city": "Los Angeles, United States"
+  },
+  {
+   "pid": "00224",
+   "name": "Pappenheim, Else",
+   "period": "1930-41",
+   "age": 42.0,
+   "city": "New York City, United States"
+  },
+  {
+   "pid": "00225",
+   "name": "Partridge, Maurice",
+   "period": "1930-41",
+   "age": 39.0,
+   "city": "London, United Kingdom"
+  },
+  {
+   "pid": "00226",
+   "name": "Paterson, Arthur",
+   "period": "1930-41",
+   "age": 36.0,
+   "city": "London, United Kingdom"
+  },
+  {
+   "pid": "00227",
+   "name": "Paton, Stewart",
+   "period": "1908-19",
+   "age": 51.0,
+   "city": "Washington, United States"
+  },
+  {
+   "pid": "00228",
+   "name": "Patry, Fred",
+   "period": "1920-29",
+   "age": 34.0,
+   "city": "Albany, United States"
+  },
+  {
+   "pid": "00229",
+   "name": "Pavenstedt, Eleanor",
+   "period": "1930-41",
+   "age": 33.0,
+   "city": "Boston, United States"
+  },
+  {
+   "pid": "00230",
+   "name": "Pearce, Louise",
+   "period": "1908-19",
+   "age": 28.0,
+   "city": "New York City, United States"
+  },
+  {
+   "pid": "00231",
+   "name": "Peck, Martin",
+   "period": "1920-29",
+   "age": 43.0,
+   "city": "Boston, United States"
+  },
+  {
+   "pid": "00232",
+   "name": "Philbrook, Anna",
+   "period": "1930-41",
+   "age": 30.0,
+   "city": "Concord, United States"
+  },
+  {
+   "pid": "00233",
+   "name": "Prager, Helmut",
+   "period": "1930-41",
+   "age": 37.0,
+   "city": "Hagerstown, United States"
+  },
+  {
+   "pid": "00235",
+   "name": "Putnam, Marian",
+   "period": "1920-29",
+   "age": 52.0,
+   "city": "Boston, United States"
+  },
+  {
+   "pid": "00237",
+   "name": "Raphael, Theophile",
+   "period": "1930-41",
+   "age": 28.0,
+   "city": "Ann Arbor, United States"
+  },
+  {
+   "pid": "00240",
+   "name": "Rennie, Thomas",
+   "period": "1930-41",
+   "age": 37.0,
+   "city": "Minneapolis, United States"
+  },
+  {
+   "pid": "00241",
+   "name": "Rew*, Kenneth",
+   "period": "1930-41",
+   "age": 34.0,
+   "city": "San Francisco, United States"
+  },
+  {
+   "pid": "00242",
+   "name": "Reynolds, Chester",
+   "period": "1930-41",
+   "age": 48.0,
+   "city": "Austin, United States"
+  },
+  {
+   "pid": "00243",
+   "name": "Richards, Esther",
+   "period": "1908-19",
+   "age": 31.0,
+   "city": "Baltimore, United States"
+  },
+  {
+   "pid": "00244",
+   "name": "Richter, Curt",
+   "period": "1920-29",
+   "age": 27.0,
+   "city": "Baltimore, United States"
+  },
+  {
+   "pid": "00246",
+   "name": "Rodger, Thomas",
+   "period": "1930-41",
+   "age": 41.0,
+   "city": "Geneva, Switzerland"
+  },
+  {
+   "pid": "00248",
+   "name": "Rogowski, Bernhard",
+   "period": "1920-29",
+   "age": 28.0,
+   "city": "New Haven, United States"
+  },
+  {
+   "pid": "00249",
+   "name": "Rose, Jerzy",
+   "period": "1930-41",
+   "age": 50.0,
+   "city": "Madison, United States"
+  },
+  {
+   "pid": "00250",
+   "name": "Rosen, Victor",
+   "period": "1930-41",
+   "age": 35.0,
+   "city": "New York City, United States"
+  },
+  {
+   "pid": "00252",
+   "name": "Ross, Charles",
+   "period": "1930-41",
+   "age": 42.0,
+   "city": "Birmingham, United Kingdom"
+  },
+  {
+   "pid": "00253",
+   "name": "Ross, Mabel",
+   "period": "1930-41",
+   "age": 40.0,
+   "city": "College Park, United States"
+  },
+  {
+   "pid": "00254",
+   "name": "Rothschild, Lippman",
+   "period": "1908-19",
+   "age": 34.0,
+   "city": "New York City, United States"
+  },
+  {
+   "pid": "00256",
+   "name": "Rubinstein*, Hyman",
+   "period": "1930-41",
+   "age": 50.0,
+   "city": "Baltimore, United States"
+  },
+  {
+   "pid": "00259",
+   "name": "Russell, Ernest",
+   "period": "1920-29",
+   "age": 44.0,
+   "city": "Santa Barbara, United States"
+  },
+  {
+   "pid": "00260",
+   "name": "Ryan, Charles",
+   "period": "1920-29",
+   "age": 43.0,
+   "city": "New York City, United States"
+  },
+  {
+   "pid": "00262",
+   "name": "Sargent, George",
+   "period": "1908-19",
+   "age": 41.0,
+   "city": "Towson, United States"
+  },
+  {
+   "pid": "00263",
+   "name": "Satterfield, Val",
+   "period": "1920-29",
+   "age": 26.0,
+   "city": "St. Louis, United States"
+  },
+  {
+   "pid": "00264",
+   "name": "Saunders, Eleanora",
+   "period": "1920-29",
+   "age": 37.0,
+   "city": "Towson, United States"
+  },
+  {
+   "pid": "00265",
+   "name": "Schneider, Wilmot",
+   "period": "1930-41",
+   "age": 43.0,
+   "city": "Cleveland Heights, United States"
+  },
+  {
+   "pid": "00266",
+   "name": "Schultz, Kathryn",
+   "period": "1930-41",
+   "age": 35.0,
+   "city": "Baltimore, United States"
+  },
+  {
+   "pid": "00269",
+   "name": "Scott, W.",
+   "period": "1920-29",
+   "age": 51.0,
+   "city": "Montréal, Canada"
+  },
+  {
+   "pid": "00270",
+   "name": "Seliger, Robert",
+   "period": "1920-29",
+   "age": 27.0,
+   "city": "Baltimore, United States"
+  },
+  {
+   "pid": "00271",
+   "name": "Sharp, Lewis",
+   "period": "1930-41",
+   "age": 33.0,
+   "city": "New York City, United States"
+  },
+  {
+   "pid": "00273",
+   "name": "Shirley, Hale",
+   "period": "1930-41",
+   "age": 38.0,
+   "city": "San Francisco, United States"
+  },
+  {
+   "pid": "00274",
+   "name": "Siewers, Albert",
+   "period": "1920-29",
+   "age": 28.0,
+   "city": "Syracuse, United States"
+  },
+  {
+   "pid": "00275",
+   "name": "Smith, Beverley",
+   "period": "1930-41",
+   "age": 28.0,
+   "city": "Washington, United States"
+  },
+  {
+   "pid": "00276",
+   "name": "Smith*, E.",
+   "period": "1908-19",
+   "age": 30.0,
+   "city": "Indianapolis, United States"
+  },
+  {
+   "pid": "00278",
+   "name": "Spear, Irving",
+   "period": "1908-19",
+   "age": 33.0,
+   "city": "Baltimore, United States"
+  },
+  {
+   "pid": "00281",
+   "name": "Stannard*, Amy",
+   "period": "1930-41",
+   "age": 53.0,
+   "city": "Palo Alto, United States"
+  },
+  {
+   "pid": "00282",
+   "name": "Starks, Hamlin",
+   "period": "1920-29",
+   "age": 32.0,
+   "city": "Orangeburg, United States"
+  },
+  {
+   "pid": "00284",
+   "name": "Stevenson, George",
+   "period": "1908-19",
+   "age": 34.0,
+   "city": "New York City, United States"
+  },
+  {
+   "pid": "00288",
+   "name": "Syz, Hans",
+   "period": "1920-29",
+   "age": 33.0,
+   "city": "Westport, United States"
+  },
+  {
+   "pid": "00289",
+   "name": "Tauber, Edward",
+   "period": "1930-41",
+   "age": 28.0,
+   "city": "New York City, United States"
+  },
+  {
+   "pid": "00291",
+   "name": "Taylor*, Wesley",
+   "period": "1920-29",
+   "age": 64.0,
+   "city": "Greensboro, United States"
+  },
+  {
+   "pid": "00294",
+   "name": "Thompson, Charles",
+   "period": "1908-19",
+   "age": 44.0,
+   "city": "Westport, United States"
+  },
+  {
+   "pid": "00300",
+   "name": "Trawick Jr., John",
+   "period": "1930-41",
+   "age": 35.0,
+   "city": "Louisville, United States"
+  },
+  {
+   "pid": "00302",
+   "name": "Tuerke, Isadore",
+   "period": "1930-41",
+   "age": 39.0,
+   "city": "Baltimore, United States"
+  },
+  {
+   "pid": "00304",
+   "name": "Ulrich*, Alfred",
+   "period": "1930-41",
+   "age": 29.0,
+   "city": "Buffalo, United States"
+  },
+  {
+   "pid": "00305",
+   "name": "Valentine, James",
+   "period": "1930-41",
+   "age": 33.0,
+   "city": "Burley in Wharfedale, United Kingdom"
+  },
+  {
+   "pid": "00310",
+   "name": "Watana*, Arie",
+   "period": "1930-41",
+   "age": 29.0,
+   "city": "Chiang Mai, Thailand"
+  },
+  {
+   "pid": "00333",
+   "name": "Waterman*, John",
+   "period": "1930-41",
+   "age": 46.0,
+   "city": "Portland, United States"
+  },
+  {
+   "pid": "00312",
+   "name": "Watters, Theodore",
+   "period": "1930-41",
+   "age": 31.0,
+   "city": "New Orleans, United States"
+  },
+  {
+   "pid": "00313",
+   "name": "Welsch, Exie",
+   "period": "1930-41",
+   "age": 37.0,
+   "city": "New York City, United States"
+  },
+  {
+   "pid": "00314",
+   "name": "Wertheimer (Wertham), Frederick",
+   "period": "1920-29",
+   "age": 37.0,
+   "city": "New York City, United States"
+  },
+  {
+   "pid": "00316",
+   "name": "White, Paul",
+   "period": "1930-41",
+   "age": 35.0,
+   "city": "Austin, United States"
+  },
+  {
+   "pid": "00319",
+   "name": "Williams*, Harold",
+   "period": "1930-41",
+   "age": 37.0,
+   "city": "Providence, United States"
+  },
+  {
+   "pid": "00320",
+   "name": "Williams, Vernon",
+   "period": "1930-41",
+   "age": 33.0,
+   "city": "Boston, United States"
+  },
+  {
+   "pid": "00321",
+   "name": "Willie, James",
+   "period": "1930-41",
+   "age": 33.0,
+   "city": "Oklahoma City, United States"
+  },
+  {
+   "pid": "00322",
+   "name": "Wilson*, David",
+   "period": "1920-29",
+   "age": 37.0,
+   "city": "Charlottesville, United States"
+  },
+  {
+   "pid": "00323",
+   "name": "Wolfe, Theodore",
+   "period": "1930-41",
+   "age": 31.0,
+   "city": "New York City, United States"
+  },
+  {
+   "pid": "00325",
+   "name": "Wolff, Harold",
+   "period": "1930-41",
+   "age": 34.0,
+   "city": "New York City, United States"
+  },
+  {
+   "pid": "00326",
+   "name": "Wortis, Joseph",
+   "period": "1930-41",
+   "age": 43.0,
+   "city": "Brooklyn, United States"
+  },
+  {
+   "pid": "00327",
+   "name": "Wortis, S.",
+   "period": "1930-41",
+   "age": 25.0,
+   "city": "New York City, United States"
+  },
+  {
+   "pid": "00328",
+   "name": "Wuth, Otto",
+   "period": "1920-29",
+   "age": 50.0,
+   "city": "Berlin, Germany"
+  },
+  {
+   "pid": "00329",
+   "name": "Yorshis*, Morris",
+   "period": "1930-41",
+   "age": 44.0,
+   "city": "Lawrence, United States"
+  },
+  {
+   "pid": "00330",
+   "name": "Young, Richard",
+   "period": "1930-41",
+   "age": 29.0,
+   "city": "Omaha, United States"
+  }
+ ],
+ "women": [
+  40,
+  66
+ ],
+ "men": [
+  177,
+  261
+ ]
+}

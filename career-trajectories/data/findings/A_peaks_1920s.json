@@ -1,0 +1,172 @@
+{
+ "worked_in_canada": {
+  "label": "Worked in Canada",
+  "arrivals_1920s": {
+   "with_outcome": 12,
+   "total": 91
+  },
+  "others": {
+   "with_outcome": 10,
+   "total": 229
+  },
+  "chi_square": 7.91,
+  "p": 0.00491,
+  "people_1920s": [
+   {
+    "pid": "00006",
+    "name": "Anthonisen (Rioch), Margaret"
+   },
+   {
+    "pid": "00016",
+    "name": "Barraclough*, William"
+   },
+   {
+    "pid": "00046",
+    "name": "Cameron, Donald"
+   },
+   {
+    "pid": "00123",
+    "name": "Hart, Henry"
+   },
+   {
+    "pid": "00157",
+    "name": "King*, S."
+   },
+   {
+    "pid": "00179",
+    "name": "Lewis*, Edmund"
+   },
+   {
+    "pid": "00211",
+    "name": "Morphy*, Arthur"
+   },
+   {
+    "pid": "00228",
+    "name": "Patry, Fred"
+   },
+   {
+    "pid": "00260",
+    "name": "Ryan, Charles"
+   },
+   {
+    "pid": "00261",
+    "name": "Salmond*, Paul"
+   },
+   {
+    "pid": "00269",
+    "name": "Scott, W."
+   },
+   {
+    "pid": "00283",
+    "name": "Stevenson*, George"
+   }
+  ]
+ },
+ "community_clinic_post": {
+  "label": "Community clinic post",
+  "arrivals_1920s": {
+   "with_outcome": 23,
+   "total": 91
+  },
+  "others": {
+   "with_outcome": 29,
+   "total": 229
+  },
+  "chi_square": 7.61,
+  "p": 0.0058,
+  "people_1920s": [
+   {
+    "pid": "00005",
+    "name": "Anthonisen, Niels"
+   },
+   {
+    "pid": "00006",
+    "name": "Anthonisen (Rioch), Margaret"
+   },
+   {
+    "pid": "00010",
+    "name": "Baker, Grace"
+   },
+   {
+    "pid": "00017",
+    "name": "Bartemeier*, Leo"
+   },
+   {
+    "pid": "00020",
+    "name": "Beckmann, Joseph"
+   },
+   {
+    "pid": "00046",
+    "name": "Cameron, Donald"
+   },
+   {
+    "pid": "00123",
+    "name": "Hart, Henry"
+   },
+   {
+    "pid": "00142",
+    "name": "Ivimey, Rhoda"
+   },
+   {
+    "pid": "00158",
+    "name": "Klein, Elmer"
+   },
+   {
+    "pid": "00169",
+    "name": "Larson, John"
+   },
+   {
+    "pid": "00174",
+    "name": "Levin, Max"
+   },
+   {
+    "pid": "00175",
+    "name": "Levine, Maurice"
+   },
+   {
+    "pid": "00177",
+    "name": "Lewin, Bertram"
+   },
+   {
+    "pid": "00181",
+    "name": "Liberles, Lucille"
+   },
+   {
+    "pid": "00188",
+    "name": "Luehrs, Leslie"
+   },
+   {
+    "pid": "00189",
+    "name": "Luton, Frank"
+   },
+   {
+    "pid": "00238",
+    "name": "Raynolds (Ott), Evelyn"
+   },
+   {
+    "pid": "00261",
+    "name": "Salmond*, Paul"
+   },
+   {
+    "pid": "00263",
+    "name": "Satterfield, Val"
+   },
+   {
+    "pid": "00264",
+    "name": "Saunders, Eleanora"
+   },
+   {
+    "pid": "00274",
+    "name": "Siewers, Albert"
+   },
+   {
+    "pid": "00297",
+    "name": "Tiebout, Harry"
+   },
+   {
+    "pid": "00314",
+    "name": "Wertheimer (Wertham), Frederick"
+   }
+  ]
+ }
+}

@@ -1,0 +1,144 @@
+{
+ "summary": {
+  "known": 254,
+  "med_age": 77.0,
+  "gender": [
+   82,
+   75,
+   0.037952444286318485,
+   45,
+   209
+  ],
+  "ninety": 40,
+  "oldest": [
+   [
+    "Kozol, Harry",
+    102
+   ],
+   [
+    "Mussen, Aubrey",
+    102
+   ],
+   [
+    "Gay, James",
+    101
+   ],
+   [
+    "Valentine, James",
+    101
+   ],
+   [
+    "Arcaya, Amparo",
+    100
+   ],
+   [
+    "Cohen, Robert",
+    100
+   ],
+   [
+    "Duffy Jr., Edward",
+    100
+   ],
+   [
+    "Leighton, Alexander",
+    99
+   ]
+  ],
+  "youngest": [
+   [
+    "Dickinson, Porter",
+    31
+   ],
+   [
+    "Wolff, George",
+    33
+   ],
+   [
+    "Goodkind, Robert",
+    34
+   ],
+   [
+    "Rogerson, Cuthbert",
+    40
+   ],
+   [
+    "Cotton Jr., Henry",
+    41
+   ],
+   [
+    "Overton Jr., James",
+    41
+   ]
+  ],
+  "span_n": 327,
+  "med_span": 32,
+  "cuts": [
+   23,
+   32,
+   40
+  ],
+  "bands": {
+   "Shortest quarter": {
+    "n": 79,
+    "prof": 3,
+    "lead": 30,
+    "fel": 14
+   },
+   "Second quarter": {
+    "n": 77,
+    "prof": 15,
+    "lead": 55,
+    "fel": 47
+   },
+   "Third quarter": {
+    "n": 81,
+    "prof": 26,
+    "lead": 63,
+    "fel": 48
+   },
+   "Longest quarter": {
+    "n": 90,
+    "prof": 44,
+    "lead": 71,
+    "fel": 59
+   }
+  },
+  "by_period": {
+   "1908-19": [
+    77.0,
+    52,
+    41.0
+   ],
+   "1920-29": [
+    76.0,
+    76,
+    36
+   ],
+   "1930-41": [
+    79.0,
+    120,
+    30
+   ]
+  },
+  "span_gender": [
+   30.0,
+   34,
+   0.00919727358725401
+  ],
+  "death_decades": {
+   "1990": 26,
+   "1980": 54,
+   "1960": 44,
+   "1940": 20,
+   "1970": 51,
+   "2000": 14,
+   "1950": 36,
+   "1930": 4,
+   "1920": 2,
+   "2010": 1,
+   "1910": 2
+  },
+  "unknown_death": 71,
+  "prof_test": 6.280837276105681e-12
+ }
+}

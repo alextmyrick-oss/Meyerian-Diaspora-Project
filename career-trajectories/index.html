@@ -1,0 +1,648 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=1400">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="data:,">  <!-- no icon file: stops the browser asking for /favicon.ico outside the site's folder -->
+<title>Career Trajectories of the Meyerian Cohort, 1908–1966 — An Interactive Prosopography</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+      integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+<link rel="stylesheet" href="kit/theme.css?v=20261221-2">
+<link rel="stylesheet" href="kit/map.css?v=20261221-2">
+<link rel="stylesheet" href="css/from-spec.css?v=20261221-2">
+<link rel="stylesheet" href="css/overrides.css?v=20261221-2">
+</head>
+<body>
+<div class="narrow-banner">This dashboard is designed for desktop viewing. Tables work on smaller screens; the charts and maps require &ge;900 px.</div>
+
+<header>
+  <div class="header-topbar"><div class="header-topbar-inner">
+    <span>The Meyerian Diaspora &middot; PhD Dissertation Research Project</span><span>Alex Myrick &middot; build <span id="build-date"></span></span>
+  </div></div>
+  <div class="header-identity"><div class="header-identity-inner">
+    <div class="header-identity-title">The Meyerian Diaspora</div>
+    <div class="header-identity-sub">An Interactive Prosopography</div>
+  </div></div>
+  <div class="header-hero"><div class="header-hero-inner">
+    <h1>Career Trajectories of the Meyerian Cohort, 1908&ndash;1966</h1>
+    <p class="header-sub">Evidentiary supplement to <em>The Meyerian Diaspora</em>, a doctoral dissertation on Adolf Meyer&rsquo;s influence on twentieth-century psychiatry. Traces the careers of the people who trained or worked under Meyer at Johns Hopkins, from birth and medical training to their final posts, across <span data-live-count="countries">&mdash;</span> countries and territories.</p>
+    <!-- Companion URL: relative placeholder until both dashboards are hosted (Alex will supply it). -->
+    <div class="header-hero-meta">Companion dashboard: <a href="../meyer-correspondence-network/" style="color: inherit"><em>The Meyer Correspondence Network</em></a></div>
+  </div></div>
+</header>
+
+<nav class="tabs" aria-label="Sections"><div class="tabs-inner">
+  <a class="tab-link" href="#home" data-tab="home">Home</a>
+  <a class="tab-link" href="#overview" data-tab="overview">Overview</a>
+  <a class="tab-link" href="#findings" data-tab="findings">Findings</a>
+  <a class="tab-link" href="#people" data-tab="people">People</a>
+  <a class="tab-link" href="#paths" data-tab="paths">Career Paths</a>
+  <a class="tab-link" href="#moves" data-tab="moves">Moves Over Time</a>
+  <a class="tab-link" href="#motion" data-tab="motion">In Motion</a>
+  <a class="tab-link" href="#places" data-tab="places">Places</a>
+  <a class="tab-link" href="#about" data-tab="about">About</a>
+</div></nav>
+
+<main>
+<div class="blurb" id="stale-notice" hidden><div class="blurb-label">Data out of date</div>
+  <div class="blurb-text">The derived data files were built from different versions of the workbook. Rebuild them with <code>scripts/build_data.py</code> (and the outlines with <code>scripts/build_outlines.py</code>).</div></div>
+
+<!-- ================================ HOME ================================ -->
+<section class="tab-section" id="home">
+  <div class="overview-stats" id="stats"><div class="stat"><span class="stat-label">Loading prosopography data&hellip;</span></div></div>
+  <div class="tab-explainer">
+    <div class="blurb"><div class="blurb-label">What you&rsquo;re looking at</div>
+      <div class="blurb-text">The career of every member of the Meyerian cohort, step by step, as recorded on the Career Trajectory sheet of the cohort master workbook: birth, medical degree, and each post before, at and after Johns Hopkins. <strong>Counts cover the <span data-live-count="people">&mdash;</span> members of the analytical cohort; Hurd, Meyer and Whitehorn are shown but not counted.</strong> Steps recorded at several places are counted once. Places are distinct mapped locations, so two names recorded at one point count once, and places that cannot be mapped are left out; countries and territories are the modern countries of places recorded to a city, region or country, and approximate areas such as war theatres are left out of that count. Years covered run from the start of the first post to the end of the last post, birth and medical degree excluded; they reach beyond the 1908&ndash;1966 span of the title because some careers began before Meyer&rsquo;s appointment and some posts ran after 1966.</div></div>
+    <div class="blurb b-gold"><div class="blurb-label">Try this</div>
+      <div class="blurb-text">Open <a href="#people">People</a> and click a name to read that person&rsquo;s steps in order, then follow &ldquo;Show on map&rdquo; to see the same career on the Career Paths map.</div></div>
+  </div>
+  <div class="chart-card">
+    <h3>Records</h3>
+    <p class="chart-caption">Some extremes of the cohort, from the master workbook and the statistical reports (Report AQ). Click a name to open Career Paths.</p>
+    <div class="overview-stats aq-records" id="aq-records"></div>
+  </div>
+  <div class="chart-card">
+    <h3>The maps</h3>
+    <p class="chart-caption">Four maps of the same steps: one career at a time (or several side by side), every move year by year, everyone animated as points of light, and every place. The maps show all <span data-live-count="map_people">&mdash;</span> people on the sheet, Hurd, Meyer and Whitehorn included, so their figures are a little larger than the statistics above. Only dated steps at mappable places are joined into paths, and a line is drawn only where the place changes. A post or medical degree at a city is placed at its institution&rsquo;s <strong>exact site</strong> (building or campus) where the Institution Locations sheet gives one for its years, otherwise at the city point: <span data-live-count="map_rows_at_site">&mdash;</span> step rows at <span data-live-count="map_sites">&mdash;</span> sites, <span data-live-count="map_rows_city_point">&mdash;</span> at city points. Of the <span data-live-count="map_undated">&mdash;</span> undated steps, <strong><span data-live-count="map_undated_drawn">&mdash;</span></strong> are shown at their places off the line; the rest are at places that cannot be mapped. <strong><span data-live-count="map_unmappable">&mdash;</span> steps</strong> at places that cannot be mapped (<span data-live-count="unmappable_names">&mdash;</span>) are never drawn. Regions, countries and approximate areas are drawn as outlines on Career Paths and Places.</p>
+    <div class="card-index">
+      <button class="index-card" data-href="#paths"><span class="name">Career Paths</span><span class="count" data-live-count="map_people">&mdash;</span><span class="line">people, Hurd, Meyer and Whitehorn included</span></button>
+      <button class="index-card" data-href="#moves"><span class="name">Moves Over Time</span><span class="count" data-live-count="map_moves">&mdash;</span><span class="line">career moves (new positions), animated year by year</span></button>
+      <button class="index-card" data-href="#motion"><span class="name">In Motion</span><span class="count" data-live-count="map_people">&mdash;</span><span class="line">people, animated as points of light</span></button>
+      <button class="index-card" data-href="#places"><span class="name">Places</span><span class="count" data-live-count="map_locations">&mdash;</span><span class="line">city locations (exact sites within them), with people and years at each</span></button>
+    </div>
+  </div>
+</section>
+
+<!-- ================================ LATER STAGES ================================ -->
+<section class="tab-section" id="overview">
+  <h2 class="tab-page-title">Overview</h2>
+  <div class="tab-explainer">
+    <div class="blurb"><div class="blurb-label">What you&rsquo;re looking at</div>
+      <div class="blurb-text">Six chart cards, top to bottom: the <strong>sectors as shown on the maps</strong>, each post once in its map colour; <strong>every sector a post belongs to</strong>; people active each year, with first posts; career moves per decade (new positions, and those that changed place); sector share by Meyer period; and the places where most of the cohort held posts. Every count covers the <span data-live-count="people">&mdash;</span> members of the analytical cohort and is computed from the data when the page loads; Hurd, Meyer and Whitehorn are shown but not counted. Birth and medical degree are not posts and are left out of every chart here.</div></div>
+    <div class="blurb b-gold"><div class="blurb-label">Try this</div>
+      <div class="blurb-text">Click a slice or a legend row in &ldquo;Sectors as shown on the maps&rdquo; to hold that sector, then follow &ldquo;Show the people with these posts in the People tab&rdquo; under the chart. Click a bar in &ldquo;Every sector a post belongs to&rdquo; to see everyone with a post in that sector.</div></div>
+  </div>
+  <div class="chart-stack">
+    <div class="chart-card">
+      <h3>Sectors as shown on the maps</h3>
+      <p class="chart-caption" id="cap-donut"></p>
+      <div class="donut-legend-split"><div class="chart-frame" id="ch-donut"></div><div class="custom-legend" id="ch-donut-legend"></div></div>
+      <p id="ch-donut-drill-line" style="margin:8px 0 0;font-size:0.88rem"><a href="#people" id="ch-donut-drill" hidden>Show the people with these posts in the People tab &rarr;</a></p>
+    </div>
+    <div class="chart-card">
+      <h3>Every sector a post belongs to</h3>
+      <p class="chart-caption" id="cap-sector-bars"></p>
+      <div class="chart-frame" id="ch-sector-bars"></div>
+    </div>
+    <div class="chart-card">
+      <h3>People active each year</h3>
+      <p class="chart-caption" id="cap-active"></p>
+      <div class="chart-frame" id="ch-active"></div>
+    </div>
+    <div class="chart-card">
+      <h3>Career moves per decade</h3>
+      <p class="chart-caption" id="cap-moves"></p>
+      <div class="chart-frame" id="ch-moves"></div>
+    </div>
+    <div class="chart-card">
+      <h3>Sector share by Meyer period</h3>
+      <p class="chart-caption" id="cap-period"></p>
+      <div class="chart-frame" id="ch-period"></div>
+    </div>
+    <div class="chart-card">
+      <h3>Top places by number of people</h3>
+      <p class="chart-caption" id="cap-top"></p>
+      <div class="chart-frame" id="ch-top"></div>
+    </div>
+  </div>
+</section>
+<!-- ================================ FINDINGS ================================ -->
+<!-- The statistical findings layer (statistical_reports/FINDINGS_LAYER_PLAN.md). #findings is the contents page;
+     #findings/<view> opens one view. Every figure comes from data/findings/ (scripts/build_findings.py). -->
+<section class="tab-section" id="findings">
+  <div class="fd-page" id="fd-contents">
+    <h2 class="tab-page-title">Findings</h2>
+    <div class="tab-explainer">
+      <div class="blurb"><div class="blurb-label">What you&rsquo;re looking at</div>
+        <div class="blurb-text">What the statistics in <em>The Meyerian Diaspora</em> found about the cohort&rsquo;s careers, one view per question. Every figure is taken from the dissertation&rsquo;s statistical reports, run on <span data-findings-source>&mdash;</span>.</div></div>
+    </div>
+    <div class="fd-menu" id="fd-index"></div>
+  </div>
+
+  <div class="fd-page" id="fd-changed" hidden>
+    <p class="fd-back"><a href="#findings">&larr; All findings</a></p>
+    <h2 class="tab-page-title">The reach of the new psychiatry</h2>
+    <div class="chart-stack">
+      <div class="chart-card">
+        <h3>Where they went</h3>
+        <p class="chart-caption" id="cap-a-where"></p>
+        <div class="chart-frame" id="ch-a-where"></div>
+      </div>
+      <div class="chart-card">
+        <h3>From the first arrivals</h3>
+        <p class="chart-caption" id="cap-a-first"></p>
+        <div class="chart-frame" id="ch-a-first"></div>
+      </div>
+      <div class="chart-card">
+        <h3>One career, many settings</h3>
+        <p class="chart-caption" id="cap-a-kinds"></p>
+        <div class="fd-a-split">
+          <div class="chart-frame" id="ch-a-kinds"></div>
+          <div class="overview-stats" id="a-conc-tiles"></div>
+        </div>
+      </div>
+      <div class="chart-card">
+        <h3>What did change: credentials and who came</h3>
+        <p class="chart-caption" id="cap-a-changed"></p>
+        <div class="fd-multiples fd-two" id="ch-a-changed"></div>
+        <p class="fd-a-tested" id="a-tested"></p>
+        <p class="chart-footnote" id="note-a-caveat"></p>
+      </div>
+      <div class="chart-card">
+        <h3>The 1920s</h3>
+        <p class="chart-caption" id="cap-a-peaks"></p>
+        <div class="fd-peaks">
+          <div class="chart-frame" id="ch-a-peaks"></div>
+          <div class="fd-names" id="a-peak-names"></div>
+        </div>
+        <p class="chart-footnote" id="note-a-canada"></p>
+      </div>
+    </div>
+  </div>
+
+  <div class="fd-page" id="fd-gender" hidden>
+    <p class="fd-back"><a href="#findings">&larr; All findings</a></p>
+    <h2 class="tab-page-title">Women and men</h2>
+    <div class="chart-stack">
+      <div class="chart-card">
+        <h3>Same training, different careers</h3>
+        <p class="chart-caption" id="cap-f-measures"></p>
+        <div class="chart-frame" id="ch-f-measures"></div>
+        <p class="chart-footnote" id="note-f-measures"></p>
+      </div>
+      <div class="chart-card">
+        <h3>The ladder</h3>
+        <p class="chart-caption" id="cap-f-ranks"></p>
+        <div class="chart-frame" id="ch-f-ranks"></div>
+      </div>
+      <div class="chart-card">
+        <h3>Honours</h3>
+        <p class="chart-caption" id="cap-f-honours"></p>
+        <div class="overview-stats fd-tiles" id="f-tiles"></div>
+        <div class="fd-names" id="f-office-names" hidden></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="fd-page" id="fd-where" hidden>
+    <p class="fd-back"><a href="#findings">&larr; All findings</a></p>
+    <h2 class="tab-page-title">Where they worked</h2>
+    <div class="chart-stack">
+      <div class="chart-card">
+        <h3>Many institutions, a few hubs</h3>
+        <p class="chart-caption" id="cap-e-tail"></p>
+        <div class="fd-peaks">
+          <div class="chart-frame" id="ch-e-tail"></div>
+          <div class="fd-map-link"><p id="e-map-line"></p><p><a class="btn btn-primary" href="#places/institutions">See them on the Places map &rarr;</a></p></div>
+        </div>
+        <p class="chart-footnote" id="note-e-counted"></p>
+      </div>
+      <div class="chart-card">
+        <h3>The leading institutions</h3>
+        <p class="chart-caption" id="cap-e-top"></p>
+        <div class="fd-peaks">
+          <div class="chart-frame" id="ch-e-top"></div>
+          <div class="fd-names" id="e-top-names"></div>
+        </div>
+      </div>
+      <div class="chart-card">
+        <h3>Working together</h3>
+        <p class="chart-caption" id="cap-e-clusters"></p>
+        <div class="table-toolbar"><span class="control-label">Institution</span> <select id="e-cluster-pick" aria-label="Institution"></select></div>
+        <div class="fd-peaks">
+          <div class="chart-frame" id="ch-e-clusters"></div>
+          <div class="fd-names" id="e-year-names"></div>
+        </div>
+        <p class="chart-footnote" id="note-e-coloc"></p>
+      </div>
+    </div>
+  </div>
+  <div class="fd-page" id="fd-fields" hidden>
+    <p class="fd-back"><a href="#findings">&larr; All findings</a></p>
+    <h2 class="tab-page-title">Fields of work</h2>
+    <div class="fd-field-pick"><span class="control-label">Field</span> <select id="fl-pick" aria-label="Field"></select> <span class="small-note" id="fl-report"></span></div>
+    <div class="chart-stack">
+      <div class="chart-card" id="fl-card-holding">
+        <h3 id="fl-h-holding"></h3>
+        <p class="chart-caption" id="cap-fl-holding"></p>
+        <div class="chart-frame" id="ch-fl-holding"></div>
+        <p class="chart-footnote" id="note-fl-holding"></p>
+      </div>
+      <div class="chart-card" id="fl-card-places">
+        <h3 id="fl-h-places"></h3>
+        <p class="chart-caption" id="cap-fl-places"></p>
+        <div class="fd-peaks">
+          <div class="chart-frame" id="ch-fl-places"></div>
+          <div class="fd-names" id="fl-names"></div>
+        </div>
+        <div class="fd-map-link"><p id="fl-map-line"></p><p><a class="btn btn-primary" id="fl-map-btn" href="#places">See them on the Places map &rarr;</a></p></div>
+      </div>
+      <div class="chart-card" id="fl-card-gender" hidden>
+        <h3 id="fl-h-gender"></h3>
+        <p class="chart-caption" id="cap-fl-gender"></p>
+        <div class="chart-frame" id="ch-fl-gender"></div>
+        <p class="chart-footnote" id="note-fl-gender"></p>
+      </div>
+    </div>
+  </div>
+  <div class="fd-page" id="fd-ahead" hidden>
+    <p class="fd-back"><a href="#findings">&larr; All findings</a></p>
+    <h2 class="tab-page-title">Getting ahead</h2>
+    <div class="chart-stack">
+      <div class="chart-card">
+        <h3>The long apprenticeship</h3>
+        <p class="chart-caption" id="cap-b-stay"></p>
+        <div class="chart-frame" id="ch-b-stay"></div>
+        <p class="chart-footnote" id="note-b-caveat"></p>
+      </div>
+      <div class="chart-card">
+        <h3>Women and the long stay</h3>
+        <p class="chart-caption" id="cap-b-women"></p>
+        <div class="fd-peaks">
+          <div class="chart-frame" id="ch-b-women"></div>
+          <div class="fd-names" id="b-names"></div>
+        </div>
+        <div class="md-table-wrap fd-quiet"><table class="md-table" id="b-none"></table></div>
+        <p class="chart-footnote" id="note-b-none"></p>
+      </div>
+      <div class="chart-card">
+        <h3>How soon they led</h3>
+        <p class="chart-caption" id="cap-c-lead"></p>
+        <div class="chart-frame" id="ch-c-lead"></div>
+        <p class="chart-footnote" id="note-c-lead"></p>
+      </div>
+      <div class="chart-card">
+        <h3>Heads early, professors late</h3>
+        <p class="chart-caption" id="cap-c-vs"></p>
+        <div class="chart-frame" id="ch-c-vs"></div>
+      </div>
+      <div class="chart-card">
+        <h3>The women who led</h3>
+        <p class="chart-caption" id="cap-c-women"></p>
+        <div class="chart-frame" id="ch-c-women"></div>
+        <p class="fd-name-actions" id="c-women-actions"></p>
+        <p class="chart-footnote" id="note-c-followed"></p>
+      </div>
+      <div class="chart-card">
+        <h3>The Hopkins ladder</h3>
+        <p class="chart-caption" id="cap-o-ladder"></p>
+        <div class="fd-peaks">
+          <div class="chart-frame" id="ch-o-ladder"></div>
+          <div class="fd-names" id="o-names"></div>
+        </div>
+        <p class="chart-footnote" id="note-o-women"></p>
+        <p class="chart-footnote" id="note-o-ladder"></p>
+      </div>
+      <div class="chart-card">
+        <h3>Longer careers, more professorships</h3>
+        <p class="chart-caption" id="cap-ac"></p>
+        <div class="fd-peaks fd-even">
+          <div class="chart-frame" id="ch-ac-quarters"></div>
+          <div class="chart-frame" id="ch-ac-age"></div>
+        </div>
+        <p class="chart-footnote" id="note-ac"></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="tab-section" id="people">
+  <h2 class="tab-page-title">People</h2>
+  <div class="tab-explainer">
+    <div class="blurb"><div class="blurb-label">What you&rsquo;re looking at</div>
+      <div class="blurb-text">Everyone on the Career Trajectory sheet: the <span data-live-count="people">&mdash;</span> members of the analytical cohort, plus Hurd, Meyer and Whitehorn, who are listed (marked &ldquo;not counted&rdquo;) but left out of every count. Filter counts are people in the analytical cohort. Within a filter, choices combine with <em>or</em>; across filters, with <em>and</em>. <strong>Sector</strong> matches anyone with a post listing that sector, whatever its colour; Johns Hopkins and Training match any of their merged sectors. <strong>Meyer period</strong> is the year of Hopkins arrival, or 1908 if earlier. <strong>Country worked in</strong> is taken from the steps (modern country of posts recorded to a city, region or country), so it matches the maps. &ldquo;None recorded&rdquo; is kept as a choice.</div></div>
+    <div class="blurb b-gold"><div class="blurb-label">Try this</div>
+      <div class="blurb-text">Click a name to read that person&rsquo;s steps in order, then follow &ldquo;Show on map&rdquo; to open the same career on the Career Paths map.</div></div>
+  </div>
+  <details class="chart-card aq-profiles-card">
+    <summary><h3>Sixteen profiles</h3></summary>
+    <p class="chart-caption">Sixteen cohort members chosen to show the range of careers (Report AQ). Each bar runs from 1900 to 1990: the grey line is the life, the navy block the years at Hopkins. Click a name to open Career Paths.</p>
+    <div class="aq-profiles" id="aq-profiles"></div>
+  </details>
+  <div class="filter-banner" id="pp-banner" hidden><span class="swatch-dot" id="pp-banner-dot"></span><span id="pp-banner-text"></span><button class="banner-close" id="pp-banner-close">&times; clear</button></div>
+  <div class="side-layout" id="pp-layout">
+    <aside class="side-filters">
+      <div class="panel-head"><span class="panel-title">Filters</span><span class="panel-active-summary" id="pp-summary"></span>
+        <button class="btn-ghost" id="pp-reset" disabled>Reset</button><button class="panel-collapse-btn" id="pp-collapse" title="Hide filters">&lsaquo;</button></div>
+      <p class="panel-hint">Click a row to filter. <strong>Counts</strong> are people in the analytical cohort and update with every choice.</p>
+      <div class="panel-sections">
+        <div class="section" data-open="true"><div class="section-head">
+          <svg class="chevron" viewBox="0 0 10 10"><path d="M3 1l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+          <span class="section-title">Sector</span><span class="section-badge" id="pf-badge-sector">0</span></div>
+          <div class="section-body"><div class="listbox" id="pf-list-sector"></div></div></div>
+        <div class="section" data-open="true"><div class="section-head">
+          <svg class="chevron" viewBox="0 0 10 10"><path d="M3 1l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+          <span class="section-title">Meyer period</span><span class="section-badge" id="pf-badge-period">0</span></div>
+          <div class="section-body"><div class="listbox" id="pf-list-period"></div></div></div>
+        <div class="section" data-open="true"><div class="section-head">
+          <svg class="chevron" viewBox="0 0 10 10"><path d="M3 1l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+          <span class="section-title">Source of Hopkins training</span><span class="section-badge" id="pf-badge-source">0</span></div>
+          <div class="section-body"><div class="listbox" id="pf-list-source"></div></div></div>
+        <div class="section" data-open="true"><div class="section-head">
+          <svg class="chevron" viewBox="0 0 10 10"><path d="M3 1l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+          <span class="section-title">Gender</span><span class="section-badge" id="pf-badge-gender">0</span></div>
+          <div class="section-body"><div class="listbox" id="pf-list-gender"></div></div></div>
+        <div class="section" data-open="true"><div class="section-head">
+          <svg class="chevron" viewBox="0 0 10 10"><path d="M3 1l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+          <span class="section-title">Nationality</span><span class="section-badge" id="pf-badge-nationality">0</span></div>
+          <div class="section-body"><div class="listbox" id="pf-list-nationality"></div></div></div>
+        <div class="section" data-open="true"><div class="section-head">
+          <svg class="chevron" viewBox="0 0 10 10"><path d="M3 1l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+          <span class="section-title">Country worked in</span><span class="section-badge" id="pf-badge-country">0</span></div>
+          <div class="section-body"><div class="listbox" id="pf-list-country"></div></div></div>
+      </div>
+    </aside>
+    <div class="side-filters-collapsed"><button class="panel-expand-btn" id="pp-expand">Show filters</button></div>
+    <div class="side-main">
+      <div class="tools-bar"><input class="table-search" id="pp-search" placeholder="Search names&hellip;" type="search"><span class="table-meta" id="pp-meta"></span></div>
+      <div class="md-table-wrap"><table class="md-table" id="pp-table"><thead><tr>
+        <th data-k="name">Name<span class="sort-arrow"></span></th>
+        <th data-k="nGroups">Sectors<span class="sort-arrow"></span></th>
+        <th data-k="period">Meyer period<span class="sort-arrow"></span></th>
+        <th data-k="arrival" class="num">Hopkins<span class="sort-arrow"></span></th>
+        <th data-k="nationality">Nationality<span class="sort-arrow"></span></th>
+        <th data-k="gender">Gender<span class="sort-arrow"></span></th>
+        <th data-k="birth" class="num">Born<span class="sort-arrow"></span></th>
+        <th data-k="death" class="num">Died<span class="sort-arrow"></span></th>
+        <th data-k="posts" class="num">Posts<span class="sort-arrow"></span></th>
+        <th data-k="nCountries" class="num">Countries<span class="sort-arrow"></span></th>
+      </tr></thead><tbody></tbody></table></div>
+      <p class="chart-footnote">* Directory-only claimant: Hopkins training known only from the person&rsquo;s APA directory entries, not found in the Hopkins annual or superintendents&rsquo; reports, so there is no ladder data. <span data-live-count="directory_only">&mdash;</span> people; the asterisk is kept as written on the sheet.</p>
+    </div>
+  </div>
+</section>
+<section class="tab-section" id="paths">
+  <h2 class="tab-page-title">Career Paths</h2>
+  <div class="tab-explainer">
+    <div class="blurb"><div class="blurb-label">What you&rsquo;re looking at</div>
+      <div class="blurb-text">One person&rsquo;s career on the map. The <strong>dashed line</strong> joins their dated steps in date order (start year, then the order on the sheet), birth and medical degree included, wherever the place changes. Every new position after the first is a <strong>career move</strong>, whether or not it changes place (a promotion or a second post at the same institution counts); birth and degree are not positions. Hover a segment to see which it is. A step recorded at several places is joined from the step before to each of its places and from each to the step after, but its places are not joined to one another, since the source gives no order among them. Undated steps are shown at their places, not joined, once the slider is at its end (they have no year, so an earlier position leaves them out), and steps at places that cannot be mapped are not drawn. Each step takes its <strong>sector colour</strong> (colour = first sector by priority); birth is a grey <strong>star</strong> and medical degree a grey <strong>diamond</strong>. A post or degree at a city sits at its institution&rsquo;s <strong>exact site</strong> (building or campus) where the Institution Locations sheet gives one for its years, otherwise at the city point, so one city can show several dots; the tooltip names the site. Each site or city is a <strong>pie dot</strong> with one equal slice per sector the person held posts in there, the earliest first, clockwise from 12 o&rsquo;clock, and the number of steps at the place beside it. The birth star and degree diamond stand on their own: beside the pie, to its left, where the city also has posts. A birth year with no recorded birthplace is noted at the top of the timeline, not drawn. Places recorded only to a region or an approximate area are drawn as an <strong>outline</strong> of the whole area, never as a point. A step recorded only as a country is listed in the timeline but not drawn, and the line joins the steps either side of it: the record names the country, not the place. The timeline on the right lists every step. Hurd, Meyer and Whitehorn are shown here like everyone else, as on every map; they are left out of the charts and statistics. <strong>Several people at once:</strong> &ldquo;Add a person&rdquo; in the left panel adds a person, up to twelve, listed under &ldquo;People on the map&rdquo;. With two or more, each person is drawn in a colour of their own: small dots at cities, small stars and diamonds for birth and degree, thin outlines for regions, countries and areas, and their dashed line; people at one place sit side by side. &ldquo;Show sectors&rdquo; turns the dots into small sector pies edged in the person&rsquo;s colour. <strong>Where they crossed paths</strong>, in the left panel, lists where two of them overlapped: posts at the same institution (the same name on the sheet, or names joined by an approved institution group: alternate names, or a department and its immediate parent) in overlapping years, the same city in overlapping years, or the same city at different times; hover an entry to ring the place, click it to centre the map there. A post with no end year runs until the person&rsquo;s next post or death, as on every map.</div></div>
+    <div class="blurb b-gold"><div class="blurb-label">Try this</div>
+      <div class="blurb-text">Search for a name, then press <strong>Play</strong> to follow the career one step at a time. Hover a timeline row to ring its place on the map; click it to centre the map there and keep the ring (Escape releases it). Hover a marker or outline for every step at that place; click a city marker to pin a list of its steps (click it again, or press Escape, to close). Then add a second person under &ldquo;Add a person&rdquo; to compare the two careers: hover a ring to see where and when they overlapped, or a name in the legend to pick that person out. In the People tab, &ldquo;Add to comparison&rdquo; adds the person to those already shown.</div></div>
+  </div>
+  <div class="full-bleed" id="cp-panel"><div class="map-shell">
+    <div class="map-header"><h1 id="cp-title">Career path</h1><p id="cp-status"></p></div>
+    <div class="map-wrap parchment-map" id="cp-wrap">
+      <div class="geo-map-mount" id="cp-mount"></div>
+      <div class="map-filters" id="cp-panel-left">
+        <div class="section cp-people-card">
+        <div class="panel-head"><span class="panel-title">People on the map</span><button class="panel-reset" id="cp-clear" type="button">Clear all</button></div>
+        <div class="listbox cp-people" id="cp-people"></div>
+        <p class="cp-note cp-people-note" id="cp-people-note"></p>
+        <button class="cp-browse-toggle" id="cp-browse-toggle" type="button" aria-expanded="false" aria-controls="cp-browse">Browse all</button>
+        <div class="section cp-browse-card" id="cp-browse-card" hidden><div class="listbox cp-browse" id="cp-browse" role="listbox" aria-label="Everyone, alphabetically"></div></div>
+        <label class="cp-add-label" for="cp-search">Add a person</label>
+        <div class="cp-search-box"><input class="table-search" id="cp-search" type="search" placeholder="Name, e.g. Wortis" autocomplete="off">
+          <div class="section" id="cp-hits-card" hidden><div class="listbox" id="cp-hits"></div></div></div>
+        </div>
+        <div class="section" id="cp-sectors-sec" data-open="true" hidden><div class="section-head"><svg class="chevron" viewBox="0 0 10 10"><path d="M1 3l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.5"/></svg><span class="section-title">Sectors</span></div>
+          <div class="section-body"><div class="listbox" id="cp-sectors"></div></div></div>
+        <div class="section" id="cp-cross" data-open="true" hidden><div class="section-head"><svg class="chevron" viewBox="0 0 10 10"><path d="M1 3l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.5"/></svg><span class="section-title">Where they crossed paths</span><button class="panel-reset cp-cross-clear" id="cp-cross-clear" type="button" hidden>&times; clear</button><span class="section-badge" id="cp-cross-n"></span></div>
+          <div class="section-body"><div class="listbox" id="cp-cross-list"></div></div></div>
+        <div class="section" data-open="true"><div class="section-head"><svg class="chevron" viewBox="0 0 10 10"><path d="M1 3l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.5"/></svg><span class="section-title">Reading the map</span></div>
+          <div class="section-body"><button class="btn btn-primary cp-show-all" id="cp-show-all" type="button" style="visibility:hidden">Show all sectors</button><div class="listbox" id="cp-legend"></div></div></div>
+        <div class="section" data-open="true"><div class="section-head"><svg class="chevron" viewBox="0 0 10 10"><path d="M1 3l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.5"/></svg><span class="section-title">How to read this map</span></div>
+          <div class="section-body" id="cp-legend-notes"></div></div>
+      </div>
+      <aside class="census-drawer" id="cp-drawer">
+        <div class="dw-header"><div class="title-block"><div class="place" id="cp-dw-name"></div><div class="subtitle" id="cp-dw-sub"></div>
+          <div class="stats" id="cp-dw-stats"></div>
+          <div class="cp-tl-filter" id="cp-tl-filter-row" hidden><label for="cp-tl-filter">Show</label> <select id="cp-tl-filter"></select></div></div>
+          <button class="dw-close" id="cp-dw-hide" type="button" title="Hide timeline" aria-label="Hide timeline" aria-controls="cp-drawer" aria-expanded="true">&rsaquo;</button></div>
+        <div class="dw-table-wrap"><table class="dw-table"><colgroup><col class="c-years"><col class="c-name"></colgroup>
+          <thead><tr><th>Years</th><th>Step</th></tr></thead><tbody id="cp-timeline"></tbody></table></div>
+      </aside>
+      <button class="btn btn-primary drawer-tab" id="cp-dw-show" type="button" aria-controls="cp-drawer" hidden>&lsaquo; Show timeline</button>
+      <div class="ink-controls" id="cp-controls">
+        <button id="cp-play">Play</button><button id="cp-reset">Reset</button>
+        <span class="control-label" id="cp-step-label">Step</span><input class="year-slider" id="cp-slider" type="range" min="0" max="0" value="0" aria-label="Step (or year, when comparing)">
+        <span class="year-display" id="cp-year"></span><span class="count-display" id="cp-count"></span>
+        <span class="control-label">Speed</span><input class="speed" id="cp-speed" type="range" min="0.25" max="4" step="0.25" value="1" aria-label="Play speed"><span class="speed-display" id="cp-speed-label">1×</span>
+      </div>
+      <div class="cp-filter-line" id="cp-filter-line" hidden></div>
+      <div class="deck-tooltip" id="cp-tip" hidden></div>
+      <div class="map-card pinned" id="cp-card"></div>
+    </div>
+  </div></div>
+</section>
+<section class="tab-section" id="moves">
+  <h2 class="tab-page-title">Moves Over Time</h2>
+  <div class="tab-explainer">
+    <div class="blurb"><div class="blurb-label">What you&rsquo;re looking at</div>
+      <div class="blurb-text">Every career move made by the <span data-live-count="map_people">&mdash;</span> people on the Career Trajectory sheet, Hurd, Meyer and Whitehorn included, year by year: <strong><span data-live-count="map_moves">&mdash;</span> career moves (new positions)</strong>, <strong>of which <span data-live-count="map_moves_changed">&mdash;</span> changed place</strong>. A career move is every new position after a person&rsquo;s first, including a promotion at the same institution and a post taken while another is still held; birth and medical degree are not positions. A move changes place when the new position is at a different exact site, city or region from the person&rsquo;s previous dated position (two Hopkins buildings in Baltimore are two sites); only those draw an arc, from the site or place of the previous position to the new one, shown for a year from the year the new position starts. Places stay on the map once reached, sized by the arrivals so far. A post is placed at its institution&rsquo;s exact site where the Institution Locations sheet gives one for its years, otherwise at its city. Undated positions are career moves but have no year, so they are counted, not animated; a step recorded only as a country (<span data-live-count="map_country_only">&mdash;</span> steps) is counted, never placed, so a move to or from one draws no arc. Like every map, this one draws and counts Hurd, Meyer and Whitehorn with everyone else; the Overview charts and the statistics leave them out.</div></div>
+    <div class="blurb b-gold"><div class="blurb-label">Try this</div>
+      <div class="blurb-text">Press <strong>Play</strong> to watch the career moves that changed place, year by year; drag the year slider to stop at any year, and change the speed beside it.</div></div>
+  </div>
+  <div class="full-bleed" id="mv-panel"><div class="map-shell">
+    <div class="map-header"><h1>Moves over time</h1><p id="mv-status"></p></div>
+    <div class="map-wrap parchment-map" id="mv-wrap">
+      <div class="geo-map-mount" id="mv-mount"></div>
+      <div class="map-legend" data-open="true"><h3>Reading the map <button class="legend-collapse" id="mv-legend-collapse" aria-label="Collapse">&minus;</button></h3>
+        <div class="legend-body" id="mv-legend"></div></div>
+      <div class="ink-controls" id="mv-controls">
+        <button id="mv-play" aria-label="Play or pause">&#9654;</button>
+        <span class="control-label">Year</span><input class="year-slider" id="mv-slider" type="range" step="0.01" aria-label="Year">
+        <span class="year-display" id="mv-year"></span>
+        <span class="control-label">Speed</span><input class="speed" id="mv-speed" type="range" aria-label="Speed">
+        <span class="speed-display" id="mv-speed-display"></span>
+        <span class="count-display" id="mv-count"></span>
+      </div>
+    </div>
+  </div></div>
+</section>
+<section class="tab-section" id="motion">
+  <h2 class="tab-page-title">In Motion</h2>
+  <div class="tab-explainer">
+    <div class="blurb"><div class="blurb-label">What you&rsquo;re looking at</div>
+      <div class="blurb-text">Everyone on the Career Trajectory sheet, <span data-live-count="map_people">&mdash;</span> people with Hurd, Meyer and Whitehorn, each a <strong>point of light</strong>, year by year. In a person&rsquo;s birth year a small <strong>star</strong> shows at their birthplace and their light begins there; someone with no recorded city birthplace begins at their earliest dated step at a city, in that year. The light then follows their dated steps at cities in date order (medical degree and posts), taking about four months to reach each new place. A post or degree stands at its institution&rsquo;s exact site where the Institution Locations sheet gives one, otherwise at the city; sites of one city that would overlap on screen share one light and one glow, and split apart as you zoom in. Steps recorded only to a region, country or area, undated steps and steps at places that cannot be mapped never move it; where posts overlap, the light is at the most recently started post still running. In the death year the light fades out where it is; with no death year, it fades the year after its last step ends (a post with no end year runs until the next post or death, as on every map). People in one city share one light. A place&rsquo;s <strong>glow</strong> is the people who have held posts there: every person-year at a post adds heat there, for every post a person holds, including posts held at the same time as another (the light stands at only one of them), and heat halves every 6 years, so a place stays bright only while people keep coming; the hottest moment for the people shown is at full strength. Use the <strong>Show</strong> panel to animate only some people: by nationality, gender, Meyer period, or sector (anyone with a post listing a ticked sector).</div></div>
+    <div class="blurb b-gold"><div class="blurb-label">Try this</div>
+      <div class="blurb-text">Press <strong>Play</strong> and watch Baltimore and New York warm up as the cohort gathers. Then untick everything under Nationality except Canada to follow the Canadians home. Hover a light or a glowing place for who is there; click a light of one person to open their career on the Career Paths map, or a shared light for the list of names.</div></div>
+  </div>
+  <div class="full-bleed" id="im-panel"><div class="map-shell">
+    <div class="map-header"><h1>In motion</h1><p id="im-status"></p><p class="im-now" id="im-now"></p></div>
+    <div class="pl-controls im-controls" id="im-controls">
+      <button class="btn btn-primary" id="im-play" type="button">Play</button>
+      <span class="control-label">Year</span><input class="year-slider" id="im-year" type="range" aria-label="Year">
+      <span class="im-yearbox"><strong class="im-yearlabel" id="im-yearlabel"></strong><span class="im-move-now" id="im-move-now"></span></span>
+      <span class="control-label">Speed</span><input id="im-speed" type="range" aria-label="Speed"><span class="table-meta im-speed-label" id="im-speed-label"></span>
+      <span class="seg im-seg" id="im-mode-seg" role="radiogroup" aria-label="Play moves">
+        <button type="button" role="radio" data-mm="all" aria-checked="true" class="on"><span class="l">All moves each year</span></button>
+        <button type="button" role="radio" data-mm="one" aria-checked="false"><span class="l">One move at a time</span></button></span>
+    </div>
+    <div class="map-wrap im-map" id="im-wrap">
+      <div class="geo-map-mount" id="im-mount"></div>
+      <div class="pl-bigyear im-bigyear" id="im-bigyear" hidden></div>
+      <div class="map-filters" id="im-filters">
+        <div class="panel-head"><span class="panel-title">Show</span><span class="section-badge" id="im-filter-badge"></span>
+          <button class="panel-reset" id="im-filter-all" type="button">Select all</button><button class="panel-reset" id="im-filter-clear" type="button">Clear all</button></div>
+        <div class="panel-sections" id="im-filter-list"></div>
+      </div>
+      <div class="deck-tooltip" id="im-tip" hidden></div>
+      <div class="map-card pinned" id="im-card"></div>
+    </div>
+  </div></div>
+</section>
+<section class="tab-section" id="places">
+  <h2 class="tab-page-title">Places</h2>
+  <div class="tab-explainer">
+    <div class="blurb"><div class="blurb-label">What you&rsquo;re looking at</div>
+      <div class="blurb-text">Every place where someone on the Career Trajectory sheet held a post, Hurd, Meyer and Whitehorn included. A <strong>dot</strong> is an exact site (an institution&rsquo;s building or campus, from the Institution Locations sheet) or, where no site is known, the city point; sites of one city that would overlap are drawn as one dot, which splits as you zoom in. Its <strong>size</strong> is the number of people who held a post there, and it is a <strong>pie</strong> of those people by sector, in the sector colours of the Show panel (the map colour, first sector by priority), in every view; a place with one sector is a solid dot. Hover a place for its people and its years in use (first to last year among its dated posts). In a <strong>single year</strong> or <strong>decade</strong>, a dot is a place where someone held a dated post during that time; undated posts are left out, and a post with no recorded end year is shown until the person&rsquo;s next post or death. Untick <strong>sectors</strong> to keep only posts that list a ticked one: each post then counts under its first ticked sector, and with one sector ticked the dots are solid in its colour. A <strong>star</strong> marks a birthplace and a <strong>diamond</strong> where someone qualified in medicine, shown in their own year or decade (all of them over the full span). In a single year or decade, <strong>dashed lines</strong> show the career moves of that time that changed place (a new position at a different site, city or region from the previous one), from the previous position&rsquo;s site or place to the new one, in the Career Paths style; in a single year each is bright in its year and faint the year after. The text counts every career move (new position) of that time and how many changed place. Every item in the <strong>Show</strong> panel is a tick box: untick Birth, Medical degree, Moves or any sector to hide it. With <strong>Regions and areas</strong> ticked in the Show panel, places recorded only to a region or an area are drawn as <strong>outlines</strong>, never as points. Posts recorded only as a country are counted but never drawn. Posts at places that cannot be mapped are left out. Counts cover all <span data-live-count="map_people">&mdash;</span> people on the Career Trajectory sheet, Hurd, Meyer and Whitehorn included, as on every map. Posts with no recorded end year are shown until the person&rsquo;s next post or death.</div></div>
+    <div class="blurb b-gold"><div class="blurb-label">Try this</div>
+      <div class="blurb-text">Choose <strong>Single year</strong> or <strong>Decade</strong> and press Play to watch where the cohort worked over time; pick one or more <strong>sectors</strong> to see where posts in them were held. Click a dot or an outline to list the people who held posts there for that time and those sectors; click a name to open that career on the Career Paths map. Click empty map to close the list. Zoom in to separate nearby cities, whose dots overlap at world scale.</div></div>
+  </div>
+  <div class="full-bleed" id="pl-panel"><div class="map-shell">
+    <div class="map-header"><h1>Places of work</h1><p id="pl-status"></p></div>
+    <div class="pl-controls" id="pl-controls">
+      <span class="control-label">Time</span>
+      <div class="seg pl-seg" id="pl-time-seg" role="radiogroup" aria-label="Time">
+        <button type="button" role="radio" data-mode="year" aria-checked="false"><span class="l">Single year</span></button>
+        <button type="button" role="radio" data-mode="decade" aria-checked="false"><span class="l">Decade</span></button>
+        <button type="button" role="radio" data-mode="full" aria-checked="true" class="on"><span class="l">Full span</span></button>
+      </div>
+      <span id="pl-year-group" hidden><input class="year-slider" id="pl-year" type="range" step="1" aria-label="Year"> <span class="pl-yearbox"><strong id="pl-year-label"></strong><span class="pl-move-now" id="pl-move-now"></span></span></span>
+      <span id="pl-decade-group" hidden><select id="pl-decade" aria-label="Decade"></select></span>
+      <span id="pl-move-group" hidden><span class="seg pl-seg2" id="pl-move-seg" role="radiogroup" aria-label="Play moves">
+        <button type="button" role="radio" data-mm="one" aria-checked="true" class="on"><span class="l">One move at a time</span></button>
+        <button type="button" role="radio" data-mm="all" aria-checked="false"><span class="l">All moves each year</span></button></span></span>
+      <button class="btn btn-primary" id="pl-play" type="button">Play</button>
+      <span class="control-label">Speed</span><input id="pl-speed" type="range" min="0.5" max="6" step="0.5" value="2" aria-label="Speed"><span class="table-meta" id="pl-speed-label"></span>
+      <span class="pl-layer-group"><span class="control-label">Findings layer</span><select id="pl-layer" aria-label="Findings layer"><option value="">None: places of work</option></select>
+        <span id="pl-layer-zooms" hidden></span></span>
+    </div>
+    <div class="map-wrap parchment-map" id="pl-wrap">
+      <div class="geo-map-mount" id="pl-mount"></div>
+      <div class="pl-bigyear" id="pl-bigyear" hidden></div><div class="pl-bigmove" id="pl-bigmove" hidden></div>
+      <div class="map-filters" id="pl-filters">
+        <div class="panel-head"><span class="panel-title">Show</span><span class="section-badge" id="pl-sectors-badge">27 / 28</span>
+          <button class="panel-reset" id="pl-sectors-all" type="button" disabled>Select all</button><button class="panel-reset" id="pl-sectors-clear" type="button">Clear all</button></div>
+        <div class="section" data-open="true"><div class="section-body"><p class="cp-note">Untick to hide. A post shows if it lists a ticked sector.</p>
+          <div class="listbox" id="pl-sectors"></div></div></div>
+      </div>
+      <div class="map-legend" data-open="true"><h3>Reading the map <button class="legend-collapse" id="pl-legend-collapse" aria-label="Collapse">&minus;</button></h3>
+        <div class="legend-body" id="pl-legend"></div></div>
+      <aside class="census-drawer" id="pl-drawer" hidden>
+        <div class="dw-header"><div class="title-block"><div class="place" id="pl-dw-place"></div><div class="subtitle" id="pl-dw-sub"></div>
+          <div class="stats" id="pl-dw-stats"></div></div><button class="dw-close" id="pl-dw-close" aria-label="Close">&times;</button></div>
+        <div class="dw-table-wrap"><table class="dw-table"><colgroup><col class="c-years"><col class="c-name"></colgroup>
+          <thead><tr><th>Years</th><th>Person</th></tr></thead><tbody id="pl-dw-rows"></tbody></table></div>
+      </aside>
+      <div class="deck-tooltip" id="pl-tip" hidden></div>
+    </div>
+  </div></div>
+</section>
+<section class="tab-section" id="about">
+  <h2 class="tab-page-title">About</h2>
+  <div class="tab-explainer">
+    <div class="blurb"><div class="blurb-label">What you&rsquo;re looking at</div>
+      <div class="blurb-text">What this dashboard is, where its data come from, how career steps, sectors, places and moves were built, and what is left out. Every figure on this page is computed from the data when the page loads. <strong>Counts cover the <span data-live-count="people">&mdash;</span> members of the analytical cohort; Hurd, Meyer and Whitehorn are shown but not counted.</strong></div></div>
+  </div>
+  <div class="prose-block">
+    <h3>The project</h3>
+    <p class="lede"><em>Career Trajectories of the Meyerian Cohort, 1908&ndash;1966</em> is an evidentiary supplement to <em>The Meyerian Diaspora</em>, a doctoral dissertation by Alex Myrick on Adolf Meyer&rsquo;s influence on twentieth-century psychiatry. It traces, step by step, the careers of the people who trained or worked under Meyer at Johns Hopkins: <span data-live-count="people">&mdash;</span> people in the analytical cohort, from birth and medical training to their final posts.</p>
+    <p>Henry Hurd (00138), Adolf Meyer (00205) and John Whitehorn (00317) are on the Career Trajectory sheet with their own trajectories. <strong>The maps</strong> (Career Paths, Moves Over Time, In Motion and Places) draw and count them like everyone else, so map counts cover <span data-live-count="map_people">&mdash;</span> people. <strong>The charts and statistics</strong> (the homepage figures, the Overview charts, the People tab&rsquo;s counts and this page&rsquo;s figures) cover the <span data-live-count="people">&mdash;</span> members of the analytical cohort and leave them out; they are listed in the People table, marked &ldquo;not counted&rdquo;. A companion dashboard, <a href="../meyer-correspondence-network/"><em>The Meyer Correspondence Network</em></a>, maps Adolf Meyer&rsquo;s correspondence.</p>
+
+    <h3>Sources</h3>
+    <ul>
+      <li><strong>The cohort master workbook</strong>, <em data-source-name></em>: the Career Trajectory sheet (one row per career step), the Places sheet (one row per place as written, with its modern and historical identification), and the person-level Cohort Master Totals and Personal Information sheets. The workbook is never edited for this dashboard; corrections are listed in <code>data/overrides.json</code>, which holds <span data-about="overrides">&mdash;</span>.</li>
+      <li><strong>The workbook&rsquo;s Sources sheet</strong> lists the sources for each person, one row per source, with its type, year, pages and what it attests. For the analytical cohort it holds <span data-about="sources_rows">&mdash;</span> sources covering <span data-about="sources_people">&mdash;</span> of the <span data-live-count="people">&mdash;</span> people, by type: <span data-about="sources_types">&mdash;</span>. <span data-about="sources_unattributed">&mdash;</span> Each person&rsquo;s sources are listed individually on this sheet, with what each attests.</li>
+      <li><strong>The American Psychiatric Association directories</strong> of 1941, 1950 and 1963; the workbook records, for each person and directory, whether they are listed, their membership grade and their address.</li>
+      <li><strong>The Hopkins records</strong>: the Johns Hopkins annual reports and the Phipps superintendents&rsquo; reports, which give the year-by-year record of Hopkins appointments (the &ldquo;ladder data&rdquo;).</li>
+      <li><strong>The Adolf Meyer Collection finding aid</strong> (Alan Mason Chesney Medical Archives, Johns Hopkins), which the workbook draws on for its record of Meyer&rsquo;s correspondence with members of the cohort.</li>
+    </ul>
+
+    <h3>Directory-only claimants</h3>
+    <p>Names marked with an asterisk (*) are directory-only claimants: their Hopkins training is known only from their own entries in the American Psychiatric Association directories, and they were not found in the Hopkins annual reports or the superintendents&rsquo; reports. They therefore carry no ladder data: the year-by-year record of Hopkins appointments, from the Johns Hopkins annual reports and the Phipps superintendents&rsquo; reports. They are full members of the analytical cohort and are counted like everyone else; <span data-live-count="directory_only">&mdash;</span> of the <span data-live-count="people">&mdash;</span> are directory-only. The asterisk is kept as written on the sheet, and the People tab can filter by source of Hopkins training.</p>
+
+    <h3>Method: career steps</h3>
+    <p>Each row of the Career Trajectory sheet is one career step: birth, medical degree, or a post held before, at or after Hopkins. For the analytical cohort there are <span data-about="step_rows">&mdash;</span> rows. A post recorded at several places is split on the sheet into one row per place; <span data-about="split_steps">&mdash;</span> steps are split this way, and every count treats each as one step, giving <span data-live-count="steps">&mdash;</span> steps, of which <span data-live-count="post_steps">&mdash;</span> are posts (birth and medical degree are not posts). A step is dated when the sheet&rsquo;s &ldquo;Dated?&rdquo; column says so; <span data-live-count="undated">&mdash;</span> steps are undated. Dated posts with no end year (<span data-about="no_end">&mdash;</span>) count in their start year only for &ldquo;people active each year&rdquo; and are left out of years in use on the Places map.</p>
+    <p>Each person&rsquo;s Meyer period is the year of Hopkins arrival, or 1908 if earlier, grouped as 1908&ndash;12, 1913&ndash;19, 1920&ndash;29 and 1930&ndash;41; the <span data-about="no_arrival">&mdash;</span> with no recorded arrival year are shown as &ldquo;No arrival year&rdquo;. Years covered (<span data-live-count="years">&mdash;</span>) run from the start of the first post to the end of the last.</p>
+
+    <h3>Method: sectors and colour</h3>
+    <p>Each step lists one or more sectors, named after the sheets of the master workbook; posts list <span data-live-count="sectors">&mdash;</span> sectors. JHUSM Positions, JHH &amp; D Positions and Out-Patient Dept. Positions are merged as <strong>Johns Hopkins</strong>, and Internships and Post-Graduate &amp; Residency as <strong>Training</strong>, giving <span data-live-count="colour_groups">&mdash;</span> groups. The merge applies to the counts as well as the colours: every sector chart, filter and badge counts these <span data-live-count="colour_groups">&mdash;</span> groups, so a post listing both JHUSM and JHH &amp; D counts once under Johns Hopkins. (The Sectors tile counts the <span data-live-count="sectors">&mdash;</span> sectors as written.) A step takes the colour of its highest-priority group, in this order: <span data-about="priority">&mdash;</span>. <strong>Colour = first sector by priority.</strong> The exceptions: on the Places map with some sectors unticked, a post takes its first <em>ticked</em> group by priority, and an outline takes the ticked group with the most people there; in a Career Paths comparison of two or more people, every step takes its person&rsquo;s colour; birth and medical degree take a neutral style, not a sector colour. <strong>Counts:</strong> &ldquo;Every sector a post belongs to&rdquo;, &ldquo;Sector share by Meyer period&rdquo; and the People and Places filters count a post under every group it lists; &ldquo;Sectors as shown on the maps&rdquo;, its link to the People tab, and the Places pies count each post once, under the colour it is drawn in.</p>
+
+    <h3>Method: places</h3>
+    <p>Each step&rsquo;s place is identified on the Places sheet: the modern city, region and country, the historical name and the country at the time where they differ, coordinates, and a precision. Maps and tooltips use today&rsquo;s country and add the historical name or the country at the time where it differs. A part of such a label that carries dates (&ldquo;Peiping 1928-49&rdquo;, &ldquo;British India (until 1947)&rdquo;) is shown only for a step whose years overlap those dates (start to end, or the start year alone when there is no end year); for an undated step, and for a place as a whole, every part is shown with its dates. Of the <span data-live-count="places">&mdash;</span> distinct places recorded for the analytical cohort&rsquo;s steps (not counting places that cannot be mapped), <span data-about="precision">&mdash;</span>. Those placed on the maps occupy <span data-live-count="locations">&mdash;</span> distinct city locations, the figure on the Places tile, because some places are recorded under more than one name.</p>
+    <p><strong>Exact sites</strong> (Alex, 1 Nov 2026). The Institution Locations sheet of the workbook gives, for the most frequent institution and place pairs, each site the institution used (building or campus), with coordinates, years in use, sources and confidence; the rulings on moves of site (a post starting in the year of a move goes to the new site; one starting before a building opened goes to the institution&rsquo;s site at the time) and on several campuses (a post goes to the campus where that kind of work was done, a medical degree to the medical campus) are applied in the sheet. On every map a post or medical degree recorded to a city is placed at the site of its institution whose years in use include its start year; where the sheet&rsquo;s notes assign a post to a site (several sites in use, a start just outside the years in use, or an undated post), that site is used (<code>data/site_assignments.json</code>); otherwise the step stays at its city point. The analytical cohort&rsquo;s steps use <span data-live-count="sites">&mdash;</span> exact sites. Counts of places, cities and countries are unchanged by the sites; comparisons on Career Paths still match people by city.</p>
+    <h3>Method: places recorded only as a country</h3>
+    <p>A post recorded only as a country (&ldquo;United States&rdquo;, &ldquo;Canada&rdquo;, &ldquo;Germany&rdquo;) is counted but never placed or measured (Alex, 30 Oct 2026): the record says where in the world the job was, not where in that country. No map draws such a step as a dot, ring or outline; a career path joins the steps before and after it; a career move to or from it is counted but never changes place; and each map says in a small note how many it does not show. The Career Paths timeline still lists them, marked &ldquo;recorded only as&rdquo; the country. Counts still include them: steps, posts, sectors, and countries worked in. The analytical cohort has <span data-live-count="country_only">&mdash;</span> such steps (<span data-live-count="country_only_posts">&mdash;</span> of them posts); with Hurd, Meyer and Whitehorn, the maps leave out <span data-live-count="map_country_only">&mdash;</span>. Any distance (from Baltimore, or kilometres moved) is measured only from steps recorded to a city or a region; steps recorded only as a country or to a broad area are left out and counted in the caption.</p>
+    <p>City places are drawn as points (dots or pies). Regions and approximate areas are drawn as outlines of the whole area, on Career Paths and on the Places map (when &ldquo;Regions and areas&rdquo; is ticked), but some maps also mark them at a reference point: Career Paths draws a small hollow ring there, where the dashed line reaches the place; Moves Over Time draws its arcs to that point and a dot there (<span data-live-count="map_moves_noncity">&mdash;</span> moves that changed place reach <span data-live-count="map_noncity_reached">&mdash;</span> such places); and the Places map, with regions shown, draws births and degrees recorded only to a region at that point. In Motion ignores them. Places recorded only as a country are not drawn (see the next section). The outlines: regions from Natural Earth 1:10m admin-1 (US counties from 1:10m admin-2), countries from 1:50m admin-0 (used only within approximate areas), and approximate areas, such as war theatres, as lists of those or, for ocean theatres and a few others, as hand-drawn shapes (<span data-about="hand_drawn">&mdash;</span> of <span data-about="outlines">&mdash;</span> outlines). Every definition is in <code>data/areas.json</code>, and every non-city place the steps use has one. Natural Earth is in the public domain. Countries and territories (<span data-live-count="countries">&mdash;</span>) are the distinct modern countries of places recorded to a city, region or country; approximate areas are not counted.</p>
+
+    <h3>Method: posts with no end year</h3>
+    <p>The statistics and the Overview&rsquo;s &ldquo;People active each year&rdquo; count a post with no recorded end year in its start year only. On the maps, such a post is shown until the person&rsquo;s next dated post starts or their death year, whichever comes first; with neither, in its start year only. Of the analytical cohort&rsquo;s <span data-live-count="no_end">&mdash;</span> dated posts with no end year, <span data-live-count="no_end_extended">&mdash;</span> are extended this way on the maps (the maps also draw Hurd, Meyer and Whitehorn: <span data-live-count="map_no_end">&mdash;</span> and <span data-live-count="map_extended">&mdash;</span> with them).</p>
+
+    <h3>Method: paths and moves</h3>
+    <p>A career path joins a person&rsquo;s dated steps at mappable places in date order (start year, then the order on the sheet), birth and medical degree included; a step recorded at several places is joined from the step before to each of its places and from each to the step after, since the source gives no order among them. A line is drawn only where the place (exact site, city or region) changes.</p>
+    <p><strong>Career moves</strong> (Alex, 1 Nov 2026). Every new position after a person&rsquo;s first counts as one career move, including a promotion at the same institution and a position taken while another is still held. Birth and medical degree are not positions. Undated positions count but are not placed in time (they have no decade and no arc). Two counts are shown wherever moves are counted: <strong>career moves (new positions)</strong> and <strong>of which changed place</strong>. A move changes place when the new position has a site, city or region not among those of the person&rsquo;s previous dated, placed position; places are compared by their coordinates, so two Hopkins buildings are two places, and another name for the same point is not a change. Positions recorded only as a country or at an unmappable place are career moves but never changes of place. The earlier rule that left out a return to a place where a post was still held is retired. Distances are measured only for moves that change place, between steps with an exact site, a city or a region (country- and area-level steps excluded). The analytical cohort made <span data-live-count="moves">&mdash;</span> career moves, of which <span data-live-count="moves_changed">&mdash;</span> changed place; <span data-live-count="moves_undated">&mdash;</span> are undated.</p>
+
+    <h3>What is left out</h3>
+    <ul>
+      <li>Hurd, Meyer and Whitehorn, from the charts and statistics (the maps include them).</li>
+      <li>Steps at places that cannot be mapped (<span data-live-count="unmappable">&mdash;</span>): <span data-about="unmappable_names">&mdash;</span>. They are counted and listed but never drawn, and never placed at stand-in coordinates.</li>
+      <li>Undated steps (<span data-live-count="undated">&mdash;</span>) from paths, arcs and the year charts (undated positions still count as career moves). The <span data-live-count="undated_drawn">&mdash;</span> at mappable places appear at their places on the Career Paths map (and the Places map over the full span); the <span data-live-count="undated_unmappable">&mdash;</span> at places that cannot be mapped are not drawn anywhere.</li>
+      <li>Birth and medical degree from the post counts and the sector charts. They are not posts, but the maps draw them: the Places map shows, by default, a star at each birthplace and a diamond where each person qualified (<span data-live-count="map_births_drawn">&mdash;</span> and <span data-live-count="map_degrees_drawn">&mdash;</span> at cities over the full span; in a single year or decade, those of that time), never counting them as posts.</li>
+      <li>Approximate areas from the count of countries and territories.</li>
+      <li>Nothing has been filled in from general knowledge: where the workbook records no value, the dashboard shows the gap (&ldquo;None recorded&rdquo;, &ldquo;No year&rdquo;, &ldquo;Undated&rdquo; or a dash).</li>
+    </ul>
+
+    <h3>Method: In Motion</h3>
+    <p>The In Motion tab animates all <span data-live-count="map_people">&mdash;</span> people as points of light, from a star at the birthplace in the birth year (<span data-live-count="motion_no_star">&mdash;</span> people have no birth star: no Birth step at a city with a year, so their light begins at their earliest dated city step) through their dated steps at cities (medical degree and posts, each at its exact site where the Institution Locations sheet gives one) to the death year, when the light fades out; with no death year, it fades the year after the last step ends. Steps recorded only to a region, country or area, undated steps and unmappable steps do not move a light, and a step recorded at several cities takes the first of them. Places glow with the person-years spent at posts there, every post counted at its own city, including posts held at the same time as another (the light itself stays at the most recently started post), halving every <span data-live-count="glow_half_life">&mdash;</span> years.</p>
+
+    <h3>Related work</h3>
+    <p>This dashboard&rsquo;s approach to mapping careers owes much to Jim Clifford&rsquo;s <em>An Atlas of Imperial Careers</em> (<a href="https://jimclifford.ca/col_matching/" target="_blank" rel="noopener">jimclifford.ca/col_matching</a>), which maps the careers of British colonial and India Office officials, 1815&ndash;1966.</p>
+
+    <h3>Data and build</h3>
+    <p>Workbook <em data-source-name></em>, SHA-256 <code data-about="sha"></code>; derived data built <span data-about="built">&mdash;</span>; dashboard build <span data-about="build">&mdash;</span>. Basemap &copy; OpenStreetMap contributors, &copy; CARTO. Built by Alex Myrick with Claude Code (Anthropic) as build assistant.</p>
+    <p><strong>Credits.</strong> Maps: <a href="https://leafletjs.com/" target="_blank" rel="noopener">Leaflet</a> (BSD-2-Clause licence) and <a href="https://deck.gl/" target="_blank" rel="noopener">deck.gl</a> (MIT licence). Charts: <a href="https://plotly.com/javascript/" target="_blank" rel="noopener">Plotly.js</a> (MIT licence). Typeface: <a href="https://rsms.me/inter/" target="_blank" rel="noopener">Inter</a> (SIL Open Font License), served by Google Fonts. Country borders on the maps: <a href="https://www.naturalearthdata.com/" target="_blank" rel="noopener">Natural Earth</a> 1:110m boundary lines (public domain). Map data &copy; OpenStreetMap contributors, available under the <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">Open Database License (ODbL)</a>; basemap tiles &copy; CARTO.</p>
+  </div>
+</section>
+</main>
+
+<aside class="detail-drawer" id="pp-drawer" aria-hidden="true">
+  <button class="close-btn" id="pp-drawer-close" aria-label="Close">&times;</button>
+  <div id="pp-drawer-body"></div>
+</aside>
+<div class="md-tooltip" id="md-tooltip"></div>
+<footer class="site-footer"><em>Career Trajectories of the Meyerian Cohort, 1908&ndash;1966: An Interactive Prosopography</em>. Evidentiary supplement to <em>The Meyerian Diaspora</em> (PhD dissertation, Alex Myrick). Data: <em data-source-name></em>, Career Trajectory sheet. Companion to <em>The Meyer Correspondence Network</em>.</footer>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+        integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+<script src="https://unpkg.com/deck.gl@8.9.35/dist.min.js"></script>
+<script>window.MCT = { ASSET_V: "20261221-2" };</script>
+<script src="config.local.js?v=20261221-2"></script>
+<script src="kit/plotly-theme.js?v=20261221-2"></script>
+<script src="kit/palette.js?v=20261221-2"></script>
+<script src="kit/map-common.js?v=20261221-2"></script>
+<script src="js/map-size.js?v=20261221-2"></script>
+<script src="js/style.js?v=20261221-2"></script>
+<script src="js/paths.js?v=20261221-2"></script>
+<script src="js/markers.js?v=20261221-2"></script>
+<script src="js/map-labels.js?v=20261221-2"></script>
+<script src="js/map-highlight.js?v=20261221-2"></script>
+<script src="js/data.js?v=20261221-2"></script>
+<script src="js/app.js?v=20261221-2"></script>
+<script src="js/overview.js?v=20261221-2"></script>
+<script src="js/findings-layers.js?v=20261221-2"></script>
+<script src="js/findings.js?v=20261221-2"></script>
+<script src="js/findings-views.js?v=20261221-2"></script>
+<script src="js/findings-aq.js?v=20261221-2"></script>
+<script src="js/people.js?v=20261221-2"></script>
+<script src="js/career-map.js?v=20261221-2"></script>
+<script src="js/moves-map.js?v=20261221-2"></script>
+<script src="js/motion-map.js?v=20261221-2"></script>
+<script src="js/places-map.js?v=20261221-2"></script>
+<script src="js/about.js?v=20261221-2"></script>
+</body>
+</html>

@@ -1,0 +1,1864 @@
+{
+ "source": "statistical_reports/N/code/data/N_people.csv and N_summary.json",
+ "stages": [
+  "0-9",
+  "10-19",
+  "20-29",
+  "30+"
+ ],
+ "shares": {
+  "University and teaching": [
+   38.2,
+   53.6,
+   55.6,
+   55.2
+  ],
+  "General hospital": [
+   37.0,
+   41.8,
+   43.4,
+   41.3
+  ],
+  "Psychiatric clinic": [
+   33.4,
+   31.3,
+   31.0,
+   24.0
+  ],
+  "Government, military and legal": [
+   23.5,
+   32.1,
+   33.2,
+   27.8
+  ],
+  "Community, child and mental hygiene": [
+   23.4,
+   30.9,
+   29.1,
+   22.6
+  ],
+  "Asylum and state institution": [
+   18.1,
+   15.3,
+   18.4,
+   17.3
+  ],
+  "Private practice": [
+   11.7,
+   21.2,
+   24.2,
+   25.9
+  ]
+ },
+ "person_years": [
+  1115,
+  2016,
+  1878,
+  1622
+ ],
+ "conc_labels": [
+  "0-9",
+  "10-19",
+  "20-29",
+  "30-39",
+  "40+"
+ ],
+ "conc": [
+  52,
+  65,
+  66,
+  63,
+  49
+ ],
+ "conc_years": [
+  1115,
+  2016,
+  1878,
+  1105,
+  517
+ ],
+ "overall": 59,
+ "active_years": 7017,
+ "median_person": 62,
+ "career": {
+  "years": 32,
+  "age": 59,
+  "consult": 76,
+  "emeritus": 9,
+  "end1960": 166
+ },
+ "women_med": 31,
+ "men_med": 67,
+ "dots": [
+  {
+   "pid": "00001",
+   "name": "Adler, Justin",
+   "woman": false,
+   "share": 100
+  },
+  {
+   "pid": "00003",
+   "name": "Allen, Frederick",
+   "woman": false,
+   "share": 85
+  },
+  {
+   "pid": "00004",
+   "name": "Androp, Serge",
+   "woman": false,
+   "share": 14
+  },
+  {
+   "pid": "00005",
+   "name": "Anthonisen, Niels",
+   "woman": false,
+   "share": 93
+  },
+  {
+   "pid": "00006",
+   "name": "Anthonisen (Rioch), Margaret",
+   "woman": true,
+   "share": 57
+  },
+  {
+   "pid": "00007",
+   "name": "Arcaya, Amparo",
+   "woman": true,
+   "share": 9
+  },
+  {
+   "pid": "00009",
+   "name": "Bagley Jr., Charles",
+   "woman": false,
+   "share": 10
+  },
+  {
+   "pid": "00010",
+   "name": "Baker, Grace",
+   "woman": true,
+   "share": 39
+  },
+  {
+   "pid": "00011",
+   "name": "Ball, Josephine",
+   "woman": true,
+   "share": 31
+  },
+  {
+   "pid": "00012",
+   "name": "Ballich, Nicholas",
+   "woman": false,
+   "share": 89
+  },
+  {
+   "pid": "00013",
+   "name": "Barbour, Robert",
+   "woman": false,
+   "share": 51
+  },
+  {
+   "pid": "00014",
+   "name": "Barbu, Valer",
+   "woman": false,
+   "share": 100
+  },
+  {
+   "pid": "00015",
+   "name": "Barelare Jr., Bruno",
+   "woman": false,
+   "share": 0
+  },
+  {
+   "pid": "00016",
+   "name": "Barraclough*, William",
+   "woman": false,
+   "share": 93
+  },
+  {
+   "pid": "00017",
+   "name": "Bartemeier*, Leo",
+   "woman": false,
+   "share": 67
+  },
+  {
+   "pid": "00018",
+   "name": "Beall*, Charles",
+   "woman": false,
+   "share": 37
+  },
+  {
+   "pid": "00019",
+   "name": "Beck, Gilbert",
+   "woman": false,
+   "share": 80
+  },
+  {
+   "pid": "00020",
+   "name": "Beckmann, Joseph",
+   "woman": false,
+   "share": 86
+  },
+  {
+   "pid": "00021",
+   "name": "Bender, Lauretta",
+   "woman": true,
+   "share": 91
+  },
+  {
+   "pid": "00023",
+   "name": "Bennett*, Abram",
+   "woman": false,
+   "share": 100
+  },
+  {
+   "pid": "00024",
+   "name": "Berkley, Henry",
+   "woman": false,
+   "share": 44
+  },
+  {
+   "pid": "00025",
+   "name": "Betz, Barbara",
+   "woman": true,
+   "share": 13
+  },
+  {
+   "pid": "00026",
+   "name": "Bieber, Irving",
+   "woman": false,
+   "share": 93
+  },
+  {
+   "pid": "00027",
+   "name": "Bigalow, Rena",
+   "woman": true,
+   "share": 0
+  },
+  {
+   "pid": "00028",
+   "name": "Billings, Edward",
+   "woman": false,
+   "share": 83
+  },
+  {
+   "pid": "00029",
+   "name": "Blanton, Smiley",
+   "woman": false,
+   "share": 70
+  },
+  {
+   "pid": "00030",
+   "name": "Bolin*, Neatha",
+   "woman": true,
+   "share": 31
+  },
+  {
+   "pid": "00031",
+   "name": "Booth, Marion",
+   "woman": true,
+   "share": 9
+  },
+  {
+   "pid": "00032",
+   "name": "Boyd, William",
+   "woman": false,
+   "share": 8
+  },
+  {
+   "pid": "00033",
+   "name": "Bradley, John",
+   "woman": false,
+   "share": 83
+  },
+  {
+   "pid": "00034",
+   "name": "Branscombe*, Grace",
+   "woman": true,
+   "share": 7
+  },
+  {
+   "pid": "00036",
+   "name": "Brogden, Wilfred",
+   "woman": false,
+   "share": 17
+  },
+  {
+   "pid": "00037",
+   "name": "Bross, Rachel",
+   "woman": true,
+   "share": 88
+  },
+  {
+   "pid": "00038",
+   "name": "Brown, Felix",
+   "woman": false,
+   "share": 0
+  },
+  {
+   "pid": "00040",
+   "name": "Brush, Nathaniel",
+   "woman": false,
+   "share": 0
+  },
+  {
+   "pid": "00043",
+   "name": "Burdick*, Charles",
+   "woman": false,
+   "share": 6
+  },
+  {
+   "pid": "00044",
+   "name": "Burdick, Dorothy",
+   "woman": true,
+   "share": 9
+  },
+  {
+   "pid": "00045",
+   "name": "Burrow, Trigant",
+   "woman": false,
+   "share": 7
+  },
+  {
+   "pid": "00046",
+   "name": "Cameron, Donald",
+   "woman": false,
+   "share": 86
+  },
+  {
+   "pid": "00047",
+   "name": "Cameron, Eugenia",
+   "woman": true,
+   "share": 81
+  },
+  {
+   "pid": "00048",
+   "name": "Cameron, Kenneth",
+   "woman": false,
+   "share": 12
+  },
+  {
+   "pid": "00049",
+   "name": "Cameron, Norman",
+   "woman": false,
+   "share": 73
+  },
+  {
+   "pid": "00050",
+   "name": "Campbell, Charles",
+   "woman": false,
+   "share": 100
+  },
+  {
+   "pid": "00051",
+   "name": "Challman, S.",
+   "woman": false,
+   "share": 42
+  },
+  {
+   "pid": "00052",
+   "name": "Clark, Dean",
+   "woman": false,
+   "share": 14
+  },
+  {
+   "pid": "00053",
+   "name": "Cobb, Stanley",
+   "woman": false,
+   "share": 98
+  },
+  {
+   "pid": "00054",
+   "name": "Cohen, Robert",
+   "woman": false,
+   "share": 65
+  },
+  {
+   "pid": "00055",
+   "name": "Cohen, Roger",
+   "woman": false,
+   "share": 56
+  },
+  {
+   "pid": "00056",
+   "name": "Coman, Francis",
+   "woman": false,
+   "share": 0
+  },
+  {
+   "pid": "00057",
+   "name": "Conn, Howard",
+   "woman": false,
+   "share": 0
+  },
+  {
+   "pid": "00058",
+   "name": "Conn, Jacob",
+   "woman": false,
+   "share": 96
+  },
+  {
+   "pid": "00059",
+   "name": "Cornell, William",
+   "woman": false,
+   "share": 0
+  },
+  {
+   "pid": "00060",
+   "name": "Corson, Harold",
+   "woman": false,
+   "share": 29
+  },
+  {
+   "pid": "00061",
+   "name": "Cotton Jr., Henry",
+   "woman": false,
+   "share": 100
+  },
+  {
+   "pid": "00062",
+   "name": "Crispell*, Raymond",
+   "woman": false,
+   "share": 28
+  },
+  {
+   "pid": "00063",
+   "name": "Curran, Desmond",
+   "woman": false,
+   "share": 0
+  },
+  {
+   "pid": "00064",
+   "name": "Cushing, Jean",
+   "woman": false,
+   "share": 92
+  },
+  {
+   "pid": "00065",
+   "name": "Cushing (McKinnis), Mary",
+   "woman": true,
+   "share": 64
+  },
+  {
+   "pid": "00066",
+   "name": "Danziger, Lewis",
+   "woman": false,
+   "share": 76
+  },
+  {
+   "pid": "00067",
+   "name": "Davidson, Susannah",
+   "woman": true,
+   "share": 8
+  },
+  {
+   "pid": "00068",
+   "name": "Dawson*, William",
+   "woman": false,
+   "share": 8
+  },
+  {
+   "pid": "00070",
+   "name": "Dickel, Herman",
+   "woman": false,
+   "share": 100
+  },
+  {
+   "pid": "00071",
+   "name": "Dickinson, Porter",
+   "woman": false,
+   "share": 100
+  },
+  {
+   "pid": "00072",
+   "name": "Diethelm, Oskar",
+   "woman": false,
+   "share": 100
+  },
+  {
+   "pid": "00073",
+   "name": "Donley-Dowd, Dorothy",
+   "woman": true,
+   "share": 93
+  },
+  {
+   "pid": "00074",
+   "name": "Doyle, Iracy",
+   "woman": true,
+   "share": 88
+  },
+  {
+   "pid": "00075",
+   "name": "Drewry Jr., Patrick",
+   "woman": false,
+   "share": 48
+  },
+  {
+   "pid": "00076",
+   "name": "Duffy Jr., Edward",
+   "woman": false,
+   "share": 25
+  },
+  {
+   "pid": "00077",
+   "name": "Duncan, Herbert",
+   "woman": false,
+   "share": 55
+  },
+  {
+   "pid": "00078",
+   "name": "Duncan*, Ralph",
+   "woman": false,
+   "share": 68
+  },
+  {
+   "pid": "00080",
+   "name": "Dunn, Miriam",
+   "woman": true,
+   "share": 10
+  },
+  {
+   "pid": "00081",
+   "name": "Dunton Jr., William",
+   "woman": false,
+   "share": 20
+  },
+  {
+   "pid": "00082",
+   "name": "Ebaugh, Franklin",
+   "woman": false,
+   "share": 75
+  },
+  {
+   "pid": "00083",
+   "name": "Eidson, Joseph",
+   "woman": false,
+   "share": 61
+  },
+  {
+   "pid": "00085",
+   "name": "Evans, B.",
+   "woman": true,
+   "share": 0
+  },
+  {
+   "pid": "00086",
+   "name": "Ewerhardt, Paul",
+   "woman": false,
+   "share": 22
+  },
+  {
+   "pid": "00087",
+   "name": "Fairbank, Ruth",
+   "woman": true,
+   "share": 23
+  },
+  {
+   "pid": "00089",
+   "name": "Farrar, Clarence",
+   "woman": false,
+   "share": 72
+  },
+  {
+   "pid": "00090",
+   "name": "Ferris, Charles",
+   "woman": false,
+   "share": 0
+  },
+  {
+   "pid": "00091",
+   "name": "Firor*, Marion",
+   "woman": true,
+   "share": 32
+  },
+  {
+   "pid": "00092",
+   "name": "Fleurnoy, Henry",
+   "woman": false,
+   "share": 0
+  },
+  {
+   "pid": "00094",
+   "name": "Ford, Frank",
+   "woman": false,
+   "share": 0
+  },
+  {
+   "pid": "00095",
+   "name": "Foster*, Ruth",
+   "woman": true,
+   "share": 22
+  },
+  {
+   "pid": "00096",
+   "name": "Fox, Henry",
+   "woman": false,
+   "share": 82
+  },
+  {
+   "pid": "00097",
+   "name": "Frank, Jerome",
+   "woman": false,
+   "share": 24
+  },
+  {
+   "pid": "00098",
+   "name": "Frankl, Georg",
+   "woman": false,
+   "share": 72
+  },
+  {
+   "pid": "00099",
+   "name": "Freedom*, Leon",
+   "woman": false,
+   "share": 90
+  },
+  {
+   "pid": "00100",
+   "name": "Friedman (Buchman)*, Ethel",
+   "woman": true,
+   "share": 11
+  },
+  {
+   "pid": "00101",
+   "name": "Friedman*, Maurice",
+   "woman": false,
+   "share": 50
+  },
+  {
+   "pid": "00103",
+   "name": "Gantt, William",
+   "woman": false,
+   "share": 9
+  },
+  {
+   "pid": "00104",
+   "name": "Gardiner, Sprague",
+   "woman": false,
+   "share": 0
+  },
+  {
+   "pid": "00105",
+   "name": "Gardner, Robert",
+   "woman": false,
+   "share": 26
+  },
+  {
+   "pid": "00106",
+   "name": "Gay, James",
+   "woman": false,
+   "share": 11
+  },
+  {
+   "pid": "00107",
+   "name": "Germann, Hildegarde",
+   "woman": true,
+   "share": 0
+  },
+  {
+   "pid": "00108",
+   "name": "Gillespie, Robert",
+   "woman": false,
+   "share": 65
+  },
+  {
+   "pid": "00109",
+   "name": "Goduco-Aguilar*, Cesarea",
+   "woman": true,
+   "share": 86
+  },
+  {
+   "pid": "00111",
+   "name": "Gratwick, Mitchell",
+   "woman": false,
+   "share": 4
+  },
+  {
+   "pid": "00112",
+   "name": "Greenacre, Phyllis",
+   "woman": true,
+   "share": 89
+  },
+  {
+   "pid": "00113",
+   "name": "Greist, John",
+   "woman": false,
+   "share": 100
+  },
+  {
+   "pid": "00114",
+   "name": "Griffiths, Gwenvron",
+   "woman": true,
+   "share": 0
+  },
+  {
+   "pid": "00115",
+   "name": "Gross, Martin",
+   "woman": false,
+   "share": 20
+  },
+  {
+   "pid": "00116",
+   "name": "Gundry, Rachel",
+   "woman": true,
+   "share": 97
+  },
+  {
+   "pid": "00117",
+   "name": "Hall, Roscoe",
+   "woman": false,
+   "share": 100
+  },
+  {
+   "pid": "00118",
+   "name": "Hammers, James",
+   "woman": false,
+   "share": 73
+  },
+  {
+   "pid": "00120",
+   "name": "Harms, Herbert",
+   "woman": false,
+   "share": 89
+  },
+  {
+   "pid": "00121",
+   "name": "Harrington*, G.",
+   "woman": false,
+   "share": 85
+  },
+  {
+   "pid": "00122",
+   "name": "Harrowes, William",
+   "woman": false,
+   "share": 0
+  },
+  {
+   "pid": "00123",
+   "name": "Hart, Henry",
+   "woman": false,
+   "share": 97
+  },
+  {
+   "pid": "00124",
+   "name": "Hartz, Jerome",
+   "woman": false,
+   "share": 87
+  },
+  {
+   "pid": "00125",
+   "name": "Hausman, Louis",
+   "woman": false,
+   "share": 90
+  },
+  {
+   "pid": "00127",
+   "name": "Hayman*, Max",
+   "woman": false,
+   "share": 64
+  },
+  {
+   "pid": "00128",
+   "name": "Helfand*, Max",
+   "woman": false,
+   "share": 68
+  },
+  {
+   "pid": "00129",
+   "name": "Henderson, David",
+   "woman": false,
+   "share": 92
+  },
+  {
+   "pid": "00133",
+   "name": "Hoffmann, Wilhelm",
+   "woman": false,
+   "share": 14
+  },
+  {
+   "pid": "00134",
+   "name": "Hohman, Leslie",
+   "woman": false,
+   "share": 61
+  },
+  {
+   "pid": "00135",
+   "name": "Hough, Heloise",
+   "woman": true,
+   "share": 25
+  },
+  {
+   "pid": "00136",
+   "name": "Hsü, En-Hsi",
+   "woman": false,
+   "share": 0
+  },
+  {
+   "pid": "00139",
+   "name": "Hurst*, Daniel",
+   "woman": false,
+   "share": 0
+  },
+  {
+   "pid": "00140",
+   "name": "Hutchens, Wendell",
+   "woman": false,
+   "share": 32
+  },
+  {
+   "pid": "00141",
+   "name": "Ivey*, Evelyn",
+   "woman": true,
+   "share": 100
+  },
+  {
+   "pid": "00142",
+   "name": "Ivimey, Rhoda",
+   "woman": true,
+   "share": 45
+  },
+  {
+   "pid": "00143",
+   "name": "Jahrreiss, Walter",
+   "woman": false,
+   "share": 79
+  },
+  {
+   "pid": "00144",
+   "name": "Jenkins, Richard",
+   "woman": false,
+   "share": 41
+  },
+  {
+   "pid": "00145",
+   "name": "Johnson, Adelaide",
+   "woman": true,
+   "share": 0
+  },
+  {
+   "pid": "00146",
+   "name": "Jones*, Kenneth",
+   "woman": false,
+   "share": 34
+  },
+  {
+   "pid": "00147",
+   "name": "Jones, Robert",
+   "woman": false,
+   "share": 100
+  },
+  {
+   "pid": "00148",
+   "name": "Kane, Elizabeth",
+   "woman": true,
+   "share": 17
+  },
+  {
+   "pid": "00149",
+   "name": "Kanner, Leo",
+   "woman": false,
+   "share": 26
+  },
+  {
+   "pid": "00150",
+   "name": "Katzenelbogen, Solomon",
+   "woman": false,
+   "share": 75
+  },
+  {
+   "pid": "00151",
+   "name": "Keller, William",
+   "woman": false,
+   "share": 79
+  },
+  {
+   "pid": "00152",
+   "name": "Kemp, Malcolm",
+   "woman": false,
+   "share": 97
+  },
+  {
+   "pid": "00153",
+   "name": "Kempf, Edward",
+   "woman": false,
+   "share": 33
+  },
+  {
+   "pid": "00154",
+   "name": "Kennedy, Alexander",
+   "woman": false,
+   "share": 83
+  },
+  {
+   "pid": "00155",
+   "name": "Keyser, Tedrow",
+   "woman": false,
+   "share": 43
+  },
+  {
+   "pid": "00157",
+   "name": "King*, S.",
+   "woman": false,
+   "share": 39
+  },
+  {
+   "pid": "00158",
+   "name": "Klein, Elmer",
+   "woman": false,
+   "share": 38
+  },
+  {
+   "pid": "00159",
+   "name": "Klein, Henriette",
+   "woman": true,
+   "share": 68
+  },
+  {
+   "pid": "00160",
+   "name": "Kozol, Harry",
+   "woman": false,
+   "share": 73
+  },
+  {
+   "pid": "00161",
+   "name": "Kraines, Samuel",
+   "woman": false,
+   "share": 95
+  },
+  {
+   "pid": "00162",
+   "name": "Kubie, Lawrence",
+   "woman": false,
+   "share": 92
+  },
+  {
+   "pid": "00164",
+   "name": "Lachman, Sander",
+   "woman": false,
+   "share": 2
+  },
+  {
+   "pid": "00165",
+   "name": "Lambert, John",
+   "woman": false,
+   "share": 96
+  },
+  {
+   "pid": "00166",
+   "name": "Lambert, Richard",
+   "woman": false,
+   "share": 83
+  },
+  {
+   "pid": "00167",
+   "name": "Langford, William",
+   "woman": false,
+   "share": 50
+  },
+  {
+   "pid": "00168",
+   "name": "Langworthy*, Orthello",
+   "woman": false,
+   "share": 100
+  },
+  {
+   "pid": "00169",
+   "name": "Larson, John",
+   "woman": false,
+   "share": 62
+  },
+  {
+   "pid": "00170",
+   "name": "LaVallee*, Joseph",
+   "woman": false,
+   "share": 67
+  },
+  {
+   "pid": "00171",
+   "name": "Leighton, Alexander",
+   "woman": false,
+   "share": 79
+  },
+  {
+   "pid": "00172",
+   "name": "Leighton, Dorothea",
+   "woman": true,
+   "share": 12
+  },
+  {
+   "pid": "00173",
+   "name": "Lemkau, Paul",
+   "woman": false,
+   "share": 67
+  },
+  {
+   "pid": "00174",
+   "name": "Levin, Max",
+   "woman": false,
+   "share": 40
+  },
+  {
+   "pid": "00175",
+   "name": "Levine, Maurice",
+   "woman": false,
+   "share": 100
+  },
+  {
+   "pid": "00176",
+   "name": "Levy, Norman",
+   "woman": false,
+   "share": 67
+  },
+  {
+   "pid": "00177",
+   "name": "Lewin, Bertram",
+   "woman": false,
+   "share": 17
+  },
+  {
+   "pid": "00178",
+   "name": "Lewis*, Aubrey",
+   "woman": false,
+   "share": 85
+  },
+  {
+   "pid": "00179",
+   "name": "Lewis*, Edmund",
+   "woman": false,
+   "share": 53
+  },
+  {
+   "pid": "00180",
+   "name": "Lewis, Nolan",
+   "woman": false,
+   "share": 96
+  },
+  {
+   "pid": "00181",
+   "name": "Liberles, Lucille",
+   "woman": true,
+   "share": 84
+  },
+  {
+   "pid": "00182",
+   "name": "Lidz, Ruth",
+   "woman": true,
+   "share": 0
+  },
+  {
+   "pid": "00183",
+   "name": "Lidz, Theodore",
+   "woman": false,
+   "share": 92
+  },
+  {
+   "pid": "00184",
+   "name": "Lion*, Ernest",
+   "woman": false,
+   "share": 59
+  },
+  {
+   "pid": "00185",
+   "name": "Loewenbach, Hans",
+   "woman": false,
+   "share": 100
+  },
+  {
+   "pid": "00186",
+   "name": "Loucks, Roger",
+   "woman": false,
+   "share": 0
+  },
+  {
+   "pid": "00187",
+   "name": "Lovell, Harold",
+   "woman": false,
+   "share": 92
+  },
+  {
+   "pid": "00188",
+   "name": "Luehrs, Leslie",
+   "woman": false,
+   "share": 76
+  },
+  {
+   "pid": "00189",
+   "name": "Luton, Frank",
+   "woman": false,
+   "share": 87
+  },
+  {
+   "pid": "00190",
+   "name": "Lutz, Jacob",
+   "woman": false,
+   "share": 71
+  },
+  {
+   "pid": "00191",
+   "name": "Lyman, Richard",
+   "woman": false,
+   "share": 52
+  },
+  {
+   "pid": "00192",
+   "name": "Macfarlane, Donald",
+   "woman": false,
+   "share": 71
+  },
+  {
+   "pid": "00193",
+   "name": "MacNiven, Angus",
+   "woman": false,
+   "share": 87
+  },
+  {
+   "pid": "00194",
+   "name": "Marshall, Berry",
+   "woman": false,
+   "share": 6
+  },
+  {
+   "pid": "00195",
+   "name": "Masotti, George",
+   "woman": false,
+   "share": 82
+  },
+  {
+   "pid": "00196",
+   "name": "Masserman, Jules",
+   "woman": false,
+   "share": 78
+  },
+  {
+   "pid": "00197",
+   "name": "Mather (Stevenson/Behrendt/Eiden), Vera",
+   "woman": true,
+   "share": 75
+  },
+  {
+   "pid": "00198",
+   "name": "Mathers*, Alvin",
+   "woman": false,
+   "share": 78
+  },
+  {
+   "pid": "00199",
+   "name": "Matte, Ignacio",
+   "woman": false,
+   "share": 0
+  },
+  {
+   "pid": "00201",
+   "name": "McCausland*, Archibald",
+   "woman": false,
+   "share": 47
+  },
+  {
+   "pid": "00202",
+   "name": "McGowan, Lillian",
+   "woman": true,
+   "share": 0
+  },
+  {
+   "pid": "00203",
+   "name": "McMeen, Claude",
+   "woman": false,
+   "share": 25
+  },
+  {
+   "pid": "00206",
+   "name": "Michael (Buyer), Edith",
+   "woman": true,
+   "share": 0
+  },
+  {
+   "pid": "00208",
+   "name": "Miller, Wilbur",
+   "woman": false,
+   "share": 88
+  },
+  {
+   "pid": "00209",
+   "name": "Molloy Jr., James",
+   "woman": false,
+   "share": 32
+  },
+  {
+   "pid": "00210",
+   "name": "Moore, Joseph",
+   "woman": false,
+   "share": 88
+  },
+  {
+   "pid": "00211",
+   "name": "Morphy*, Arthur",
+   "woman": false,
+   "share": 57
+  },
+  {
+   "pid": "00212",
+   "name": "Muncie, Wendell",
+   "woman": false,
+   "share": 59
+  },
+  {
+   "pid": "00213",
+   "name": "Munro, Thomas",
+   "woman": false,
+   "share": 15
+  },
+  {
+   "pid": "00215",
+   "name": "Mussen, Aubrey",
+   "woman": false,
+   "share": 43
+  },
+  {
+   "pid": "00216",
+   "name": "Neymann, Clarence",
+   "woman": false,
+   "share": 33
+  },
+  {
+   "pid": "00217",
+   "name": "O'Brien, Daniel",
+   "woman": false,
+   "share": 8
+  },
+  {
+   "pid": "00218",
+   "name": "Oedegaard, Oernulv",
+   "woman": false,
+   "share": 61
+  },
+  {
+   "pid": "00219",
+   "name": "Oliver, John",
+   "woman": false,
+   "share": 0
+  },
+  {
+   "pid": "00220",
+   "name": "Olsen*, Clarence",
+   "woman": false,
+   "share": 100
+  },
+  {
+   "pid": "00221",
+   "name": "Overton Jr., James",
+   "woman": false,
+   "share": 50
+  },
+  {
+   "pid": "00222",
+   "name": "Owen, Joseph",
+   "woman": false,
+   "share": 86
+  },
+  {
+   "pid": "00224",
+   "name": "Pappenheim, Else",
+   "woman": true,
+   "share": 44
+  },
+  {
+   "pid": "00225",
+   "name": "Partridge, Maurice",
+   "woman": false,
+   "share": 62
+  },
+  {
+   "pid": "00226",
+   "name": "Paterson, Arthur",
+   "woman": false,
+   "share": 91
+  },
+  {
+   "pid": "00227",
+   "name": "Paton, Stewart",
+   "woman": false,
+   "share": 47
+  },
+  {
+   "pid": "00228",
+   "name": "Patry, Fred",
+   "woman": false,
+   "share": 100
+  },
+  {
+   "pid": "00229",
+   "name": "Pavenstedt, Eleanor",
+   "woman": true,
+   "share": 77
+  },
+  {
+   "pid": "00230",
+   "name": "Pearce, Louise",
+   "woman": true,
+   "share": 26
+  },
+  {
+   "pid": "00231",
+   "name": "Peck, Martin",
+   "woman": false,
+   "share": 29
+  },
+  {
+   "pid": "00232",
+   "name": "Philbrook, Anna",
+   "woman": true,
+   "share": 93
+  },
+  {
+   "pid": "00233",
+   "name": "Prager, Helmut",
+   "woman": false,
+   "share": 21
+  },
+  {
+   "pid": "00234",
+   "name": "Preston, George",
+   "woman": false,
+   "share": 20
+  },
+  {
+   "pid": "00235",
+   "name": "Putnam, Marian",
+   "woman": true,
+   "share": 34
+  },
+  {
+   "pid": "00236",
+   "name": "Rahman, Lincoln",
+   "woman": false,
+   "share": 82
+  },
+  {
+   "pid": "00237",
+   "name": "Raphael, Theophile",
+   "woman": false,
+   "share": 0
+  },
+  {
+   "pid": "00238",
+   "name": "Raynolds (Ott), Evelyn",
+   "woman": true,
+   "share": 100
+  },
+  {
+   "pid": "00239",
+   "name": "Reitzel*, Elbert",
+   "woman": false,
+   "share": 13
+  },
+  {
+   "pid": "00240",
+   "name": "Rennie, Thomas",
+   "woman": false,
+   "share": 71
+  },
+  {
+   "pid": "00241",
+   "name": "Rew*, Kenneth",
+   "woman": false,
+   "share": 100
+  },
+  {
+   "pid": "00242",
+   "name": "Reynolds, Chester",
+   "woman": false,
+   "share": 84
+  },
+  {
+   "pid": "00243",
+   "name": "Richards, Esther",
+   "woman": true,
+   "share": 71
+  },
+  {
+   "pid": "00245",
+   "name": "Robbins, Bernard",
+   "woman": false,
+   "share": 0
+  },
+  {
+   "pid": "00246",
+   "name": "Rodger, Thomas",
+   "woman": false,
+   "share": 100
+  },
+  {
+   "pid": "00247",
+   "name": "Rogerson, Cuthbert",
+   "woman": false,
+   "share": 77
+  },
+  {
+   "pid": "00248",
+   "name": "Rogowski, Bernhard",
+   "woman": false,
+   "share": 100
+  },
+  {
+   "pid": "00249",
+   "name": "Rose, Jerzy",
+   "woman": false,
+   "share": 0
+  },
+  {
+   "pid": "00250",
+   "name": "Rosen, Victor",
+   "woman": false,
+   "share": 25
+  },
+  {
+   "pid": "00251",
+   "name": "Rosenberg, Seymour",
+   "woman": false,
+   "share": 50
+  },
+  {
+   "pid": "00252",
+   "name": "Ross, Charles",
+   "woman": false,
+   "share": 43
+  },
+  {
+   "pid": "00253",
+   "name": "Ross, Mabel",
+   "woman": true,
+   "share": 16
+  },
+  {
+   "pid": "00254",
+   "name": "Rothschild, Lippman",
+   "woman": false,
+   "share": 0
+  },
+  {
+   "pid": "00255",
+   "name": "Royal*, Paul",
+   "woman": false,
+   "share": 0
+  },
+  {
+   "pid": "00256",
+   "name": "Rubinstein*, Hyman",
+   "woman": false,
+   "share": 62
+  },
+  {
+   "pid": "00257",
+   "name": "Ruby, Carl",
+   "woman": false,
+   "share": 0
+  },
+  {
+   "pid": "00259",
+   "name": "Russell, Ernest",
+   "woman": false,
+   "share": 78
+  },
+  {
+   "pid": "00260",
+   "name": "Ryan, Charles",
+   "woman": false,
+   "share": 96
+  },
+  {
+   "pid": "00261",
+   "name": "Salmond*, Paul",
+   "woman": false,
+   "share": 23
+  },
+  {
+   "pid": "00262",
+   "name": "Sargent, George",
+   "woman": false,
+   "share": 5
+  },
+  {
+   "pid": "00263",
+   "name": "Satterfield, Val",
+   "woman": false,
+   "share": 100
+  },
+  {
+   "pid": "00265",
+   "name": "Schneider, Wilmot",
+   "woman": false,
+   "share": 7
+  },
+  {
+   "pid": "00266",
+   "name": "Schultz, Kathryn",
+   "woman": true,
+   "share": 61
+  },
+  {
+   "pid": "00267",
+   "name": "Schumacher*, Henry",
+   "woman": false,
+   "share": 89
+  },
+  {
+   "pid": "00268",
+   "name": "Scott, Augusta",
+   "woman": true,
+   "share": 83
+  },
+  {
+   "pid": "00269",
+   "name": "Scott, W.",
+   "woman": false,
+   "share": 43
+  },
+  {
+   "pid": "00270",
+   "name": "Seliger, Robert",
+   "woman": false,
+   "share": 84
+  },
+  {
+   "pid": "00271",
+   "name": "Sharp, Lewis",
+   "woman": false,
+   "share": 89
+  },
+  {
+   "pid": "00273",
+   "name": "Shirley, Hale",
+   "woman": false,
+   "share": 30
+  },
+  {
+   "pid": "00274",
+   "name": "Siewers, Albert",
+   "woman": false,
+   "share": 100
+  },
+  {
+   "pid": "00275",
+   "name": "Smith, Beverley",
+   "woman": false,
+   "share": 94
+  },
+  {
+   "pid": "00276",
+   "name": "Smith*, E.",
+   "woman": false,
+   "share": 55
+  },
+  {
+   "pid": "00277",
+   "name": "Snedeker, Alfred",
+   "woman": false,
+   "share": 50
+  },
+  {
+   "pid": "00278",
+   "name": "Spear, Irving",
+   "woman": false,
+   "share": 100
+  },
+  {
+   "pid": "00279",
+   "name": "Spiegel*, Herbert",
+   "woman": false,
+   "share": 80
+  },
+  {
+   "pid": "00281",
+   "name": "Stannard*, Amy",
+   "woman": true,
+   "share": 24
+  },
+  {
+   "pid": "00282",
+   "name": "Starks, Hamlin",
+   "woman": false,
+   "share": 65
+  },
+  {
+   "pid": "00283",
+   "name": "Stevenson*, George",
+   "woman": false,
+   "share": 66
+  },
+  {
+   "pid": "00284",
+   "name": "Stevenson, George",
+   "woman": false,
+   "share": 52
+  },
+  {
+   "pid": "00285",
+   "name": "Stuart, Daniel",
+   "woman": false,
+   "share": 25
+  },
+  {
+   "pid": "00286",
+   "name": "Suh, Tsung-Hwa",
+   "woman": false,
+   "share": 78
+  },
+  {
+   "pid": "00287",
+   "name": "Suitt, Robert",
+   "woman": false,
+   "share": 58
+  },
+  {
+   "pid": "00288",
+   "name": "Syz, Hans",
+   "woman": false,
+   "share": 89
+  },
+  {
+   "pid": "00289",
+   "name": "Tauber, Edward",
+   "woman": false,
+   "share": 89
+  },
+  {
+   "pid": "00290",
+   "name": "Taylor*, Charles",
+   "woman": false,
+   "share": 61
+  },
+  {
+   "pid": "00291",
+   "name": "Taylor*, Wesley",
+   "woman": false,
+   "share": 100
+  },
+  {
+   "pid": "00292",
+   "name": "Tenney*, Luman",
+   "woman": false,
+   "share": 19
+  },
+  {
+   "pid": "00294",
+   "name": "Thompson, Charles",
+   "woman": false,
+   "share": 82
+  },
+  {
+   "pid": "00295",
+   "name": "Thompson, Clara",
+   "woman": true,
+   "share": 0
+  },
+  {
+   "pid": "00296",
+   "name": "Thorne, Lewis",
+   "woman": false,
+   "share": 14
+  },
+  {
+   "pid": "00297",
+   "name": "Tiebout, Harry",
+   "woman": false,
+   "share": 67
+  },
+  {
+   "pid": "00298",
+   "name": "Tooth, Geoffrey",
+   "woman": false,
+   "share": 17
+  },
+  {
+   "pid": "00300",
+   "name": "Trawick Jr., John",
+   "woman": false,
+   "share": 82
+  },
+  {
+   "pid": "00301",
+   "name": "Truitt, Ralph",
+   "woman": false,
+   "share": 67
+  },
+  {
+   "pid": "00302",
+   "name": "Tuerke, Isadore",
+   "woman": false,
+   "share": 81
+  },
+  {
+   "pid": "00303",
+   "name": "Uhler, Claude",
+   "woman": false,
+   "share": 69
+  },
+  {
+   "pid": "00304",
+   "name": "Ulrich*, Alfred",
+   "woman": false,
+   "share": 71
+  },
+  {
+   "pid": "00305",
+   "name": "Valentine, James",
+   "woman": false,
+   "share": 94
+  },
+  {
+   "pid": "00306",
+   "name": "Wadsworth, Harvey",
+   "woman": false,
+   "share": 0
+  },
+  {
+   "pid": "00307",
+   "name": "Wang, Ging-Hsi",
+   "woman": false,
+   "share": 17
+  },
+  {
+   "pid": "00308",
+   "name": "Wang, Richard",
+   "woman": false,
+   "share": 67
+  },
+  {
+   "pid": "00309",
+   "name": "Wang, Robert",
+   "woman": false,
+   "share": 33
+  },
+  {
+   "pid": "00310",
+   "name": "Watana*, Arie",
+   "woman": false,
+   "share": 11
+  },
+  {
+   "pid": "00333",
+   "name": "Waterman*, John",
+   "woman": false,
+   "share": 81
+  },
+  {
+   "pid": "00311",
+   "name": "Watson, Grace",
+   "woman": true,
+   "share": 0
+  },
+  {
+   "pid": "00312",
+   "name": "Watters, Theodore",
+   "woman": false,
+   "share": 100
+  },
+  {
+   "pid": "00313",
+   "name": "Welsch, Exie",
+   "woman": true,
+   "share": 41
+  },
+  {
+   "pid": "00314",
+   "name": "Wertheimer (Wertham), Frederick",
+   "woman": false,
+   "share": 94
+  },
+  {
+   "pid": "00315",
+   "name": "Wheeler, Morris",
+   "woman": false,
+   "share": 24
+  },
+  {
+   "pid": "00316",
+   "name": "White, Paul",
+   "woman": false,
+   "share": 93
+  },
+  {
+   "pid": "00318",
+   "name": "Wilkin, Mabel",
+   "woman": true,
+   "share": 57
+  },
+  {
+   "pid": "00319",
+   "name": "Williams*, Harold",
+   "woman": false,
+   "share": 82
+  },
+  {
+   "pid": "00320",
+   "name": "Williams, Vernon",
+   "woman": false,
+   "share": 96
+  },
+  {
+   "pid": "00321",
+   "name": "Willie, James",
+   "woman": false,
+   "share": 93
+  },
+  {
+   "pid": "00322",
+   "name": "Wilson*, David",
+   "woman": false,
+   "share": 77
+  },
+  {
+   "pid": "00323",
+   "name": "Wolfe, Theodore",
+   "woman": false,
+   "share": 56
+  },
+  {
+   "pid": "00325",
+   "name": "Wolff, Harold",
+   "woman": false,
+   "share": 95
+  },
+  {
+   "pid": "00326",
+   "name": "Wortis, Joseph",
+   "woman": false,
+   "share": 70
+  },
+  {
+   "pid": "00327",
+   "name": "Wortis, S.",
+   "woman": false,
+   "share": 100
+  },
+  {
+   "pid": "00328",
+   "name": "Wuth, Otto",
+   "woman": false,
+   "share": 53
+  },
+  {
+   "pid": "00329",
+   "name": "Yorshis*, Morris",
+   "woman": false,
+   "share": 81
+  },
+  {
+   "pid": "00330",
+   "name": "Young, Richard",
+   "woman": false,
+   "share": 95
+  },
+  {
+   "pid": "00331",
+   "name": "Yu, Poe-Eng",
+   "woman": false,
+   "share": 67
+  },
+  {
+   "pid": "00332",
+   "name": "Ziegler, Lloyd",
+   "woman": false,
+   "share": 64
+  }
+ ]
+}

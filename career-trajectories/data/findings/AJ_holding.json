@@ -1,0 +1,101 @@
+{
+ "source": "statistical_reports/AJ/code/data/AJ_posts.csv",
+ "rule": "distinct people holding a post in the year; a post with no end year counts in its start year only; undated posts left out",
+ "years": [
+  1910,
+  1915,
+  1920,
+  1925,
+  1930,
+  1935,
+  1940,
+  1945,
+  1950,
+  1955,
+  1960,
+  1965
+ ],
+ "psychiatric": [
+  0,
+  0,
+  2,
+  8,
+  22,
+  42,
+  59,
+  52,
+  76,
+  51,
+  49,
+  3
+ ],
+ "all": [
+  0,
+  0,
+  8,
+  13,
+  27,
+  52,
+  78,
+  70,
+  95,
+  66,
+  65,
+  6
+ ],
+ "people": 195,
+ "posts": 511,
+ "psych_posts": 304,
+ "psych_people": 143,
+ "psych_heads": 39,
+ "inst_people": [
+  [
+   "New York Hospital",
+   16
+  ],
+  [
+   "Bellevue Hospital",
+   15
+  ],
+  [
+   "Vanderbilt Clinic, Presbyterian Hospital",
+   14
+  ],
+  [
+   "Massachusetts General Hospital",
+   11
+  ],
+  [
+   "Mount Sinai Hospital, Baltimore",
+   9
+  ],
+  [
+   "University Hospital, University of Maryland",
+   8
+  ],
+  [
+   "Duke University Hospital",
+   7
+  ],
+  [
+   "Guy's Hospital",
+   6
+  ],
+  [
+   "Unknown",
+   6
+  ],
+  [
+   "Baltimore City Hospitals",
+   6
+  ],
+  [
+   "Mount Sinai Hospital, New York City",
+   5
+  ],
+  [
+   "Boston City Hospital",
+   5
+  ]
+ ]
+}

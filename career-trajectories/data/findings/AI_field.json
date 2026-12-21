@@ -1,0 +1,101 @@
+{
+ "source": "statistical_reports/AI/code/data/AI_posts.csv and AI_summary.json",
+ "rule": "holding: distinct people holding a post in the year; a post with no end year counts in its start year only; undated posts left out",
+ "years": [
+  1910,
+  1915,
+  1920,
+  1925,
+  1930,
+  1935,
+  1940,
+  1945,
+  1950,
+  1955,
+  1960,
+  1965
+ ],
+ "holding": [
+  2,
+  1,
+  7,
+  14,
+  29,
+  43,
+  50,
+  54,
+  53,
+  33,
+  36,
+  5
+ ],
+ "people": 151,
+ "posts": 293,
+ "head_posts": 78,
+ "head_people": 61,
+ "inst_people": [
+  [
+   "Payne Whitney Psychiatric Clinic, New York Hospital",
+   12
+  ],
+  [
+   "Seton Institute",
+   12
+  ],
+  [
+   "Sheppard and Enoch Pratt Hospital",
+   11
+  ],
+  [
+   "Boston Psychopathic Hospital",
+   10
+  ],
+  [
+   "Maudsley Hospital",
+   8
+  ],
+  [
+   "New York State Psychiatric Institute",
+   8
+  ],
+  [
+   "Bloomingdale Hospital",
+   6
+  ],
+  [
+   "Pinebluff Sanitarium",
+   5
+  ],
+  [
+   "Royal Edinburgh Hospital for Nervous and Mental Diseases",
+   5
+  ],
+  [
+   "New York Hospital, Westchester Division",
+   4
+  ],
+  [
+   "Psychopathic Hospital, State University of Iowa",
+   4
+  ],
+  [
+   "Colorado Psychopathic Hospital, University of Colorado",
+   4
+  ]
+ ],
+ "gender": [
+  {
+   "label": "Head-level posts",
+   "women": [
+    6,
+    48
+   ],
+   "men": [
+    72,
+    245
+   ],
+   "of": "of their clinic posts",
+   "p": 0.019200236602459952
+  }
+ ]
+}

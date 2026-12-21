@@ -1,0 +1,1182 @@
+{
+ "source": "statistical_reports/AL/code/data/AL_posts.csv and AL_summary.json",
+ "rule": "holding: distinct people holding a post in the year; a post with no end year counts in its start year only; undated posts left out",
+ "years": [
+  1910,
+  1915,
+  1920,
+  1925,
+  1930,
+  1935,
+  1940,
+  1945,
+  1950,
+  1955,
+  1960,
+  1965
+ ],
+ "holding": [
+  0,
+  1,
+  1,
+  4,
+  10,
+  10,
+  12,
+  10,
+  13,
+  15,
+  17,
+  1
+ ],
+ "people": 65,
+ "posts": 101,
+ "head_posts": 28,
+ "head_people": 22,
+ "inst_people": [
+  [
+   "Unknown",
+   5
+  ],
+  [
+   "National Research Council",
+   5
+  ],
+  [
+   "X",
+   3
+  ],
+  [
+   "The Lifwynn Foundation for Research in Analytical and Social Psychiatry",
+   3
+  ],
+  [
+   "Rockefeller Institute for Medical Research",
+   2
+  ],
+  [
+   "Cornell University",
+   2
+  ],
+  [
+   "Worcester State Hospital",
+   2
+  ],
+  [
+   "University of Cambridge",
+   2
+  ],
+  [
+   "University of California, Psychiatry and Neurology Institute",
+   1
+  ],
+  [
+   "Byrd Arctic Expedition, 1926",
+   1
+  ],
+  [
+   "A. E. Bennett Psychiatry and Neurology Research Foundation",
+   1
+  ],
+  [
+   "Office of Scientific Research and Development",
+   1
+  ]
+ ],
+ "hopkins_people": 24,
+ "median_years": 4,
+ "dated_people": 61,
+ "lanes": [
+  {
+   "pid": "00227",
+   "name": "Paton, Stewart",
+   "years": 7,
+   "posts": [
+    {
+     "start": 1905,
+     "end": 1909,
+     "head": false,
+     "inst": "Stazione Zoologica (Zoological Station), Naples",
+     "title": "Researcher - Zoology"
+    },
+    {
+     "start": 1926,
+     "end": 1927,
+     "head": true,
+     "inst": "Yale University",
+     "title": "Senior Director in Residence"
+    }
+   ]
+  },
+  {
+   "pid": "00230",
+   "name": "Pearce, Louise",
+   "years": 44,
+   "posts": [
+    {
+     "start": 1913,
+     "end": 1916,
+     "head": false,
+     "inst": "Rockefeller Institute for Medical Research",
+     "title": "Assistant - Pathologist"
+    },
+    {
+     "start": 1916,
+     "end": 1923,
+     "head": false,
+     "inst": "Rockefeller Institute for Medical Research",
+     "title": "Associate"
+    },
+    {
+     "start": 1920,
+     "end": 1921,
+     "head": false,
+     "inst": "Rockefeller Institute for Medical Research, Leopoldville, Belgian Congo",
+     "title": "Field Investigator - Human Tryparsamide Studies"
+    },
+    {
+     "start": 1923,
+     "end": 1951,
+     "head": false,
+     "inst": "Rockefeller Institute for Medical Research",
+     "title": "Associate Member"
+    },
+    {
+     "start": 1931,
+     "end": null,
+     "head": false,
+     "inst": "National Research Council",
+     "title": "Member"
+    }
+   ]
+  },
+  {
+   "pid": "00284",
+   "name": "Stevenson, George",
+   "years": 3,
+   "posts": [
+    {
+     "start": 1922,
+     "end": 1924,
+     "head": false,
+     "inst": "Vineland Training School",
+     "title": "Research - Psychiatry"
+    }
+   ]
+  },
+  {
+   "pid": "00045",
+   "name": "Burrow, Trigant",
+   "years": 53,
+   "posts": [
+    {
+     "start": 1923,
+     "end": 1928,
+     "head": false,
+     "inst": "Independent",
+     "title": "Phyloanalytic Method Development Group"
+    },
+    {
+     "start": 1927,
+     "end": 1950,
+     "head": true,
+     "inst": "The Lifwynn Foundation for Research in Analytical and Social Psychiatry",
+     "title": "Scientific Director"
+    },
+    {
+     "start": 1928,
+     "end": 1950,
+     "head": false,
+     "inst": "The Lifwynn Foundation for Research in Analytical and Social Psychiatry",
+     "title": "Research - Phylopathology"
+    }
+   ]
+  },
+  {
+   "pid": "00134",
+   "name": "Hohman, Leslie",
+   "years": 2,
+   "posts": [
+    {
+     "start": 1924,
+     "end": 1925,
+     "head": false,
+     "inst": "University of Vienna Faculty of Medicine",
+     "title": "Postgraduate Training - Neuropathology"
+    }
+   ]
+  },
+  {
+   "pid": "00108",
+   "name": "Gillespie, Robert",
+   "years": 4,
+   "posts": [
+    {
+     "start": 1925,
+     "end": 1928,
+     "head": false,
+     "inst": "University of Cambridge",
+     "title": "Pinsent-Darwin Research Student"
+    }
+   ]
+  },
+  {
+   "pid": "00162",
+   "name": "Kubie, Lawrence",
+   "years": 3,
+   "posts": [
+    {
+     "start": 1926,
+     "end": 1928,
+     "head": false,
+     "inst": "Rockefeller Institute for Medical Research",
+     "title": "Associate - Experimental Neurology and Neuroanalytic Research"
+    }
+   ]
+  },
+  {
+   "pid": "00217",
+   "name": "O'Brien, Daniel",
+   "years": 2,
+   "posts": [
+    {
+     "start": 1926,
+     "end": 1927,
+     "head": false,
+     "inst": "Byrd Arctic Expedition, 1926",
+     "title": "Medical officer to the expedition"
+    }
+   ]
+  },
+  {
+   "pid": "00235",
+   "name": "Putnam, Marian",
+   "years": 4,
+   "posts": [
+    {
+     "start": 1927,
+     "end": 1930,
+     "head": false,
+     "inst": "Yale University School of Medicine",
+     "title": "Research Associate - Child Development"
+    }
+   ]
+  },
+  {
+   "pid": "00288",
+   "name": "Syz, Hans",
+   "years": 37,
+   "posts": [
+    {
+     "start": 1927,
+     "end": 1963,
+     "head": false,
+     "inst": "The Lifwynn Foundation for Research in Analytical and Social Psychiatry",
+     "title": "Research Associate - Group Analysis and Phyloanalysis"
+    }
+   ]
+  },
+  {
+   "pid": "00056",
+   "name": "Coman, Francis",
+   "years": 5,
+   "posts": [
+    {
+     "start": 1928,
+     "end": 1930,
+     "head": true,
+     "inst": "Byrd Antarctic Expedition I",
+     "title": "Medical Director of the Expedition"
+    },
+    {
+     "start": 1934,
+     "end": 1935,
+     "head": true,
+     "inst": "Ellsworth Trans-Antarctic Expedition",
+     "title": "Medical Director"
+    }
+   ]
+  },
+  {
+   "pid": "00046",
+   "name": "Cameron, Donald",
+   "years": 29,
+   "posts": [
+    {
+     "start": 1929,
+     "end": 1936,
+     "head": false,
+     "inst": "Brandon Hospital for Mental Diseases",
+     "title": "Research - Measurement of Human Behavior"
+    },
+    {
+     "start": 1936,
+     "end": 1937,
+     "head": false,
+     "inst": "Worcester State Hospital",
+     "title": "Senior Physician - Research Service"
+    },
+    {
+     "start": 1936,
+     "end": 1938,
+     "head": false,
+     "inst": "Worcester State Hospital",
+     "title": "Research - Measurement of Human Behavior"
+    },
+    {
+     "start": 1937,
+     "end": 1938,
+     "head": true,
+     "inst": "Worcester State Hospital",
+     "title": "Resident - Director of Research"
+    },
+    {
+     "start": 1938,
+     "end": 1943,
+     "head": false,
+     "inst": "Albany Hospital",
+     "title": "Research - Measurement of Human Behavior"
+    },
+    {
+     "start": 1943,
+     "end": 1950,
+     "head": false,
+     "inst": "Allan Memorial Institute of Psychiatry",
+     "title": "Research - Measurement of Human Behavior"
+    }
+   ]
+  },
+  {
+   "pid": "00218",
+   "name": "Oedegaard, Oernulv",
+   "years": 2,
+   "posts": [
+    {
+     "start": 1929,
+     "end": 1930,
+     "head": false,
+     "inst": "Unknown",
+     "title": "Doctoral Fieldwork - Emigration and Insanity"
+    }
+   ]
+  },
+  {
+   "pid": "00314",
+   "name": "Wertheimer (Wertham), Frederick",
+   "years": 2,
+   "posts": [
+    {
+     "start": 1929,
+     "end": 1930,
+     "head": false,
+     "inst": "German Research Institute for Psychiatry",
+     "title": "National Research Council Fellowship in Neuropathology"
+    }
+   ]
+  },
+  {
+   "pid": "00071",
+   "name": "Dickinson, Porter",
+   "years": 2,
+   "posts": [
+    {
+     "start": 1930,
+     "end": 1931,
+     "head": false,
+     "inst": "University of Munich",
+     "title": "Research - Psychiatry"
+    }
+   ]
+  },
+  {
+   "pid": "00215",
+   "name": "Mussen, Aubrey",
+   "years": 4,
+   "posts": [
+    {
+     "start": 1930,
+     "end": 1933,
+     "head": false,
+     "inst": "Carnegie Institution of Washington",
+     "title": "Researcher"
+    }
+   ]
+  },
+  {
+   "pid": "00226",
+   "name": "Paterson, Arthur",
+   "years": 5,
+   "posts": [
+    {
+     "start": 1931,
+     "end": 1932,
+     "head": false,
+     "inst": "Psychiatric Clinic of the University of Munich",
+     "title": "Research - Psychiatry"
+    },
+    {
+     "start": 1932,
+     "end": 1934,
+     "head": false,
+     "inst": "University of Cambridge",
+     "title": "Research"
+    }
+   ]
+  },
+  {
+   "pid": "00294",
+   "name": "Thompson, Charles",
+   "years": 33,
+   "posts": [
+    {
+     "start": 1932,
+     "end": 1963,
+     "head": false,
+     "inst": "The Lifwynn Foundation for Research in Analytical and Social Psychiatry",
+     "title": "Research Assistant"
+    },
+    {
+     "start": 1932,
+     "end": null,
+     "head": false,
+     "inst": "The Lifwynn Foundation for Research in Analytical and Social Psychiatry",
+     "title": "Vice President"
+    }
+   ]
+  },
+  {
+   "pid": "00023",
+   "name": "Bennett*, Abram",
+   "years": 38,
+   "posts": [
+    {
+     "start": 1933,
+     "end": 1948,
+     "head": true,
+     "inst": "University of Nebraska Fever Therapy Research Department",
+     "title": "Organizer and Director - Fever Therapy Research Department"
+    },
+    {
+     "start": 1942,
+     "end": 1963,
+     "head": true,
+     "inst": "A. E. Bennett Psychiatry and Neurology Research Foundation",
+     "title": "Director"
+    }
+   ]
+  },
+  {
+   "pid": "00103",
+   "name": "Gantt, William",
+   "years": 4,
+   "posts": [
+    {
+     "start": 1933,
+     "end": 1934,
+     "head": false,
+     "inst": "Kaiser Wilhelm Institute for Brain Research",
+     "title": "Neurophysiology - Research"
+    },
+    {
+     "start": 1933,
+     "end": 1934,
+     "head": false,
+     "inst": "Kaiser Wilhelm Institute for Brain Research",
+     "title": "Resident - Neurophysiology"
+    }
+   ]
+  },
+  {
+   "pid": "00323",
+   "name": "Wolfe, Theodore",
+   "years": 7,
+   "posts": [
+    {
+     "start": 1933,
+     "end": 1939,
+     "head": false,
+     "inst": "Vanderbilt Clinic, Presbyterian Hospital",
+     "title": "Research - Psychosomatic Relationships"
+    }
+   ]
+  },
+  {
+   "pid": "00208",
+   "name": "Miller, Wilbur",
+   "years": 3,
+   "posts": [
+    {
+     "start": 1934,
+     "end": 1936,
+     "head": false,
+     "inst": "Worcester State Hospital",
+     "title": "Research - Psychiatry"
+    }
+   ]
+  },
+  {
+   "pid": "00256",
+   "name": "Rubinstein*, Hyman",
+   "years": 20,
+   "posts": [
+    {
+     "start": 1935,
+     "end": 1945,
+     "head": true,
+     "inst": "Mount Sinai Hospital, Baltimore",
+     "title": "Director - Laboratory for Neuroendocrine Research"
+    },
+    {
+     "start": 1943,
+     "end": 1951,
+     "head": true,
+     "inst": "Mount Sinai Hospital, Baltimore",
+     "title": "Director - Alfred Ullman Laboratory for Neuropsychiatric Research"
+    }
+   ]
+  },
+  {
+   "pid": "00052",
+   "name": "Clark, Dean",
+   "years": 2,
+   "posts": [
+    {
+     "start": 1937,
+     "end": 1938,
+     "head": false,
+     "inst": "Unknown",
+     "title": "Survey of Medical Care in the Coal Fields"
+    }
+   ]
+  },
+  {
+   "pid": "00084",
+   "name": "Enright*, James",
+   "years": 2,
+   "posts": [
+    {
+     "start": 1937,
+     "end": 1938,
+     "head": false,
+     "inst": "Unknown",
+     "title": "Research - Syphilis in Urban Communities"
+    }
+   ]
+  },
+  {
+   "pid": "00160",
+   "name": "Kozol, Harry",
+   "years": 7,
+   "posts": [
+    {
+     "start": 1937,
+     "end": 1938,
+     "head": false,
+     "inst": "Massachusetts General Hospital and Harvard Medical School",
+     "title": "Rockefeller Foundation Research Fellowship - Psychiatry"
+    },
+    {
+     "start": 1941,
+     "end": 1945,
+     "head": false,
+     "inst": "Office of Scientific Research and Development",
+     "title": "Research - Brain Injury"
+    }
+   ]
+  },
+  {
+   "pid": "00200",
+   "name": "Mays*, John",
+   "years": 4,
+   "posts": [
+    {
+     "start": 1937,
+     "end": 1940,
+     "head": true,
+     "inst": "Milledgeville State Hospital",
+     "title": "Director - Psychiatry, Research Division"
+    }
+   ]
+  },
+  {
+   "pid": "00222",
+   "name": "Owen, Joseph",
+   "years": 2,
+   "posts": [
+    {
+     "start": 1937,
+     "end": 1938,
+     "head": false,
+     "inst": "Freidson Fund",
+     "title": "Freidson Fund Fellowship - Child Neurology Research"
+    }
+   ]
+  },
+  {
+   "pid": "00082",
+   "name": "Ebaugh, Franklin",
+   "years": 5,
+   "posts": [
+    {
+     "start": 1938,
+     "end": 1942,
+     "head": false,
+     "inst": "National Research Council",
+     "title": "Chairman - National Research Council Subcommittee on Clinical Psychiatry"
+    }
+   ]
+  },
+  {
+   "pid": "00282",
+   "name": "Starks, Hamlin",
+   "years": 2,
+   "posts": [
+    {
+     "start": 1938,
+     "end": 1939,
+     "head": false,
+     "inst": "Unknown",
+     "title": "Researcher"
+    }
+   ]
+  },
+  {
+   "pid": "00114",
+   "name": "Griffiths, Gwenvron",
+   "years": 2,
+   "posts": [
+    {
+     "start": 1939,
+     "end": 1940,
+     "head": false,
+     "inst": "Medical Research Council",
+     "title": "Kathleen Schlesinger Research Fellow"
+    }
+   ]
+  },
+  {
+   "pid": "00287",
+   "name": "Suitt, Robert",
+   "years": 2,
+   "posts": [
+    {
+     "start": 1939,
+     "end": 1940,
+     "head": false,
+     "inst": "Baltimore City Public School System",
+     "title": "Researcher - Children (Carnegie Corporation-supported)"
+    }
+   ]
+  },
+  {
+   "pid": "00277",
+   "name": "Snedeker, Alfred",
+   "years": 1,
+   "posts": [
+    {
+     "start": 1940,
+     "end": null,
+     "head": true,
+     "inst": "Philadelphia State Hospital",
+     "title": "Director - Brain Laboratory"
+    }
+   ]
+  },
+  {
+   "pid": "00028",
+   "name": "Billings, Edward",
+   "years": 2,
+   "posts": [
+    {
+     "start": 1941,
+     "end": 1942,
+     "head": true,
+     "inst": "National Research Council",
+     "title": "Co-Director - Research Project on Neuropsychiatric Casualties"
+    }
+   ]
+  },
+  {
+   "pid": "00091",
+   "name": "Firor*, Marion",
+   "years": 1,
+   "posts": [
+    {
+     "start": 1941,
+     "end": null,
+     "head": false,
+     "inst": "Unknown",
+     "title": "Research - Alcoholism"
+    }
+   ]
+  },
+  {
+   "pid": "00210",
+   "name": "Moore, Joseph",
+   "years": 5,
+   "posts": [
+    {
+     "start": 1941,
+     "end": 1945,
+     "head": false,
+     "inst": "National Research Council",
+     "title": "Chairman - Sub-committee on Venereal Diseases"
+    }
+   ]
+  },
+  {
+   "pid": "00326",
+   "name": "Wortis, Joseph",
+   "years": 5,
+   "posts": [
+    {
+     "start": 1941,
+     "end": 1943,
+     "head": false,
+     "inst": "Columbia University College of Physicians and Surgeons",
+     "title": "Research Associate - Physiology"
+    },
+    {
+     "start": 1942,
+     "end": 1943,
+     "head": false,
+     "inst": "Columbia University, Aviation Research Laboratory",
+     "title": "Physiological Investigator"
+    }
+   ]
+  },
+  {
+   "pid": "00331",
+   "name": "Yu, Poe-Eng",
+   "years": 2,
+   "posts": [
+    {
+     "start": 1942,
+     "end": 1943,
+     "head": false,
+     "inst": "Montefiore Hospital",
+     "title": "Research - Neurology"
+    }
+   ]
+  },
+  {
+   "pid": "00136",
+   "name": "Hsü, En-Hsi",
+   "years": 5,
+   "posts": [
+    {
+     "start": 1943,
+     "end": 1947,
+     "head": false,
+     "inst": "Catholic University of America",
+     "title": "Research - Factor Analysis of Personality"
+    }
+   ]
+  },
+  {
+   "pid": "00327",
+   "name": "Wortis, S.",
+   "years": 5,
+   "posts": [
+    {
+     "start": 1943,
+     "end": 1944,
+     "head": false,
+     "inst": "National Research Council",
+     "title": "Member - Division of Medical Sciences"
+    },
+    {
+     "start": 1947,
+     "end": 1949,
+     "head": false,
+     "inst": "National Research Council",
+     "title": "Member - Committee on Human Reproduction"
+    }
+   ]
+  },
+  {
+   "pid": "00308",
+   "name": "Wang, Richard",
+   "years": 3,
+   "posts": [
+    {
+     "start": 1947,
+     "end": 1949,
+     "head": false,
+     "inst": "Chinese Community of New York City (Culture and Personality)",
+     "title": "Researcher"
+    }
+   ]
+  },
+  {
+   "pid": "00178",
+   "name": "Lewis*, Aubrey",
+   "years": 16,
+   "posts": [
+    {
+     "start": 1948,
+     "end": 1963,
+     "head": true,
+     "inst": "Medical Research Council, Social Psychiatry Research Unit",
+     "title": "Honorary Director"
+    }
+   ]
+  },
+  {
+   "pid": "00298",
+   "name": "Tooth, Geoffrey",
+   "years": 3,
+   "posts": [
+    {
+     "start": 1948,
+     "end": 1950,
+     "head": true,
+     "inst": "Colonial Office",
+     "title": "Director - African Gold Coast Mental Illness Survey"
+    }
+   ]
+  },
+  {
+   "pid": "00318",
+   "name": "Wilkin, Mabel",
+   "years": 2,
+   "posts": [
+    {
+     "start": 1948,
+     "end": 1949,
+     "head": false,
+     "inst": "Yale University Institute of Human Relations",
+     "title": "Fellowship in Psychology"
+    }
+   ]
+  },
+  {
+   "pid": "00097",
+   "name": "Frank, Jerome",
+   "years": 18,
+   "posts": [
+    {
+     "start": 1949,
+     "end": 1952,
+     "head": false,
+     "inst": "Veterans Administration",
+     "title": "Investigator - Group Therapy Research Project"
+    },
+    {
+     "start": 1952,
+     "end": 1956,
+     "head": false,
+     "inst": "United States Public Health Service",
+     "title": "Research - Project on Psychiatric Outpatient Services"
+    },
+    {
+     "start": 1956,
+     "end": 1961,
+     "head": false,
+     "inst": "Ford Foundation",
+     "title": "Research - Project on Psychiatric Outpatient Services"
+    },
+    {
+     "start": 1961,
+     "end": 1963,
+     "head": false,
+     "inst": "United States Public Health Service",
+     "title": "Research - Project on Psychiatric Outpatient Services"
+    }
+   ]
+  },
+  {
+   "pid": "00144",
+   "name": "Jenkins, Richard",
+   "years": 14,
+   "posts": [
+    {
+     "start": 1949,
+     "end": 1955,
+     "head": true,
+     "inst": "Veterans Administration Central Office",
+     "title": "Chief - Psychiatric Research, Division of Psychiatry and Neurology"
+    },
+    {
+     "start": 1955,
+     "end": 1961,
+     "head": true,
+     "inst": "Veterans Administration Hospital, Washington",
+     "title": "Director - Psychiatric Evaluation Project"
+    }
+   ]
+  },
+  {
+   "pid": "00026",
+   "name": "Bieber, Irving",
+   "years": 11,
+   "posts": [
+    {
+     "start": 1950,
+     "end": 1951,
+     "head": true,
+     "inst": "Institute for Research in Psychotherapy and Post-Graduate Center for Psychotherapy",
+     "title": "Director - Research"
+    },
+    {
+     "start": 1954,
+     "end": 1962,
+     "head": false,
+     "inst": "Memorial Center and Sloan Kettering Institute",
+     "title": "Research - Psychiatry"
+    }
+   ]
+  },
+  {
+   "pid": "00036",
+   "name": "Brogden, Wilfred",
+   "years": 1,
+   "posts": [
+    {
+     "start": 1950,
+     "end": null,
+     "head": true,
+     "inst": "University of Wisconsin",
+     "title": "Director - United States Air Force Contract Research Programme"
+    }
+   ]
+  },
+  {
+   "pid": "00171",
+   "name": "Leighton, Alexander",
+   "years": 21,
+   "posts": [
+    {
+     "start": 1951,
+     "end": 1963,
+     "head": true,
+     "inst": "Cornell University",
+     "title": "Director - Stirling County Study for Research in Social Environment and Psychiatric Disorder"
+    },
+    {
+     "start": 1956,
+     "end": 1963,
+     "head": true,
+     "inst": "Cornell University Medical College",
+     "title": "Director - Midtown Manhattan Study of Social Environment and Mental Illness"
+    }
+   ]
+  },
+  {
+   "pid": "00180",
+   "name": "Lewis, Nolan",
+   "years": 11,
+   "posts": [
+    {
+     "start": 1951,
+     "end": 1961,
+     "head": true,
+     "inst": "New Jersey State Hospitals, Princeton",
+     "title": "Director - Research in Psychiatry and Neurology"
+    }
+   ]
+  },
+  {
+   "pid": "00172",
+   "name": "Leighton, Dorothea",
+   "years": 7,
+   "posts": [
+    {
+     "start": 1952,
+     "end": 1958,
+     "head": false,
+     "inst": "Cornell University",
+     "title": "Co-Investigator and Social Scientist"
+    }
+   ]
+  },
+  {
+   "pid": "00078",
+   "name": "Duncan*, Ralph",
+   "years": 8,
+   "posts": [
+    {
+     "start": 1953,
+     "end": 1960,
+     "head": true,
+     "inst": "Ralph Clinic and Foundation",
+     "title": "Director - International Field Studies on Alcoholism"
+    }
+   ]
+  },
+  {
+   "pid": "00283",
+   "name": "Stevenson*, George",
+   "years": 4,
+   "posts": [
+    {
+     "start": 1953,
+     "end": 1956,
+     "head": true,
+     "inst": "University of British Columbia Faculty of Medicine",
+     "title": "Director - Drug Addiction Research"
+    }
+   ]
+  },
+  {
+   "pid": "00229",
+   "name": "Pavenstedt, Eleanor",
+   "years": 10,
+   "posts": [
+    {
+     "start": 1954,
+     "end": 1963,
+     "head": false,
+     "inst": "Boston University",
+     "title": "Principal Investigator - Research in Child Development"
+    }
+   ]
+  },
+  {
+   "pid": "00011",
+   "name": "Ball, Josephine",
+   "years": 13,
+   "posts": [
+    {
+     "start": 1955,
+     "end": 1967,
+     "head": false,
+     "inst": "Veterans Administration Hospital, Perry Point",
+     "title": "Research Psychologist"
+    }
+   ]
+  },
+  {
+   "pid": "00169",
+   "name": "Larson, John",
+   "years": 3,
+   "posts": [
+    {
+     "start": 1955,
+     "end": 1957,
+     "head": true,
+     "inst": "Wabash Valley Sanitarium",
+     "title": "Director - Research"
+    }
+   ]
+  },
+  {
+   "pid": "00021",
+   "name": "Bender, Lauretta",
+   "years": 9,
+   "posts": [
+    {
+     "start": 1956,
+     "end": 1960,
+     "head": false,
+     "inst": "New York State Department of Mental Hygiene",
+     "title": "Principal Research Scientist - Child Psychiatry"
+    },
+    {
+     "start": 1960,
+     "end": 1963,
+     "head": true,
+     "inst": "Creedmoor State Hospital",
+     "title": "Director - Psychiatric Research, Children's Unit"
+    }
+   ]
+  },
+  {
+   "pid": "00017",
+   "name": "Bartemeier*, Leo",
+   "years": 7,
+   "posts": [
+    {
+     "start": 1957,
+     "end": 1963,
+     "head": false,
+     "inst": "Clinical Center, National Institute of Mental Health",
+     "title": "Consultant"
+    }
+   ]
+  },
+  {
+   "pid": "00176",
+   "name": "Levy, Norman",
+   "years": 5,
+   "posts": [
+    {
+     "start": 1959,
+     "end": 1963,
+     "head": false,
+     "inst": "Mount Sinai Hospital, Los Angeles",
+     "title": "Research Associate - Ford Foundation Research Project"
+    }
+   ]
+  },
+  {
+   "pid": "00037",
+   "name": "Bross, Rachel",
+   "years": 4,
+   "posts": [
+    {
+     "start": 1960,
+     "end": 1963,
+     "head": false,
+     "inst": "University of California, Psychiatry and Neurology Institute",
+     "title": "Research Associate"
+    }
+   ]
+  },
+  {
+   "pid": "00054",
+   "name": "Cohen, Robert",
+   "years": 4,
+   "posts": [
+    {
+     "start": 1960,
+     "end": 1963,
+     "head": false,
+     "inst": "Foundations' Fund for Research in Psychiatry, Social Research Foundation",
+     "title": "Member - Board of Directors"
+    }
+   ]
+  }
+ ],
+ "undated_only": [
+  "Masserman, Jules",
+  "Robbins, Bernard",
+  "Taylor*, Charles",
+  "Wolff, Harold"
+ ],
+ "articles": {
+  "bands": [
+   "None",
+   "1–2",
+   "3–9",
+   "10–29",
+   "30–99",
+   "100 or more"
+  ],
+  "researchers": [
+   2,
+   11,
+   15,
+   10,
+   18,
+   9
+  ],
+  "others": [
+   66,
+   57,
+   58,
+   56,
+   22,
+   3
+  ],
+  "n": [
+   65,
+   262
+  ],
+  "median": [
+   17,
+   3.0
+  ],
+  "p": 6.92982815147016e-09
+ }
+}

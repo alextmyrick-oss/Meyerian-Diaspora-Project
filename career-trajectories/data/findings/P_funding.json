@@ -1,0 +1,145 @@
+{
+ "source": "statistical_reports/P/code/data/P_awards.csv, P_people.csv and P_summary.json",
+ "awards": 118,
+ "people": 92,
+ "foundation_people": 52,
+ "funders": 46,
+ "bars": [
+  {
+   "name": "Rockefeller Foundation",
+   "awards": 29,
+   "people": 24,
+   "foundation": 29,
+   "institutional": 0
+  },
+  {
+   "name": "Commonwealth Fund",
+   "awards": 17,
+   "people": 17,
+   "foundation": 17,
+   "institutional": 0
+  },
+  {
+   "name": "Henry Phipps Psychiatric Clinic, Johns Hopkins Hospital",
+   "awards": 11,
+   "people": 11,
+   "foundation": 0,
+   "institutional": 11
+  },
+  {
+   "name": "Johns Hopkins University School of Medicine",
+   "awards": 7,
+   "people": 6,
+   "foundation": 0,
+   "institutional": 7
+  },
+  {
+   "name": "National Committee for Mental Hygiene",
+   "awards": 5,
+   "people": 5,
+   "foundation": 2,
+   "institutional": 3
+  },
+  {
+   "name": "National Research Council",
+   "awards": 4,
+   "people": 4,
+   "foundation": 4,
+   "institutional": 0
+  },
+  {
+   "name": "40 other funders",
+   "awards": 45,
+   "people": 39,
+   "foundation": 12,
+   "institutional": 33
+  }
+ ],
+ "timing": {
+  "before Hopkins": 22,
+  "during Hopkins": 63,
+  "after Hopkins": 27,
+  "undated": 6
+ },
+ "at_hopkins": 45,
+ "abroad": 28,
+ "abroad_uk": 15,
+ "decades": [
+  [
+   1900,
+   0,
+   1
+  ],
+  [
+   1910,
+   0,
+   4
+  ],
+  [
+   1920,
+   22,
+   15
+  ],
+  [
+   1930,
+   36,
+   21
+  ],
+  [
+   1940,
+   1,
+   10
+  ],
+  [
+   1950,
+   0,
+   1
+  ],
+  [
+   1960,
+   1,
+   0
+  ]
+ ],
+ "rows": [
+  {
+   "key": "prof",
+   "label": "Full professor",
+   "a": [
+    21,
+    52
+   ],
+   "b": [
+    67,
+    275
+   ],
+   "p": 0.02561756823272495
+  },
+  {
+   "key": "fel",
+   "label": "APA Fellow or higher",
+   "a": [
+    33,
+    52
+   ],
+   "b": [
+    135,
+    275
+   ],
+   "p": 0.0693352453489176
+  },
+  {
+   "key": "lead",
+   "label": "Head-level post",
+   "a": [
+    37,
+    52
+   ],
+   "b": [
+    182,
+    275
+   ],
+   "p": 0.5241961173348493
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "source": "data/source/Cohort_Master_Sheets_rev1127.20.xlsx, Institution Locations",
+ "status": "decided 2026-12-17 (Alex)",
+ "points": {
+  "Cornell University (incl. Medical College)": {
+   "lat": 40.76484,
+   "lon": -73.95476,
+   "site": "New York Hospital–Cornell Medical Center, 1300 York Avenue at E. 68th St, Manhattan (in use 1932–)",
+   "was": [
+    42.4492,
+    -76.4839
+   ],
+   "why": "the report's point is Cornell's Ithaca campus, not New York City"
+  }
+ }
+}

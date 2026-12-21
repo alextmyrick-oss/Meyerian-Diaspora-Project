@@ -1,0 +1,274 @@
+{
+ "source": "statistical_reports/AN/code/data/AN_posts.csv and AN_summary.json",
+ "rule": "holding: distinct people holding a post in the year; a post with no end year counts in its start year only; undated posts left out",
+ "years": [
+  1910,
+  1915,
+  1920,
+  1925,
+  1930,
+  1935,
+  1940,
+  1945,
+  1950,
+  1955,
+  1960,
+  1965
+ ],
+ "holding": [
+  0,
+  0,
+  1,
+  2,
+  7,
+  12,
+  18,
+  13,
+  13,
+  8,
+  8,
+  0
+ ],
+ "people": 54,
+ "posts": 71,
+ "head_posts": 11,
+ "head_people": 8,
+ "inst_people": [
+  [
+   "X",
+   7
+  ],
+  [
+   "Baltimore City Juvenile Court",
+   3
+  ],
+  [
+   "New York State Training School for Boys",
+   2
+  ],
+  [
+   "State of Illinois",
+   2
+  ],
+  [
+   "District of Columbia Commission on Mental Health",
+   2
+  ],
+  [
+   "Supreme Bench of Baltimore",
+   2
+  ],
+  [
+   "North Carolina Judicial Branch",
+   1
+  ],
+  [
+   "United States District Court",
+   1
+  ],
+  [
+   "Iowa State Penitentiary",
+   1
+  ],
+  [
+   "Oslo forhørsrett (Oslo Court of Examination)",
+   1
+  ],
+  [
+   "Criminal Insane Division, State Hospital, Fulton",
+   1
+  ],
+  [
+   "Insanity Committee, Honolulu",
+   1
+  ]
+ ],
+ "women_people": 10,
+ "women_head_posts": 3,
+ "peak": [
+  1940,
+  18
+ ],
+ "heads": [
+  {
+   "pid": "00314",
+   "name": "Wertheimer (Wertham), Frederick",
+   "posts": [
+    {
+     "pid": "00314",
+     "name": "Wertheimer (Wertham), Frederick",
+     "woman": false,
+     "title": "Psychiatrist-in-Charge",
+     "inst": "Psychiatric Clinic, Court of General Sessions (Forensic Psychiatry Court)",
+     "place": "New York City, New York",
+     "start": 1932,
+     "end": 1933
+    },
+    {
+     "pid": "00314",
+     "name": "Wertheimer (Wertham), Frederick",
+     "woman": false,
+     "title": "Director",
+     "inst": "Readjustment Center for Sex Offenders, Quaker Emergency Service",
+     "place": "New York City, New York",
+     "start": 1948,
+     "end": 1951
+    }
+   ]
+  },
+  {
+   "pid": "00219",
+   "name": "Oliver, John",
+   "posts": [
+    {
+     "pid": "00219",
+     "name": "Oliver, John",
+     "woman": false,
+     "title": "Chief Medical Officer",
+     "inst": "Supreme Bench of Baltimore",
+     "place": "Baltimore, Maryland",
+     "start": 1918,
+     "end": 1930
+    }
+   ]
+  },
+  {
+   "pid": "00169",
+   "name": "Larson, John",
+   "posts": [
+    {
+     "pid": "00169",
+     "name": "Larson, John",
+     "woman": false,
+     "title": "Superintendent",
+     "inst": "Maximum Security Hospital",
+     "place": "Nashville, Tennessee",
+     "start": 1957,
+     "end": 1961
+    },
+    {
+     "pid": "00169",
+     "name": "Larson, John",
+     "woman": false,
+     "title": "Director, Diagnostic Unit",
+     "inst": "Iowa State Penitentiary",
+     "place": "Fort Madison, Iowa",
+     "start": 1959,
+     "end": 1961
+    }
+   ]
+  },
+  {
+   "pid": "00144",
+   "name": "Jenkins, Richard",
+   "posts": [
+    {
+     "pid": "00144",
+     "name": "Jenkins, Richard",
+     "woman": false,
+     "title": "Head - Department of Criminology",
+     "inst": "University of Illinois College of Medicine",
+     "place": "Chicago, Illinois",
+     "start": 1943,
+     "end": 1946
+    }
+   ]
+  },
+  {
+   "pid": "00196",
+   "name": "Masserman, Jules",
+   "posts": [
+    {
+     "pid": "00196",
+     "name": "Masserman, Jules",
+     "woman": false,
+     "title": "Chief - Consultant",
+     "inst": "Court of Domestic Relations",
+     "place": "Chicago, Illinois",
+     "start": 1947,
+     "end": 1963
+    }
+   ]
+  },
+  {
+   "pid": "00321",
+   "name": "Willie, James",
+   "posts": [
+    {
+     "pid": "00321",
+     "name": "Willie, James",
+     "woman": false,
+     "title": "Psychiatrist-in-Charge",
+     "inst": "Mental Hygiene Clinic, New Hampshire State Industrial School",
+     "place": "Manchester, New Hampshire",
+     "start": 1934,
+     "end": 1936
+    }
+   ]
+  },
+  {
+   "pid": "00281",
+   "name": "Stannard*, Amy",
+   "posts": [
+    {
+     "pid": "00281",
+     "name": "Stannard*, Amy",
+     "woman": true,
+     "title": "Officer in Charge",
+     "inst": "Federal Reformatory for Women, Family Internment Camp for Enemy Aliens",
+     "place": "Seagoville, Texas",
+     "start": 1940,
+     "end": 1945
+    },
+    {
+     "pid": "00281",
+     "name": "Stannard*, Amy",
+     "woman": true,
+     "title": "Special Advisor to the Director",
+     "inst": "United States Bureau of Prisons",
+     "place": "Washington, D.C.",
+     "start": 1945,
+     "end": 1946
+    }
+   ]
+  },
+  {
+   "pid": "00141",
+   "name": "Ivey*, Evelyn",
+   "posts": [
+    {
+     "pid": "00141",
+     "name": "Ivey*, Evelyn",
+     "woman": true,
+     "title": "Director - Treatment Division",
+     "inst": "Manhattan Children's Court Psychiatric Clinic",
+     "place": "New York City, New York",
+     "start": 1945,
+     "end": 1946
+    }
+   ]
+  }
+ ],
+ "notable": [
+  {
+   "pid": "00147",
+   "name": "Jones, Robert",
+   "woman": false,
+   "title": "Commissioner",
+   "inst": "Royal Commission on the Law of Insanity As a Defence in Criminal Cases",
+   "place": "Ottawa, Ontario, Canada",
+   "start": 1954,
+   "end": 1956
+  },
+  {
+   "pid": "00218",
+   "name": "Oedegaard, Oernulv",
+   "woman": false,
+   "title": "Forensic Psychiatric Examiner (Knut Hamsun Case)",
+   "inst": "Oslo forhørsrett (Oslo Court of Examination)",
+   "place": "Oslo, Norway",
+   "start": 1945,
+   "end": 1946
+  }
+ ]
+}

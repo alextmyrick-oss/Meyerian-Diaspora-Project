@@ -1,0 +1,174 @@
+{
+ "source": "statistical_reports/G/code/data/G_canada_rev1127.20.json and G_canadian_posts_rev1127.20.csv",
+ "posts": 163,
+ "places": 24,
+ "origin": 21,
+ "career_group": 24,
+ "carriers": 15,
+ "kept": 11,
+ "lost": 10,
+ "group_20plus": 10,
+ "carriers_list": [
+  {
+   "pid": "00201",
+   "name": "McCausland*, Archibald",
+   "working_years_in_canada": 37,
+   "first": 1919,
+   "last": 1959,
+   "canadian_origin": true,
+   "canadian_md": true
+  },
+  {
+   "pid": "00283",
+   "name": "Stevenson*, George",
+   "working_years_in_canada": 37,
+   "first": 1920,
+   "last": 1956,
+   "canadian_origin": true,
+   "canadian_md": true
+  },
+  {
+   "pid": "00089",
+   "name": "Farrar, Clarence",
+   "working_years_in_canada": 35,
+   "first": 1916,
+   "last": 1950,
+   "canadian_origin": false,
+   "canadian_md": false
+  },
+  {
+   "pid": "00198",
+   "name": "Mathers*, Alvin",
+   "working_years_in_canada": 31,
+   "first": 1919,
+   "last": 1949,
+   "canadian_origin": true,
+   "canadian_md": true
+  },
+  {
+   "pid": "00046",
+   "name": "Cameron, Donald",
+   "working_years_in_canada": 29,
+   "first": 1929,
+   "last": 1963,
+   "canadian_origin": false,
+   "canadian_md": false
+  },
+  {
+   "pid": "00214",
+   "name": "Musgrove*, Wilfred",
+   "working_years_in_canada": 26,
+   "first": 1921,
+   "last": 1950,
+   "canadian_origin": true,
+   "canadian_md": true
+  },
+  {
+   "pid": "00069",
+   "name": "Dewan*, John",
+   "working_years_in_canada": 23,
+   "first": 1935,
+   "last": 1963,
+   "canadian_origin": true,
+   "canadian_md": true
+  },
+  {
+   "pid": "00147",
+   "name": "Jones, Robert",
+   "working_years_in_canada": 23,
+   "first": 1941,
+   "last": 1963,
+   "canadian_origin": true,
+   "canadian_md": true
+  },
+  {
+   "pid": "00211",
+   "name": "Morphy*, Arthur",
+   "working_years_in_canada": 22,
+   "first": 1920,
+   "last": 1941,
+   "canadian_origin": true,
+   "canadian_md": true
+  },
+  {
+   "pid": "00179",
+   "name": "Lewis*, Edmund",
+   "working_years_in_canada": 17,
+   "first": 1925,
+   "last": 1941,
+   "canadian_origin": true,
+   "canadian_md": true
+  },
+  {
+   "pid": "00016",
+   "name": "Barraclough*, William",
+   "working_years_in_canada": 13,
+   "first": 1929,
+   "last": 1941,
+   "canadian_origin": true,
+   "canadian_md": true
+  },
+  {
+   "pid": "00269",
+   "name": "Scott, W.",
+   "working_years_in_canada": 10,
+   "first": 1954,
+   "last": 1963,
+   "canadian_origin": true,
+   "canadian_md": true
+  },
+  {
+   "pid": "00133",
+   "name": "Hoffmann, Wilhelm",
+   "working_years_in_canada": 5,
+   "first": 1942,
+   "last": 1946,
+   "canadian_origin": false,
+   "canadian_md": false
+  },
+  {
+   "pid": "00215",
+   "name": "Mussen, Aubrey",
+   "working_years_in_canada": 3,
+   "first": 1917,
+   "last": 1919,
+   "canadian_origin": true,
+   "canadian_md": true
+  },
+  {
+   "pid": "00254",
+   "name": "Rothschild, Lippman",
+   "working_years_in_canada": 2,
+   "first": 1916,
+   "last": 1917,
+   "canadian_origin": false,
+   "canadian_md": false
+  }
+ ],
+ "first_heads": [
+  {
+   "pid": "00198",
+   "name": "Mathers*, Alvin",
+   "institution": "Winnipeg Psychopathic Hospital",
+   "year": 1919
+  },
+  {
+   "pid": "00089",
+   "name": "Farrar, Clarence",
+   "institution": "Toronto Psychiatric Hospital",
+   "year": 1925
+  },
+  {
+   "pid": "00046",
+   "name": "Cameron, Donald",
+   "institution": "McGill department of psychiatry and Allan Memorial Institute",
+   "year": 1943
+  },
+  {
+   "pid": "00147",
+   "name": "Jones, Robert",
+   "institution": "Dalhousie department of psychiatry",
+   "year": 1949
+  }
+ ]
+}

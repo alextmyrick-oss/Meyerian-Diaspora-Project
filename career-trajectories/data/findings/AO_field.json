@@ -1,0 +1,93 @@
+{
+ "source": "statistical_reports/AO/code/data/AO_people.csv and AO_summary.json",
+ "pp": 211,
+ "rest": 116,
+ "dated": 95,
+ "median_years_after_md": 8.0,
+ "rows": [
+  {
+   "key": "fel",
+   "label": "APA Fellow or higher",
+   "pp": [
+    136,
+    211
+   ],
+   "rest": [
+    32,
+    116
+   ],
+   "p": 1.382372159066968e-10,
+   "q": 9.676605113468777e-10
+  },
+  {
+   "key": "board",
+   "label": "Board certified",
+   "pp": [
+    126,
+    211
+   ],
+   "rest": [
+    41,
+    116
+   ],
+   "p": 2.9415038707751884e-05,
+   "q": 6.863509031808774e-05
+  },
+  {
+   "key": "analyst",
+   "label": "A psychoanalytic tie",
+   "pp": [
+    60,
+    211
+   ],
+   "rest": [
+    10,
+    116
+   ],
+   "p": 1.804720159685684e-05,
+   "q": 6.316520558899895e-05
+  },
+  {
+   "key": "prof",
+   "label": "Full professor",
+   "pp": [
+    56,
+    211
+   ],
+   "rest": [
+    32,
+    116
+   ],
+   "p": 0.8964535543022342,
+   "q": 0.8964535543022342
+  },
+  {
+   "key": "lead",
+   "label": "Head-level post",
+   "pp": [
+    144,
+    211
+   ],
+   "rest": [
+    75,
+    116
+   ],
+   "p": 0.5399320961739963,
+   "q": 0.6299207788696624
+  }
+ ],
+ "by_period": {
+  "1908-19": [
+   38,
+   56
+  ],
+  "1920-29": [
+   56,
+   91
+  ],
+  "1930-41": [
+   113,
+   173
+  ]
+ }
+}

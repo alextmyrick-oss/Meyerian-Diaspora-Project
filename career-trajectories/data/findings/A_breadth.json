@@ -1,0 +1,21 @@
+{
+ "source": "statistical_reports/D/code/data/D_people.csv (kinds_of_work) and statistical_reports/N/code/data/N_people.csv (multi)",
+ "filter": "D: every row; N: active years > 0, multi > 0 = held posts at two or more institutions in at least one year",
+ "kinds_n": 295,
+ "kinds_of": 8,
+ "kinds_median": 4,
+ "kinds_hist": {
+  "1": 28,
+  "2": 52,
+  "3": 66,
+  "4": 65,
+  "5": 46,
+  "6": 26,
+  "7": 12,
+  "8": 0
+ },
+ "multi": 261,
+ "active": 295,
+ "multi_pct": 88,
+ "median_person_share": 62
+}

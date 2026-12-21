@@ -1,0 +1,160 @@
+{
+ "source": "statistical_reports/W/code/data/W_posts.csv and W_summary.json",
+ "people": 146,
+ "posts": 355,
+ "head_posts": 118,
+ "women_in": [
+  41,
+  66
+ ],
+ "men_in": [
+  105,
+  261
+ ],
+ "p_in": 0.002136809074934059,
+ "inst_posts": [
+  [
+   "Institute for Juvenile Research",
+   7
+  ],
+  [
+   "National Committee for Mental Hygiene",
+   7
+  ],
+  [
+   "National Institute of Mental Health",
+   6
+  ],
+  [
+   "Philadelphia Child Guidance Clinic",
+   5
+  ],
+  [
+   "Maryland Mental Hygiene Society",
+   5
+  ],
+  [
+   "New York State Department of Mental Hygiene",
+   4
+  ],
+  [
+   "University of Maryland, Mental Hygiene Clinic",
+   4
+  ],
+  [
+   "Smith College",
+   3
+  ],
+  [
+   "Mount Holyoke College",
+   3
+  ],
+  [
+   "New York Infirmary for Women and Children",
+   3
+  ]
+ ],
+ "decades": [
+  [
+   1910,
+   4
+  ],
+  [
+   1920,
+   47
+  ],
+  [
+   1930,
+   114
+  ],
+  [
+   1940,
+   117
+  ],
+  [
+   1950,
+   53
+  ],
+  [
+   1960,
+   20
+  ]
+ ],
+ "strands": [
+  {
+   "name": "Child guidance and children's services",
+   "posts": 185,
+   "head": 56,
+   "people": 89,
+   "women": [
+    23,
+    74
+   ],
+   "men": [
+    33,
+    111
+   ],
+   "p": 0.8712485978538353
+  },
+  {
+   "name": "Mental hygiene organisations",
+   "posts": 115,
+   "head": 50,
+   "people": 73,
+   "women": [
+    5,
+    18
+   ],
+   "men": [
+    45,
+    97
+   ],
+   "p": 0.19686688682847442
+  },
+  {
+   "name": "Community and regional clinics",
+   "posts": 17,
+   "head": 8,
+   "people": 16,
+   "women": [
+    0,
+    5
+   ],
+   "men": [
+    8,
+    12
+   ],
+   "p": 0.029411764705882353
+  },
+  {
+   "name": "College and university mental health",
+   "posts": 29,
+   "head": 2,
+   "people": 20,
+   "women": [
+    1,
+    17
+   ],
+   "men": [
+    1,
+    12
+   ],
+   "p": 1.0
+  },
+  {
+   "name": "Social and welfare agencies",
+   "posts": 9,
+   "head": 2,
+   "people": 5,
+   "women": [
+    0,
+    0
+   ],
+   "men": [
+    2,
+    9
+   ],
+   "p": null
+  }
+ ]
+}

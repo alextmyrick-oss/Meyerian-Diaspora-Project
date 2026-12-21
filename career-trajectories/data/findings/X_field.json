@@ -1,0 +1,232 @@
+{
+ "source": "statistical_reports/X/code/data/X_posts.csv and X_summary.json",
+ "people_any": 147,
+ "people_fa": 103,
+ "posts_fa": 189,
+ "head_fa": 65,
+ "other_posts": 2369,
+ "other_head": 405,
+ "p_head": 4.4477780498336825e-08,
+ "sup_people": 18,
+ "head_only": 23,
+ "maryland": 45,
+ "inst_posts": [
+  [
+   "Spring Grove State Hospital",
+   14
+  ],
+  [
+   "Springfield State Hospital",
+   14
+  ],
+  [
+   "St. Elizabeths Hospital, Washington",
+   10
+  ],
+  [
+   "Worcester State Hospital",
+   8
+  ],
+  [
+   "Rhode Island State Hospital for Mental Diseases",
+   7
+  ],
+  [
+   "New Jersey State Hospital",
+   6
+  ],
+  [
+   "Eastern Shore State Hospital",
+   5
+  ],
+  [
+   "Ontario Hospital, London",
+   5
+  ],
+  [
+   "Gaustad Sykehus",
+   4
+  ],
+  [
+   "Central State Hospital, Nashville",
+   4
+  ]
+ ],
+ "superintendencies": [
+  {
+   "name": "Crispell*, Raymond",
+   "institution": "Ulster County Tuberculosis Hospital",
+   "start": 1933,
+   "country": "United States",
+   "pid": "00062"
+  },
+  {
+   "name": "Gardner, Robert",
+   "institution": "Eastern Shore State Hospital",
+   "start": 1945,
+   "country": "United States",
+   "pid": "00105"
+  },
+  {
+   "name": "Gardner, Robert",
+   "institution": "Springfield State Hospital",
+   "start": 1947,
+   "country": "United States",
+   "pid": "00105"
+  },
+  {
+   "name": "Hammers, James",
+   "institution": "Chester County Hospital for the Insane",
+   "start": 1919,
+   "country": "United States",
+   "pid": "00118"
+  },
+  {
+   "name": "Hammers, James",
+   "institution": "Pittsburgh City Homes and Hospital",
+   "start": 1923,
+   "country": "United States",
+   "pid": "00118"
+  },
+  {
+   "name": "Harrowes, William",
+   "institution": "New Saughton Hall, Mavisbank House",
+   "start": 1933,
+   "country": "United Kingdom",
+   "pid": "00122"
+  },
+  {
+   "name": "Jones*, Kenneth",
+   "institution": "District Training School",
+   "start": 1924,
+   "country": "United States",
+   "pid": "00146"
+  },
+  {
+   "name": "Jones*, Kenneth",
+   "institution": "District Training School",
+   "start": 1949,
+   "country": "United States",
+   "pid": "00146"
+  },
+  {
+   "name": "Jones*, Kenneth",
+   "institution": "Eastern Shore State Hospital",
+   "start": 1937,
+   "country": "United States",
+   "pid": "00146"
+  },
+  {
+   "name": "Jones*, Kenneth",
+   "institution": "Rosewood State Training School",
+   "start": 1934,
+   "country": "United States",
+   "pid": "00146"
+  },
+  {
+   "name": "Larson, John",
+   "institution": "Arizona State Hospital",
+   "start": 1947,
+   "country": "United States",
+   "pid": "00169"
+  },
+  {
+   "name": "Larson, John",
+   "institution": "Logansport State Hospital",
+   "start": 1949,
+   "country": "United States",
+   "pid": "00169"
+  },
+  {
+   "name": "Levin, Max",
+   "institution": "Pittsburgh City Homes and Hospital",
+   "start": 1937,
+   "country": "United States",
+   "pid": "00174"
+  },
+  {
+   "name": "Mather (Stevenson/Behrendt/Eiden), Vera",
+   "institution": "Willmar State Hospital",
+   "start": 1960,
+   "country": "United States",
+   "pid": "00197"
+  },
+  {
+   "name": "McCausland*, Archibald",
+   "institution": "Ontario Hospital, London",
+   "start": 1952,
+   "country": "Canada",
+   "pid": "00201"
+  },
+  {
+   "name": "Oedegaard, Oernulv",
+   "institution": "Gaustad Sykehus",
+   "start": 1938,
+   "country": "Norway",
+   "pid": "00218"
+  },
+  {
+   "name": "Preston, George",
+   "institution": "Georgia State Training School for the Mentally Defective",
+   "start": 1921,
+   "country": "United States",
+   "pid": "00234"
+  },
+  {
+   "name": "Ross, Charles",
+   "institution": "Hollymoor Hospital",
+   "start": 1949,
+   "country": "United Kingdom",
+   "pid": "00252"
+  },
+  {
+   "name": "Stevenson*, George",
+   "institution": "Ontario Hospital, London",
+   "start": 1934,
+   "country": "Canada",
+   "pid": "00283"
+  },
+  {
+   "name": "Stevenson*, George",
+   "institution": "Ontario Hospital, Whitby",
+   "start": 1927,
+   "country": "Canada",
+   "pid": "00283"
+  },
+  {
+   "name": "Taylor*, Charles",
+   "institution": "Eastern Shore State Hospital",
+   "start": 1940,
+   "country": "United States",
+   "pid": "00290"
+  },
+  {
+   "name": "Tuerke, Isadore",
+   "institution": "Spring Grove State Hospital",
+   "start": 1949,
+   "country": "United States",
+   "pid": "00302"
+  },
+  {
+   "name": "Watana*, Arie",
+   "institution": "Suanprung Mental Hospital",
+   "start": 1938,
+   "country": "Thailand",
+   "pid": "00310"
+  },
+  {
+   "name": "Wheeler, Morris",
+   "institution": "Rusk State Hospital",
+   "start": 1937,
+   "country": "United States",
+   "pid": "00315"
+  },
+  {
+   "name": "White, Paul",
+   "institution": "Brown School for the Defective",
+   "start": 1940,
+   "country": "United States",
+   "pid": "00316"
+  }
+ ]
+}

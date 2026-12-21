@@ -1,0 +1,804 @@
+{
+ "source": "Cohort_Master_Sheets_rev1127.16.xlsx",
+ "tested_people": 320,
+ "outcomes": [
+  {
+   "key": "women",
+   "label": "Women",
+   "definition": "Totals: Gender = 'Female'",
+   "n": 320,
+   "with_outcome": 65,
+   "share_pct": 20.3,
+   "change_per_decade_pts": 3.9,
+   "p": 0.1367,
+   "q": 0.3588,
+   "verdict": "No trend",
+   "by_period": [
+    {
+     "period": "1908-12",
+     "with_outcome": 1,
+     "n": 11,
+     "share_pct": 9.1
+    },
+    {
+     "period": "1913-19",
+     "with_outcome": 6,
+     "n": 45,
+     "share_pct": 13.3
+    },
+    {
+     "period": "1920-29",
+     "with_outcome": 20,
+     "n": 91,
+     "share_pct": 22.0
+    },
+    {
+     "period": "1930-41",
+     "with_outcome": 38,
+     "n": 173,
+     "share_pct": 22.0
+    }
+   ]
+  },
+  {
+   "key": "non-american_national",
+   "label": "Non-American national",
+   "definition": "Totals: Nationality not 'United States of America' (Unknown left blank)",
+   "n": 307,
+   "with_outcome": 94,
+   "share_pct": 30.6,
+   "change_per_decade_pts": 8.9,
+   "p": 0.00341,
+   "q": 0.0358,
+   "verdict": "Solid",
+   "by_period": [
+    {
+     "period": "1908-12",
+     "with_outcome": 1,
+     "n": 11,
+     "share_pct": 9.1
+    },
+    {
+     "period": "1913-19",
+     "with_outcome": 5,
+     "n": 44,
+     "share_pct": 11.4
+    },
+    {
+     "period": "1920-29",
+     "with_outcome": 33,
+     "n": 88,
+     "share_pct": 37.5
+    },
+    {
+     "period": "1930-41",
+     "with_outcome": 55,
+     "n": 164,
+     "share_pct": 33.5
+    }
+   ]
+  },
+  {
+   "key": "taught_in_a_medical_school",
+   "label": "Taught in a medical school",
+   "definition": "Post on the 'University Medical Schools' sheet at an institution outside Hopkins",
+   "n": 320,
+   "with_outcome": 203,
+   "share_pct": 63.4,
+   "change_per_decade_pts": 3.1,
+   "p": 0.32943,
+   "q": 0.5322,
+   "verdict": "No trend",
+   "by_period": [
+    {
+     "period": "1908-12",
+     "with_outcome": 5,
+     "n": 11,
+     "share_pct": 45.5
+    },
+    {
+     "period": "1913-19",
+     "with_outcome": 25,
+     "n": 45,
+     "share_pct": 55.6
+    },
+    {
+     "period": "1920-29",
+     "with_outcome": 58,
+     "n": 91,
+     "share_pct": 63.7
+    },
+    {
+     "period": "1930-41",
+     "with_outcome": 115,
+     "n": 173,
+     "share_pct": 66.5
+    }
+   ]
+  },
+  {
+   "key": "became_a_full_professor",
+   "label": "Became a full professor",
+   "definition": "Totals: Ever_Full_Professor = 'Yes'",
+   "n": 320,
+   "with_outcome": 87,
+   "share_pct": 27.2,
+   "change_per_decade_pts": -6.3,
+   "p": 0.0316,
+   "q": 0.1659,
+   "verdict": "Suggestive",
+   "by_period": [
+    {
+     "period": "1908-12",
+     "with_outcome": 5,
+     "n": 11,
+     "share_pct": 45.5
+    },
+    {
+     "period": "1913-19",
+     "with_outcome": 15,
+     "n": 45,
+     "share_pct": 33.3
+    },
+    {
+     "period": "1920-29",
+     "with_outcome": 26,
+     "n": 91,
+     "share_pct": 28.6
+    },
+    {
+     "period": "1930-41",
+     "with_outcome": 41,
+     "n": 173,
+     "share_pct": 23.7
+    }
+   ]
+  },
+  {
+   "key": "held_a_leadership_post",
+   "label": "Held a leadership post",
+   "definition": "Totals: Number_of_Leadership_Posts > 0",
+   "n": 320,
+   "with_outcome": 213,
+   "share_pct": 66.6,
+   "change_per_decade_pts": 0.2,
+   "p": 0.95264,
+   "q": 0.9526,
+   "verdict": "No trend",
+   "by_period": [
+    {
+     "period": "1908-12",
+     "with_outcome": 6,
+     "n": 11,
+     "share_pct": 54.5
+    },
+    {
+     "period": "1913-19",
+     "with_outcome": 32,
+     "n": 45,
+     "share_pct": 71.1
+    },
+    {
+     "period": "1920-29",
+     "with_outcome": 58,
+     "n": 91,
+     "share_pct": 63.7
+    },
+    {
+     "period": "1930-41",
+     "with_outcome": 117,
+     "n": 173,
+     "share_pct": 67.6
+    }
+   ]
+  },
+  {
+   "key": "board_certified",
+   "label": "Board certified",
+   "definition": "Totals: Board_Certified = 'Yes'",
+   "n": 320,
+   "with_outcome": 164,
+   "share_pct": 51.2,
+   "change_per_decade_pts": 10.1,
+   "p": 0.00201,
+   "q": 0.0358,
+   "verdict": "Solid",
+   "by_period": [
+    {
+     "period": "1908-12",
+     "with_outcome": 1,
+     "n": 11,
+     "share_pct": 9.1
+    },
+    {
+     "period": "1913-19",
+     "with_outcome": 24,
+     "n": 45,
+     "share_pct": 53.3
+    },
+    {
+     "period": "1920-29",
+     "with_outcome": 36,
+     "n": 91,
+     "share_pct": 39.6
+    },
+    {
+     "period": "1930-41",
+     "with_outcome": 103,
+     "n": 173,
+     "share_pct": 59.5
+    }
+   ]
+  },
+  {
+   "key": "licensed",
+   "label": "Licensed",
+   "definition": "Totals: Licensed = 'Yes'",
+   "n": 320,
+   "with_outcome": 242,
+   "share_pct": 75.6,
+   "change_per_decade_pts": 3.5,
+   "p": 0.20861,
+   "q": 0.3987,
+   "verdict": "No trend",
+   "by_period": [
+    {
+     "period": "1908-12",
+     "with_outcome": 5,
+     "n": 11,
+     "share_pct": 45.5
+    },
+    {
+     "period": "1913-19",
+     "with_outcome": 35,
+     "n": 45,
+     "share_pct": 77.8
+    },
+    {
+     "period": "1920-29",
+     "with_outcome": 67,
+     "n": 91,
+     "share_pct": 73.6
+    },
+    {
+     "period": "1930-41",
+     "with_outcome": 135,
+     "n": 173,
+     "share_pct": 78.0
+    }
+   ]
+  },
+  {
+   "key": "apa_member",
+   "label": "APA member",
+   "definition": "Totals: APA_Member = 'Yes'",
+   "n": 320,
+   "with_outcome": 235,
+   "share_pct": 73.4,
+   "change_per_decade_pts": 3.6,
+   "p": 0.21074,
+   "q": 0.3987,
+   "verdict": "No trend",
+   "by_period": [
+    {
+     "period": "1908-12",
+     "with_outcome": 6,
+     "n": 11,
+     "share_pct": 54.5
+    },
+    {
+     "period": "1913-19",
+     "with_outcome": 32,
+     "n": 45,
+     "share_pct": 71.1
+    },
+    {
+     "period": "1920-29",
+     "with_outcome": 65,
+     "n": 91,
+     "share_pct": 71.4
+    },
+    {
+     "period": "1930-41",
+     "with_outcome": 132,
+     "n": 173,
+     "share_pct": 76.3
+    }
+   ]
+  },
+  {
+   "key": "psychoanalytic_affiliation",
+   "label": "Psychoanalytic affiliation",
+   "definition": "Totals: Ever_Psychoanalytic_Affiliation = 'Yes'",
+   "n": 320,
+   "with_outcome": 48,
+   "share_pct": 15.0,
+   "change_per_decade_pts": 4.4,
+   "p": 0.0616,
+   "q": 0.2156,
+   "verdict": "No trend",
+   "by_period": [
+    {
+     "period": "1908-12",
+     "with_outcome": 1,
+     "n": 11,
+     "share_pct": 9.1
+    },
+    {
+     "period": "1913-19",
+     "with_outcome": 3,
+     "n": 45,
+     "share_pct": 6.7
+    },
+    {
+     "period": "1920-29",
+     "with_outcome": 13,
+     "n": 91,
+     "share_pct": 14.3
+    },
+    {
+     "period": "1930-41",
+     "with_outcome": 31,
+     "n": 173,
+     "share_pct": 17.9
+    }
+   ]
+  },
+  {
+   "key": "psychiatric_clinic_post",
+   "label": "Psychiatric clinic post",
+   "definition": "Post on the 'Psychiatric Clinics' sheet at an institution outside Hopkins",
+   "n": 320,
+   "with_outcome": 170,
+   "share_pct": 53.1,
+   "change_per_decade_pts": -0.9,
+   "p": 0.79291,
+   "q": 0.8764,
+   "verdict": "No trend",
+   "by_period": [
+    {
+     "period": "1908-12",
+     "with_outcome": 6,
+     "n": 11,
+     "share_pct": 54.5
+    },
+    {
+     "period": "1913-19",
+     "with_outcome": 24,
+     "n": 45,
+     "share_pct": 53.3
+    },
+    {
+     "period": "1920-29",
+     "with_outcome": 50,
+     "n": 91,
+     "share_pct": 54.9
+    },
+    {
+     "period": "1930-41",
+     "with_outcome": 90,
+     "n": 173,
+     "share_pct": 52.0
+    }
+   ]
+  },
+  {
+   "key": "general_hospital_post",
+   "label": "General hospital post",
+   "definition": "Post on the 'General Hospital Positions' sheet at an institution outside Hopkins",
+   "n": 320,
+   "with_outcome": 223,
+   "share_pct": 69.7,
+   "change_per_decade_pts": 3.6,
+   "p": 0.2278,
+   "q": 0.3987,
+   "verdict": "No trend",
+   "by_period": [
+    {
+     "period": "1908-12",
+     "with_outcome": 4,
+     "n": 11,
+     "share_pct": 36.4
+    },
+    {
+     "period": "1913-19",
+     "with_outcome": 33,
+     "n": 45,
+     "share_pct": 73.3
+    },
+    {
+     "period": "1920-29",
+     "with_outcome": 60,
+     "n": 91,
+     "share_pct": 65.9
+    },
+    {
+     "period": "1930-41",
+     "with_outcome": 126,
+     "n": 173,
+     "share_pct": 72.8
+    }
+   ]
+  },
+  {
+   "key": "asylum_post",
+   "label": "Asylum post",
+   "definition": "Post on the 'Asylum Positions' sheet at an institution outside Hopkins",
+   "n": 320,
+   "with_outcome": 122,
+   "share_pct": 38.1,
+   "change_per_decade_pts": 6.2,
+   "p": 0.04942,
+   "q": 0.2076,
+   "verdict": "Suggestive",
+   "by_period": [
+    {
+     "period": "1908-12",
+     "with_outcome": 5,
+     "n": 11,
+     "share_pct": 45.5
+    },
+    {
+     "period": "1913-19",
+     "with_outcome": 11,
+     "n": 45,
+     "share_pct": 24.4
+    },
+    {
+     "period": "1920-29",
+     "with_outcome": 35,
+     "n": 91,
+     "share_pct": 38.5
+    },
+    {
+     "period": "1930-41",
+     "with_outcome": 71,
+     "n": 173,
+     "share_pct": 41.0
+    }
+   ]
+  },
+  {
+   "key": "community_clinic_post",
+   "label": "Community clinic post",
+   "definition": "Post on the 'Community Clinics' sheet at an institution outside Hopkins",
+   "n": 320,
+   "with_outcome": 52,
+   "share_pct": 16.2,
+   "change_per_decade_pts": 1.1,
+   "p": 0.63675,
+   "q": 0.8357,
+   "verdict": "No trend",
+   "by_period": [
+    {
+     "period": "1908-12",
+     "with_outcome": 0,
+     "n": 11,
+     "share_pct": 0.0
+    },
+    {
+     "period": "1913-19",
+     "with_outcome": 3,
+     "n": 45,
+     "share_pct": 6.7
+    },
+    {
+     "period": "1920-29",
+     "with_outcome": 23,
+     "n": 91,
+     "share_pct": 25.3
+    },
+    {
+     "period": "1930-41",
+     "with_outcome": 26,
+     "n": 173,
+     "share_pct": 15.0
+    }
+   ]
+  },
+  {
+   "key": "mental_hygiene_post",
+   "label": "Mental hygiene post",
+   "definition": "Post on the 'Mental Hygiene' sheet at an institution outside Hopkins",
+   "n": 320,
+   "with_outcome": 85,
+   "share_pct": 26.6,
+   "change_per_decade_pts": -1.7,
+   "p": 0.55844,
+   "q": 0.8357,
+   "verdict": "No trend",
+   "by_period": [
+    {
+     "period": "1908-12",
+     "with_outcome": 1,
+     "n": 11,
+     "share_pct": 9.1
+    },
+    {
+     "period": "1913-19",
+     "with_outcome": 16,
+     "n": 45,
+     "share_pct": 35.6
+    },
+    {
+     "period": "1920-29",
+     "with_outcome": 26,
+     "n": 91,
+     "share_pct": 28.6
+    },
+    {
+     "period": "1930-41",
+     "with_outcome": 42,
+     "n": 173,
+     "share_pct": 24.3
+    }
+   ]
+  },
+  {
+   "key": "womens_and_childrens_post",
+   "label": "Women's and children's post",
+   "definition": "Post on the 'Women's & Children's Positions' sheet at an institution outside Hopkins",
+   "n": 320,
+   "with_outcome": 101,
+   "share_pct": 31.6,
+   "change_per_decade_pts": 0.5,
+   "p": 0.86774,
+   "q": 0.9111,
+   "verdict": "No trend",
+   "by_period": [
+    {
+     "period": "1908-12",
+     "with_outcome": 4,
+     "n": 11,
+     "share_pct": 36.4
+    },
+    {
+     "period": "1913-19",
+     "with_outcome": 12,
+     "n": 45,
+     "share_pct": 26.7
+    },
+    {
+     "period": "1920-29",
+     "with_outcome": 31,
+     "n": 91,
+     "share_pct": 34.1
+    },
+    {
+     "period": "1930-41",
+     "with_outcome": 54,
+     "n": 173,
+     "share_pct": 31.2
+    }
+   ]
+  },
+  {
+   "key": "research_post",
+   "label": "Research post",
+   "definition": "Post on the 'Research Positions' sheet at an institution outside Hopkins",
+   "n": 320,
+   "with_outcome": 73,
+   "share_pct": 22.8,
+   "change_per_decade_pts": -1.3,
+   "p": 0.6259,
+   "q": 0.8357,
+   "verdict": "No trend",
+   "by_period": [
+    {
+     "period": "1908-12",
+     "with_outcome": 4,
+     "n": 11,
+     "share_pct": 36.4
+    },
+    {
+     "period": "1913-19",
+     "with_outcome": 9,
+     "n": 45,
+     "share_pct": 20.0
+    },
+    {
+     "period": "1920-29",
+     "with_outcome": 24,
+     "n": 91,
+     "share_pct": 26.4
+    },
+    {
+     "period": "1930-41",
+     "with_outcome": 36,
+     "n": 173,
+     "share_pct": 20.8
+    }
+   ]
+  },
+  {
+   "key": "government_post",
+   "label": "Government post",
+   "definition": "Post on the 'Government Positions' sheet at an institution outside Hopkins",
+   "n": 320,
+   "with_outcome": 85,
+   "share_pct": 26.6,
+   "change_per_decade_pts": -6.6,
+   "p": 0.02301,
+   "q": 0.1611,
+   "verdict": "Suggestive",
+   "by_period": [
+    {
+     "period": "1908-12",
+     "with_outcome": 4,
+     "n": 11,
+     "share_pct": 36.4
+    },
+    {
+     "period": "1913-19",
+     "with_outcome": 17,
+     "n": 45,
+     "share_pct": 37.8
+    },
+    {
+     "period": "1920-29",
+     "with_outcome": 24,
+     "n": 91,
+     "share_pct": 26.4
+    },
+    {
+     "period": "1930-41",
+     "with_outcome": 40,
+     "n": 173,
+     "share_pct": 23.1
+    }
+   ]
+  },
+  {
+   "key": "military_service",
+   "label": "Military service",
+   "definition": "Post on the 'Military Positions' sheet at an institution outside Hopkins",
+   "n": 320,
+   "with_outcome": 180,
+   "share_pct": 56.2,
+   "change_per_decade_pts": -1.2,
+   "p": 0.71632,
+   "q": 0.8357,
+   "verdict": "No trend",
+   "by_period": [
+    {
+     "period": "1908-12",
+     "with_outcome": 6,
+     "n": 11,
+     "share_pct": 54.5
+    },
+    {
+     "period": "1913-19",
+     "with_outcome": 32,
+     "n": 45,
+     "share_pct": 71.1
+    },
+    {
+     "period": "1920-29",
+     "with_outcome": 43,
+     "n": 91,
+     "share_pct": 47.3
+    },
+    {
+     "period": "1930-41",
+     "with_outcome": 99,
+     "n": 173,
+     "share_pct": 57.2
+    }
+   ]
+  },
+  {
+   "key": "private_practice",
+   "label": "Private practice",
+   "definition": "Totals: Ever_Private_Practice = 'Yes'",
+   "n": 320,
+   "with_outcome": 207,
+   "share_pct": 64.7,
+   "change_per_decade_pts": 1.2,
+   "p": 0.69752,
+   "q": 0.8357,
+   "verdict": "No trend",
+   "by_period": [
+    {
+     "period": "1908-12",
+     "with_outcome": 7,
+     "n": 11,
+     "share_pct": 63.6
+    },
+    {
+     "period": "1913-19",
+     "with_outcome": 31,
+     "n": 45,
+     "share_pct": 68.9
+    },
+    {
+     "period": "1920-29",
+     "with_outcome": 56,
+     "n": 91,
+     "share_pct": 61.5
+    },
+    {
+     "period": "1930-41",
+     "with_outcome": 113,
+     "n": 173,
+     "share_pct": 65.3
+    }
+   ]
+  },
+  {
+   "key": "worked_in_canada",
+   "label": "Worked in Canada",
+   "definition": "Totals: Ever_Worked_Canada = 'Yes', less Coman and O'Brien, whose only Canadian work was the Grenfell Mission in Labrador (ruling of 16 Oct 2026)",
+   "n": 320,
+   "with_outcome": 22,
+   "share_pct": 6.9,
+   "change_per_decade_pts": -2.9,
+   "p": 0.08438,
+   "q": 0.2531,
+   "verdict": "No trend",
+   "by_period": [
+    {
+     "period": "1908-12",
+     "with_outcome": 1,
+     "n": 11,
+     "share_pct": 9.1
+    },
+    {
+     "period": "1913-19",
+     "with_outcome": 4,
+     "n": 45,
+     "share_pct": 8.9
+    },
+    {
+     "period": "1920-29",
+     "with_outcome": 12,
+     "n": 91,
+     "share_pct": 13.2
+    },
+    {
+     "period": "1930-41",
+     "with_outcome": 5,
+     "n": 173,
+     "share_pct": 2.9
+    }
+   ]
+  },
+  {
+   "key": "worked_outside_north_america",
+   "label": "Worked outside North America",
+   "definition": "Totals: Ever_Worked_Outside_North_America = 'Yes'",
+   "n": 320,
+   "with_outcome": 137,
+   "share_pct": 42.8,
+   "change_per_decade_pts": -4.3,
+   "p": 0.1824,
+   "q": 0.3987,
+   "verdict": "No trend",
+   "by_period": [
+    {
+     "period": "1908-12",
+     "with_outcome": 7,
+     "n": 11,
+     "share_pct": 63.6
+    },
+    {
+     "period": "1913-19",
+     "with_outcome": 18,
+     "n": 45,
+     "share_pct": 40.0
+    },
+    {
+     "period": "1920-29",
+     "with_outcome": 47,
+     "n": 91,
+     "share_pct": 51.6
+    },
+    {
+     "period": "1930-41",
+     "with_outcome": 65,
+     "n": 173,
+     "share_pct": 37.6
+    }
+   ]
+  }
+ ]
+}

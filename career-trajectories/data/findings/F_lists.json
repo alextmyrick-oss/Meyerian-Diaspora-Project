@@ -1,0 +1,30 @@
+{
+ "source": "statistical_reports/F/code/data/F_people.csv",
+ "lists": {
+  "women_society_office": {
+   "filter": "woman = 1 and offices = 1",
+   "people": [
+    {
+     "pid": "00065",
+     "name": "Cushing (McKinnis), Mary"
+    },
+    {
+     "pid": "00100",
+     "name": "Friedman (Buchman)*, Ethel"
+    },
+    {
+     "pid": "00141",
+     "name": "Ivey*, Evelyn"
+    },
+    {
+     "pid": "00230",
+     "name": "Pearce, Louise"
+    },
+    {
+     "pid": "00232",
+     "name": "Philbrook, Anna"
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,134 @@
+{
+ "source": "statistical_reports/ARCH/code/data/ARCH_repositories.csv, ARCH_people.csv and ARCH_summary.json",
+ "lo": 2101,
+ "hi": 2115,
+ "richter": 1115,
+ "reels": 24,
+ "no_extent": 39,
+ "reps": 93,
+ "trace": 122,
+ "personal": 52,
+ "canada": 196,
+ "top": [
+  {
+   "name": "Alan Mason Chesney Medical Archives, Johns Hopkins Medical Institutions",
+   "place": "Baltimore, Maryland, USA",
+   "feet": 1362.3,
+   "people": 12
+  },
+  {
+   "name": "Manuscript Division, Library of Congress",
+   "place": "Washington, D.C., USA",
+   "feet": 155.5,
+   "people": 7
+  },
+  {
+   "name": "Dalhousie University Archives",
+   "place": "Halifax, Nova Scotia, Canada",
+   "feet": 149.2,
+   "people": 2
+  },
+  {
+   "name": "Manuscripts and Archives, Yale University Library",
+   "place": "New Haven, Connecticut, USA",
+   "feet": 106.6,
+   "people": 6
+  },
+  {
+   "name": "University of Toronto Archives and Records Management Services",
+   "place": "Toronto, Ontario, Canada",
+   "feet": 46.2,
+   "people": 1
+  },
+  {
+   "name": "Henry R. Winkler Center for the History of the Health Professions, University of Cincinnati",
+   "place": "Cincinnati, Ohio, USA",
+   "feet": 42.0,
+   "people": 1
+  },
+  {
+   "name": "Brooklyn College Library, Archives & Special Collections, City University of New York",
+   "place": "Brooklyn, New York, USA",
+   "feet": 33.1,
+   "people": 1
+  },
+  {
+   "name": "Baltimore Museum of Art, Archives and Manuscripts Collections",
+   "place": "Baltimore, Maryland, USA",
+   "feet": 25.0,
+   "people": 1
+  },
+  {
+   "name": "Oskar Diethelm Library, DeWitt Wallace Institute for the History of Psychiatry, Weill Cornell Medical College",
+   "place": "New York, New York, USA",
+   "feet": 24.4,
+   "people": 1
+  },
+  {
+   "name": "Special Collections, University of Tennessee, Knoxville Libraries",
+   "place": "Knoxville, Tennessee, USA",
+   "feet": 21.7,
+   "people": 1
+  },
+  {
+   "name": "Center for the History of Medicine, Francis A. Countway Library of Medicine, Harvard Medical School",
+   "place": "Boston, Massachusetts, USA",
+   "feet": 20.7,
+   "people": 14
+  },
+  {
+   "name": "King's College London Archives",
+   "place": "London, England, United Kingdom",
+   "feet": 17.0,
+   "people": 1
+  }
+ ],
+ "rows": [
+  {
+   "label": "Personal papers",
+   "a": [
+    33,
+    88
+   ],
+   "b": [
+    19,
+    239
+   ],
+   "p": 1.221880823243909e-09
+  },
+  {
+   "label": "Any archival trace",
+   "a": [
+    63,
+    88
+   ],
+   "b": [
+    59,
+    239
+   ],
+   "p": 2.0314436661345437e-14
+  }
+ ],
+ "women": {
+  "personal": [
+   [
+    8,
+    66
+   ],
+   [
+    44,
+    261
+   ]
+  ],
+  "trace": [
+   [
+    17,
+    66
+   ],
+   [
+    105,
+    261
+   ]
+  ]
+ }
+}

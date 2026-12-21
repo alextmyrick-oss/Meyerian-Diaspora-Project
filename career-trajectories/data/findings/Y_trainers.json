@@ -1,0 +1,176 @@
+{
+ "source": "statistical_reports/Y/code/data/Y_links.csv and Y_summary.json",
+ "sg": 1467,
+ "tierA": 104,
+ "tierB": 1363,
+ "trainers": 54,
+ "top10_share": 81,
+ "top": [
+  {
+   "pid": "00021",
+   "name": "Bender, Lauretta",
+   "n": 329,
+   "inst": "Bellevue Hospital"
+  },
+  {
+   "pid": "00050",
+   "name": "Campbell, Charles",
+   "n": 122,
+   "inst": "Boston Psychopathic Hospital"
+  },
+  {
+   "pid": "00082",
+   "name": "Ebaugh, Franklin",
+   "n": 119,
+   "inst": "Colorado Psychopathic Hospital, University of Colorado, University of Colorado School of Medicine"
+  },
+  {
+   "pid": "00175",
+   "name": "Levine, Maurice",
+   "n": 118,
+   "inst": "Cincinnati General Hospital, University of Cincinnati College of Medicine"
+  },
+  {
+   "pid": "00180",
+   "name": "Lewis, Nolan",
+   "n": 89,
+   "inst": "New York State Psychiatric Institute, Presbyterian Hospital, New York City"
+  },
+  {
+   "pid": "00072",
+   "name": "Diethelm, Oskar",
+   "n": 87,
+   "inst": "Payne Whitney Psychiatric Clinic, New York Hospital"
+  },
+  {
+   "pid": "00327",
+   "name": "Wortis, S.",
+   "n": 73,
+   "inst": "Bellevue Psychiatric Hospital, University Hospital, New York University"
+  },
+  {
+   "pid": "00053",
+   "name": "Cobb, Stanley",
+   "n": 59,
+   "inst": "Harvard Medical School, Massachusetts General Hospital"
+  },
+  {
+   "pid": "00178",
+   "name": "Lewis*, Aubrey",
+   "n": 58,
+   "inst": "Maudsley Hospital, Bethlem Royal Hospital"
+  },
+  {
+   "pid": "00052",
+   "name": "Clark, Dean",
+   "n": 47,
+   "inst": "Massachusetts General Hospital"
+  },
+  {
+   "pid": "00089",
+   "name": "Farrar, Clarence",
+   "n": 32,
+   "inst": "Toronto Psychiatric Hospital"
+  },
+  {
+   "pid": "00112",
+   "name": "Greenacre, Phyllis",
+   "n": 30,
+   "inst": "New York Hospital"
+  },
+  {
+   "pid": "00017",
+   "name": "Bartemeier*, Leo",
+   "n": 28,
+   "inst": "Seton Institute, Henry Ford Hospital"
+  },
+  {
+   "pid": "00046",
+   "name": "Cameron, Donald",
+   "n": 23,
+   "inst": "Allan Memorial Institute of Psychiatry, Worcester State Hospital"
+  },
+  {
+   "pid": "00322",
+   "name": "Wilson*, David",
+   "n": 16,
+   "inst": "University of Virginia School of Medicine, Clifton Springs Sanitarium"
+  },
+  {
+   "pid": "00162",
+   "name": "Kubie, Lawrence",
+   "n": 13,
+   "inst": "Mount Sinai Hospital, New York City"
+  },
+  {
+   "pid": "00264",
+   "name": "Saunders, Eleanora",
+   "n": 11,
+   "inst": "Sheppard and Enoch Pratt Hospital"
+  },
+  {
+   "pid": "00151",
+   "name": "Keller, William",
+   "n": 9,
+   "inst": "Louisville General Hospital"
+  },
+  {
+   "pid": "00062",
+   "name": "Crispell*, Raymond",
+   "n": 8,
+   "inst": "Duke University Hospital"
+  },
+  {
+   "pid": "00003",
+   "name": "Allen, Frederick",
+   "n": 7,
+   "inst": "Philadelphia Child Guidance Clinic"
+  }
+ ],
+ "rows": [
+  {
+   "label": "Full professor",
+   "a": [
+    31,
+    54
+   ],
+   "b": [
+    57,
+    273
+   ],
+   "p": 1.8132264776738359e-07
+  },
+  {
+   "label": "Founder",
+   "a": [
+    23,
+    54
+   ],
+   "b": [
+    34,
+    273
+   ],
+   "p": 1.206579592459543e-06
+  },
+  {
+   "label": "Head-level post",
+   "a": [
+    53,
+    54
+   ],
+   "b": [
+    166,
+    273
+   ],
+   "p": 1.9001538509445984e-09
+  }
+ ],
+ "decades": {
+  "1930s": 335,
+  "1940s": 544,
+  "1950s": 380,
+  "1920s": 86,
+  "1960s": 15,
+  "1910s": 3
+ }
+}

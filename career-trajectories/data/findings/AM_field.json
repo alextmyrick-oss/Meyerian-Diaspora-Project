@@ -1,0 +1,107 @@
+{
+ "source": "statistical_reports/AM/code/data/AM_posts.csv and AM_summary.json",
+ "rule": "holding: distinct people holding a post in the year; a post with no end year counts in its start year only; undated posts left out",
+ "years": [
+  1910,
+  1915,
+  1920,
+  1925,
+  1930,
+  1935,
+  1940,
+  1945,
+  1950,
+  1955,
+  1960,
+  1965
+ ],
+ "holding": [
+  0,
+  1,
+  6,
+  7,
+  11,
+  20,
+  32,
+  28,
+  32,
+  27,
+  22,
+  4
+ ],
+ "people": 104,
+ "posts": 190,
+ "head_posts": 44,
+ "head_people": 31,
+ "inst_people": [
+  [
+   "United States Public Health Service",
+   14
+  ],
+  [
+   "World Health Organization",
+   6
+  ],
+  [
+   "National Institute of Mental Health",
+   5
+  ],
+  [
+   "Baltimore City Public School System",
+   3
+  ],
+  [
+   "Maryland State Board of Mental Hygiene",
+   3
+  ],
+  [
+   "Maryland State Department of Health",
+   3
+  ],
+  [
+   "Department of Hospitals, New York City",
+   3
+  ],
+  [
+   "Helsedirektoratet (Norwegian Directorate of Health)",
+   2
+  ],
+  [
+   "Board of Education, New York City",
+   2
+  ],
+  [
+   "District of Columbia Commission on Mental Health",
+   2
+  ],
+  [
+   "United States Public Health Service Hospitals",
+   2
+  ],
+  [
+   "New York State Education Department",
+   2
+  ]
+ ],
+ "sheets": {
+  "Government Positions": 139,
+  "Education Positions": 32,
+  "Philanthropic Group Positions": 9,
+  "Corporate and Industrial": 10
+ },
+ "gender": [
+  {
+   "label": "Head-level posts",
+   "women": [
+    12,
+    29
+   ],
+   "men": [
+    32,
+    161
+   ],
+   "of": "of their posts",
+   "p": 0.016658806136871804
+  }
+ ]
+}

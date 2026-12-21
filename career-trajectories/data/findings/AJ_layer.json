@@ -1,0 +1,5880 @@
+{
+ "source": "statistical_reports/AJ/code/data/AJ_posts.csv, placed with data/steps.json and data/places.json",
+ "rule": "one point per institution: the dashboard's exact site where the post matches a step (person, institution, start year, title), else its city point; the most common point if posts differ",
+ "head_label": "Head of a psychiatric service",
+ "unknown_institution_posts": 12,
+ "unplaced_posts": 2,
+ "skipped_posts": 0,
+ "skip_reason": "",
+ "not_mapped": [],
+ "items": [
+  {
+   "name": "New York Hospital",
+   "place": "New York City, New York",
+   "posts": 21,
+   "people": [
+    {
+     "pid": "00049",
+     "name": "Cameron, Norman",
+     "first": 1938,
+     "last": 1939
+    },
+    {
+     "pid": "00083",
+     "name": "Eidson, Joseph",
+     "first": 1925,
+     "last": 1934
+    },
+    {
+     "pid": "00102",
+     "name": "Friess, Constance",
+     "first": null,
+     "last": null
+    },
+    {
+     "pid": "00112",
+     "name": "Greenacre, Phyllis",
+     "first": 1932,
+     "last": 1963
+    },
+    {
+     "pid": "00125",
+     "name": "Hausman, Louis",
+     "first": 1945,
+     "last": 1956
+    },
+    {
+     "pid": "00142",
+     "name": "Ivimey, Rhoda",
+     "first": 1926,
+     "last": 1932
+    },
+    {
+     "pid": "00187",
+     "name": "Lovell, Harold",
+     "first": 1947,
+     "last": 1950
+    },
+    {
+     "pid": "00188",
+     "name": "Luehrs, Leslie",
+     "first": 1928,
+     "last": 1950
+    },
+    {
+     "pid": "00222",
+     "name": "Owen, Joseph",
+     "first": 1938,
+     "last": 1945
+    },
+    {
+     "pid": "00236",
+     "name": "Rahman, Lincoln",
+     "first": 1941,
+     "last": 1944
+    },
+    {
+     "pid": "00240",
+     "name": "Rennie, Thomas",
+     "first": 1941,
+     "last": 1950
+    },
+    {
+     "pid": "00241",
+     "name": "Rew*, Kenneth",
+     "first": 1937,
+     "last": 1939
+    },
+    {
+     "pid": "00260",
+     "name": "Ryan, Charles",
+     "first": 1941,
+     "last": 1941
+    },
+    {
+     "pid": "00282",
+     "name": "Starks, Hamlin",
+     "first": 1930,
+     "last": 1933
+    },
+    {
+     "pid": "00288",
+     "name": "Syz, Hans",
+     "first": 1930,
+     "last": 1962
+    },
+    {
+     "pid": "00325",
+     "name": "Wolff, Harold",
+     "first": 1932,
+     "last": 1950
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00083",
+     "name": "Eidson, Joseph"
+    },
+    {
+     "pid": "00112",
+     "name": "Greenacre, Phyllis"
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": 40.76469,
+   "lon": -73.95396,
+   "where": "site"
+  },
+  {
+   "name": "Bellevue Hospital",
+   "place": "New York City, New York",
+   "posts": 20,
+   "people": [
+    {
+     "pid": "00021",
+     "name": "Bender, Lauretta",
+     "first": 1930,
+     "last": 1956
+    },
+    {
+     "pid": "00094",
+     "name": "Ford, Frank",
+     "first": null,
+     "last": null
+    },
+    {
+     "pid": "00109",
+     "name": "Goduco-Aguilar*, Cesarea",
+     "first": 1936,
+     "last": 1937
+    },
+    {
+     "pid": "00125",
+     "name": "Hausman, Louis",
+     "first": 1950,
+     "last": 1963
+    },
+    {
+     "pid": "00142",
+     "name": "Ivimey, Rhoda",
+     "first": 1928,
+     "last": 1930
+    },
+    {
+     "pid": "00144",
+     "name": "Jenkins, Richard",
+     "first": 1937,
+     "last": 1938
+    },
+    {
+     "pid": "00156",
+     "name": "Kinder, Elaine",
+     "first": null,
+     "last": null
+    },
+    {
+     "pid": "00222",
+     "name": "Owen, Joseph",
+     "first": 1937,
+     "last": 1954
+    },
+    {
+     "pid": "00271",
+     "name": "Sharp, Lewis",
+     "first": 1939,
+     "last": 1964
+    },
+    {
+     "pid": "00277",
+     "name": "Snedeker, Alfred",
+     "first": 1940,
+     "last": 1941
+    },
+    {
+     "pid": "00292",
+     "name": "Tenney*, Luman",
+     "first": 1939,
+     "last": 1940
+    },
+    {
+     "pid": "00314",
+     "name": "Wertheimer (Wertham), Frederick",
+     "first": 1932,
+     "last": 1946
+    },
+    {
+     "pid": "00326",
+     "name": "Wortis, Joseph",
+     "first": 1946,
+     "last": 1950
+    },
+    {
+     "pid": "00327",
+     "name": "Wortis, S.",
+     "first": 1938,
+     "last": 1950
+    },
+    {
+     "pid": "00330",
+     "name": "Young, Richard",
+     "first": 1932,
+     "last": 1933
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00021",
+     "name": "Bender, Lauretta"
+    },
+    {
+     "pid": "00271",
+     "name": "Sharp, Lewis"
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": 40.7393,
+   "lon": -73.9753,
+   "where": "site"
+  },
+  {
+   "name": "Vanderbilt Clinic, Presbyterian Hospital",
+   "place": "New York City, New York",
+   "posts": 17,
+   "people": [
+    {
+     "pid": "00091",
+     "name": "Firor*, Marion",
+     "first": 1935,
+     "last": 1936
+    },
+    {
+     "pid": "00095",
+     "name": "Foster*, Ruth",
+     "first": 1940,
+     "last": 1945
+    },
+    {
+     "pid": "00123",
+     "name": "Hart, Henry",
+     "first": 1928,
+     "last": 1963
+    },
+    {
+     "pid": "00127",
+     "name": "Hayman*, Max",
+     "first": 1939,
+     "last": 1940
+    },
+    {
+     "pid": "00165",
+     "name": "Lambert, John",
+     "first": 1941,
+     "last": 1941
+    },
+    {
+     "pid": "00167",
+     "name": "Langford, William",
+     "first": null,
+     "last": null
+    },
+    {
+     "pid": "00180",
+     "name": "Lewis, Nolan",
+     "first": 1936,
+     "last": 1953
+    },
+    {
+     "pid": "00245",
+     "name": "Robbins, Bernard",
+     "first": null,
+     "last": null
+    },
+    {
+     "pid": "00268",
+     "name": "Scott, Augusta",
+     "first": 1941,
+     "last": 1951
+    },
+    {
+     "pid": "00279",
+     "name": "Spiegel*, Herbert",
+     "first": 1961,
+     "last": 1963
+    },
+    {
+     "pid": "00282",
+     "name": "Starks, Hamlin",
+     "first": 1934,
+     "last": 1936
+    },
+    {
+     "pid": "00289",
+     "name": "Tauber, Edward",
+     "first": 1936,
+     "last": 1963
+    },
+    {
+     "pid": "00294",
+     "name": "Thompson, Charles",
+     "first": 1927,
+     "last": 1929
+    },
+    {
+     "pid": "00323",
+     "name": "Wolfe, Theodore",
+     "first": 1933,
+     "last": 1942
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00180",
+     "name": "Lewis, Nolan"
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": 40.84098,
+   "lon": -73.9407,
+   "where": "site"
+  },
+  {
+   "name": "Massachusetts General Hospital",
+   "place": "Boston, Massachusetts",
+   "posts": 16,
+   "people": [
+    {
+     "pid": "00006",
+     "name": "Anthonisen (Rioch), Margaret",
+     "first": 1931,
+     "last": 1934
+    },
+    {
+     "pid": "00005",
+     "name": "Anthonisen, Niels",
+     "first": 1931,
+     "last": 1937
+    },
+    {
+     "pid": "00052",
+     "name": "Clark, Dean",
+     "first": 1949,
+     "last": 1961
+    },
+    {
+     "pid": "00053",
+     "name": "Cobb, Stanley",
+     "first": 1919,
+     "last": 1960
+    },
+    {
+     "pid": "00078",
+     "name": "Duncan*, Ralph",
+     "first": null,
+     "last": null
+    },
+    {
+     "pid": "00110",
+     "name": "Goodkind, Robert",
+     "first": null,
+     "last": null
+    },
+    {
+     "pid": "00160",
+     "name": "Kozol, Harry",
+     "first": 1938,
+     "last": 1940
+    },
+    {
+     "pid": "00229",
+     "name": "Pavenstedt, Eleanor",
+     "first": 1934,
+     "last": 1937
+    },
+    {
+     "pid": "00231",
+     "name": "Peck, Martin",
+     "first": null,
+     "last": null
+    },
+    {
+     "pid": "00260",
+     "name": "Ryan, Charles",
+     "first": 1927,
+     "last": 1928
+    },
+    {
+     "pid": "00320",
+     "name": "Williams, Vernon",
+     "first": 1960,
+     "last": 1963
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00053",
+     "name": "Cobb, Stanley"
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": 42.36356,
+   "lon": -71.06794,
+   "where": "site"
+  },
+  {
+   "name": "Mount Sinai Hospital, Baltimore",
+   "place": "Baltimore, Maryland",
+   "posts": 11,
+   "people": [
+    {
+     "pid": "00058",
+     "name": "Conn, Jacob",
+     "first": 1940,
+     "last": 1963
+    },
+    {
+     "pid": "00094",
+     "name": "Ford, Frank",
+     "first": null,
+     "last": null
+    },
+    {
+     "pid": "00174",
+     "name": "Levin, Max",
+     "first": 1941,
+     "last": 1941
+    },
+    {
+     "pid": "00181",
+     "name": "Liberles, Lucille",
+     "first": 1930,
+     "last": 1980
+    },
+    {
+     "pid": "00245",
+     "name": "Robbins, Bernard",
+     "first": 1932,
+     "last": 1935
+    },
+    {
+     "pid": "00256",
+     "name": "Rubinstein*, Hyman",
+     "first": 1935,
+     "last": 1949
+    },
+    {
+     "pid": "00270",
+     "name": "Seliger, Robert",
+     "first": 1927,
+     "last": 1951
+    },
+    {
+     "pid": "00278",
+     "name": "Spear, Irving",
+     "first": null,
+     "last": null
+    },
+    {
+     "pid": "00294",
+     "name": "Thompson, Charles",
+     "first": 1919,
+     "last": 1922
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00256",
+     "name": "Rubinstein*, Hyman"
+    },
+    {
+     "pid": "00294",
+     "name": "Thompson, Charles"
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": 39.29845,
+   "lon": -76.59222,
+   "where": "site"
+  },
+  {
+   "name": "University Hospital, University of Maryland",
+   "place": "Baltimore, Maryland",
+   "posts": 9,
+   "people": [
+    {
+     "pid": "00064",
+     "name": "Cushing, Jean",
+     "first": 1943,
+     "last": 1950
+    },
+    {
+     "pid": "00078",
+     "name": "Duncan*, Ralph",
+     "first": 1920,
+     "last": 1921
+    },
+    {
+     "pid": "00099",
+     "name": "Freedom*, Leon",
+     "first": 1928,
+     "last": 1950
+    },
+    {
+     "pid": "00115",
+     "name": "Gross, Martin",
+     "first": 1949,
+     "last": 1951
+    },
+    {
+     "pid": "00146",
+     "name": "Jones*, Kenneth",
+     "first": 1920,
+     "last": 1922
+    },
+    {
+     "pid": "00266",
+     "name": "Schultz, Kathryn",
+     "first": 1950,
+     "last": 1963
+    },
+    {
+     "pid": "00278",
+     "name": "Spear, Irving",
+     "first": null,
+     "last": null
+    },
+    {
+     "pid": "00301",
+     "name": "Truitt, Ralph",
+     "first": 1947,
+     "last": 1950
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00301",
+     "name": "Truitt, Ralph"
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": 39.28827,
+   "lon": -76.62439,
+   "where": "site"
+  },
+  {
+   "name": "Duke University Hospital",
+   "place": "Durham, North Carolina",
+   "posts": 8,
+   "people": [
+    {
+     "pid": "00033",
+     "name": "Bradley, John",
+     "first": 1945,
+     "last": 1946
+    },
+    {
+     "pid": "00062",
+     "name": "Crispell*, Raymond",
+     "first": 1933,
+     "last": 1933
+    },
+    {
+     "pid": "00065",
+     "name": "Cushing (McKinnis), Mary",
+     "first": 1940,
+     "last": 1942
+    },
+    {
+     "pid": "00064",
+     "name": "Cushing, Jean",
+     "first": 1940,
+     "last": 1942
+    },
+    {
+     "pid": "00134",
+     "name": "Hohman, Leslie",
+     "first": 1943,
+     "last": 1963
+    },
+    {
+     "pid": "00185",
+     "name": "Loewenbach, Hans",
+     "first": 1940,
+     "last": 1963
+    },
+    {
+     "pid": "00287",
+     "name": "Suitt, Robert",
+     "first": 1950,
+     "last": 1951
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00062",
+     "name": "Crispell*, Raymond"
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": 36.00292,
+   "lon": -78.93695,
+   "where": "site"
+  },
+  {
+   "name": "Baltimore City Hospitals",
+   "place": "Baltimore, Maryland",
+   "posts": 7,
+   "people": [
+    {
+     "pid": "00094",
+     "name": "Ford, Frank",
+     "first": 1956,
+     "last": 1958
+    },
+    {
+     "pid": "00095",
+     "name": "Foster*, Ruth",
+     "first": 1933,
+     "last": 1935
+    },
+    {
+     "pid": "00240",
+     "name": "Rennie, Thomas",
+     "first": 1937,
+     "last": 1941
+    },
+    {
+     "pid": "00242",
+     "name": "Reynolds, Chester",
+     "first": 1935,
+     "last": 1937
+    },
+    {
+     "pid": "00243",
+     "name": "Richards, Esther",
+     "first": 1931,
+     "last": 1951
+    },
+    {
+     "pid": "00301",
+     "name": "Truitt, Ralph",
+     "first": null,
+     "last": null
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00242",
+     "name": "Reynolds, Chester"
+    },
+    {
+     "pid": "00243",
+     "name": "Richards, Esther"
+    },
+    {
+     "pid": "00301",
+     "name": "Truitt, Ralph"
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": 39.2929,
+   "lon": -76.5513,
+   "where": "site"
+  },
+  {
+   "name": "Guy's Hospital",
+   "place": "London, England",
+   "posts": 7,
+   "people": [
+    {
+     "pid": "00038",
+     "name": "Brown, Felix",
+     "first": 1936,
+     "last": 1936
+    },
+    {
+     "pid": "00075",
+     "name": "Drewry Jr., Patrick",
+     "first": 1939,
+     "last": 1940
+    },
+    {
+     "pid": "00108",
+     "name": "Gillespie, Robert",
+     "first": null,
+     "last": null
+    },
+    {
+     "pid": "00213",
+     "name": "Munro, Thomas",
+     "first": 1946,
+     "last": 1952
+    },
+    {
+     "pid": "00225",
+     "name": "Partridge, Maurice",
+     "first": 1938,
+     "last": 1940
+    },
+    {
+     "pid": "00247",
+     "name": "Rogerson, Cuthbert",
+     "first": null,
+     "last": null
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 51.50333,
+   "lon": -0.08694,
+   "where": "site"
+  },
+  {
+   "name": "Boston City Hospital",
+   "place": "Boston, Massachusetts",
+   "posts": 7,
+   "people": [
+    {
+     "pid": "00053",
+     "name": "Cobb, Stanley",
+     "first": 1925,
+     "last": 1934
+    },
+    {
+     "pid": "00118",
+     "name": "Hammers, James",
+     "first": 1938,
+     "last": 1939
+    },
+    {
+     "pid": "00160",
+     "name": "Kozol, Harry",
+     "first": 1950,
+     "last": 1951
+    },
+    {
+     "pid": "00229",
+     "name": "Pavenstedt, Eleanor",
+     "first": 1953,
+     "last": 1957
+    },
+    {
+     "pid": "00286",
+     "name": "Suh, Tsung-Hwa",
+     "first": 1936,
+     "last": 1938
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 42.33512,
+   "lon": -71.07313,
+   "where": "site"
+  },
+  {
+   "name": "Mount Sinai Hospital, New York City",
+   "place": "New York City, New York",
+   "posts": 8,
+   "people": [
+    {
+     "pid": "00026",
+     "name": "Bieber, Irving",
+     "first": 1937,
+     "last": 1947
+    },
+    {
+     "pid": "00037",
+     "name": "Bross, Rachel",
+     "first": 1950,
+     "last": 1951
+    },
+    {
+     "pid": "00162",
+     "name": "Kubie, Lawrence",
+     "first": 1939,
+     "last": 1943
+    },
+    {
+     "pid": "00250",
+     "name": "Rosen, Victor",
+     "first": 1946,
+     "last": 1964
+    },
+    {
+     "pid": "00254",
+     "name": "Rothschild, Lippman",
+     "first": 1930,
+     "last": 1936
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00162",
+     "name": "Kubie, Lawrence"
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": 40.79007,
+   "lon": -73.95325,
+   "where": "site"
+  },
+  {
+   "name": "Albany Hospital",
+   "place": "Albany, New York",
+   "posts": 6,
+   "people": [
+    {
+     "pid": "00046",
+     "name": "Cameron, Donald",
+     "first": 1938,
+     "last": 1943
+    },
+    {
+     "pid": "00228",
+     "name": "Patry, Fred",
+     "first": 1931,
+     "last": 1936
+    },
+    {
+     "pid": "00266",
+     "name": "Schultz, Kathryn",
+     "first": 1939,
+     "last": 1942
+    },
+    {
+     "pid": "00332",
+     "name": "Ziegler, Lloyd",
+     "first": 1930,
+     "last": 1937
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00046",
+     "name": "Cameron, Donald"
+    },
+    {
+     "pid": "00332",
+     "name": "Ziegler, Lloyd"
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": 42.65345,
+   "lon": -73.77543,
+   "where": "site"
+  },
+  {
+   "name": "Columbia-Presbyterian Medical Center",
+   "place": "New York City, New York",
+   "posts": 4,
+   "people": [
+    {
+     "pid": "00076",
+     "name": "Duffy Jr., Edward",
+     "first": 1938,
+     "last": 1940
+    },
+    {
+     "pid": "00165",
+     "name": "Lambert, John",
+     "first": 1956,
+     "last": 1963
+    },
+    {
+     "pid": "00289",
+     "name": "Tauber, Edward",
+     "first": 1936,
+     "last": 1938
+    },
+    {
+     "pid": "00313",
+     "name": "Welsch, Exie",
+     "first": 1948,
+     "last": 1963
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 40.71427,
+   "lon": -74.00597,
+   "where": "city"
+  },
+  {
+   "name": "Flower and Fifth Avenue Hospital",
+   "place": "New York City, New York",
+   "posts": 4,
+   "people": [
+    {
+     "pid": "00026",
+     "name": "Bieber, Irving",
+     "first": 1947,
+     "last": 1963
+    },
+    {
+     "pid": "00128",
+     "name": "Helfand*, Max",
+     "first": 1954,
+     "last": 1957
+    },
+    {
+     "pid": "00174",
+     "name": "Levin, Max",
+     "first": 1955,
+     "last": 1963
+    },
+    {
+     "pid": "00187",
+     "name": "Lovell, Harold",
+     "first": 1942,
+     "last": 1963
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 40.79375,
+   "lon": -73.95094,
+   "where": "site"
+  },
+  {
+   "name": "Grace-New Haven Community Hospital",
+   "place": "New Haven, Connecticut",
+   "posts": 5,
+   "people": [
+    {
+     "pid": "00049",
+     "name": "Cameron, Norman",
+     "first": 1953,
+     "last": 1963
+    },
+    {
+     "pid": "00162",
+     "name": "Kubie, Lawrence",
+     "first": 1947,
+     "last": 1959
+    },
+    {
+     "pid": "00183",
+     "name": "Lidz, Theodore",
+     "first": 1951,
+     "last": 1963
+    },
+    {
+     "pid": "00296",
+     "name": "Thorne, Lewis",
+     "first": 1950,
+     "last": 1950
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00183",
+     "name": "Lidz, Theodore"
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": 41.3046,
+   "lon": -72.93559,
+   "where": "site"
+  },
+  {
+   "name": "Union Memorial Hospital",
+   "place": "Baltimore, Maryland",
+   "posts": 5,
+   "people": [
+    {
+     "pid": "00012",
+     "name": "Ballich, Nicholas",
+     "first": 1948,
+     "last": 1963
+    },
+    {
+     "pid": "00094",
+     "name": "Ford, Frank",
+     "first": null,
+     "last": null
+    },
+    {
+     "pid": "00207",
+     "name": "Miller, Sydney",
+     "first": null,
+     "last": null
+    },
+    {
+     "pid": "00301",
+     "name": "Truitt, Ralph",
+     "first": null,
+     "last": null
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 39.32953,
+   "lon": -76.61484,
+   "where": "site"
+  },
+  {
+   "name": "Barnes Hospital, Washington University",
+   "place": "St. Louis, Missouri",
+   "posts": 3,
+   "people": [
+    {
+     "pid": "00020",
+     "name": "Beckmann, Joseph",
+     "first": 1930,
+     "last": 1935
+    },
+    {
+     "pid": "00194",
+     "name": "Marshall, Berry",
+     "first": 1920,
+     "last": 1921
+    },
+    {
+     "pid": "00263",
+     "name": "Satterfield, Val",
+     "first": 1939,
+     "last": 1963
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 38.63583,
+   "lon": -90.26417,
+   "where": "site"
+  },
+  {
+   "name": "Buffalo General Hospital",
+   "place": "Buffalo, New York",
+   "posts": 9,
+   "people": [
+    {
+     "pid": "00019",
+     "name": "Beck, Gilbert",
+     "first": 1930,
+     "last": 1951
+    },
+    {
+     "pid": "00195",
+     "name": "Masotti, George",
+     "first": 1946,
+     "last": 1963
+    },
+    {
+     "pid": "00304",
+     "name": "Ulrich*, Alfred",
+     "first": 1950,
+     "last": 1950
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00019",
+     "name": "Beck, Gilbert"
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": 42.90124,
+   "lon": -78.8658,
+   "where": "site"
+  },
+  {
+   "name": "Cincinnati General Hospital",
+   "place": "Cincinnati, Ohio",
+   "posts": 5,
+   "people": [
+    {
+     "pid": "00073",
+     "name": "Donley-Dowd, Dorothy",
+     "first": 1935,
+     "last": 1936
+    },
+    {
+     "pid": "00093",
+     "name": "Foertmeyer*, Adolphus",
+     "first": 1941,
+     "last": 1942
+    },
+    {
+     "pid": "00175",
+     "name": "Levine, Maurice",
+     "first": 1941,
+     "last": 1963
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00175",
+     "name": "Levine, Maurice"
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": 39.13694,
+   "lon": -84.50389,
+   "where": "site"
+  },
+  {
+   "name": "Lenox Hill Hospital",
+   "place": "New York City, New York",
+   "posts": 5,
+   "people": [
+    {
+     "pid": "00159",
+     "name": "Klein, Henriette",
+     "first": 1942,
+     "last": 1944
+    },
+    {
+     "pid": "00222",
+     "name": "Owen, Joseph",
+     "first": 1941,
+     "last": 1953
+    },
+    {
+     "pid": "00224",
+     "name": "Pappenheim, Else",
+     "first": 1955,
+     "last": 1964
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00222",
+     "name": "Owen, Joseph"
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": 40.77361,
+   "lon": -73.96083,
+   "where": "site"
+  },
+  {
+   "name": "Metropolitan Hospital",
+   "place": "New York City, New York",
+   "posts": 3,
+   "people": [
+    {
+     "pid": "00128",
+     "name": "Helfand*, Max",
+     "first": 1954,
+     "last": 1957
+    },
+    {
+     "pid": "00174",
+     "name": "Levin, Max",
+     "first": 1955,
+     "last": 1963
+    },
+    {
+     "pid": "00187",
+     "name": "Lovell, Harold",
+     "first": 1943,
+     "last": 1963
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 40.71427,
+   "lon": -74.00597,
+   "where": "city"
+  },
+  {
+   "name": "Montefiore Hospital",
+   "place": "Bronx, New York",
+   "posts": 3,
+   "people": [
+    {
+     "pid": "00026",
+     "name": "Bieber, Irving",
+     "first": 1936,
+     "last": 1938
+    },
+    {
+     "pid": "00091",
+     "name": "Firor*, Marion",
+     "first": 1935,
+     "last": 1936
+    },
+    {
+     "pid": "00250",
+     "name": "Rosen, Victor",
+     "first": 1946,
+     "last": 1949
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 40.88038,
+   "lon": -73.87908,
+   "where": "site"
+  },
+  {
+   "name": "Presbyterian Hospital, New York City",
+   "place": "New York City, New York",
+   "posts": 3,
+   "people": [
+    {
+     "pid": "00073",
+     "name": "Donley-Dowd, Dorothy",
+     "first": 1937,
+     "last": 1938
+    },
+    {
+     "pid": "00180",
+     "name": "Lewis, Nolan",
+     "first": 1936,
+     "last": 1953
+    },
+    {
+     "pid": "00289",
+     "name": "Tauber, Edward",
+     "first": 1936,
+     "last": 1936
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00180",
+     "name": "Lewis, Nolan"
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": 40.71427,
+   "lon": -74.00597,
+   "where": "city"
+  },
+  {
+   "name": "Royal Victoria Hospital",
+   "place": "Montreal, Quebec, Canada",
+   "posts": 3,
+   "people": [
+    {
+     "pid": "00046",
+     "name": "Cameron, Donald",
+     "first": 1943,
+     "last": 1963
+    },
+    {
+     "pid": "00211",
+     "name": "Morphy*, Arthur",
+     "first": 1921,
+     "last": 1941
+    },
+    {
+     "pid": "00269",
+     "name": "Scott, W.",
+     "first": 1954,
+     "last": 1959
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00046",
+     "name": "Cameron, Donald"
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": 45.50583,
+   "lon": -73.58222,
+   "where": "site"
+  },
+  {
+   "name": "Santa Barbara Cottage Hospital",
+   "place": "Santa Barbara, California",
+   "posts": 3,
+   "people": [
+    {
+     "pid": "00040",
+     "name": "Brush, Nathaniel",
+     "first": null,
+     "last": null
+    },
+    {
+     "pid": "00166",
+     "name": "Lambert, Richard",
+     "first": 1946,
+     "last": 1963
+    },
+    {
+     "pid": "00259",
+     "name": "Russell, Ernest",
+     "first": 1937,
+     "last": 1963
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 34.42083,
+   "lon": -119.69819,
+   "where": "city"
+  },
+  {
+   "name": "Santa Barbara General Hospital",
+   "place": "Santa Barbara, California",
+   "posts": 4,
+   "people": [
+    {
+     "pid": "00040",
+     "name": "Brush, Nathaniel",
+     "first": null,
+     "last": null
+    },
+    {
+     "pid": "00166",
+     "name": "Lambert, Richard",
+     "first": 1946,
+     "last": 1963
+    },
+    {
+     "pid": "00259",
+     "name": "Russell, Ernest",
+     "first": 1937,
+     "last": 1963
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 34.42083,
+   "lon": -119.69819,
+   "where": "city"
+  },
+  {
+   "name": "Christ Hospital",
+   "place": "Cincinnati, Ohio",
+   "posts": 3,
+   "people": [
+    {
+     "pid": "00093",
+     "name": "Foertmeyer*, Adolphus",
+     "first": 1941,
+     "last": 1942
+    },
+    {
+     "pid": "00175",
+     "name": "Levine, Maurice",
+     "first": 1932,
+     "last": 1950
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 39.12711,
+   "lon": -84.51439,
+   "where": "city"
+  },
+  {
+   "name": "Clarkson Memorial Hospital",
+   "place": "Omaha, Nebraska",
+   "posts": 3,
+   "people": [
+    {
+     "pid": "00023",
+     "name": "Bennett*, Abram",
+     "first": 1933,
+     "last": 1950
+    },
+    {
+     "pid": "00330",
+     "name": "Young, Richard",
+     "first": 1934,
+     "last": 1950
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00023",
+     "name": "Bennett*, Abram"
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": 41.25626,
+   "lon": -95.94043,
+   "where": "city"
+  },
+  {
+   "name": "Coler Hospital",
+   "place": "New York City, New York",
+   "posts": 2,
+   "people": [
+    {
+     "pid": "00128",
+     "name": "Helfand*, Max",
+     "first": 1954,
+     "last": 1957
+    },
+    {
+     "pid": "00187",
+     "name": "Lovell, Harold",
+     "first": 1943,
+     "last": 1963
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 40.71427,
+   "lon": -74.00597,
+   "where": "city"
+  },
+  {
+   "name": "Deaconess Hospital, St. Louis",
+   "place": "St. Louis, Missouri",
+   "posts": 2,
+   "people": [
+    {
+     "pid": "00020",
+     "name": "Beckmann, Joseph",
+     "first": 1930,
+     "last": 1935
+    },
+    {
+     "pid": "00263",
+     "name": "Satterfield, Val",
+     "first": 1926,
+     "last": 1950
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 38.62727,
+   "lon": -90.19789,
+   "where": "city"
+  },
+  {
+   "name": "Emergency Hospital",
+   "place": "Washington, D.C.",
+   "posts": 2,
+   "people": [
+    {
+     "pid": "00055",
+     "name": "Cohen, Roger",
+     "first": 1933,
+     "last": 1941
+    },
+    {
+     "pid": "00158",
+     "name": "Klein, Elmer",
+     "first": null,
+     "last": null
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 38.89511,
+   "lon": -77.03637,
+   "where": "city"
+  },
+  {
+   "name": "First Hospital of the Red Cross Society of China",
+   "place": "Shanghai, China",
+   "posts": 2,
+   "people": [
+    {
+     "pid": "00286",
+     "name": "Suh, Tsung-Hwa",
+     "first": 1938,
+     "last": 1944
+    },
+    {
+     "pid": "00309",
+     "name": "Wang, Robert",
+     "first": 1939,
+     "last": 1940
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00286",
+     "name": "Suh, Tsung-Hwa"
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": 31.21789,
+   "lon": 121.43838,
+   "where": "site"
+  },
+  {
+   "name": "Franklin Square Hospital",
+   "place": "Baltimore, Maryland",
+   "posts": 2,
+   "people": [
+    {
+     "pid": "00099",
+     "name": "Freedom*, Leon",
+     "first": 1928,
+     "last": 1956
+    },
+    {
+     "pid": "00278",
+     "name": "Spear, Irving",
+     "first": null,
+     "last": null
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 39.29038,
+   "lon": -76.61219,
+   "where": "city"
+  },
+  {
+   "name": "Henry Ford Hospital",
+   "place": "Detroit, Michigan",
+   "posts": 3,
+   "people": [
+    {
+     "pid": "00017",
+     "name": "Bartemeier*, Leo",
+     "first": 1924,
+     "last": 1950
+    },
+    {
+     "pid": "00139",
+     "name": "Hurst*, Daniel",
+     "first": 1934,
+     "last": 1956
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 42.36703,
+   "lon": -83.08431,
+   "where": "site"
+  },
+  {
+   "name": "Indianapolis General Hospital",
+   "place": "Indianapolis, Indiana",
+   "posts": 2,
+   "people": [
+    {
+     "pid": "00113",
+     "name": "Greist, John",
+     "first": 1935,
+     "last": 1950
+    },
+    {
+     "pid": "00276",
+     "name": "Smith*, E.",
+     "first": 1947,
+     "last": 1963
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 39.76838,
+   "lon": -86.15804,
+   "where": "city"
+  },
+  {
+   "name": "Indianapolis Methodist Hospital",
+   "place": "Indianapolis, Indiana",
+   "posts": 3,
+   "people": [
+    {
+     "pid": "00113",
+     "name": "Greist, John",
+     "first": 1935,
+     "last": 1963
+    },
+    {
+     "pid": "00276",
+     "name": "Smith*, E.",
+     "first": 1941,
+     "last": 1963
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 39.76838,
+   "lon": -86.15804,
+   "where": "city"
+  },
+  {
+   "name": "Jewish Hospital, Cincinnati",
+   "place": "Cincinnati, Ohio",
+   "posts": 3,
+   "people": [
+    {
+     "pid": "00093",
+     "name": "Foertmeyer*, Adolphus",
+     "first": 1941,
+     "last": 1942
+    },
+    {
+     "pid": "00175",
+     "name": "Levine, Maurice",
+     "first": 1932,
+     "last": 1950
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 39.12711,
+   "lon": -84.51439,
+   "where": "city"
+  },
+  {
+   "name": "Jewish Hospital, Louisville",
+   "place": "Louisville, Kentucky",
+   "posts": 2,
+   "people": [
+    {
+     "pid": "00151",
+     "name": "Keller, William",
+     "first": 1946,
+     "last": 1963
+    },
+    {
+     "pid": "00300",
+     "name": "Trawick Jr., John",
+     "first": 1947,
+     "last": 1963
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 38.25424,
+   "lon": -85.75941,
+   "where": "city"
+  },
+  {
+   "name": "Jewish Hospital, St. Louis",
+   "place": "St. Louis, Missouri",
+   "posts": 2,
+   "people": [
+    {
+     "pid": "00020",
+     "name": "Beckmann, Joseph",
+     "first": 1930,
+     "last": 1935
+    },
+    {
+     "pid": "00263",
+     "name": "Satterfield, Val",
+     "first": 1932,
+     "last": 1963
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 38.62727,
+   "lon": -90.19789,
+   "where": "city"
+  },
+  {
+   "name": "Kansas City General Hospital",
+   "place": "Kansas City, Missouri",
+   "posts": 2,
+   "people": [
+    {
+     "pid": "00078",
+     "name": "Duncan*, Ralph",
+     "first": 1947,
+     "last": 1963
+    },
+    {
+     "pid": "00131",
+     "name": "Hershey*, Lynn",
+     "first": 1924,
+     "last": 1927
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 39.09973,
+   "lon": -94.57857,
+   "where": "city"
+  },
+  {
+   "name": "Maryland General Hospital",
+   "place": "Baltimore, Maryland",
+   "posts": 2,
+   "people": [
+    {
+     "pid": "00064",
+     "name": "Cushing, Jean",
+     "first": 1943,
+     "last": 1950
+    },
+    {
+     "pid": "00099",
+     "name": "Freedom*, Leon",
+     "first": 1929,
+     "last": 1963
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 39.29963,
+   "lon": -76.62084,
+   "where": "site"
+  },
+  {
+   "name": "Mayo Foundation and Clinic",
+   "place": "Rochester, Minnesota",
+   "posts": 2,
+   "people": [
+    {
+     "pid": "00145",
+     "name": "Johnson, Adelaide",
+     "first": null,
+     "last": null
+    },
+    {
+     "pid": "00332",
+     "name": "Ziegler, Lloyd",
+     "first": 1926,
+     "last": 1930
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 44.02222,
+   "lon": -92.46556,
+   "where": "site"
+  },
+  {
+   "name": "Mercy Hospital, Baltimore",
+   "place": "Baltimore, Maryland",
+   "posts": 2,
+   "people": [
+    {
+     "pid": "00099",
+     "name": "Freedom*, Leon",
+     "first": 1923,
+     "last": 1925
+    },
+    {
+     "pid": "00324",
+     "name": "Wolff, George",
+     "first": null,
+     "last": null
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 39.29038,
+   "lon": -76.61219,
+   "where": "city"
+  },
+  {
+   "name": "New Haven Hospital",
+   "place": "New Haven, Connecticut",
+   "posts": 3,
+   "people": [
+    {
+     "pid": "00197",
+     "name": "Mather (Stevenson/Behrendt/Eiden), Vera",
+     "first": 1935,
+     "last": 1941
+    },
+    {
+     "pid": "00235",
+     "name": "Putnam, Marian",
+     "first": 1925,
+     "last": 1927
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00197",
+     "name": "Mather (Stevenson/Behrendt/Eiden), Vera"
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": 41.30233,
+   "lon": -72.93405,
+   "where": "site"
+  },
+  {
+   "name": "New York Post-Graduate Hospital",
+   "place": "New York City, New York",
+   "posts": 4,
+   "people": [
+    {
+     "pid": "00128",
+     "name": "Helfand*, Max",
+     "first": 1933,
+     "last": 1950
+    },
+    {
+     "pid": "00271",
+     "name": "Sharp, Lewis",
+     "first": 1941,
+     "last": 1942
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 40.7358,
+   "lon": -73.98257,
+   "where": "site"
+  },
+  {
+   "name": "New York University Division of Welfare Hospitals",
+   "place": "New York City, New York",
+   "posts": 2,
+   "people": [
+    {
+     "pid": "00271",
+     "name": "Sharp, Lewis",
+     "first": 1940,
+     "last": 1942
+    },
+    {
+     "pid": "00327",
+     "name": "Wortis, S.",
+     "first": 1938,
+     "last": 1950
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00327",
+     "name": "Wortis, S."
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": 40.71427,
+   "lon": -74.00597,
+   "where": "city"
+  },
+  {
+   "name": "Norton Memorial Infirmary",
+   "place": "Louisville, Kentucky",
+   "posts": 2,
+   "people": [
+    {
+     "pid": "00151",
+     "name": "Keller, William",
+     "first": 1946,
+     "last": 1963
+    },
+    {
+     "pid": "00300",
+     "name": "Trawick Jr., John",
+     "first": 1947,
+     "last": 1963
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 38.25424,
+   "lon": -85.75941,
+   "where": "city"
+  },
+  {
+   "name": "Queens General Hospital",
+   "place": "Jamaica, New York",
+   "posts": 3,
+   "people": [
+    {
+     "pid": "00026",
+     "name": "Bieber, Irving",
+     "first": 1936,
+     "last": 1942
+    },
+    {
+     "pid": "00314",
+     "name": "Wertheimer (Wertham), Frederick",
+     "first": 1940,
+     "last": 1963
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00314",
+     "name": "Wertheimer (Wertham), Frederick"
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": 40.69149,
+   "lon": -73.80569,
+   "where": "city"
+  },
+  {
+   "name": "St. George's Hospital",
+   "place": "London, England",
+   "posts": 3,
+   "people": [
+    {
+     "pid": "00063",
+     "name": "Curran, Desmond",
+     "first": 1934,
+     "last": 1934
+    },
+    {
+     "pid": "00225",
+     "name": "Partridge, Maurice",
+     "first": 1949,
+     "last": 1963
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 51.50853,
+   "lon": -0.12574,
+   "where": "city"
+  },
+  {
+   "name": "St. Joseph's Infirmary, Louisville",
+   "place": "Louisville, Kentucky",
+   "posts": 2,
+   "people": [
+    {
+     "pid": "00151",
+     "name": "Keller, William",
+     "first": 1946,
+     "last": 1963
+    },
+    {
+     "pid": "00300",
+     "name": "Trawick Jr., John",
+     "first": 1947,
+     "last": 1963
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 38.25424,
+   "lon": -85.75941,
+   "where": "city"
+  },
+  {
+   "name": "St. Vincent's Hospital, New York City",
+   "place": "New York City, New York",
+   "posts": 2,
+   "people": [
+    {
+     "pid": "00017",
+     "name": "Bartemeier*, Leo",
+     "first": 1957,
+     "last": 1963
+    },
+    {
+     "pid": "00279",
+     "name": "Spiegel*, Herbert",
+     "first": 1961,
+     "last": 1963
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 40.71427,
+   "lon": -74.00597,
+   "where": "city"
+  },
+  {
+   "name": "University Hospital, New York University",
+   "place": "New York City, New York",
+   "posts": 2,
+   "people": [
+    {
+     "pid": "00271",
+     "name": "Sharp, Lewis",
+     "first": 1950,
+     "last": 1963
+    },
+    {
+     "pid": "00327",
+     "name": "Wortis, S.",
+     "first": 1942,
+     "last": 1963
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00327",
+     "name": "Wortis, S."
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": 40.71427,
+   "lon": -74.00597,
+   "where": "city"
+  },
+  {
+   "name": "West London Hospital",
+   "place": "London, England",
+   "posts": 2,
+   "people": [
+    {
+     "pid": "00038",
+     "name": "Brown, Felix",
+     "first": null,
+     "last": null
+    },
+    {
+     "pid": "00226",
+     "name": "Paterson, Arthur",
+     "first": 1945,
+     "last": 1963
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00226",
+     "name": "Paterson, Arthur"
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": 51.50853,
+   "lon": -0.12574,
+   "where": "city"
+  },
+  {
+   "name": "Alameda County Hospital",
+   "place": "Oakland, California",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00192",
+     "name": "Macfarlane, Donald",
+     "first": 1933,
+     "last": 1936
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 37.80437,
+   "lon": -122.2708,
+   "where": "city"
+  },
+  {
+   "name": "All Souls' Hospital",
+   "place": "Morristown, New Jersey",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00141",
+     "name": "Ivey*, Evelyn",
+     "first": 1946,
+     "last": 1963
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 40.79677,
+   "lon": -74.48154,
+   "where": "city"
+  },
+  {
+   "name": "Ambler-Wells Medical Group",
+   "place": "Arcadia, California",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00208",
+     "name": "Miller, Wilbur",
+     "first": 1957,
+     "last": 1961
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 34.13973,
+   "lon": -118.03534,
+   "where": "city"
+  },
+  {
+   "name": "Ancker Hospital",
+   "place": "St. Paul, Minnesota",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00197",
+     "name": "Mather (Stevenson/Behrendt/Eiden), Vera",
+     "first": 1962,
+     "last": 1963
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00197",
+     "name": "Mather (Stevenson/Behrendt/Eiden), Vera"
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": 44.94441,
+   "lon": -93.09327,
+   "where": "city"
+  },
+  {
+   "name": "Baltimore Hospital",
+   "place": "Baltimore, Maryland",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00168",
+     "name": "Langworthy*, Orthello",
+     "first": null,
+     "last": null
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 39.29038,
+   "lon": -76.61219,
+   "where": "city"
+  },
+  {
+   "name": "Baptist Memorial Hospital",
+   "place": "Memphis, Tennessee",
+   "posts": 2,
+   "people": [
+    {
+     "pid": "00001",
+     "name": "Adler, Justin",
+     "first": 1937,
+     "last": 1963
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00001",
+     "name": "Adler, Justin"
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": 35.14953,
+   "lon": -90.04898,
+   "where": "city"
+  },
+  {
+   "name": "Baylor University Hospital",
+   "place": "Dallas, Texas",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00303",
+     "name": "Uhler, Claude",
+     "first": 1920,
+     "last": 1921
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 32.78306,
+   "lon": -96.80667,
+   "where": "city"
+  },
+  {
+   "name": "Benedictine Hospital",
+   "place": "Kingston, New York",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00062",
+     "name": "Crispell*, Raymond",
+     "first": 1933,
+     "last": 1933
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 41.92704,
+   "lon": -73.99736,
+   "where": "city"
+  },
+  {
+   "name": "Beth Isreal Hospital",
+   "place": "Boston, Massachusetts",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00005",
+     "name": "Anthonisen, Niels",
+     "first": 1931,
+     "last": 1937
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 42.35843,
+   "lon": -71.05977,
+   "where": "city"
+  },
+  {
+   "name": "Bethesda Hospital, Cincinnati",
+   "place": "Cincinnati, Ohio",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00093",
+     "name": "Foertmeyer*, Adolphus",
+     "first": 1941,
+     "last": 1942
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 39.12711,
+   "lon": -84.51439,
+   "where": "city"
+  },
+  {
+   "name": "Blessing Hospital",
+   "place": "Quincy, Illinois",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00107",
+     "name": "Germann, Hildegarde",
+     "first": 1940,
+     "last": 1985
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 39.9356,
+   "lon": -91.40987,
+   "where": "city"
+  },
+  {
+   "name": "Bon Secours Hospital, Baltimore",
+   "place": "Baltimore, Maryland",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00278",
+     "name": "Spear, Irving",
+     "first": null,
+     "last": null
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 39.29038,
+   "lon": -76.61219,
+   "where": "city"
+  },
+  {
+   "name": "Bon Secours Hospital, Grosse Pointe",
+   "place": "Grosse Pointe, Michigan",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00017",
+     "name": "Bartemeier*, Leo",
+     "first": 1945,
+     "last": 1954
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 42.38615,
+   "lon": -82.91186,
+   "where": "city"
+  },
+  {
+   "name": "Bon Secours Hospital, Methuen",
+   "place": "Methuen, Massachusetts",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00329",
+     "name": "Yorshis*, Morris",
+     "first": 1957,
+     "last": 1963
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 42.7262,
+   "lon": -71.19089,
+   "where": "city"
+  },
+  {
+   "name": "Breslau Clinics",
+   "place": "Breslau, Germany",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00168",
+     "name": "Langworthy*, Orthello",
+     "first": null,
+     "last": null
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 51.10286,
+   "lon": 17.03006,
+   "where": "city"
+  },
+  {
+   "name": "Bristol Royal Infirmary",
+   "place": "Bristol, England",
+   "posts": 2,
+   "people": [
+    {
+     "pid": "00013",
+     "name": "Barbour, Robert",
+     "first": 1944,
+     "last": 1969
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 51.45523,
+   "lon": -2.59665,
+   "where": "city"
+  },
+  {
+   "name": "Buffalo General Hospital, Out-Patient Department",
+   "place": "Buffalo, New York",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00019",
+     "name": "Beck, Gilbert",
+     "first": 1930,
+     "last": 1941
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00019",
+     "name": "Beck, Gilbert"
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": 42.88645,
+   "lon": -78.87837,
+   "where": "city"
+  },
+  {
+   "name": "Cape Cod Hospital",
+   "place": "Hyannis, Massachusetts",
+   "posts": 2,
+   "people": [
+    {
+     "pid": "00208",
+     "name": "Miller, Wilbur",
+     "first": 1961,
+     "last": 1964
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 41.65289,
+   "lon": -70.2828,
+   "where": "city"
+  },
+  {
+   "name": "Cassel Hospital",
+   "place": "Richmond, Surrey, England",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00247",
+     "name": "Rogerson, Cuthbert",
+     "first": 1937,
+     "last": 1946
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 51.46171,
+   "lon": -0.30633,
+   "where": "city"
+  },
+  {
+   "name": "Central Free Dispensary, Rush Hospital",
+   "place": "Chicago, Illinois",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00169",
+     "name": "Larson, John",
+     "first": 1930,
+     "last": 1936
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 41.85003,
+   "lon": -87.65005,
+   "where": "city"
+  },
+  {
+   "name": "Charing Cross Hospital",
+   "place": "London, England",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00038",
+     "name": "Brown, Felix",
+     "first": null,
+     "last": null
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 51.50853,
+   "lon": -0.12574,
+   "where": "city"
+  },
+  {
+   "name": "Charitable Eye, Ear, Nose and Throat Infirmary, Chicago",
+   "place": "Chicago, Illinois",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00216",
+     "name": "Neymann, Clarence",
+     "first": null,
+     "last": null
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 41.85003,
+   "lon": -87.65005,
+   "where": "city"
+  },
+  {
+   "name": "Charity Hospital of Louisiana",
+   "place": "New Orleans, Louisiana",
+   "posts": 2,
+   "people": [
+    {
+     "pid": "00312",
+     "name": "Watters, Theodore",
+     "first": 1936,
+     "last": 1945
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 29.95465,
+   "lon": -90.07507,
+   "where": "city"
+  },
+  {
+   "name": "Christian Hospital, St. Louis",
+   "place": "St. Louis, Missouri",
+   "posts": 2,
+   "people": [
+    {
+     "pid": "00263",
+     "name": "Satterfield, Val",
+     "first": 1941,
+     "last": 1950
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 38.62727,
+   "lon": -90.19789,
+   "where": "city"
+  },
+  {
+   "name": "City Hospital, Frankfurt-am-Main",
+   "place": "Frankfurt, Germany",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00299",
+     "name": "Traugott, Karl",
+     "first": null,
+     "last": null
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 50.11552,
+   "lon": 8.68417,
+   "where": "city"
+  },
+  {
+   "name": "City Hospital, Springfield",
+   "place": "Springfield, Ohio",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00155",
+     "name": "Keyser, Tedrow",
+     "first": null,
+     "last": null
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 39.92423,
+   "lon": -83.80882,
+   "where": "city"
+  },
+  {
+   "name": "Clinica Medica, Universidad de Chile",
+   "place": "Santiago, Chile",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00007",
+     "name": "Arcaya, Amparo",
+     "first": 1943,
+     "last": 1944
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": -33.45694,
+   "lon": -70.64827,
+   "where": "city"
+  },
+  {
+   "name": "Colorado General Hospital",
+   "place": "Denver, Colorado",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00028",
+     "name": "Billings, Edward",
+     "first": 1934,
+     "last": 1942
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00028",
+     "name": "Billings, Edward"
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": 39.73915,
+   "lon": -104.9847,
+   "where": "city"
+  },
+  {
+   "name": "Columbia Hospital",
+   "place": "Columbia, Pennsylvania",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00118",
+     "name": "Hammers, James",
+     "first": 1935,
+     "last": 1950
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 40.03371,
+   "lon": -76.50441,
+   "where": "city"
+  },
+  {
+   "name": "Cooley Dickinson Hospital",
+   "place": "Northampton, Massachusetts",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00031",
+     "name": "Booth, Marion",
+     "first": 1950,
+     "last": 1951
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 42.32509,
+   "lon": -72.6412,
+   "where": "city"
+  },
+  {
+   "name": "De Graff Memorial Hospital",
+   "place": "North Tonawanda, New York",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00195",
+     "name": "Masotti, George",
+     "first": null,
+     "last": null
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 43.03867,
+   "lon": -78.8642,
+   "where": "city"
+  },
+  {
+   "name": "Deaconess Hospital, Cincinnati",
+   "place": "Cincinnati, Ohio",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00093",
+     "name": "Foertmeyer*, Adolphus",
+     "first": 1941,
+     "last": 1942
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 39.12711,
+   "lon": -84.51439,
+   "where": "city"
+  },
+  {
+   "name": "Denver General Hospital",
+   "place": "Denver, Colorado",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00082",
+     "name": "Ebaugh, Franklin",
+     "first": 1924,
+     "last": 1951
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 39.73915,
+   "lon": -104.9847,
+   "where": "city"
+  },
+  {
+   "name": "Doctors Hospital, Baltimore",
+   "place": "Baltimore, Maryland",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00099",
+     "name": "Freedom*, Leon",
+     "first": 1950,
+     "last": 1963
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 39.29038,
+   "lon": -76.61219,
+   "where": "city"
+  },
+  {
+   "name": "Doctors Hospital, Washington",
+   "place": "Washington, D.C.",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00285",
+     "name": "Stuart, Daniel",
+     "first": null,
+     "last": null
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 38.89511,
+   "lon": -77.03637,
+   "where": "city"
+  },
+  {
+   "name": "Douglas County Hospital",
+   "place": "Omaha, Nebraska",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00023",
+     "name": "Bennett*, Abram",
+     "first": 1941,
+     "last": 1942
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 41.25626,
+   "lon": -95.94043,
+   "where": "city"
+  },
+  {
+   "name": "Dr. Benjamin F. Bailey Sanitarium",
+   "place": "Lincoln, Nebraska",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00255",
+     "name": "Royal*, Paul",
+     "first": 1950,
+     "last": 1951
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 40.8,
+   "lon": -96.66696,
+   "where": "city"
+  },
+  {
+   "name": "Duke University Medical Center, Department of Psychiatry",
+   "place": "Durham, North Carolina",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00134",
+     "name": "Hohman, Leslie",
+     "first": 1960,
+     "last": 1963
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 35.99403,
+   "lon": -78.89862,
+   "where": "city"
+  },
+  {
+   "name": "E. J. Meyer Memorial Hospital",
+   "place": "Buffalo, New York",
+   "posts": 2,
+   "people": [
+    {
+     "pid": "00304",
+     "name": "Ulrich*, Alfred",
+     "first": 1930,
+     "last": 1950
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00304",
+     "name": "Ulrich*, Alfred"
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": 42.92578,
+   "lon": -78.83165,
+   "where": "site"
+  },
+  {
+   "name": "Eastern Long Island Hospital",
+   "place": "Greenport, New York",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00327",
+     "name": "Wortis, S.",
+     "first": 1942,
+     "last": 1942
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 41.10343,
+   "lon": -72.35925,
+   "where": "city"
+  },
+  {
+   "name": "Franklin Hospital",
+   "place": "San Francisco, California",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00241",
+     "name": "Rew*, Kenneth",
+     "first": null,
+     "last": null
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 37.77493,
+   "lon": -122.41942,
+   "where": "city"
+  },
+  {
+   "name": "Friedrichsberg Hospital",
+   "place": "Hamburg, Germany",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00019",
+     "name": "Beck, Gilbert",
+     "first": 1927,
+     "last": 1928
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 53.55073,
+   "lon": 9.99302,
+   "where": "city"
+  },
+  {
+   "name": "Garfield Memorial Hospital",
+   "place": "Washington, D.C.",
+   "posts": 2,
+   "people": [
+    {
+     "pid": "00285",
+     "name": "Stuart, Daniel",
+     "first": null,
+     "last": null
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 38.89511,
+   "lon": -77.03637,
+   "where": "city"
+  },
+  {
+   "name": "Gartnavel Royal Hospital",
+   "place": "Glasgow, Scotland",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00305",
+     "name": "Valentine, James",
+     "first": null,
+     "last": null
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 55.86515,
+   "lon": -4.25763,
+   "where": "city"
+  },
+  {
+   "name": "Glasgow Western Infirmary",
+   "place": "Glasgow, Scotland",
+   "posts": 2,
+   "people": [
+    {
+     "pid": "00193",
+     "name": "MacNiven, Angus",
+     "first": 1932,
+     "last": 1965
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 55.86515,
+   "lon": -4.25763,
+   "where": "city"
+  },
+  {
+   "name": "Goldwater Memorial Hospital",
+   "place": "New York City, New York",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00224",
+     "name": "Pappenheim, Else",
+     "first": 1943,
+     "last": 1946
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 40.71427,
+   "lon": -74.00597,
+   "where": "city"
+  },
+  {
+   "name": "Good Samaritan Hospital, Portland",
+   "place": "Portland, Oregon",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00140",
+     "name": "Hutchens, Wendell",
+     "first": null,
+     "last": null
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 45.52345,
+   "lon": -122.67621,
+   "where": "city"
+  },
+  {
+   "name": "Grace Hospital",
+   "place": "Detroit, Michigan",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00131",
+     "name": "Hershey*, Lynn",
+     "first": 1929,
+     "last": 1941
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00131",
+     "name": "Hershey*, Lynn"
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": 42.33143,
+   "lon": -83.04575,
+   "where": "city"
+  },
+  {
+   "name": "Greenwich Hospital",
+   "place": "Greenwich, Connecticut",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00123",
+     "name": "Hart, Henry",
+     "first": 1934,
+     "last": 1937
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 41.02649,
+   "lon": -73.62846,
+   "where": "city"
+  },
+  {
+   "name": "Hale Municipal Hospital",
+   "place": "Haverhill, Massachusetts",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00329",
+     "name": "Yorshis*, Morris",
+     "first": 1941,
+     "last": 1950
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 42.7762,
+   "lon": -71.07728,
+   "where": "city"
+  },
+  {
+   "name": "Hales Hospital",
+   "place": "Heckingham, Norfolk, England",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00008",
+     "name": "Ashford, George",
+     "first": null,
+     "last": null
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 52.53324,
+   "lon": 1.51643,
+   "where": "city"
+  },
+  {
+   "name": "Harper Hospital",
+   "place": "Detroit, Michigan",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00017",
+     "name": "Bartemeier*, Leo",
+     "first": 1926,
+     "last": 1947
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 42.35176,
+   "lon": -83.05644,
+   "where": "site"
+  },
+  {
+   "name": "Herrick Memorial Hospital",
+   "place": "Berkeley, California",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00023",
+     "name": "Bennett*, Abram",
+     "first": 1948,
+     "last": 1963
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00023",
+     "name": "Bennett*, Abram"
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": 37.87159,
+   "lon": -122.27275,
+   "where": "city"
+  },
+  {
+   "name": "Highland Hospital",
+   "place": "Asheville, North Carolina",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00033",
+     "name": "Bradley, John",
+     "first": 1944,
+     "last": 1945
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 35.60996,
+   "lon": -82.56862,
+   "where": "site"
+  },
+  {
+   "name": "Hitchcock Clinic",
+   "place": "Hanover, New Hampshire",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00006",
+     "name": "Anthonisen (Rioch), Margaret",
+     "first": 1953,
+     "last": 1963
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 43.70229,
+   "lon": -72.28954,
+   "where": "city"
+  },
+  {
+   "name": "Hospital Cochin",
+   "place": "Paris, France",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00217",
+     "name": "O'Brien, Daniel",
+     "first": 1921,
+     "last": 1922
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 48.85341,
+   "lon": 2.3488,
+   "where": "city"
+  },
+  {
+   "name": "Hospital Geral Jesus",
+   "place": "Rio de Janeiro, Brazil",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00074",
+     "name": "Doyle, Iracy",
+     "first": null,
+     "last": null
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": -22.90642,
+   "lon": -43.18223,
+   "where": "city"
+  },
+  {
+   "name": "Huntington Hospital",
+   "place": "Pasadena, California",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00077",
+     "name": "Duncan, Herbert",
+     "first": 1953,
+     "last": 1963
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 34.14778,
+   "lon": -118.14452,
+   "where": "city"
+  },
+  {
+   "name": "Illinois Research and Educational Hospitals",
+   "place": "Chicago, Illinois",
+   "posts": 2,
+   "people": [
+    {
+     "pid": "00161",
+     "name": "Kraines, Samuel",
+     "first": null,
+     "last": null
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 41.85003,
+   "lon": -87.65005,
+   "where": "city"
+  },
+  {
+   "name": "Indiana University Hospitals",
+   "place": "Indianapolis, Indiana",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00113",
+     "name": "Greist, John",
+     "first": 1935,
+     "last": 1950
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 39.76838,
+   "lon": -86.15804,
+   "where": "city"
+  },
+  {
+   "name": "Indianapolis City Hospital",
+   "place": "Indianapolis, Indiana",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00276",
+     "name": "Smith*, E.",
+     "first": 1941,
+     "last": 1941
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 39.76838,
+   "lon": -86.15804,
+   "where": "city"
+  },
+  {
+   "name": "Jackson Park Hospital",
+   "place": "Chicago, Illinois",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00161",
+     "name": "Kraines, Samuel",
+     "first": 1937,
+     "last": 1950
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 41.85003,
+   "lon": -87.65005,
+   "where": "city"
+  },
+  {
+   "name": "Jersey City Medical Center",
+   "place": "Jersey City, New Jersey",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00061",
+     "name": "Cotton Jr., Henry",
+     "first": 1936,
+     "last": 1937
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 40.72816,
+   "lon": -74.07764,
+   "where": "city"
+  },
+  {
+   "name": "John B. Murphy Hospital, Chicago",
+   "place": "Chicago, Illinois",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00216",
+     "name": "Neymann, Clarence",
+     "first": null,
+     "last": null
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 41.85003,
+   "lon": -87.65005,
+   "where": "city"
+  },
+  {
+   "name": "John Gaston Hospital",
+   "place": "Memphis, Tennessee",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00001",
+     "name": "Adler, Justin",
+     "first": 1947,
+     "last": 1963
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 35.14953,
+   "lon": -90.04898,
+   "where": "city"
+  },
+  {
+   "name": "John J. Kane Hospital",
+   "place": "Pittsburgh, Pennsylvania",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00052",
+     "name": "Clark, Dean",
+     "first": 1965,
+     "last": 1980
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 40.44062,
+   "lon": -79.99589,
+   "where": "city"
+  },
+  {
+   "name": "Johnson County Hospital",
+   "place": "Franklin, Indiana",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00276",
+     "name": "Smith*, E.",
+     "first": 1947,
+     "last": 1963
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 39.48061,
+   "lon": -86.05499,
+   "where": "city"
+  },
+  {
+   "name": "Kaiser Permanente Medical Center",
+   "place": "Los Angeles, California",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00037",
+     "name": "Bross, Rachel",
+     "first": 1961,
+     "last": 1963
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 34.05223,
+   "lon": -118.24368,
+   "where": "city"
+  },
+  {
+   "name": "Kentucky Baptist Hospital",
+   "place": "Louisville, Kentucky",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00300",
+     "name": "Trawick Jr., John",
+     "first": 1947,
+     "last": 1963
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 38.25424,
+   "lon": -85.75941,
+   "where": "city"
+  },
+  {
+   "name": "Kings County General Hospital",
+   "place": "Brooklyn, New York",
+   "posts": 2,
+   "people": [
+    {
+     "pid": "00159",
+     "name": "Klein, Henriette",
+     "first": 1950,
+     "last": 1956
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 40.6501,
+   "lon": -73.94958,
+   "where": "city"
+  },
+  {
+   "name": "Kingston City Hospital",
+   "place": "Kingston, New York",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00062",
+     "name": "Crispell*, Raymond",
+     "first": 1933,
+     "last": 1933
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 41.92704,
+   "lon": -73.99736,
+   "where": "city"
+  },
+  {
+   "name": "Knickerbocker Hospital",
+   "place": "New York City, New York",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00222",
+     "name": "Owen, Joseph",
+     "first": 1936,
+     "last": 1937
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 40.71427,
+   "lon": -74.00597,
+   "where": "city"
+  },
+  {
+   "name": "Lachine General Hospital",
+   "place": "Lachine, Quebec, Canada",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00211",
+     "name": "Morphy*, Arthur",
+     "first": null,
+     "last": null
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 45.43176831440736,
+   "lon": -73.66899490356445,
+   "where": "city"
+  },
+  {
+   "name": "Lakeside Hospital",
+   "place": "Cleveland, Ohio",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00155",
+     "name": "Keyser, Tedrow",
+     "first": null,
+     "last": null
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 41.4995,
+   "lon": -81.69541,
+   "where": "city"
+  },
+  {
+   "name": "Lakeside Hospital Dispensary",
+   "place": "Cleveland, Ohio",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00155",
+     "name": "Keyser, Tedrow",
+     "first": null,
+     "last": null
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 41.4995,
+   "lon": -81.69541,
+   "where": "city"
+  },
+  {
+   "name": "Lancaster General Hospital",
+   "place": "Lancaster, Pennsylvania",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00118",
+     "name": "Hammers, James",
+     "first": null,
+     "last": null
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 40.03788,
+   "lon": -76.30551,
+   "where": "city"
+  },
+  {
+   "name": "Lawrence General Hospital",
+   "place": "Lawrence, Massachusetts",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00329",
+     "name": "Yorshis*, Morris",
+     "first": 1947,
+     "last": 1963
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 42.70704,
+   "lon": -71.16311,
+   "where": "city"
+  },
+  {
+   "name": "Long Island College of Medicine Hospital",
+   "place": "Brooklyn, New York",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00159",
+     "name": "Klein, Henriette",
+     "first": 1944,
+     "last": 1947
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 40.6501,
+   "lon": -73.94958,
+   "where": "city"
+  },
+  {
+   "name": "Los Angeles County General Hospital",
+   "place": "Los Angeles, California",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00176",
+     "name": "Levy, Norman",
+     "first": 1958,
+     "last": 1963
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 34.05223,
+   "lon": -118.24368,
+   "where": "city"
+  },
+  {
+   "name": "Los Angeles Santa Fe Hospital",
+   "place": "Los Angeles, California",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00257",
+     "name": "Ruby, Carl",
+     "first": 1940,
+     "last": 1940
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 34.05223,
+   "lon": -118.24368,
+   "where": "city"
+  },
+  {
+   "name": "Lothingland Hospital",
+   "place": "Oulton, Suffolk, England",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00008",
+     "name": "Ashford, George",
+     "first": null,
+     "last": null
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 52.4833,
+   "lon": 1.7333,
+   "where": "city"
+  },
+  {
+   "name": "Louisville City Hospital",
+   "place": "Louisville, Kentucky",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00151",
+     "name": "Keller, William",
+     "first": null,
+     "last": null
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 38.25424,
+   "lon": -85.75941,
+   "where": "city"
+  },
+  {
+   "name": "Louisville General Hospital",
+   "place": "Louisville, Kentucky",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00151",
+     "name": "Keller, William",
+     "first": 1942,
+     "last": 1963
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00151",
+     "name": "Keller, William"
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": 38.24843,
+   "lon": -85.74853,
+   "where": "site"
+  },
+  {
+   "name": "Lovelace Clinic",
+   "place": "Albuquerque, New Mexico",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00106",
+     "name": "Gay, James",
+     "first": 1961,
+     "last": 1968
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 35.08449,
+   "lon": -106.65114,
+   "where": "city"
+  },
+  {
+   "name": "Lutheran Hospital, Omaha",
+   "place": "Omaha, Nebraska",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00330",
+     "name": "Young, Richard",
+     "first": 1934,
+     "last": 1950
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 41.25626,
+   "lon": -95.94043,
+   "where": "city"
+  },
+  {
+   "name": "Lutheran Hospital, St. Louis",
+   "place": "St. Louis, Missouri",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00263",
+     "name": "Satterfield, Val",
+     "first": 1939,
+     "last": 1963
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 38.62727,
+   "lon": -90.19789,
+   "where": "city"
+  },
+  {
+   "name": "Maida Vale Hospital",
+   "place": "London, England",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00063",
+     "name": "Curran, Desmond",
+     "first": null,
+     "last": null
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 51.50853,
+   "lon": -0.12574,
+   "where": "city"
+  },
+  {
+   "name": "Manatee Veterans Memorial Hospital",
+   "place": "Bradenton, Florida",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00228",
+     "name": "Patry, Fred",
+     "first": 1959,
+     "last": 1963
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 27.49893,
+   "lon": -82.57482,
+   "where": "city"
+  },
+  {
+   "name": "Mandel Clinic, Michael Reese Hospital",
+   "place": "Chicago, Illinois",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00169",
+     "name": "Larson, John",
+     "first": 1932,
+     "last": 1936
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 41.85003,
+   "lon": -87.65005,
+   "where": "city"
+  },
+  {
+   "name": "Marine Hospital",
+   "place": "Buffalo, New York",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00304",
+     "name": "Ulrich*, Alfred",
+     "first": 1950,
+     "last": 1950
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 42.88645,
+   "lon": -78.87837,
+   "where": "city"
+  },
+  {
+   "name": "Massachusetts Memorial Hospital",
+   "place": "Boston, Massachusetts",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00229",
+     "name": "Pavenstedt, Eleanor",
+     "first": 1948,
+     "last": 1963
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 42.35843,
+   "lon": -71.05977,
+   "where": "city"
+  },
+  {
+   "name": "Medical College of Virginia Hospitals",
+   "place": "Richmond, Virginia",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00075",
+     "name": "Drewry Jr., Patrick",
+     "first": 1940,
+     "last": 1950
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00075",
+     "name": "Drewry Jr., Patrick"
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": 37.55376,
+   "lon": -77.46026,
+   "where": "city"
+  },
+  {
+   "name": "Memorial Cancer Hospital",
+   "place": "New York City, New York",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00180",
+     "name": "Lewis, Nolan",
+     "first": 1951,
+     "last": 1963
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 40.71427,
+   "lon": -74.00597,
+   "where": "city"
+  },
+  {
+   "name": "Memorial Hospital, Havre de Grace",
+   "place": "Havre de Grace, Maryland",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00099",
+     "name": "Freedom*, Leon",
+     "first": 1939,
+     "last": 1963
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 39.54928,
+   "lon": -76.09162,
+   "where": "city"
+  },
+  {
+   "name": "Memorial Hospital, Pawtucket",
+   "place": "Pawtucket, Rhode Island",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00319",
+     "name": "Williams*, Harold",
+     "first": 1941,
+     "last": 1950
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 41.87871,
+   "lon": -71.38256,
+   "where": "city"
+  },
+  {
+   "name": "Memorial Mission Hospital",
+   "place": "Asheville, North Carolina",
+   "posts": 2,
+   "people": [
+    {
+     "pid": "00033",
+     "name": "Bradley, John",
+     "first": 1948,
+     "last": 1963
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00033",
+     "name": "Bradley, John"
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": 35.60095,
+   "lon": -82.55402,
+   "where": "city"
+  },
+  {
+   "name": "Menorah Hospital",
+   "place": "Kansas City, Missouri",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00121",
+     "name": "Harrington*, G.",
+     "first": 1933,
+     "last": 1950
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 39.09973,
+   "lon": -94.57857,
+   "where": "city"
+  },
+  {
+   "name": "Mercer Hospital",
+   "place": "Trenton, New Jersey",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00061",
+     "name": "Cotton Jr., Henry",
+     "first": 1937,
+     "last": 1941
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 40.21705,
+   "lon": -74.74294,
+   "where": "city"
+  },
+  {
+   "name": "Mercy Hospital, Denver",
+   "place": "Denver, Colorado",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00028",
+     "name": "Billings, Edward",
+     "first": 1935,
+     "last": 1950
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 39.73915,
+   "lon": -104.9847,
+   "where": "city"
+  },
+  {
+   "name": "Methodist Hospital, Memphis",
+   "place": "Memphis, Tennessee",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00001",
+     "name": "Adler, Justin",
+     "first": 1937,
+     "last": 1963
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 35.14953,
+   "lon": -90.04898,
+   "where": "city"
+  },
+  {
+   "name": "Methodist Hospital, Omaha",
+   "place": "Omaha, Nebraska",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00330",
+     "name": "Young, Richard",
+     "first": 1934,
+     "last": 1950
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 41.25626,
+   "lon": -95.94043,
+   "where": "city"
+  },
+  {
+   "name": "Middlesex Hospital",
+   "place": "London, England",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00226",
+     "name": "Paterson, Arthur",
+     "first": 1936,
+     "last": 1945
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 51.50853,
+   "lon": -0.12574,
+   "where": "city"
+  },
+  {
+   "name": "Millard Fillmore Hospital",
+   "place": "Buffalo, New York",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00304",
+     "name": "Ulrich*, Alfred",
+     "first": 1950,
+     "last": 1950
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 42.88645,
+   "lon": -78.87837,
+   "where": "city"
+  },
+  {
+   "name": "Minneapolis General Hospital",
+   "place": "Minneapolis, Minnesota",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00284",
+     "name": "Stevenson, George",
+     "first": 1925,
+     "last": 1926
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 44.97997,
+   "lon": -93.26384,
+   "where": "city"
+  },
+  {
+   "name": "Misericordia Hospital",
+   "place": "Winnipeg, Manitoba, Canada",
+   "posts": 2,
+   "people": [
+    {
+     "pid": "00198",
+     "name": "Mathers*, Alvin",
+     "first": 1919,
+     "last": 1941
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 49.87966,
+   "lon": -97.16017,
+   "where": "site"
+  },
+  {
+   "name": "Montgomery County Hospital",
+   "place": "Olney, Maryland",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00064",
+     "name": "Cushing, Jean",
+     "first": 1939,
+     "last": 1940
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 39.15316,
+   "lon": -77.06692,
+   "where": "city"
+  },
+  {
+   "name": "Moore County Hospital",
+   "place": "Pinehurst, North Carolina",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00152",
+     "name": "Kemp, Malcolm",
+     "first": 1936,
+     "last": 1963
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 35.19543,
+   "lon": -79.46948,
+   "where": "city"
+  },
+  {
+   "name": "Mount Carmel Hospital",
+   "place": "Columbus, Ohio",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00073",
+     "name": "Donley-Dowd, Dorothy",
+     "first": 1939,
+     "last": 1944
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 39.96118,
+   "lon": -82.99879,
+   "where": "city"
+  },
+  {
+   "name": "Mount Mercy Hospital",
+   "place": "Buffalo, New York",
+   "posts": 2,
+   "people": [
+    {
+     "pid": "00195",
+     "name": "Masotti, George",
+     "first": 1950,
+     "last": 1950
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 42.88645,
+   "lon": -78.87837,
+   "where": "city"
+  },
+  {
+   "name": "Multnomah County Hospital",
+   "place": "Portland, Oregon",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00140",
+     "name": "Hutchens, Wendell",
+     "first": null,
+     "last": null
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 45.52345,
+   "lon": -122.67621,
+   "where": "city"
+  },
+  {
+   "name": "Municipal Hospital, Rochester",
+   "place": "Rochester, New York",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00242",
+     "name": "Reynolds, Chester",
+     "first": null,
+     "last": null
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 43.15478,
+   "lon": -77.61556,
+   "where": "city"
+  },
+  {
+   "name": "Naval Hospital",
+   "place": "Bethesda, Maryland",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00239",
+     "name": "Reitzel*, Elbert",
+     "first": 1942,
+     "last": 1943
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 38.98067,
+   "lon": -77.10026,
+   "where": "city"
+  },
+  {
+   "name": "Neuro-Muscular Service, Hospital for Special Surgery",
+   "place": "New York City, New York",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00224",
+     "name": "Pappenheim, Else",
+     "first": 1962,
+     "last": 1963
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 40.71427,
+   "lon": -74.00597,
+   "where": "city"
+  },
+  {
+   "name": "New Bern General Hospital",
+   "place": "New Bern, North Carolina",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00306",
+     "name": "Wadsworth, Harvey",
+     "first": 1922,
+     "last": 1923
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 35.10849,
+   "lon": -77.04411,
+   "where": "city"
+  },
+  {
+   "name": "New Rochelle Hospital",
+   "place": "New Rochelle, New York",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00206",
+     "name": "Michael (Buyer), Edith",
+     "first": null,
+     "last": null
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 40.91149,
+   "lon": -73.78235,
+   "where": "city"
+  },
+  {
+   "name": "New York Clinics (unspecified)",
+   "place": "New York City, New York",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00201",
+     "name": "McCausland*, Archibald",
+     "first": 1920,
+     "last": 1921
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 40.71427,
+   "lon": -74.00597,
+   "where": "city"
+  },
+  {
+   "name": "New York Community Hospital",
+   "place": "New York City, New York",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00128",
+     "name": "Helfand*, Max",
+     "first": 1935,
+     "last": 1950
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 40.71427,
+   "lon": -74.00597,
+   "where": "city"
+  },
+  {
+   "name": "New York Hospital-Cornell Medical Center",
+   "place": "New York City, New York",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00301",
+     "name": "Truitt, Ralph",
+     "first": null,
+     "last": null
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 40.71427,
+   "lon": -74.00597,
+   "where": "city"
+  },
+  {
+   "name": "New York Infirmary for Women and Children",
+   "place": "New York City, New York",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00230",
+     "name": "Pearce, Louise",
+     "first": 1921,
+     "last": 1921
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 40.73257,
+   "lon": -73.98357,
+   "where": "site"
+  },
+  {
+   "name": "New York University College Clinic",
+   "place": "New York City, New York",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00224",
+     "name": "Pappenheim, Else",
+     "first": 1941,
+     "last": 1943
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 40.71427,
+   "lon": -74.00597,
+   "where": "city"
+  },
+  {
+   "name": "Niagara Falls Memorial Hospital",
+   "place": "Niagara Falls, New York",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00195",
+     "name": "Masotti, George",
+     "first": null,
+     "last": null
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 43.0945,
+   "lon": -79.05671,
+   "where": "city"
+  },
+  {
+   "name": "Norburn Hospital",
+   "place": "Asheville, North Carolina",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00033",
+     "name": "Bradley, John",
+     "first": 1950,
+     "last": 1951
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 35.60095,
+   "lon": -82.55402,
+   "where": "city"
+  },
+  {
+   "name": "Northern Westchester Hospital",
+   "place": "Mount Kisco, New York",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00165",
+     "name": "Lambert, John",
+     "first": 1941,
+     "last": 1963
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 41.20426,
+   "lon": -73.72708,
+   "where": "city"
+  },
+  {
+   "name": "Ochsner Clinic",
+   "place": "New Orleans, Louisiana",
+   "posts": 2,
+   "people": [
+    {
+     "pid": "00120",
+     "name": "Harms, Herbert",
+     "first": 1946,
+     "last": 1952
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 29.95465,
+   "lon": -90.07507,
+   "where": "city"
+  },
+  {
+   "name": "Orthopedic Hospital",
+   "place": "Lincoln, Nebraska",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00023",
+     "name": "Bennett*, Abram",
+     "first": 1933,
+     "last": 1950
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 40.8,
+   "lon": -96.66696,
+   "where": "city"
+  },
+  {
+   "name": "Our Lady of Peace Hospital",
+   "place": "Louisville, Kentucky",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00300",
+     "name": "Trawick Jr., John",
+     "first": 1947,
+     "last": 1963
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 38.25424,
+   "lon": -85.75941,
+   "where": "city"
+  },
+  {
+   "name": "Parkland Hospital",
+   "place": "Dallas, Texas",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00261",
+     "name": "Salmond*, Paul",
+     "first": 1942,
+     "last": 1944
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00261",
+     "name": "Salmond*, Paul"
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": 32.78306,
+   "lon": -96.80667,
+   "where": "city"
+  },
+  {
+   "name": "Peter Bent Brigham Hospital",
+   "place": "Boston, Massachusetts",
+   "posts": 2,
+   "people": [
+    {
+     "pid": "00096",
+     "name": "Fox, Henry",
+     "first": 1946,
+     "last": 1963
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 42.33432,
+   "lon": -71.10482,
+   "where": "site"
+  },
+  {
+   "name": "Philadelphia General Hospital",
+   "place": "Philadelphia, Pennsylvania",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00082",
+     "name": "Ebaugh, Franklin",
+     "first": 1921,
+     "last": 1924
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00082",
+     "name": "Ebaugh, Franklin"
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": 39.95238,
+   "lon": -75.16362,
+   "where": "city"
+  },
+  {
+   "name": "Piedmont Memorial Hospital",
+   "place": "Greensboro, North Carolina",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00291",
+     "name": "Taylor*, Wesley",
+     "first": 1940,
+     "last": 1950
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 36.07264,
+   "lon": -79.79198,
+   "where": "city"
+  },
+  {
+   "name": "Presbyterian Hospital, Denver",
+   "place": "Denver, Colorado",
+   "posts": 2,
+   "people": [
+    {
+     "pid": "00028",
+     "name": "Billings, Edward",
+     "first": 1935,
+     "last": 1950
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 39.73915,
+   "lon": -104.9847,
+   "where": "city"
+  },
+  {
+   "name": "Queen Elizabeth Hospital, Gateshead",
+   "place": "Gateshead, England",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00252",
+     "name": "Ross, Charles",
+     "first": null,
+     "last": null
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 54.96209,
+   "lon": -1.60168,
+   "where": "city"
+  },
+  {
+   "name": "Research Hospital",
+   "place": "Kansas City, Missouri",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00131",
+     "name": "Hershey*, Lynn",
+     "first": 1924,
+     "last": 1927
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 39.09973,
+   "lon": -94.57857,
+   "where": "city"
+  },
+  {
+   "name": "Rhode Island Hospital",
+   "place": "Providence, Rhode Island",
+   "posts": 3,
+   "people": [
+    {
+     "pid": "00319",
+     "name": "Williams*, Harold",
+     "first": 1941,
+     "last": 1963
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00319",
+     "name": "Williams*, Harold"
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": 41.81107,
+   "lon": -71.409,
+   "where": "site"
+  },
+  {
+   "name": "Richmond Memorial Hospital",
+   "place": "Greensboro, North Carolina",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00291",
+     "name": "Taylor*, Wesley",
+     "first": 1940,
+     "last": 1950
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 36.07264,
+   "lon": -79.79198,
+   "where": "city"
+  },
+  {
+   "name": "Riverside Hospital",
+   "place": "Boonton, New Jersey",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00141",
+     "name": "Ivey*, Evelyn",
+     "first": 1955,
+     "last": 1963
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 40.9026,
+   "lon": -74.4071,
+   "where": "city"
+  },
+  {
+   "name": "Rochester General Hospital",
+   "place": "Rochester, New York",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00242",
+     "name": "Reynolds, Chester",
+     "first": null,
+     "last": null
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 43.15478,
+   "lon": -77.61556,
+   "where": "city"
+  },
+  {
+   "name": "Roosevelt Hospital",
+   "place": "New York City, New York",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00174",
+     "name": "Levin, Max",
+     "first": 1953,
+     "last": 1962
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 40.71427,
+   "lon": -74.00597,
+   "where": "city"
+  },
+  {
+   "name": "Roosevelt Hospital, Out-Patient Department",
+   "place": "New York City, New York",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00222",
+     "name": "Owen, Joseph",
+     "first": null,
+     "last": null
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 40.71427,
+   "lon": -74.00597,
+   "where": "city"
+  },
+  {
+   "name": "Royal Edinburgh Infirmary",
+   "place": "Edinburgh, Scotland",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00129",
+     "name": "Henderson, David",
+     "first": null,
+     "last": null
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 55.95206,
+   "lon": -3.19648,
+   "where": "city"
+  },
+  {
+   "name": "Royal Free Hospital",
+   "place": "London, England",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00038",
+     "name": "Brown, Felix",
+     "first": null,
+     "last": null
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 51.50853,
+   "lon": -0.12574,
+   "where": "city"
+  },
+  {
+   "name": "Sacred Heart Sanitarium",
+   "place": "Milwaukee, Wisconsin",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00066",
+     "name": "Danziger, Lewis",
+     "first": 1942,
+     "last": 1943
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 43.0389,
+   "lon": -87.90647,
+   "where": "city"
+  },
+  {
+   "name": "Saint Ann’s Hospital",
+   "place": "Cleveland, Ohio",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00267",
+     "name": "Schumacher*, Henry",
+     "first": 1928,
+     "last": 1947
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 41.4995,
+   "lon": -81.69541,
+   "where": "city"
+  },
+  {
+   "name": "Saint Anthony Hospital",
+   "place": "Columbus, Ohio",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00073",
+     "name": "Donley-Dowd, Dorothy",
+     "first": 1939,
+     "last": 1944
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 39.96118,
+   "lon": -82.99879,
+   "where": "city"
+  },
+  {
+   "name": "Saint Francis Hospital, Buffalo",
+   "place": "Buffalo, New York",
+   "posts": 2,
+   "people": [
+    {
+     "pid": "00195",
+     "name": "Masotti, George",
+     "first": 1950,
+     "last": 1950
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 42.88645,
+   "lon": -78.87837,
+   "where": "city"
+  },
+  {
+   "name": "Saint Francis Hospital, Columbus",
+   "place": "Columbus, Ohio",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00073",
+     "name": "Donley-Dowd, Dorothy",
+     "first": 1939,
+     "last": 1944
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 39.96118,
+   "lon": -82.99879,
+   "where": "city"
+  },
+  {
+   "name": "Saint Francis Hospital, San Francisco",
+   "place": "San Francisco, California",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00184",
+     "name": "Lion*, Ernest",
+     "first": 1962,
+     "last": 1963
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00184",
+     "name": "Lion*, Ernest"
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": 37.77493,
+   "lon": -122.41942,
+   "where": "city"
+  },
+  {
+   "name": "Saint Joseph Hospital, Lancaster",
+   "place": "Lancaster, Pennsylvania",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00118",
+     "name": "Hammers, James",
+     "first": 1935,
+     "last": 1950
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 40.03788,
+   "lon": -76.30551,
+   "where": "city"
+  },
+  {
+   "name": "Saint Mary's Hospital, Cincinnati",
+   "place": "Cincinnati, Ohio",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00093",
+     "name": "Foertmeyer*, Adolphus",
+     "first": 1941,
+     "last": 1942
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 39.12711,
+   "lon": -84.51439,
+   "where": "city"
+  },
+  {
+   "name": "San Mateo Community Hospital",
+   "place": "San Mateo, California",
+   "posts": 2,
+   "people": [
+    {
+     "pid": "00241",
+     "name": "Rew*, Kenneth",
+     "first": 1940,
+     "last": 1947
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00241",
+     "name": "Rew*, Kenneth"
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": 37.56299,
+   "lon": -122.32553,
+   "where": "city"
+  },
+  {
+   "name": "Simmons College",
+   "place": "Boston, Massachusetts",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00320",
+     "name": "Williams, Vernon",
+     "first": 1950,
+     "last": 1963
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 42.35843,
+   "lon": -71.05977,
+   "where": "city"
+  },
+  {
+   "name": "South Baltimore General Hospital",
+   "place": "Baltimore, Maryland",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00294",
+     "name": "Thompson, Charles",
+     "first": 1919,
+     "last": 1927
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 39.2755,
+   "lon": -76.6121,
+   "where": "site"
+  },
+  {
+   "name": "South County Hospital",
+   "place": "Wakefield, Rhode Island",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00319",
+     "name": "Williams*, Harold",
+     "first": 1941,
+     "last": 1963
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 41.44606,
+   "lon": -71.5004,
+   "where": "city"
+  },
+  {
+   "name": "Springfield Hospital",
+   "place": "Springfield, Massachusetts",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00087",
+     "name": "Fairbank, Ruth",
+     "first": 1958,
+     "last": 1963
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 42.10148,
+   "lon": -72.58981,
+   "where": "city"
+  },
+  {
+   "name": "St. Anthony's Hospital",
+   "place": "Denver, Colorado",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00028",
+     "name": "Billings, Edward",
+     "first": 1935,
+     "last": 1950
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 39.73915,
+   "lon": -104.9847,
+   "where": "city"
+  },
+  {
+   "name": "St. Anthony's Hospital, Louisville",
+   "place": "Louisville, Kentucky",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00300",
+     "name": "Trawick Jr., John",
+     "first": null,
+     "last": null
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 38.25424,
+   "lon": -85.75941,
+   "where": "city"
+  },
+  {
+   "name": "St. Boniface General Hospital",
+   "place": "Winnipeg, Manitoba, Canada",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00198",
+     "name": "Mathers*, Alvin",
+     "first": 1924,
+     "last": 1941
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 49.8844,
+   "lon": -97.14704,
+   "where": "city"
+  },
+  {
+   "name": "St. Clare's Hospital",
+   "place": "Denville, New Jersey",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00141",
+     "name": "Ivey*, Evelyn",
+     "first": 1954,
+     "last": 1963
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 40.89232,
+   "lon": -74.47738,
+   "where": "city"
+  },
+  {
+   "name": "St. Joseph Hospital, Memphis",
+   "place": "Memphis, Tennessee",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00001",
+     "name": "Adler, Justin",
+     "first": 1937,
+     "last": 1963
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 35.14953,
+   "lon": -90.04898,
+   "where": "city"
+  },
+  {
+   "name": "St. Joseph Hospital, Omaha",
+   "place": "Omaha, Nebraska",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00330",
+     "name": "Young, Richard",
+     "first": 1934,
+     "last": 1950
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 41.25626,
+   "lon": -95.94043,
+   "where": "city"
+  },
+  {
+   "name": "St. Joseph's Hospital, Asheville",
+   "place": "Asheville, North Carolina",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00287",
+     "name": "Suitt, Robert",
+     "first": 1939,
+     "last": 1940
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 35.60095,
+   "lon": -82.55402,
+   "where": "city"
+  },
+  {
+   "name": "St. Joseph's Hospital, Baltimore",
+   "place": "Baltimore, Maryland",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00278",
+     "name": "Spear, Irving",
+     "first": null,
+     "last": null
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 39.29038,
+   "lon": -76.61219,
+   "where": "city"
+  },
+  {
+   "name": "St. Joseph's Hospital, Denver",
+   "place": "Denver, Colorado",
+   "posts": 2,
+   "people": [
+    {
+     "pid": "00028",
+     "name": "Billings, Edward",
+     "first": 1950,
+     "last": 1958
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00028",
+     "name": "Billings, Edward"
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": 39.73915,
+   "lon": -104.9847,
+   "where": "city"
+  },
+  {
+   "name": "St. Joseph's Hospital, Kansas City",
+   "place": "Kansas City, Missouri",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00131",
+     "name": "Hershey*, Lynn",
+     "first": 1924,
+     "last": 1927
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 39.09973,
+   "lon": -94.57857,
+   "where": "city"
+  },
+  {
+   "name": "St. Joseph's Hospital, Syracuse",
+   "place": "Syracuse, New York",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00274",
+     "name": "Siewers, Albert",
+     "first": 1921,
+     "last": 1950
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 43.04812,
+   "lon": -76.14742,
+   "where": "city"
+  },
+  {
+   "name": "St. Leo's Hospital",
+   "place": "Greensboro, North Carolina",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00291",
+     "name": "Taylor*, Wesley",
+     "first": 1940,
+     "last": 1950
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 36.07264,
+   "lon": -79.79198,
+   "where": "city"
+  },
+  {
+   "name": "St. Louis Hospital",
+   "place": "St. Louis, Missouri",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00263",
+     "name": "Satterfield, Val",
+     "first": 1926,
+     "last": 1950
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 38.62727,
+   "lon": -90.19789,
+   "where": "city"
+  },
+  {
+   "name": "St. Luke's Hospital, New Bern",
+   "place": "New Bern, North Carolina",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00306",
+     "name": "Wadsworth, Harvey",
+     "first": null,
+     "last": null
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 35.10849,
+   "lon": -77.04411,
+   "where": "city"
+  },
+  {
+   "name": "St. Luke's Hospital, New York City",
+   "place": "New York City, New York",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00279",
+     "name": "Spiegel*, Herbert",
+     "first": 1961,
+     "last": 1963
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 40.71427,
+   "lon": -74.00597,
+   "where": "city"
+  },
+  {
+   "name": "St. Luke's Hospital, San Francisco",
+   "place": "San Francisco, California",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00184",
+     "name": "Lion*, Ernest",
+     "first": 1938,
+     "last": 1939
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 37.77493,
+   "lon": -122.41942,
+   "where": "city"
+  },
+  {
+   "name": "St. Mary of Nazareth Hospital, Chicago",
+   "place": "Chicago, Illinois",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00216",
+     "name": "Neymann, Clarence",
+     "first": null,
+     "last": null
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 41.85003,
+   "lon": -87.65005,
+   "where": "city"
+  },
+  {
+   "name": "St. Thomas's Hospital",
+   "place": "London, England",
+   "posts": 3,
+   "people": [
+    {
+     "pid": "00154",
+     "name": "Kennedy, Alexander",
+     "first": null,
+     "last": null
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 51.4991,
+   "lon": -0.11891,
+   "where": "site"
+  },
+  {
+   "name": "St. Vincent's Hospital, Birmingham",
+   "place": "Birmingham, Alabama",
+   "posts": 3,
+   "people": [
+    {
+     "pid": "00015",
+     "name": "Barelare Jr., Bruno",
+     "first": null,
+     "last": null
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 33.52066,
+   "lon": -86.80249,
+   "where": "city"
+  },
+  {
+   "name": "St. Vincent's Hospital, Indianapolis",
+   "place": "Indianapolis, Indiana",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00113",
+     "name": "Greist, John",
+     "first": 1935,
+     "last": 1950
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 39.76838,
+   "lon": -86.15804,
+   "where": "city"
+  },
+  {
+   "name": "St. Vincent's Hospital, Portland",
+   "place": "Portland, Oregon",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00140",
+     "name": "Hutchens, Wendell",
+     "first": null,
+     "last": null
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 45.52345,
+   "lon": -122.67621,
+   "where": "city"
+  },
+  {
+   "name": "Stanford University Hospital",
+   "place": "San Francisco, California",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00184",
+     "name": "Lion*, Ernest",
+     "first": 1938,
+     "last": 1950
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 37.79059,
+   "lon": -122.43217,
+   "where": "site"
+  },
+  {
+   "name": "Strong Memorial Hospital",
+   "place": "Rochester, New York",
+   "posts": 2,
+   "people": [
+    {
+     "pid": "00242",
+     "name": "Reynolds, Chester",
+     "first": 1939,
+     "last": 1954
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 43.1228,
+   "lon": -77.62443,
+   "where": "site"
+  },
+  {
+   "name": "Syracuse Memorial Hospital",
+   "place": "Syracuse, New York",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00274",
+     "name": "Siewers, Albert",
+     "first": 1921,
+     "last": 1950
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 43.04812,
+   "lon": -76.14742,
+   "where": "city"
+  },
+  {
+   "name": "Touro Infirmary",
+   "place": "New Orleans, Louisiana",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00312",
+     "name": "Watters, Theodore",
+     "first": null,
+     "last": null
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 29.95465,
+   "lon": -90.07507,
+   "where": "city"
+  },
+  {
+   "name": "United Bristol Hospitals",
+   "place": "Bristol, England",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00013",
+     "name": "Barbour, Robert",
+     "first": 1948,
+     "last": 1969
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 51.45523,
+   "lon": -2.59665,
+   "where": "city"
+  },
+  {
+   "name": "United States Marine Hospital",
+   "place": "Chicago, Illinois",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00196",
+     "name": "Masserman, Jules",
+     "first": 1946,
+     "last": 1950
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 41.85003,
+   "lon": -87.65005,
+   "where": "city"
+  },
+  {
+   "name": "United States Marine Hospital, Stapleton, Staten Island",
+   "place": "Staten Island, New York",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00327",
+     "name": "Wortis, S.",
+     "first": null,
+     "last": null
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 40.56233,
+   "lon": -74.13986,
+   "where": "city"
+  },
+  {
+   "name": "United States Public Health Service Marine Hospital",
+   "place": "New Orleans, Louisiana",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00312",
+     "name": "Watters, Theodore",
+     "first": 1944,
+     "last": 1945
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 29.95465,
+   "lon": -90.07507,
+   "where": "city"
+  },
+  {
+   "name": "University Hospital, Oklahoma City",
+   "place": "Oklahoma City, Oklahoma",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00321",
+     "name": "Willie, James",
+     "first": 1937,
+     "last": 1946
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 35.46756,
+   "lon": -97.51643,
+   "where": "city"
+  },
+  {
+   "name": "University of California Hospital",
+   "place": "San Francisco, California",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00241",
+     "name": "Rew*, Kenneth",
+     "first": 1939,
+     "last": 1950
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 37.77493,
+   "lon": -122.41942,
+   "where": "city"
+  },
+  {
+   "name": "University of California Infirmary",
+   "place": "Berkeley, California",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00238",
+     "name": "Raynolds (Ott), Evelyn",
+     "first": 1935,
+     "last": 1936
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 37.87159,
+   "lon": -122.27275,
+   "where": "city"
+  },
+  {
+   "name": "University of Florida Teaching Hospital",
+   "place": "Gainesville, Florida",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00267",
+     "name": "Schumacher*, Henry",
+     "first": 1957,
+     "last": 1962
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 29.65163,
+   "lon": -82.32483,
+   "where": "city"
+  },
+  {
+   "name": "University of Georgia Hospital",
+   "place": "Augusta, Georgia",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00200",
+     "name": "Mays*, John",
+     "first": 1931,
+     "last": 1932
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 33.47097,
+   "lon": -81.97484,
+   "where": "city"
+  },
+  {
+   "name": "University of Kansas Hospital",
+   "place": "Kansas City, Kansas",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00121",
+     "name": "Harrington*, G.",
+     "first": 1933,
+     "last": 1950
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 39.11417,
+   "lon": -94.62746,
+   "where": "city"
+  },
+  {
+   "name": "University of Kansas Medical Center",
+   "place": "Kansas City, Kansas",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00121",
+     "name": "Harrington*, G.",
+     "first": 1930,
+     "last": 1933
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 39.11417,
+   "lon": -94.62746,
+   "where": "city"
+  },
+  {
+   "name": "University of Nebraska Hospital",
+   "place": "Omaha, Nebraska",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00330",
+     "name": "Young, Richard",
+     "first": 1934,
+     "last": 1950
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 41.25626,
+   "lon": -95.94043,
+   "where": "city"
+  },
+  {
+   "name": "University of Pennsylvania Hospital",
+   "place": "Philadelphia, Pennsylvania",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00003",
+     "name": "Allen, Frederick",
+     "first": 1925,
+     "last": 1950
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 39.95238,
+   "lon": -75.16362,
+   "where": "city"
+  },
+  {
+   "name": "University of Pittsburgh Medical Centre",
+   "place": "Pittsburgh, Pennsylvania",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00052",
+     "name": "Clark, Dean",
+     "first": 1962,
+     "last": 1965
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00052",
+     "name": "Clark, Dean"
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": 40.44062,
+   "lon": -79.99589,
+   "where": "city"
+  },
+  {
+   "name": "University of Tennessee College of Medicine",
+   "place": "Memphis, Tennessee",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00001",
+     "name": "Adler, Justin",
+     "first": 1941,
+     "last": 1942
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 35.14052,
+   "lon": -90.03349,
+   "where": "site"
+  },
+  {
+   "name": "University of Tennessee Hospital",
+   "place": "Memphis, Tennessee",
+   "posts": 2,
+   "people": [
+    {
+     "pid": "00001",
+     "name": "Adler, Justin",
+     "first": 1937,
+     "last": 1948
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00001",
+     "name": "Adler, Justin"
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": 35.14953,
+   "lon": -90.04898,
+   "where": "city"
+  },
+  {
+   "name": "University of Texas Hospital",
+   "place": "Austin, Texas",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00316",
+     "name": "White, Paul",
+     "first": 1938,
+     "last": 1948
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 30.26715,
+   "lon": -97.74306,
+   "where": "city"
+  },
+  {
+   "name": "University of Virginia Hospital",
+   "place": "Charlottesville, Virginia",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00015",
+     "name": "Barelare Jr., Bruno",
+     "first": null,
+     "last": null
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 38.02931,
+   "lon": -78.47668,
+   "where": "city"
+  },
+  {
+   "name": "University of Virginia Hospital, Out-Patient Department",
+   "place": "Charlottesville, Virginia",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00322",
+     "name": "Wilson*, David",
+     "first": 1941,
+     "last": 1941
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 38.02931,
+   "lon": -78.47668,
+   "where": "city"
+  },
+  {
+   "name": "Vanderbilt University Hospital",
+   "place": "Nashville, Tennessee",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00189",
+     "name": "Luton, Frank",
+     "first": 1927,
+     "last": 1963
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 36.16589,
+   "lon": -86.78444,
+   "where": "city"
+  },
+  {
+   "name": "Veterans Administration Hospital, Houston",
+   "place": "Houston, Texas",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00318",
+     "name": "Wilkin, Mabel",
+     "first": 1961,
+     "last": 1963
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 29.76328,
+   "lon": -95.36327,
+   "where": "city"
+  },
+  {
+   "name": "Victoria General Hospital",
+   "place": "Halifax, Nova Scotia, Canada",
+   "posts": 2,
+   "people": [
+    {
+     "pid": "00147",
+     "name": "Jones, Robert",
+     "first": 1941,
+     "last": 1963
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00147",
+     "name": "Jones, Robert"
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": 44.64269,
+   "lon": -63.57688,
+   "where": "city"
+  },
+  {
+   "name": "Washington Hospital Center",
+   "place": "Washington, D.C.",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00158",
+     "name": "Klein, Elmer",
+     "first": 1946,
+     "last": 1963
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 38.89511,
+   "lon": -77.03637,
+   "where": "city"
+  },
+  {
+   "name": "Wayne Memorial Hospital",
+   "place": "Honesdale, Pennsylvania",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00106",
+     "name": "Gay, James",
+     "first": null,
+     "last": null
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 41.57676,
+   "lon": -75.25879,
+   "where": "city"
+  },
+  {
+   "name": "Wesley Long Hospital",
+   "place": "Greensboro, North Carolina",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00291",
+     "name": "Taylor*, Wesley",
+     "first": 1940,
+     "last": 1950
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 36.07264,
+   "lon": -79.79198,
+   "where": "city"
+  },
+  {
+   "name": "Wesley Memorial Hospital, Chicago",
+   "place": "Chicago, Illinois",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00216",
+     "name": "Neymann, Clarence",
+     "first": 1950,
+     "last": 1951
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 41.85003,
+   "lon": -87.65005,
+   "where": "city"
+  },
+  {
+   "name": "Western Regional Hospital Board",
+   "place": "Glasgow, Scotland",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00246",
+     "name": "Rodger, Thomas",
+     "first": 1948,
+     "last": 1963
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 55.86515,
+   "lon": -4.25763,
+   "where": "city"
+  },
+  {
+   "name": "Wheatley-Provident Hospital",
+   "place": "Kansas City, Missouri",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00078",
+     "name": "Duncan*, Ralph",
+     "first": 1947,
+     "last": 1963
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 39.09973,
+   "lon": -94.57857,
+   "where": "city"
+  },
+  {
+   "name": "Winnipeg General Hospital",
+   "place": "Winnipeg, Manitoba, Canada",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00198",
+     "name": "Mathers*, Alvin",
+     "first": 1924,
+     "last": 1941
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 49.90327,
+   "lon": -97.15865,
+   "where": "site"
+  },
+  {
+   "name": "Wisconsin General Hospital",
+   "place": "Madison, Wisconsin",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00221",
+     "name": "Overton Jr., James",
+     "first": null,
+     "last": null
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 43.07305,
+   "lon": -89.40123,
+   "where": "city"
+  }
+ ]
+}

@@ -1,0 +1,89 @@
+{
+ "source": "statistical_reports/AK/code/data/AK_posts.csv and AK_summary.json",
+ "rule": "holding: distinct people holding a post in the year; a post with no end year counts in its start year only; undated posts left out",
+ "years": [
+  1910,
+  1915,
+  1920,
+  1925,
+  1930,
+  1935,
+  1940,
+  1945,
+  1950,
+  1955,
+  1960,
+  1965
+ ],
+ "holding": [
+  0,
+  1,
+  4,
+  9,
+  17,
+  28,
+  45,
+  48,
+  57,
+  30,
+  30,
+  3
+ ],
+ "people": 120,
+ "posts": 312,
+ "head_posts": 35,
+ "head_people": 30,
+ "inst_people": [
+  [
+   "National Hospital for Neurology and Neurosurgery, Queen Square",
+   20
+  ],
+  [
+   "Neurological Institute of New York",
+   12
+  ],
+  [
+   "Bellevue Hospital",
+   11
+  ],
+  [
+   "Veterans Administration",
+   8
+  ],
+  [
+   "Montefiore Hospital",
+   4
+  ],
+  [
+   "Unknown",
+   4
+  ],
+  [
+   "Duke University Hospital",
+   4
+  ],
+  [
+   "New York University School of Medicine",
+   4
+  ],
+  [
+   "Walter Reed Army Medical Center",
+   3
+  ],
+  [
+   "Duke University School of Medicine",
+   3
+  ],
+  [
+   "Mount Sinai Hospital, Baltimore",
+   3
+  ],
+  [
+   "University of Maryland School of Medicine",
+   3
+  ]
+ ],
+ "neuro_posts": 206,
+ "neuropsych_posts": 106,
+ "women_people": 10
+}

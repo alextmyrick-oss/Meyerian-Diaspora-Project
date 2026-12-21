@@ -1,0 +1,5345 @@
+{
+ "source": "statistical_reports/W/code/data/W_posts.csv, placed with data/steps.json and data/places.json",
+ "rule": "one point per institution: the dashboard's exact site where the post matches a step (person, institution, start year, title), else its city point; the most common point if posts differ",
+ "head_label": "Head-level post",
+ "unknown_institution_posts": 1,
+ "unplaced_posts": 14,
+ "skipped_posts": 0,
+ "skip_reason": "",
+ "not_mapped": [],
+ "items": [
+  {
+   "name": "Institute for Juvenile Research",
+   "place": "Chicago, Illinois",
+   "posts": 7,
+   "people": [
+    {
+     "pid": "00054",
+     "name": "Cohen, Robert",
+     "first": 1939,
+     "last": 1940
+    },
+    {
+     "pid": "00144",
+     "name": "Jenkins, Richard",
+     "first": 1943,
+     "last": 1947
+    },
+    {
+     "pid": "00145",
+     "name": "Johnson, Adelaide",
+     "first": 1937,
+     "last": 1942
+    },
+    {
+     "pid": "00209",
+     "name": "Molloy Jr., James",
+     "first": 1932,
+     "last": 1936
+    },
+    {
+     "pid": "00242",
+     "name": "Reynolds, Chester",
+     "first": 1938,
+     "last": 1939
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00209",
+     "name": "Molloy Jr., James"
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": 41.87026,
+   "lon": -87.67362,
+   "where": "site"
+  },
+  {
+   "name": "Maryland Mental Hygiene Society",
+   "place": "Baltimore, Maryland",
+   "posts": 5,
+   "people": [
+    {
+     "pid": "00234",
+     "name": "Preston, George",
+     "first": 1928,
+     "last": 1929
+    },
+    {
+     "pid": "00266",
+     "name": "Schultz, Kathryn",
+     "first": 1945,
+     "last": 1949
+    },
+    {
+     "pid": "00294",
+     "name": "Thompson, Charles",
+     "first": 1923,
+     "last": 1926
+    },
+    {
+     "pid": "00301",
+     "name": "Truitt, Ralph",
+     "first": 1947,
+     "last": 1950
+    },
+    {
+     "pid": "00318",
+     "name": "Wilkin, Mabel",
+     "first": 1943,
+     "last": 1944
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00294",
+     "name": "Thompson, Charles"
+    },
+    {
+     "pid": "00301",
+     "name": "Truitt, Ralph"
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": 39.2962,
+   "lon": -76.5918,
+   "where": "site"
+  },
+  {
+   "name": "National Committee for Mental Hygiene",
+   "place": "New York City, New York",
+   "posts": 7,
+   "people": [
+    {
+     "pid": "00082",
+     "name": "Ebaugh, Franklin",
+     "first": 1932,
+     "last": 1942
+    },
+    {
+     "pid": "00240",
+     "name": "Rennie, Thomas",
+     "first": 1941,
+     "last": 1950
+    },
+    {
+     "pid": "00267",
+     "name": "Schumacher*, Henry",
+     "first": 1925,
+     "last": 1926
+    },
+    {
+     "pid": "00284",
+     "name": "Stevenson, George",
+     "first": 1926,
+     "last": 1959
+    },
+    {
+     "pid": "00297",
+     "name": "Tiebout, Harry",
+     "first": 1924,
+     "last": 1925
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00082",
+     "name": "Ebaugh, Franklin"
+    },
+    {
+     "pid": "00240",
+     "name": "Rennie, Thomas"
+    },
+    {
+     "pid": "00284",
+     "name": "Stevenson, George"
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": 40.74887,
+   "lon": -73.9924,
+   "where": "site"
+  },
+  {
+   "name": "National Institute of Mental Health",
+   "place": "Bethesda, Maryland",
+   "posts": 6,
+   "people": [
+    {
+     "pid": "00054",
+     "name": "Cohen, Robert",
+     "first": 1952,
+     "last": 1953
+    },
+    {
+     "pid": "00175",
+     "name": "Levine, Maurice",
+     "first": 1953,
+     "last": 1957
+    },
+    {
+     "pid": "00183",
+     "name": "Lidz, Theodore",
+     "first": 1952,
+     "last": 1963
+    },
+    {
+     "pid": "00298",
+     "name": "Tooth, Geoffrey",
+     "first": 1969,
+     "last": 1970
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00054",
+     "name": "Cohen, Robert"
+    }
+   ],
+   "unplaced_posts": 1,
+   "lat": 38.98067,
+   "lon": -77.10026,
+   "where": "city"
+  },
+  {
+   "name": "Philadelphia Child Guidance Clinic",
+   "place": "Philadelphia, Pennsylvania",
+   "posts": 5,
+   "people": [
+    {
+     "pid": "00003",
+     "name": "Allen, Frederick",
+     "first": 1925,
+     "last": 1957
+    },
+    {
+     "pid": "00267",
+     "name": "Schumacher*, Henry",
+     "first": 1926,
+     "last": 1927
+    },
+    {
+     "pid": "00333",
+     "name": "Waterman*, John",
+     "first": 1939,
+     "last": 1940
+    },
+    {
+     "pid": "00313",
+     "name": "Welsch, Exie",
+     "first": 1935,
+     "last": 1937
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00003",
+     "name": "Allen, Frederick"
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": 39.94259,
+   "lon": -75.17147,
+   "where": "site"
+  },
+  {
+   "name": "Bellevue Hospital",
+   "place": "New York City, New York",
+   "posts": 3,
+   "people": [
+    {
+     "pid": "00021",
+     "name": "Bender, Lauretta",
+     "first": 1934,
+     "last": 1956
+    },
+    {
+     "pid": "00294",
+     "name": "Thompson, Charles",
+     "first": 1939,
+     "last": 1957
+    },
+    {
+     "pid": "00314",
+     "name": "Wertheimer (Wertham), Frederick",
+     "first": 1936,
+     "last": 1939
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00021",
+     "name": "Bender, Lauretta"
+    },
+    {
+     "pid": "00294",
+     "name": "Thompson, Charles"
+    },
+    {
+     "pid": "00314",
+     "name": "Wertheimer (Wertham), Frederick"
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": 40.74066,
+   "lon": -73.97438,
+   "where": "site"
+  },
+  {
+   "name": "Cleveland Child Guidance Clinic",
+   "place": "Cleveland, Ohio",
+   "posts": 3,
+   "people": [
+    {
+     "pid": "00170",
+     "name": "LaVallee*, Joseph",
+     "first": 1937,
+     "last": 1938
+    },
+    {
+     "pid": "00179",
+     "name": "Lewis*, Edmund",
+     "first": 1925,
+     "last": 1926
+    },
+    {
+     "pid": "00274",
+     "name": "Siewers, Albert",
+     "first": 1923,
+     "last": 1924
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 41.50218,
+   "lon": -81.67151,
+   "where": "site"
+  },
+  {
+   "name": "Institute for Child Guidance",
+   "place": "New York City, New York",
+   "posts": 3,
+   "people": [
+    {
+     "pid": "00044",
+     "name": "Burdick, Dorothy",
+     "first": 1931,
+     "last": 1932
+    },
+    {
+     "pid": "00157",
+     "name": "King*, S.",
+     "first": 1927,
+     "last": 1933
+    },
+    {
+     "pid": "00297",
+     "name": "Tiebout, Harry",
+     "first": 1927,
+     "last": 1932
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 40.76095,
+   "lon": -73.96845,
+   "where": "site"
+  },
+  {
+   "name": "Maryland State Board of Mental Hygiene",
+   "place": "Baltimore, Maryland",
+   "posts": 3,
+   "people": [
+    {
+     "pid": "00024",
+     "name": "Berkley, Henry",
+     "first": 1915,
+     "last": 1930
+    },
+    {
+     "pid": "00105",
+     "name": "Gardner, Robert",
+     "first": 1949,
+     "last": 1950
+    },
+    {
+     "pid": "00234",
+     "name": "Preston, George",
+     "first": 1928,
+     "last": 1949
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 39.29351,
+   "lon": -76.61561,
+   "where": "site"
+  },
+  {
+   "name": "New York Infirmary for Women and Children",
+   "place": "New York City, New York",
+   "posts": 3,
+   "people": [
+    {
+     "pid": "00021",
+     "name": "Bender, Lauretta",
+     "first": 1954,
+     "last": 1960
+    },
+    {
+     "pid": "00142",
+     "name": "Ivimey, Rhoda",
+     "first": 1929,
+     "last": 1932
+    },
+    {
+     "pid": "00230",
+     "name": "Pearce, Louise",
+     "first": 1921,
+     "last": 1921
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00021",
+     "name": "Bender, Lauretta"
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": 40.73257,
+   "lon": -73.98357,
+   "where": "site"
+  },
+  {
+   "name": "New York State Department of Mental Hygiene",
+   "place": "New York City, New York",
+   "posts": 4,
+   "people": [
+    {
+     "pid": "00021",
+     "name": "Bender, Lauretta",
+     "first": 1956,
+     "last": 1960
+    },
+    {
+     "pid": "00027",
+     "name": "Bigalow, Rena",
+     "first": 1931,
+     "last": 1949
+    },
+    {
+     "pid": "00303",
+     "name": "Uhler, Claude",
+     "first": 1930,
+     "last": 1931
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 40.71537,
+   "lon": -74.00172,
+   "where": "site"
+  },
+  {
+   "name": "University of Maryland, Mental Hygiene Clinic",
+   "place": "Baltimore, Maryland",
+   "posts": 4,
+   "people": [
+    {
+     "pid": "00047",
+     "name": "Cameron, Eugenia",
+     "first": 1938,
+     "last": 1939
+    },
+    {
+     "pid": "00261",
+     "name": "Salmond*, Paul",
+     "first": 1928,
+     "last": 1929
+    },
+    {
+     "pid": "00266",
+     "name": "Schultz, Kathryn",
+     "first": 1942,
+     "last": 1950
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 39.28827,
+   "lon": -76.62439,
+   "where": "site"
+  },
+  {
+   "name": "Yale University",
+   "place": "New Haven, Connecticut",
+   "posts": 3,
+   "people": [
+    {
+     "pid": "00224",
+     "name": "Pappenheim, Else",
+     "first": 1948,
+     "last": 1952
+    },
+    {
+     "pid": "00235",
+     "name": "Putnam, Marian",
+     "first": 1930,
+     "last": 1938
+    },
+    {
+     "pid": "00296",
+     "name": "Thorne, Lewis",
+     "first": 1950,
+     "last": 1950
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 41.3085,
+   "lon": -72.9285,
+   "where": "site"
+  },
+  {
+   "name": "Board of Education, Bureau of Child Guidance",
+   "place": "New York City, New York",
+   "posts": 2,
+   "people": [
+    {
+     "pid": "00051",
+     "name": "Challman, S.",
+     "first": 1938,
+     "last": 1940
+    },
+    {
+     "pid": "00157",
+     "name": "King*, S.",
+     "first": 1924,
+     "last": 1927
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 40.71427,
+   "lon": -74.00597,
+   "where": "city"
+  },
+  {
+   "name": "Children's Hospital, Denver",
+   "place": "Denver, Colorado",
+   "posts": 2,
+   "people": [
+    {
+     "pid": "00028",
+     "name": "Billings, Edward",
+     "first": 1935,
+     "last": 1950
+    },
+    {
+     "pid": "00082",
+     "name": "Ebaugh, Franklin",
+     "first": 1950,
+     "last": 1951
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 39.73915,
+   "lon": -104.9847,
+   "where": "city"
+  },
+  {
+   "name": "Children's Hospital, Washington, D.C.",
+   "place": "Washington, D.C.",
+   "posts": 2,
+   "people": [
+    {
+     "pid": "00055",
+     "name": "Cohen, Roger",
+     "first": 1937,
+     "last": 1941
+    },
+    {
+     "pid": "00073",
+     "name": "Donley-Dowd, Dorothy",
+     "first": 1950,
+     "last": 1962
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 38.91871,
+   "lon": -77.02937,
+   "where": "site"
+  },
+  {
+   "name": "Dallas Child Guidance Clinic",
+   "place": "Dallas, Texas",
+   "posts": 3,
+   "people": [
+    {
+     "pid": "00303",
+     "name": "Uhler, Claude",
+     "first": 1923,
+     "last": 1929
+    },
+    {
+     "pid": "00316",
+     "name": "White, Paul",
+     "first": 1935,
+     "last": 1938
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00316",
+     "name": "White, Paul"
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": 32.78306,
+   "lon": -96.80667,
+   "where": "city"
+  },
+  {
+   "name": "District of Columbia Commission on Mental Health",
+   "place": "Washington, D.C.",
+   "posts": 2,
+   "people": [
+    {
+     "pid": "00055",
+     "name": "Cohen, Roger",
+     "first": 1938,
+     "last": 1941
+    },
+    {
+     "pid": "00080",
+     "name": "Dunn, Miriam",
+     "first": 1942,
+     "last": 1943
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 38.89511,
+   "lon": -77.03637,
+   "where": "city"
+  },
+  {
+   "name": "Hospital for Sick Children",
+   "place": "Toronto, Ontario, Canada",
+   "posts": 2,
+   "people": [
+    {
+     "pid": "00016",
+     "name": "Barraclough*, William",
+     "first": 1929,
+     "last": 1941
+    },
+    {
+     "pid": "00089",
+     "name": "Farrar, Clarence",
+     "first": 1936,
+     "last": 1950
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 43.70643,
+   "lon": -79.39864,
+   "where": "city"
+  },
+  {
+   "name": "James Jackson Putnam Children's Center",
+   "place": "Boston, Massachusetts",
+   "posts": 3,
+   "people": [
+    {
+     "pid": "00229",
+     "name": "Pavenstedt, Eleanor",
+     "first": 1943,
+     "last": 1953
+    },
+    {
+     "pid": "00235",
+     "name": "Putnam, Marian",
+     "first": 1943,
+     "last": 1955
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00235",
+     "name": "Putnam, Marian"
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": 42.35843,
+   "lon": -71.05977,
+   "where": "city"
+  },
+  {
+   "name": "Judge Baker Foundation",
+   "place": "Boston, Massachusetts",
+   "posts": 3,
+   "people": [
+    {
+     "pid": "00006",
+     "name": "Anthonisen (Rioch), Margaret",
+     "first": 1931,
+     "last": 1934
+    },
+    {
+     "pid": "00189",
+     "name": "Luton, Frank",
+     "first": 1931,
+     "last": 1933
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 42.35843,
+   "lon": -71.05977,
+   "where": "city"
+  },
+  {
+   "name": "Judge Baker Guidance Center",
+   "place": "Boston, Massachusetts",
+   "posts": 2,
+   "people": [
+    {
+     "pid": "00020",
+     "name": "Beckmann, Joseph",
+     "first": 1935,
+     "last": 1937
+    },
+    {
+     "pid": "00235",
+     "name": "Putnam, Marian",
+     "first": 1940,
+     "last": 1941
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 42.35843,
+   "lon": -71.05977,
+   "where": "city"
+  },
+  {
+   "name": "Maryland State Department of Health",
+   "place": "Maryland",
+   "posts": 3,
+   "people": [
+    {
+     "pid": "00146",
+     "name": "Jones*, Kenneth",
+     "first": 1947,
+     "last": 1949
+    },
+    {
+     "pid": "00173",
+     "name": "Lemkau, Paul",
+     "first": 1937,
+     "last": 1954
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00146",
+     "name": "Jones*, Kenneth"
+    },
+    {
+     "pid": "00173",
+     "name": "Lemkau, Paul"
+    }
+   ],
+   "unplaced_posts": 1,
+   "lat": 39.29038,
+   "lon": -76.61219,
+   "where": "city"
+  },
+  {
+   "name": "Mount Sinai Hospital, New York City",
+   "place": "New York City, New York",
+   "posts": 3,
+   "people": [
+    {
+     "pid": "00037",
+     "name": "Bross, Rachel",
+     "first": 1946,
+     "last": 1960
+    },
+    {
+     "pid": "00254",
+     "name": "Rothschild, Lippman",
+     "first": 1924,
+     "last": 1930
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 40.79007,
+   "lon": -73.95325,
+   "where": "site"
+  },
+  {
+   "name": "New Hampshire Mental Hygiene and Child Guidance Clinic, Hanover",
+   "place": "Hanover, New Hampshire",
+   "posts": 3,
+   "people": [
+    {
+     "pid": "00006",
+     "name": "Anthonisen (Rioch), Margaret",
+     "first": 1950,
+     "last": 1970
+    },
+    {
+     "pid": "00232",
+     "name": "Philbrook, Anna",
+     "first": 1938,
+     "last": 1964
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00232",
+     "name": "Philbrook, Anna"
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": 43.70229,
+   "lon": -72.28954,
+   "where": "city"
+  },
+  {
+   "name": "New Jersey State Hospital",
+   "place": "Trenton, New Jersey",
+   "posts": 2,
+   "people": [
+    {
+     "pid": "00061",
+     "name": "Cotton Jr., Henry",
+     "first": 1937,
+     "last": 1941
+    },
+    {
+     "pid": "00292",
+     "name": "Tenney*, Luman",
+     "first": 1946,
+     "last": 1960
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00061",
+     "name": "Cotton Jr., Henry"
+    },
+    {
+     "pid": "00292",
+     "name": "Tenney*, Luman"
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": 40.24399,
+   "lon": -74.80614,
+   "where": "site"
+  },
+  {
+   "name": "Rochester Guidance Center",
+   "place": "Rochester, New York",
+   "posts": 2,
+   "people": [
+    {
+     "pid": "00242",
+     "name": "Reynolds, Chester",
+     "first": 1939,
+     "last": 1954
+    },
+    {
+     "pid": "00313",
+     "name": "Welsch, Exie",
+     "first": 1941,
+     "last": 1945
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00242",
+     "name": "Reynolds, Chester"
+    },
+    {
+     "pid": "00313",
+     "name": "Welsch, Exie"
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": 43.15478,
+   "lon": -77.61556,
+   "where": "city"
+  },
+  {
+   "name": "United States Public Health Service",
+   "place": "Washington, D.C.",
+   "posts": 3,
+   "people": [
+    {
+     "pid": "00267",
+     "name": "Schumacher*, Henry",
+     "first": 1956,
+     "last": 1957
+    },
+    {
+     "pid": "00327",
+     "name": "Wortis, S.",
+     "first": 1938,
+     "last": 1951
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00267",
+     "name": "Schumacher*, Henry"
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": 38.89278,
+   "lon": -77.04417,
+   "where": "site"
+  },
+  {
+   "name": "University of Texas, Hogg Foundation for Mental Health",
+   "place": "Austin, Texas",
+   "posts": 2,
+   "people": [
+    {
+     "pid": "00242",
+     "name": "Reynolds, Chester",
+     "first": 1954,
+     "last": 1963
+    },
+    {
+     "pid": "00316",
+     "name": "White, Paul",
+     "first": 1940,
+     "last": 1948
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 30.26715,
+   "lon": -97.74306,
+   "where": "city"
+  },
+  {
+   "name": "University of Wisconsin",
+   "place": "Madison, Wisconsin",
+   "posts": 2,
+   "people": [
+    {
+     "pid": "00029",
+     "name": "Blanton, Smiley",
+     "first": 1917,
+     "last": 1924
+    },
+    {
+     "pid": "00047",
+     "name": "Cameron, Eugenia",
+     "first": 1950,
+     "last": 1953
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00047",
+     "name": "Cameron, Eugenia"
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": 43.07534,
+   "lon": -89.40408,
+   "where": "site"
+  },
+  {
+   "name": "Vassar College",
+   "place": "Poughkeepsie, New York",
+   "posts": 2,
+   "people": [
+    {
+     "pid": "00029",
+     "name": "Blanton, Smiley",
+     "first": 1927,
+     "last": 1931
+    },
+    {
+     "pid": "00135",
+     "name": "Hough, Heloise",
+     "first": 1941,
+     "last": 1943
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 41.68774,
+   "lon": -73.89315,
+   "where": "site"
+  },
+  {
+   "name": "Veterans Administration Mental Hygiene Clinic",
+   "place": "Baltimore, Maryland",
+   "posts": 2,
+   "people": [
+    {
+     "pid": "00158",
+     "name": "Klein, Elmer",
+     "first": 1930,
+     "last": 1933
+    },
+    {
+     "pid": "00315",
+     "name": "Wheeler, Morris",
+     "first": 1946,
+     "last": 1950
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00158",
+     "name": "Klein, Elmer"
+    },
+    {
+     "pid": "00315",
+     "name": "Wheeler, Morris"
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": 39.29038,
+   "lon": -76.61219,
+   "where": "city"
+  },
+  {
+   "name": "Washington Institute of Mental Hygiene",
+   "place": "Washington, D.C.",
+   "posts": 2,
+   "people": [
+    {
+     "pid": "00086",
+     "name": "Ewerhardt, Paul",
+     "first": 1930,
+     "last": 1938
+    },
+    {
+     "pid": "00158",
+     "name": "Klein, Elmer",
+     "first": 1936,
+     "last": 1950
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00086",
+     "name": "Ewerhardt, Paul"
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": 38.89511,
+   "lon": -77.03637,
+   "where": "city"
+  },
+  {
+   "name": "World Health Organization",
+   "place": "Geneva, Switzerland",
+   "posts": 2,
+   "people": [
+    {
+     "pid": "00246",
+     "name": "Rodger, Thomas",
+     "first": 1948,
+     "last": 1963
+    },
+    {
+     "pid": "00297",
+     "name": "Tiebout, Harry",
+     "first": 1955,
+     "last": 1963
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 46.22667,
+   "lon": 6.14056,
+   "where": "site"
+  },
+  {
+   "name": "Alameda County Juvenile Court",
+   "place": "Oakland, California",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00120",
+     "name": "Harms, Herbert",
+     "first": 1957,
+     "last": 1963
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 37.80437,
+   "lon": -122.2708,
+   "where": "city"
+  },
+  {
+   "name": "Alfred Willson Children Center",
+   "place": "Columbus, Ohio",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00073",
+     "name": "Donley-Dowd, Dorothy",
+     "first": 1940,
+     "last": 1944
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 39.96118,
+   "lon": -82.99879,
+   "where": "city"
+  },
+  {
+   "name": "Asheville Mental Health Center",
+   "place": "Asheville, North Carolina",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00292",
+     "name": "Tenney*, Luman",
+     "first": 1960,
+     "last": 1963
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00292",
+     "name": "Tenney*, Luman"
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": 35.60095,
+   "lon": -82.55402,
+   "where": "city"
+  },
+  {
+   "name": "Atlanta Child Guidance Clinic",
+   "place": "Atlanta, Georgia",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00234",
+     "name": "Preston, George",
+     "first": 1955,
+     "last": 1963
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 33.749,
+   "lon": -84.38798,
+   "where": "city"
+  },
+  {
+   "name": "Babies Hospital, Presbyterian Medical Center",
+   "place": "New York City, New York",
+   "posts": 3,
+   "people": [
+    {
+     "pid": "00167",
+     "name": "Langford, William",
+     "first": 1935,
+     "last": 1963
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00167",
+     "name": "Langford, William"
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": 40.8407,
+   "lon": -73.9406,
+   "where": "site"
+  },
+  {
+   "name": "Baylor University",
+   "place": "Dallas, Texas",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00261",
+     "name": "Salmond*, Paul",
+     "first": 1942,
+     "last": 1944
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 32.78306,
+   "lon": -96.80667,
+   "where": "city"
+  },
+  {
+   "name": "Birth Control Clinic",
+   "place": "Baltimore, Maryland",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00010",
+     "name": "Baker, Grace",
+     "first": 1938,
+     "last": 1939
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 39.29038,
+   "lon": -76.61219,
+   "where": "city"
+  },
+  {
+   "name": "Board of Education, New York City",
+   "place": "New York City, New York",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00020",
+     "name": "Beckmann, Joseph",
+     "first": 1937,
+     "last": 1948
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00020",
+     "name": "Beckmann, Joseph"
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": 40.75989,
+   "lon": -73.96689,
+   "where": "site"
+  },
+  {
+   "name": "Boston City Hospital",
+   "place": "Boston, Massachusetts",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00229",
+     "name": "Pavenstedt, Eleanor",
+     "first": 1953,
+     "last": 1963
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 42.33512,
+   "lon": -71.07313,
+   "where": "site"
+  },
+  {
+   "name": "Bristol Child and Family Guidance Service",
+   "place": "Bristol, England",
+   "posts": 2,
+   "people": [
+    {
+     "pid": "00013",
+     "name": "Barbour, Robert",
+     "first": 1936,
+     "last": 1969
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00013",
+     "name": "Barbour, Robert"
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": 51.45523,
+   "lon": -2.59665,
+   "where": "city"
+  },
+  {
+   "name": "Bristol Royal Hospital for Sick Children",
+   "place": "Bristol, England",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00013",
+     "name": "Barbour, Robert",
+     "first": 1944,
+     "last": 1969
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 51.45523,
+   "lon": -2.59665,
+   "where": "city"
+  },
+  {
+   "name": "Brooklyn Bureau of Charities",
+   "place": "Brooklyn, New York",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00123",
+     "name": "Hart, Henry",
+     "first": 1930,
+     "last": 1931
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 40.6501,
+   "lon": -73.94958,
+   "where": "city"
+  },
+  {
+   "name": "Brown County Child Guidance Clinic",
+   "place": "Green Bay, Wisconsin",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00148",
+     "name": "Kane, Elizabeth",
+     "first": 1947,
+     "last": 1955
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 44.51916,
+   "lon": -88.01983,
+   "where": "city"
+  },
+  {
+   "name": "Buffalo Guidance Center",
+   "place": "Buffalo, New York",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00253",
+     "name": "Ross, Mabel",
+     "first": 1941,
+     "last": 1947
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00253",
+     "name": "Ross, Mabel"
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": 42.88645,
+   "lon": -78.87837,
+   "where": "city"
+  },
+  {
+   "name": "Buffalo Guidance Clinic",
+   "place": "Buffalo, New York",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00098",
+     "name": "Frankl, Georg",
+     "first": 1944,
+     "last": 1946
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 42.88645,
+   "lon": -78.87837,
+   "where": "city"
+  },
+  {
+   "name": "Bureau of Mental Hygiene, Houston",
+   "place": "Houston, Texas",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00333",
+     "name": "Waterman*, John",
+     "first": 1944,
+     "last": 1948
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00333",
+     "name": "Waterman*, John"
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": 29.76328,
+   "lon": -95.36327,
+   "where": "city"
+  },
+  {
+   "name": "Canadian National Committee for Mental Hygiene",
+   "place": "Toronto, Ontario, Canada",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00046",
+     "name": "Cameron, Donald",
+     "first": 1943,
+     "last": 1946
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 43.70643,
+   "lon": -79.39864,
+   "where": "city"
+  },
+  {
+   "name": "Caroline Zachry Institute Consultation Center",
+   "place": "New York City, New York",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00020",
+     "name": "Beckmann, Joseph",
+     "first": 1946,
+     "last": 1948
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 40.71427,
+   "lon": -74.00597,
+   "where": "city"
+  },
+  {
+   "name": "Casa Nacional del Nino",
+   "place": "Santiago, Chile",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00007",
+     "name": "Arcaya, Amparo",
+     "first": 1941,
+     "last": 1943
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": -33.45694,
+   "lon": -70.64827,
+   "where": "city"
+  },
+  {
+   "name": "Catedra Oficial de Pediatria, Universidad de Chile",
+   "place": "Santiago, Chile",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00007",
+     "name": "Arcaya, Amparo",
+     "first": 1943,
+     "last": 1944
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": -33.45694,
+   "lon": -70.64827,
+   "where": "city"
+  },
+  {
+   "name": "Catholic Child Guidance Clinic",
+   "place": "Los Angeles, California",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00091",
+     "name": "Firor*, Marion",
+     "first": 1959,
+     "last": 1961
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 34.05223,
+   "lon": -118.24368,
+   "where": "city"
+  },
+  {
+   "name": "Catholic University of America",
+   "place": "Washington, D.C.",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00073",
+     "name": "Donley-Dowd, Dorothy",
+     "first": 1947,
+     "last": 1950
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 38.93361,
+   "lon": -76.99861,
+   "where": "site"
+  },
+  {
+   "name": "Central Clinic, Community Chest (United Way)",
+   "place": "Cincinnati, Ohio",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00175",
+     "name": "Levine, Maurice",
+     "first": 1947,
+     "last": 1963
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00175",
+     "name": "Levine, Maurice"
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": 39.12711,
+   "lon": -84.51439,
+   "where": "city"
+  },
+  {
+   "name": "Central South Dakota Mental Health Center",
+   "place": "Huron, South Dakota",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00169",
+     "name": "Larson, John",
+     "first": 1961,
+     "last": 1963
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00169",
+     "name": "Larson, John"
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": 44.36332,
+   "lon": -98.21426,
+   "where": "city"
+  },
+  {
+   "name": "Champaign-Urbana Guidance Clinic",
+   "place": "Champaign-Urbana, Illinois",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00144",
+     "name": "Jenkins, Richard",
+     "first": 1945,
+     "last": 1946
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 40.11642,
+   "lon": -88.24338,
+   "where": "city"
+  },
+  {
+   "name": "Child Guidance Clinic of Cincinnati",
+   "place": "Cincinnati, Ohio",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00073",
+     "name": "Donley-Dowd, Dorothy",
+     "first": 1935,
+     "last": 1936
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 39.12711,
+   "lon": -84.51439,
+   "where": "city"
+  },
+  {
+   "name": "Child Guidance Clinic, Atchison",
+   "place": "Atchison, Kansas",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00121",
+     "name": "Harrington*, G.",
+     "first": 1933,
+     "last": 1950
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 39.56305,
+   "lon": -95.12164,
+   "where": "city"
+  },
+  {
+   "name": "Child Guidance Clinic, Manchester",
+   "place": "Manchester, New Hampshire",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00321",
+     "name": "Willie, James",
+     "first": 1933,
+     "last": 1936
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 42.99564,
+   "lon": -71.45479,
+   "where": "city"
+  },
+  {
+   "name": "Child Guidance Clinic, Minneapolis",
+   "place": "Minneapolis, Minnesota",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00029",
+     "name": "Blanton, Smiley",
+     "first": 1924,
+     "last": 1927
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00029",
+     "name": "Blanton, Smiley"
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": 44.97997,
+   "lon": -93.26384,
+   "where": "city"
+  },
+  {
+   "name": "Child Guidance Clinic, Psychopathic Hospital, State University of Iowa",
+   "place": "Iowa City, Iowa",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00169",
+     "name": "Larson, John",
+     "first": 1930,
+     "last": 1931
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 41.66113,
+   "lon": -91.53017,
+   "where": "city"
+  },
+  {
+   "name": "Child Guidance Clinic, Winston-Salem",
+   "place": "Winston-Salem, North Carolina",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00275",
+     "name": "Smith, Beverley",
+     "first": 1937,
+     "last": 1938
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 36.09986,
+   "lon": -80.24422,
+   "where": "city"
+  },
+  {
+   "name": "Child Guidance Training Centre, London",
+   "place": "London, England",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00067",
+     "name": "Davidson, Susannah",
+     "first": 1960,
+     "last": 1960
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 51.50853,
+   "lon": -0.12574,
+   "where": "city"
+  },
+  {
+   "name": "Child Research Council",
+   "place": "Denver, Colorado",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00028",
+     "name": "Billings, Edward",
+     "first": 1934,
+     "last": 1950
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 39.73915,
+   "lon": -104.9847,
+   "where": "city"
+  },
+  {
+   "name": "Child Study Association of America, Consultation Service",
+   "place": "New York City, New York",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00035",
+     "name": "Brickner, Ruth",
+     "first": 1936,
+     "last": 1940
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00035",
+     "name": "Brickner, Ruth"
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": 40.71427,
+   "lon": -74.00597,
+   "where": "city"
+  },
+  {
+   "name": "Children's Aid Association",
+   "place": "Boston, Massachusetts",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00320",
+     "name": "Williams, Vernon",
+     "first": 1940,
+     "last": 1950
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 42.35843,
+   "lon": -71.05977,
+   "where": "city"
+  },
+  {
+   "name": "Children's Aid Society, Buffalo",
+   "place": "Buffalo, New York",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00019",
+     "name": "Beck, Gilbert",
+     "first": 1941,
+     "last": 1942
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 42.88645,
+   "lon": -78.87837,
+   "where": "city"
+  },
+  {
+   "name": "Children's Aid Society, Winnipeg",
+   "place": "Winnipeg, Manitoba, Canada",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00198",
+     "name": "Mathers*, Alvin",
+     "first": 1924,
+     "last": 1941
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 49.8844,
+   "lon": -97.14704,
+   "where": "city"
+  },
+  {
+   "name": "Children's Bureau, Department of Health, Education, and Welfare",
+   "place": "Washington, D.C.",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00326",
+     "name": "Wortis, Joseph",
+     "first": 1958,
+     "last": 1963
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 38.89511,
+   "lon": -77.03637,
+   "where": "city"
+  },
+  {
+   "name": "Children's Hospital of the East Bay",
+   "place": "Oakland, California",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00120",
+     "name": "Harms, Herbert",
+     "first": 1942,
+     "last": 1963
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00120",
+     "name": "Harms, Herbert"
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": 37.80437,
+   "lon": -122.2708,
+   "where": "city"
+  },
+  {
+   "name": "Children's Hospital, Columbus",
+   "place": "Columbus, Ohio",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00073",
+     "name": "Donley-Dowd, Dorothy",
+     "first": 1939,
+     "last": 1944
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 39.96118,
+   "lon": -82.99879,
+   "where": "city"
+  },
+  {
+   "name": "Children's Hospital, Halifax",
+   "place": "Halifax, Nova Scotia, Canada",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00147",
+     "name": "Jones, Robert",
+     "first": 1941,
+     "last": 1950
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 44.64269,
+   "lon": -63.57688,
+   "where": "city"
+  },
+  {
+   "name": "Children's Hospital, San Francisco",
+   "place": "San Francisco, California",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00238",
+     "name": "Raynolds (Ott), Evelyn",
+     "first": 1933,
+     "last": 1936
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 37.77493,
+   "lon": -122.41942,
+   "where": "city"
+  },
+  {
+   "name": "Children's Memorial Clinic",
+   "place": "Richmond, Virginia",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00234",
+     "name": "Preston, George",
+     "first": 1924,
+     "last": 1928
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 37.55376,
+   "lon": -77.46026,
+   "where": "city"
+  },
+  {
+   "name": "Children's Protective Society",
+   "place": "San Francisco, California",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00192",
+     "name": "Macfarlane, Donald",
+     "first": 1934,
+     "last": 1938
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 37.77493,
+   "lon": -122.41942,
+   "where": "city"
+  },
+  {
+   "name": "Children's Psychiatric Clinic, Richmond",
+   "place": "Richmond, Virginia",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00322",
+     "name": "Wilson*, David",
+     "first": 1932,
+     "last": 1932
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00322",
+     "name": "Wilson*, David"
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": 37.55376,
+   "lon": -77.46026,
+   "where": "city"
+  },
+  {
+   "name": "Children's Rehabilitation School, Baltimore",
+   "place": "Baltimore, Maryland",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00134",
+     "name": "Hohman, Leslie",
+     "first": 1941,
+     "last": 1941
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 39.29038,
+   "lon": -76.61219,
+   "where": "city"
+  },
+  {
+   "name": "Children’s Hospital",
+   "place": "Boston, Massachusetts",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00160",
+     "name": "Kozol, Harry",
+     "first": 1944,
+     "last": 1947
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 42.35843,
+   "lon": -71.05977,
+   "where": "city"
+  },
+  {
+   "name": "Christ Child Convalescent Home",
+   "place": "Rockville, Maryland",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00073",
+     "name": "Donley-Dowd, Dorothy",
+     "first": 1956,
+     "last": 1960
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 39.084,
+   "lon": -77.15276,
+   "where": "city"
+  },
+  {
+   "name": "Church Mission of Help",
+   "place": "New York City, New York",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00188",
+     "name": "Luehrs, Leslie",
+     "first": 1932,
+     "last": 1950
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 40.71427,
+   "lon": -74.00597,
+   "where": "city"
+  },
+  {
+   "name": "Cincinnati Children's Hospital",
+   "place": "Cincinnati, Ohio",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00175",
+     "name": "Levine, Maurice",
+     "first": 1947,
+     "last": 1963
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00175",
+     "name": "Levine, Maurice"
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": 39.12711,
+   "lon": -84.51439,
+   "where": "city"
+  },
+  {
+   "name": "Cleveland Guidance Center",
+   "place": "Cleveland, Ohio",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00267",
+     "name": "Schumacher*, Henry",
+     "first": 1926,
+     "last": 1947
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00267",
+     "name": "Schumacher*, Henry"
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": 41.4995,
+   "lon": -81.69541,
+   "where": "city"
+  },
+  {
+   "name": "Clinton Valley Child Guidance Clinic",
+   "place": "Pontiac, Michigan",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00303",
+     "name": "Uhler, Claude",
+     "first": 1947,
+     "last": 1949
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00303",
+     "name": "Uhler, Claude"
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": 42.63892,
+   "lon": -83.29105,
+   "where": "city"
+  },
+  {
+   "name": "Colorado Psychopathic Hospital, University of Colorado",
+   "place": "Denver, Colorado",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00253",
+     "name": "Ross, Mabel",
+     "first": 1939,
+     "last": 1941
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00253",
+     "name": "Ross, Mabel"
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": 39.72905,
+   "lon": -104.9379,
+   "where": "site"
+  },
+  {
+   "name": "Colorado Springs Child Guidance Clinic",
+   "place": "Colorado Springs, Colorado",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00120",
+     "name": "Harms, Herbert",
+     "first": 1939,
+     "last": 1942
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00120",
+     "name": "Harms, Herbert"
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": 38.83388,
+   "lon": -104.82136,
+   "where": "city"
+  },
+  {
+   "name": "Commissioner of Health, Baltimore City",
+   "place": "Baltimore, Maryland",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00173",
+     "name": "Lemkau, Paul",
+     "first": 1937,
+     "last": 1950
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 39.29038,
+   "lon": -76.61219,
+   "where": "city"
+  },
+  {
+   "name": "Commonwealth Fund Child Guidance Clinic",
+   "place": "New York City, New York",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00301",
+     "name": "Truitt, Ralph",
+     "first": 1920,
+     "last": 1927
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00301",
+     "name": "Truitt, Ralph"
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": 40.71427,
+   "lon": -74.00597,
+   "where": "city"
+  },
+  {
+   "name": "Community Health Center, Philadelphia",
+   "place": "Philadelphia, Pennsylvania",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00174",
+     "name": "Levin, Max",
+     "first": 1927,
+     "last": 1931
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00174",
+     "name": "Levin, Max"
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": 39.95238,
+   "lon": -75.16362,
+   "where": "city"
+  },
+  {
+   "name": "Community Mental Health Board, New York City",
+   "place": "New York City, New York",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00173",
+     "name": "Lemkau, Paul",
+     "first": 1955,
+     "last": 1957
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00173",
+     "name": "Lemkau, Paul"
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": 40.71427,
+   "lon": -74.00597,
+   "where": "city"
+  },
+  {
+   "name": "Community Service Society of New York",
+   "place": "New York City, New York",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00188",
+     "name": "Luehrs, Leslie",
+     "first": 1934,
+     "last": 1950
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 40.71427,
+   "lon": -74.00597,
+   "where": "city"
+  },
+  {
+   "name": "Cornell University Medical College",
+   "place": "New York City, New York",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00177",
+     "name": "Lewin, Bertram",
+     "first": 1922,
+     "last": 1925
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 40.7401,
+   "lon": -73.9763,
+   "where": "site"
+  },
+  {
+   "name": "Council on Mental Health, American Medical Association",
+   "place": "Chicago, Illinois",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00017",
+     "name": "Bartemeier*, Leo",
+     "first": 1952,
+     "last": 1961
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 41.85003,
+   "lon": -87.65005,
+   "where": "city"
+  },
+  {
+   "name": "Creedmoor State Hospital",
+   "place": "Queens Village, New York",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00021",
+     "name": "Bender, Lauretta",
+     "first": 1960,
+     "last": 1963
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00021",
+     "name": "Bender, Lauretta"
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": 40.72677,
+   "lon": -73.74152,
+   "where": "city"
+  },
+  {
+   "name": "Dalhousie University Medical School, Out-Patient Psychiatric Clinic",
+   "place": "Halifax, Nova Scotia, Canada",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00147",
+     "name": "Jones, Robert",
+     "first": 1941,
+     "last": 1950
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00147",
+     "name": "Jones, Robert"
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": 44.64269,
+   "lon": -63.57688,
+   "where": "city"
+  },
+  {
+   "name": "Dane County Child Guidance Center",
+   "place": "Madison, Wisconsin",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00047",
+     "name": "Cameron, Eugenia",
+     "first": 1944,
+     "last": 1949
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00047",
+     "name": "Cameron, Eugenia"
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": 43.07305,
+   "lon": -89.40123,
+   "where": "city"
+  },
+  {
+   "name": "Dane County Child Guidance Center and Community Mental Health Center",
+   "place": "Madison, Wisconsin",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00047",
+     "name": "Cameron, Eugenia",
+     "first": 1944,
+     "last": 1949
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00047",
+     "name": "Cameron, Eugenia"
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": 43.07305,
+   "lon": -89.40123,
+   "where": "city"
+  },
+  {
+   "name": "Delaware State Hospital",
+   "place": "Farnhurst, Delaware",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00303",
+     "name": "Uhler, Claude",
+     "first": 1931,
+     "last": 1940
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00303",
+     "name": "Uhler, Claude"
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": 39.69306,
+   "lon": -75.5775,
+   "where": "city"
+  },
+  {
+   "name": "District of Columbia Society for Crippled Children",
+   "place": "Washington, D.C.",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00073",
+     "name": "Donley-Dowd, Dorothy",
+     "first": 1951,
+     "last": 1962
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 38.89511,
+   "lon": -77.03637,
+   "where": "city"
+  },
+  {
+   "name": "Duke University Hospital",
+   "place": "Durham, North Carolina",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00287",
+     "name": "Suitt, Robert",
+     "first": 1944,
+     "last": 1946
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 36.00292,
+   "lon": -78.93695,
+   "where": "site"
+  },
+  {
+   "name": "Duke University, Durham Mental Hygiene Clinic",
+   "place": "Durham, North Carolina",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00287",
+     "name": "Suitt, Robert",
+     "first": 1944,
+     "last": 1948
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00287",
+     "name": "Suitt, Robert"
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": 35.99403,
+   "lon": -78.89862,
+   "where": "city"
+  },
+  {
+   "name": "Eastern Health District of Baltimore",
+   "place": "Baltimore, Maryland",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00173",
+     "name": "Lemkau, Paul",
+     "first": 1940,
+     "last": 1949
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00173",
+     "name": "Lemkau, Paul"
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": 39.29038,
+   "lon": -76.61219,
+   "where": "city"
+  },
+  {
+   "name": "Eastern Health District of Baltimore, Well-Baby Clinic",
+   "place": "Baltimore, Maryland",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00182",
+     "name": "Lidz, Ruth",
+     "first": 1942,
+     "last": 1945
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 39.29038,
+   "lon": -76.61219,
+   "where": "city"
+  },
+  {
+   "name": "El Paso County Youth Commission",
+   "place": "El Paso, Texas",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00242",
+     "name": "Reynolds, Chester",
+     "first": 1960,
+     "last": 1963
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 31.75872,
+   "lon": -106.48693,
+   "where": "city"
+  },
+  {
+   "name": "El Paso Guidance Center",
+   "place": "El Paso, Texas",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00242",
+     "name": "Reynolds, Chester",
+     "first": 1960,
+     "last": 1963
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00242",
+     "name": "Reynolds, Chester"
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": 31.75872,
+   "lon": -106.48693,
+   "where": "city"
+  },
+  {
+   "name": "Family Service Agency",
+   "place": "Santa Barbara, California",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00166",
+     "name": "Lambert, Richard",
+     "first": 1947,
+     "last": 1963
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 34.42083,
+   "lon": -119.69819,
+   "where": "city"
+  },
+  {
+   "name": "Family Welfare Clinic",
+   "place": "New York City, New York",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00083",
+     "name": "Eidson, Joseph",
+     "first": 1923,
+     "last": 1925
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00083",
+     "name": "Eidson, Joseph"
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": 40.71427,
+   "lon": -74.00597,
+   "where": "city"
+  },
+  {
+   "name": "Flower and Fifth Avenue Hospital",
+   "place": "New York City, New York",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00037",
+     "name": "Bross, Rachel",
+     "first": 1948,
+     "last": 1960
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 40.79375,
+   "lon": -73.95094,
+   "where": "site"
+  },
+  {
+   "name": "Forsyth County Child Guidance Clinic",
+   "place": "Winston-Salem, North Carolina",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00098",
+     "name": "Frankl, Georg",
+     "first": 1959,
+     "last": 1963
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00098",
+     "name": "Frankl, Georg"
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": 36.09986,
+   "lon": -80.24422,
+   "where": "city"
+  },
+  {
+   "name": "Georgetown University Hospital",
+   "place": "Washington, D.C.",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00251",
+     "name": "Rosenberg, Seymour",
+     "first": 1948,
+     "last": 1950
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00251",
+     "name": "Rosenberg, Seymour"
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": 38.89511,
+   "lon": -77.03637,
+   "where": "city"
+  },
+  {
+   "name": "Georgia Institute of Technology",
+   "place": "Atlanta, Georgia",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00062",
+     "name": "Crispell*, Raymond",
+     "first": 1946,
+     "last": 1950
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 33.749,
+   "lon": -84.38798,
+   "where": "city"
+  },
+  {
+   "name": "Goucher College",
+   "place": "Baltimore, Maryland",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00010",
+     "name": "Baker, Grace",
+     "first": 1931,
+     "last": 1948
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 39.29038,
+   "lon": -76.61219,
+   "where": "city"
+  },
+  {
+   "name": "Government of Brazil",
+   "place": "Brazil",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00074",
+     "name": "Doyle, Iracy",
+     "first": 1939,
+     "last": 1940
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": -22.90642,
+   "lon": -43.18223,
+   "where": "city"
+  },
+  {
+   "name": "Greenwich Social Service League",
+   "place": "Greenwich, Connecticut",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00123",
+     "name": "Hart, Henry",
+     "first": 1937,
+     "last": 1940
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 41.02649,
+   "lon": -73.62846,
+   "where": "city"
+  },
+  {
+   "name": "Habit Clinic for Child Guidance",
+   "place": "Boston, Massachusetts",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00308",
+     "name": "Wang, Richard",
+     "first": 1943,
+     "last": 1944
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 42.35843,
+   "lon": -71.05977,
+   "where": "city"
+  },
+  {
+   "name": "Harvard College, Hygiene Department",
+   "place": "Cambridge, Massachusetts",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00005",
+     "name": "Anthonisen, Niels",
+     "first": 1935,
+     "last": 1936
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 42.3751,
+   "lon": -71.10561,
+   "where": "city"
+  },
+  {
+   "name": "Hastings State Hospital, School of Nursing",
+   "place": "Ingleside, Nebraska",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00333",
+     "name": "Waterman*, John",
+     "first": 1938,
+     "last": 1939
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 40.58,
+   "lon": -98.44417,
+   "where": "city"
+  },
+  {
+   "name": "Hawaii Department of Health",
+   "place": "Honolulu, Hawaii",
+   "posts": 2,
+   "people": [
+    {
+     "pid": "00283",
+     "name": "Stevenson*, George",
+     "first": 1957,
+     "last": 1963
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00283",
+     "name": "Stevenson*, George"
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": 21.30694,
+   "lon": -157.85833,
+   "where": "city"
+  },
+  {
+   "name": "Health Insurance Plan of Greater New York (HIP)",
+   "place": "New York City, New York",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00052",
+     "name": "Clark, Dean",
+     "first": 1945,
+     "last": 1949
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00052",
+     "name": "Clark, Dean"
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": 40.71427,
+   "lon": -74.00597,
+   "where": "city"
+  },
+  {
+   "name": "Ilford Child Guidance Clinic",
+   "place": "Ilford, Essex, England",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00067",
+     "name": "Davidson, Susannah",
+     "first": 1960,
+     "last": 1960
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 51.55765,
+   "lon": 0.07278,
+   "where": "city"
+  },
+  {
+   "name": "Indiana Mental Health Council",
+   "place": "Jeffersonville, Indiana",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00276",
+     "name": "Smith*, E.",
+     "first": 1947,
+     "last": 1951
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00276",
+     "name": "Smith*, E."
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": 38.27757,
+   "lon": -85.73718,
+   "where": "city"
+  },
+  {
+   "name": "Indiana University Medical Center, Riley Child Guidance Clinic",
+   "place": "Indianapolis, Indiana",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00333",
+     "name": "Waterman*, John",
+     "first": 1949,
+     "last": 1951
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00333",
+     "name": "Waterman*, John"
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": 39.76838,
+   "lon": -86.15804,
+   "where": "city"
+  },
+  {
+   "name": "Infants Home of Brooklyn",
+   "place": "Brooklyn, New York",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00326",
+     "name": "Wortis, Joseph",
+     "first": 1959,
+     "last": 1963
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00326",
+     "name": "Wortis, Joseph"
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": 40.6501,
+   "lon": -73.94958,
+   "where": "city"
+  },
+  {
+   "name": "Institute of Child Psychology",
+   "place": "London, England",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00311",
+     "name": "Watson, Grace",
+     "first": 1933,
+     "last": 1934
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 51.50853,
+   "lon": -0.12574,
+   "where": "city"
+  },
+  {
+   "name": "Iowa Mental Health Authority, State of Iowa",
+   "place": "Des Moines, Iowa",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00208",
+     "name": "Miller, Wilbur",
+     "first": 1947,
+     "last": 1956
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00208",
+     "name": "Miller, Wilbur"
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": 41.60054,
+   "lon": -93.60911,
+   "where": "city"
+  },
+  {
+   "name": "James Lawrence Kernan Hospital",
+   "place": "Baltimore, Maryland",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00270",
+     "name": "Seliger, Robert",
+     "first": 1950,
+     "last": 1951
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 39.29038,
+   "lon": -76.61219,
+   "where": "city"
+  },
+  {
+   "name": "Jewish Big Brother League",
+   "place": "Baltimore, Maryland",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00270",
+     "name": "Seliger, Robert",
+     "first": 1936,
+     "last": 1950
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 39.29038,
+   "lon": -76.61219,
+   "where": "city"
+  },
+  {
+   "name": "Jewish Community Center, Hollenbeck Heights",
+   "place": "Los Angeles, California",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00257",
+     "name": "Ruby, Carl",
+     "first": 1939,
+     "last": 1939
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00257",
+     "name": "Ruby, Carl"
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": 34.05223,
+   "lon": -118.24368,
+   "where": "city"
+  },
+  {
+   "name": "Jewish Family and Children's Services",
+   "place": "Baltimore, Maryland",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00302",
+     "name": "Tuerke, Isadore",
+     "first": 1953,
+     "last": 1963
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 39.29038,
+   "lon": -76.61219,
+   "where": "city"
+  },
+  {
+   "name": "Jewish Hospital of Brooklyn",
+   "place": "Brooklyn, New York",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00326",
+     "name": "Wortis, Joseph",
+     "first": 1950,
+     "last": 1963
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00326",
+     "name": "Wortis, Joseph"
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": 40.6501,
+   "lon": -73.94958,
+   "where": "city"
+  },
+  {
+   "name": "Joint Commission on Mental Illness and Health",
+   "place": "United States",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00017",
+     "name": "Bartemeier*, Leo",
+     "first": 1955,
+     "last": 1956
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 38.89511,
+   "lon": -77.03637,
+   "where": "city"
+  },
+  {
+   "name": "Judge Baker Foundation, Healy Clinic",
+   "place": "Boston, Massachusetts",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00179",
+     "name": "Lewis*, Edmund",
+     "first": 1925,
+     "last": 1926
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 42.35843,
+   "lon": -71.05977,
+   "where": "city"
+  },
+  {
+   "name": "Judson Health Center",
+   "place": "New York City, New York",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00323",
+     "name": "Wolfe, Theodore",
+     "first": 1934,
+     "last": 1935
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 40.71427,
+   "lon": -74.00597,
+   "where": "city"
+  },
+  {
+   "name": "Kansas City Child Guidance Clinic",
+   "place": "Kansas City, Missouri",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00098",
+     "name": "Frankl, Georg",
+     "first": 1946,
+     "last": 1951
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00098",
+     "name": "Frankl, Georg"
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": 39.09973,
+   "lon": -94.57857,
+   "where": "city"
+  },
+  {
+   "name": "Kate Macy Ladd Convalescent Home",
+   "place": "Far Hills, New Jersey",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00141",
+     "name": "Ivey*, Evelyn",
+     "first": 1954,
+     "last": 1955
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 40.68427,
+   "lon": -74.63571,
+   "where": "city"
+  },
+  {
+   "name": "Kennedy Child Study Center",
+   "place": "Los Angeles, California",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00091",
+     "name": "Firor*, Marion",
+     "first": 1961,
+     "last": 1963
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 34.05223,
+   "lon": -118.24368,
+   "where": "city"
+  },
+  {
+   "name": "Kinderpsychiatrischer Dienst des Kantons Zuerich",
+   "place": "Zürich, Switzerland",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00190",
+     "name": "Lutz, Jacob",
+     "first": 1947,
+     "last": 1970
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00190",
+     "name": "Lutz, Jacob"
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": 47.36667,
+   "lon": 8.55,
+   "where": "city"
+  },
+  {
+   "name": "Lafargue Clinic",
+   "place": "New York City, New York",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00314",
+     "name": "Wertheimer (Wertham), Frederick",
+     "first": 1946,
+     "last": 1963
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00314",
+     "name": "Wertheimer (Wertham), Frederick"
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": 40.71427,
+   "lon": -74.00597,
+   "where": "city"
+  },
+  {
+   "name": "Life Camps",
+   "place": "New York City, New York",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00141",
+     "name": "Ivey*, Evelyn",
+     "first": 1941,
+     "last": 1942
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 40.71427,
+   "lon": -74.00597,
+   "where": "city"
+  },
+  {
+   "name": "Los Angeles Child Guidance Clinic",
+   "place": "Los Angeles, California",
+   "posts": 2,
+   "people": [
+    {
+     "pid": "00091",
+     "name": "Firor*, Marion",
+     "first": 1942,
+     "last": 1950
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00091",
+     "name": "Firor*, Marion"
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": 34.05223,
+   "lon": -118.24368,
+   "where": "city"
+  },
+  {
+   "name": "Los Angeles School System",
+   "place": "Los Angeles, California",
+   "posts": 2,
+   "people": [
+    {
+     "pid": "00037",
+     "name": "Bross, Rachel",
+     "first": 1943,
+     "last": 1945
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 34.05223,
+   "lon": -118.24368,
+   "where": "city"
+  },
+  {
+   "name": "Louisville Child Guidance Clinic",
+   "place": "Louisville, Kentucky",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00073",
+     "name": "Donley-Dowd, Dorothy",
+     "first": 1943,
+     "last": 1944
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 38.25424,
+   "lon": -85.75941,
+   "where": "city"
+  },
+  {
+   "name": "Lying-In Hospital",
+   "place": "Providence, Rhode Island",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00319",
+     "name": "Williams*, Harold",
+     "first": 1941,
+     "last": 1963
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 41.82399,
+   "lon": -71.41283,
+   "where": "city"
+  },
+  {
+   "name": "Manatee-Sarasota Guidance Center",
+   "place": "Bradenton, Florida",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00228",
+     "name": "Patry, Fred",
+     "first": 1959,
+     "last": 1962
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 27.49893,
+   "lon": -82.57482,
+   "where": "city"
+  },
+  {
+   "name": "Manhattan Unit, Bureau of Child Guidance, Board of Education",
+   "place": "New York City, New York",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00020",
+     "name": "Beckmann, Joseph",
+     "first": 1937,
+     "last": 1948
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00020",
+     "name": "Beckmann, Joseph"
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": 40.71427,
+   "lon": -74.00597,
+   "where": "city"
+  },
+  {
+   "name": "Maryland Department of Mental Hygiene",
+   "place": "Baltimore, Maryland",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00302",
+     "name": "Tuerke, Isadore",
+     "first": 1960,
+     "last": 1963
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 39.29038,
+   "lon": -76.61219,
+   "where": "city"
+  },
+  {
+   "name": "Maryland State Board of Health",
+   "place": "Baltimore, Maryland",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00173",
+     "name": "Lemkau, Paul",
+     "first": 1937,
+     "last": 1950
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 39.29038,
+   "lon": -76.61219,
+   "where": "city"
+  },
+  {
+   "name": "Maryland State Health Department, Bureau of Child Hygiene",
+   "place": "Baltimore, Maryland",
+   "posts": 3,
+   "people": [
+    {
+     "pid": "00116",
+     "name": "Gundry, Rachel",
+     "first": 1935,
+     "last": 1941
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00116",
+     "name": "Gundry, Rachel"
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": 39.29038,
+   "lon": -76.61219,
+   "where": "city"
+  },
+  {
+   "name": "Massachusetts Society for Mental Hygiene",
+   "place": "Boston, Massachusetts",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00320",
+     "name": "Williams, Vernon",
+     "first": 1944,
+     "last": 1946
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 42.35843,
+   "lon": -71.05977,
+   "where": "city"
+  },
+  {
+   "name": "Maudsley Hospital",
+   "place": "London, England",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00048",
+     "name": "Cameron, Kenneth",
+     "first": 1946,
+     "last": 1946
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00048",
+     "name": "Cameron, Kenneth"
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": 51.46889,
+   "lon": -0.09111,
+   "where": "site"
+  },
+  {
+   "name": "Mental Hygiene Clinic of Salina",
+   "place": "Salina, Kansas",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00121",
+     "name": "Harrington*, G.",
+     "first": 1929,
+     "last": 1930
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 38.84028,
+   "lon": -97.61142,
+   "where": "city"
+  },
+  {
+   "name": "Mental Hygiene Clinic, Catholic Charities",
+   "place": "Cincinnati, Ohio",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00170",
+     "name": "LaVallee*, Joseph",
+     "first": 1938,
+     "last": 1962
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00170",
+     "name": "LaVallee*, Joseph"
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": 39.12711,
+   "lon": -84.51439,
+   "where": "city"
+  },
+  {
+   "name": "Mental Hygiene Clinic, Emporia",
+   "place": "Emporia, Kansas",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00121",
+     "name": "Harrington*, G.",
+     "first": 1929,
+     "last": 1930
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 38.4039,
+   "lon": -96.18166,
+   "where": "city"
+  },
+  {
+   "name": "Mental Hygiene Clinic, La Plata",
+   "place": "La Plata, Maryland",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00243",
+     "name": "Richards, Esther",
+     "first": 1936,
+     "last": 1940
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00243",
+     "name": "Richards, Esther"
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": 38.52917,
+   "lon": -76.97528,
+   "where": "city"
+  },
+  {
+   "name": "Mental Hygiene Clinic, Lawrence",
+   "place": "Lawrence, Kansas",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00121",
+     "name": "Harrington*, G.",
+     "first": 1930,
+     "last": 1933
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 38.97167,
+   "lon": -95.23525,
+   "where": "city"
+  },
+  {
+   "name": "Mental Hygiene Clinic, Leonardtown",
+   "place": "Leonardtown, Maryland",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00243",
+     "name": "Richards, Esther",
+     "first": 1936,
+     "last": 1940
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00243",
+     "name": "Richards, Esther"
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": 38.29111,
+   "lon": -76.63583,
+   "where": "city"
+  },
+  {
+   "name": "Mental Hygiene Clinic, Louisville",
+   "place": "Louisville, Kentucky",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00151",
+     "name": "Keller, William",
+     "first": 1942,
+     "last": 1950
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 38.25424,
+   "lon": -85.75941,
+   "where": "city"
+  },
+  {
+   "name": "Mental Hygiene Clinic, McPherson",
+   "place": "McPherson, Kansas",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00121",
+     "name": "Harrington*, G.",
+     "first": 1930,
+     "last": 1931
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 38.37084,
+   "lon": -97.66421,
+   "where": "city"
+  },
+  {
+   "name": "Mental Hygiene Clinic, Nashua",
+   "place": "Nashua, New Hampshire",
+   "posts": 2,
+   "people": [
+    {
+     "pid": "00321",
+     "name": "Willie, James",
+     "first": 1933,
+     "last": 1936
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00321",
+     "name": "Willie, James"
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": 42.76537,
+   "lon": -71.46757,
+   "where": "city"
+  },
+  {
+   "name": "Mental Hygiene Clinic, Prince Frederick",
+   "place": "Prince Frederick, Maryland",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00243",
+     "name": "Richards, Esther",
+     "first": 1936,
+     "last": 1940
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00243",
+     "name": "Richards, Esther"
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": 38.54028,
+   "lon": -76.58444,
+   "where": "city"
+  },
+  {
+   "name": "Mental Hygiene Clinic, Providence",
+   "place": "Providence, Rhode Island",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00086",
+     "name": "Ewerhardt, Paul",
+     "first": 1925,
+     "last": 1930
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00086",
+     "name": "Ewerhardt, Paul"
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": 41.82399,
+   "lon": -71.41283,
+   "where": "city"
+  },
+  {
+   "name": "Mental Hygiene Committee of Montreal",
+   "place": "Montreal, Quebec, Canada",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00211",
+     "name": "Morphy*, Arthur",
+     "first": 1920,
+     "last": 1920
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00211",
+     "name": "Morphy*, Arthur"
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": 45.50884,
+   "lon": -73.58781,
+   "where": "city"
+  },
+  {
+   "name": "Mental Hygiene Division, Toronto Department of Public Health",
+   "place": "Toronto, Ontario, Canada",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00179",
+     "name": "Lewis*, Edmund",
+     "first": 1926,
+     "last": 1931
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00179",
+     "name": "Lewis*, Edmund"
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": 43.70643,
+   "lon": -79.39864,
+   "where": "city"
+  },
+  {
+   "name": "Mental Hygiene Program, State of Maryland",
+   "place": "Baltimore, Maryland",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00091",
+     "name": "Firor*, Marion",
+     "first": 1927,
+     "last": 1928
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 39.29038,
+   "lon": -76.61219,
+   "where": "city"
+  },
+  {
+   "name": "Michigan Child Guidance Institute",
+   "place": "Ann Arbor, Michigan",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00144",
+     "name": "Jenkins, Richard",
+     "first": 1941,
+     "last": 1943
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 42.27756,
+   "lon": -83.74088,
+   "where": "city"
+  },
+  {
+   "name": "Ministry of Health (England and Wales)",
+   "place": "London, England",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00298",
+     "name": "Tooth, Geoffrey",
+     "first": 1952,
+     "last": 1969
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00298",
+     "name": "Tooth, Geoffrey"
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": 51.50853,
+   "lon": -0.12574,
+   "where": "city"
+  },
+  {
+   "name": "Minneapolis Child Guidance Clinic, Board of Education",
+   "place": "Minneapolis, Minnesota",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00051",
+     "name": "Challman, S.",
+     "first": 1933,
+     "last": 1941
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00051",
+     "name": "Challman, S."
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": 44.97997,
+   "lon": -93.26384,
+   "where": "city"
+  },
+  {
+   "name": "Minnesota Mental Hygiene Society",
+   "place": "Minneapolis, Minnesota",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00051",
+     "name": "Challman, S.",
+     "first": 1946,
+     "last": 1950
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 44.97997,
+   "lon": -93.26384,
+   "where": "city"
+  },
+  {
+   "name": "Montgomery County Mental Hygiene Clinic",
+   "place": "Rockville, Maryland",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00318",
+     "name": "Wilkin, Mabel",
+     "first": 1944,
+     "last": 1947
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00318",
+     "name": "Wilkin, Mabel"
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": 39.084,
+   "lon": -77.15276,
+   "where": "city"
+  },
+  {
+   "name": "Montreal Children's Hospital",
+   "place": "Montreal, Quebec, Canada",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00269",
+     "name": "Scott, W.",
+     "first": 1955,
+     "last": 1963
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 45.50884,
+   "lon": -73.58781,
+   "where": "city"
+  },
+  {
+   "name": "Mount Holyoke College",
+   "place": "South Hadley, Massachusetts",
+   "posts": 3,
+   "people": [
+    {
+     "pid": "00087",
+     "name": "Fairbank, Ruth",
+     "first": 1938,
+     "last": 1963
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 42.25663,
+   "lon": -72.57571,
+   "where": "site"
+  },
+  {
+   "name": "Mount Zion Hospital",
+   "place": "San Francisco, California",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00192",
+     "name": "Macfarlane, Donald",
+     "first": 1935,
+     "last": 1937
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 37.77493,
+   "lon": -122.41942,
+   "where": "city"
+  },
+  {
+   "name": "National Advisory Mental Health Council",
+   "place": "Bethesda, Maryland",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00017",
+     "name": "Bartemeier*, Leo",
+     "first": 1948,
+     "last": 1950
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 38.98067,
+   "lon": -77.10026,
+   "where": "city"
+  },
+  {
+   "name": "National Association for Mental Health",
+   "place": "New York City, New York",
+   "posts": 2,
+   "people": [
+    {
+     "pid": "00284",
+     "name": "Stevenson, George",
+     "first": 1950,
+     "last": 1959
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00284",
+     "name": "Stevenson, George"
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": 40.71427,
+   "lon": -74.00597,
+   "where": "city"
+  },
+  {
+   "name": "National Committee for Mental Hygiene, Division on Community Clinics",
+   "place": "New York City, New York",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00284",
+     "name": "Stevenson, George",
+     "first": 1926,
+     "last": 1939
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00284",
+     "name": "Stevenson, George"
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": 40.71427,
+   "lon": -74.00597,
+   "where": "city"
+  },
+  {
+   "name": "National Committee on Alcohol Hygiene",
+   "place": "Baltimore, Maryland",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00270",
+     "name": "Seliger, Robert",
+     "first": 1950,
+     "last": 1951
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 39.29038,
+   "lon": -76.61219,
+   "where": "city"
+  },
+  {
+   "name": "New Hampshire Children's Aid Society",
+   "place": "Concord, New Hampshire",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00006",
+     "name": "Anthonisen (Rioch), Margaret",
+     "first": 1948,
+     "last": 1950
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 43.20814,
+   "lon": -71.53757,
+   "where": "city"
+  },
+  {
+   "name": "New Hampshire Mental Hygiene and Child Guidance Clinic, Concord",
+   "place": "Concord, New Hampshire",
+   "posts": 2,
+   "people": [
+    {
+     "pid": "00232",
+     "name": "Philbrook, Anna",
+     "first": 1938,
+     "last": 1964
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00232",
+     "name": "Philbrook, Anna"
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": 43.20814,
+   "lon": -71.53757,
+   "where": "city"
+  },
+  {
+   "name": "New Jersey Association for Mental Health",
+   "place": "Springfield, New Jersey",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00076",
+     "name": "Duffy Jr., Edward",
+     "first": 1959,
+     "last": 1960
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 40.70491,
+   "lon": -74.31723,
+   "where": "city"
+  },
+  {
+   "name": "New York State Education Department",
+   "place": "Albany, New York",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00059",
+     "name": "Cornell, William",
+     "first": 1922,
+     "last": 1923
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 42.65258,
+   "lon": -73.75623,
+   "where": "city"
+  },
+  {
+   "name": "New York State Training School for Boys",
+   "place": "Warwick, New York",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00144",
+     "name": "Jenkins, Richard",
+     "first": 1938,
+     "last": 1941
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 41.25648,
+   "lon": -74.35988,
+   "where": "city"
+  },
+  {
+   "name": "Northside Centre for Child Development",
+   "place": "New York City, New York",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00095",
+     "name": "Foster*, Ruth",
+     "first": 1946,
+     "last": 1950
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 40.71427,
+   "lon": -74.00597,
+   "where": "city"
+  },
+  {
+   "name": "Ohio State University, Student Health Center",
+   "place": "Columbus, Ohio",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00073",
+     "name": "Donley-Dowd, Dorothy",
+     "first": 1940,
+     "last": 1944
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 39.96118,
+   "lon": -82.99879,
+   "where": "city"
+  },
+  {
+   "name": "Oregon State Board of Control",
+   "place": "Salem, Oregon",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00333",
+     "name": "Waterman*, John",
+     "first": 1962,
+     "last": 1963
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00333",
+     "name": "Waterman*, John"
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": 44.9429,
+   "lon": -123.0351,
+   "where": "city"
+  },
+  {
+   "name": "Oregon State Board of Health",
+   "place": "Portland, Oregon",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00333",
+     "name": "Waterman*, John",
+     "first": 1952,
+     "last": 1962
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00333",
+     "name": "Waterman*, John"
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": 45.52345,
+   "lon": -122.67621,
+   "where": "city"
+  },
+  {
+   "name": "Oregon State Child Guidance Extension Service",
+   "place": "Portland, Oregon",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00070",
+     "name": "Dickel, Herman",
+     "first": 1942,
+     "last": 1950
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 45.52345,
+   "lon": -122.67621,
+   "where": "city"
+  },
+  {
+   "name": "Parent-Teacher and Board of Education Clinics",
+   "place": "Los Angeles, California",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00091",
+     "name": "Firor*, Marion",
+     "first": 1948,
+     "last": 1959
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00091",
+     "name": "Firor*, Marion"
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": 34.05223,
+   "lon": -118.24368,
+   "where": "city"
+  },
+  {
+   "name": "Payne Whitney Psychiatric Clinic, New York Hospital",
+   "place": "New York City, New York",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00313",
+     "name": "Welsch, Exie",
+     "first": 1949,
+     "last": 1950
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00313",
+     "name": "Welsch, Exie"
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": 40.76389,
+   "lon": -73.95361,
+   "where": "site"
+  },
+  {
+   "name": "Prince George's County Mental Health Clinic, University of Maryland",
+   "place": "College Park, Maryland",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00253",
+     "name": "Ross, Mabel",
+     "first": 1948,
+     "last": 1963
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00253",
+     "name": "Ross, Mabel"
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": 38.98067,
+   "lon": -76.93692,
+   "where": "city"
+  },
+  {
+   "name": "Princeton University, Student Health Service",
+   "place": "Princeton, New Jersey",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00292",
+     "name": "Tenney*, Luman",
+     "first": 1932,
+     "last": 1942
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 40.34872,
+   "lon": -74.65905,
+   "where": "city"
+  },
+  {
+   "name": "Psychiatric Child Guidance Demonstration Clinics",
+   "place": "New York City, New York",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00297",
+     "name": "Tiebout, Harry",
+     "first": 1925,
+     "last": 1927
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 40.71427,
+   "lon": -74.00597,
+   "where": "city"
+  },
+  {
+   "name": "Psychiatric Clinic, Greenwich Centre for Child and Family Care",
+   "place": "Greenwich, Connecticut",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00123",
+     "name": "Hart, Henry",
+     "first": 1941,
+     "last": 1941
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 41.02649,
+   "lon": -73.62846,
+   "where": "city"
+  },
+  {
+   "name": "Queens General Hospital, Mental Hygiene Clinic",
+   "place": "Jamaica, New York",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00314",
+     "name": "Wertheimer (Wertham), Frederick",
+     "first": 1940,
+     "last": 1952
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00314",
+     "name": "Wertheimer (Wertham), Frederick"
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": 40.69149,
+   "lon": -73.80569,
+   "where": "city"
+  },
+  {
+   "name": "Rhode Island Mental Hygiene Society",
+   "place": "Providence, Rhode Island",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00060",
+     "name": "Corson, Harold",
+     "first": 1930,
+     "last": 1936
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00060",
+     "name": "Corson, Harold"
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": 41.82399,
+   "lon": -71.41283,
+   "where": "city"
+  },
+  {
+   "name": "Richards Children's Center",
+   "place": "Baltimore, Maryland",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00017",
+     "name": "Bartemeier*, Leo",
+     "first": 1960,
+     "last": 1963
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 39.29038,
+   "lon": -76.61219,
+   "where": "city"
+  },
+  {
+   "name": "Riverdale Mental Hygiene Clinic",
+   "place": "New York City, New York",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00222",
+     "name": "Owen, Joseph",
+     "first": 1962,
+     "last": 1963
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 40.71427,
+   "lon": -74.00597,
+   "where": "city"
+  },
+  {
+   "name": "Robert Garrett Hospital Mental Hygiene Clinic",
+   "place": "Baltimore, Maryland",
+   "posts": 2,
+   "people": [
+    {
+     "pid": "00116",
+     "name": "Gundry, Rachel",
+     "first": 1936,
+     "last": 1940
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 39.29038,
+   "lon": -76.61219,
+   "where": "city"
+  },
+  {
+   "name": "Rochester Child Guidance Clinic",
+   "place": "Rochester, New York",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00098",
+     "name": "Frankl, Georg",
+     "first": 1942,
+     "last": 1944
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 43.15478,
+   "lon": -77.61556,
+   "where": "city"
+  },
+  {
+   "name": "Saint Barnabas Hospital",
+   "place": "Newark, New Jersey",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00076",
+     "name": "Duffy Jr., Edward",
+     "first": 1961,
+     "last": 1962
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00076",
+     "name": "Duffy Jr., Edward"
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": 40.73566,
+   "lon": -74.17237,
+   "where": "city"
+  },
+  {
+   "name": "San Francisco Children’s Agency",
+   "place": "San Francisco, California",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00238",
+     "name": "Raynolds (Ott), Evelyn",
+     "first": 1935,
+     "last": 1936
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 37.77493,
+   "lon": -122.41942,
+   "where": "city"
+  },
+  {
+   "name": "Santa Barbara Mental Hygiene Clinic",
+   "place": "Santa Barbara, California",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00166",
+     "name": "Lambert, Richard",
+     "first": 1949,
+     "last": 1949
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00166",
+     "name": "Lambert, Richard"
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": 34.42083,
+   "lon": -119.69819,
+   "where": "city"
+  },
+  {
+   "name": "Seattle Mental Hygiene Clinic",
+   "place": "Seattle, Washington",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00169",
+     "name": "Larson, John",
+     "first": 1944,
+     "last": 1945
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 47.60621,
+   "lon": -122.33207,
+   "where": "city"
+  },
+  {
+   "name": "Smith College",
+   "place": "Northampton, Massachusetts",
+   "posts": 3,
+   "people": [
+    {
+     "pid": "00031",
+     "name": "Booth, Marion",
+     "first": 1941,
+     "last": 1962
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 42.31782,
+   "lon": -72.63587,
+   "where": "site"
+  },
+  {
+   "name": "Spofford Home for Problem Children",
+   "place": "Kansas City, Missouri",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00121",
+     "name": "Harrington*, G.",
+     "first": 1933,
+     "last": 1950
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 39.09973,
+   "lon": -94.57857,
+   "where": "city"
+  },
+  {
+   "name": "St Vincent de Paul Child Guidance Clinic",
+   "place": "Detroit, Michigan",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00017",
+     "name": "Bartemeier*, Leo",
+     "first": 1926,
+     "last": 1941
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 42.33143,
+   "lon": -83.04575,
+   "where": "city"
+  },
+  {
+   "name": "St Vincent de Paul Mental Clinic",
+   "place": "Detroit, Michigan",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00017",
+     "name": "Bartemeier*, Leo",
+     "first": 1926,
+     "last": 1941
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 42.33143,
+   "lon": -83.04575,
+   "where": "city"
+  },
+  {
+   "name": "Stanford University School of Medicine",
+   "place": "San Francisco, California",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00273",
+     "name": "Shirley, Hale",
+     "first": 1939,
+     "last": 1963
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00273",
+     "name": "Shirley, Hale"
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": 37.7909,
+   "lon": -122.4324,
+   "where": "site"
+  },
+  {
+   "name": "State Mental Hygiene and Child Guidance Clinic",
+   "place": "Hanover, New Hampshire",
+   "posts": 2,
+   "people": [
+    {
+     "pid": "00006",
+     "name": "Anthonisen (Rioch), Margaret",
+     "first": 1950,
+     "last": 1963
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 43.70229,
+   "lon": -72.28954,
+   "where": "city"
+  },
+  {
+   "name": "State University of New York, Fashion Institute of Technology",
+   "place": "New York City, New York",
+   "posts": 2,
+   "people": [
+    {
+     "pid": "00224",
+     "name": "Pappenheim, Else",
+     "first": 1961,
+     "last": 1963
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 40.71427,
+   "lon": -74.00597,
+   "where": "city"
+  },
+  {
+   "name": "State of Maryland, State Travel Clinics",
+   "place": "Baltimore, Maryland",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00242",
+     "name": "Reynolds, Chester",
+     "first": 1935,
+     "last": 1937
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00242",
+     "name": "Reynolds, Chester"
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": 39.29038,
+   "lon": -76.61219,
+   "where": "city"
+  },
+  {
+   "name": "Stephens College",
+   "place": "Columbia, Missouri",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00073",
+     "name": "Donley-Dowd, Dorothy",
+     "first": 1943,
+     "last": 1944
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 38.95171,
+   "lon": -92.33407,
+   "where": "city"
+  },
+  {
+   "name": "Sunny Hills Child Guidance Clinic",
+   "place": "San Francisco, California",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00184",
+     "name": "Lion*, Ernest",
+     "first": 1939,
+     "last": 1950
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 37.77493,
+   "lon": -122.41942,
+   "where": "city"
+  },
+  {
+   "name": "Syracuse Free Dispensary",
+   "place": "Syracuse, New York",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00274",
+     "name": "Siewers, Albert",
+     "first": 1921,
+     "last": 1950
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 43.04812,
+   "lon": -76.14742,
+   "where": "city"
+  },
+  {
+   "name": "Teachers College, Columbia University",
+   "place": "New York City, New York",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00297",
+     "name": "Tiebout, Harry",
+     "first": 1941,
+     "last": 1942
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 40.71427,
+   "lon": -74.00597,
+   "where": "city"
+  },
+  {
+   "name": "The Nursery and Child Study Home",
+   "place": "Baltimore, Maryland",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00098",
+     "name": "Frankl, Georg",
+     "first": 1939,
+     "last": 1941
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 39.29038,
+   "lon": -76.61219,
+   "where": "city"
+  },
+  {
+   "name": "Thom Habit Clinic",
+   "place": "Boston, Massachusetts",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00006",
+     "name": "Anthonisen (Rioch), Margaret",
+     "first": 1932,
+     "last": 1933
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 42.35843,
+   "lon": -71.05977,
+   "where": "city"
+  },
+  {
+   "name": "Traveler's Aid Society",
+   "place": "New York City, New York",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00188",
+     "name": "Luehrs, Leslie",
+     "first": 1933,
+     "last": 1934
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 40.71427,
+   "lon": -74.00597,
+   "where": "city"
+  },
+  {
+   "name": "Tri-County Child Guidance Center",
+   "place": "Harrisburg, Pennsylvania",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00333",
+     "name": "Waterman*, John",
+     "first": 1940,
+     "last": 1944
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00333",
+     "name": "Waterman*, John"
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": 40.2737,
+   "lon": -76.88442,
+   "where": "city"
+  },
+  {
+   "name": "Trinity College",
+   "place": "Washington, D.C.",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00073",
+     "name": "Donley-Dowd, Dorothy",
+     "first": 1947,
+     "last": 1962
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 38.89511,
+   "lon": -77.03637,
+   "where": "city"
+  },
+  {
+   "name": "United States Public Health Service, National Mental Health Council",
+   "place": "Rockville, Maryland",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00051",
+     "name": "Challman, S.",
+     "first": 1946,
+     "last": 1950
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 39.084,
+   "lon": -77.15276,
+   "where": "city"
+  },
+  {
+   "name": "United States Public Health Service, Region X",
+   "place": "San Francisco, California",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00267",
+     "name": "Schumacher*, Henry",
+     "first": 1947,
+     "last": 1956
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00267",
+     "name": "Schumacher*, Henry"
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": 37.77493,
+   "lon": -122.41942,
+   "where": "city"
+  },
+  {
+   "name": "Universidad de Chile, Facultad de Medicina",
+   "place": "Santiago, Chile",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00007",
+     "name": "Arcaya, Amparo",
+     "first": 1941,
+     "last": 1944
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": -33.42295,
+   "lon": -70.64958,
+   "where": "site"
+  },
+  {
+   "name": "University of California",
+   "place": "Berkeley, California",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00281",
+     "name": "Stannard*, Amy",
+     "first": 1936,
+     "last": 1940
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 37.8721,
+   "lon": -122.2594,
+   "where": "site"
+  },
+  {
+   "name": "University of California, Santa Barbara",
+   "place": "Santa Barbara, California",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00166",
+     "name": "Lambert, Richard",
+     "first": 1949,
+     "last": 1963
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 34.42083,
+   "lon": -119.69819,
+   "where": "city"
+  },
+  {
+   "name": "University of Illinois Health Service",
+   "place": "Urbana, Illinois",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00144",
+     "name": "Jenkins, Richard",
+     "first": 1944,
+     "last": 1949
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 40.11059,
+   "lon": -88.20727,
+   "where": "city"
+  },
+  {
+   "name": "University of Kansas Medical Center",
+   "place": "Kansas City, Kansas",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00098",
+     "name": "Frankl, Georg",
+     "first": 1951,
+     "last": 1959
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00098",
+     "name": "Frankl, Georg"
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": 39.11417,
+   "lon": -94.62746,
+   "where": "city"
+  },
+  {
+   "name": "University of Pennsylvania Hospital, Children's Hospital of Philadelphia",
+   "place": "Philadelphia, Pennsylvania",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00003",
+     "name": "Allen, Frederick",
+     "first": 1925,
+     "last": 1950
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 39.95238,
+   "lon": -75.16362,
+   "where": "city"
+  },
+  {
+   "name": "University of Texas, University Health Service",
+   "place": "Austin, Texas",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00315",
+     "name": "Wheeler, Morris",
+     "first": 1945,
+     "last": 1946
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 30.26715,
+   "lon": -97.74306,
+   "where": "city"
+  },
+  {
+   "name": "University of Virginia Hospital, Danville Mental Hygiene Clinic",
+   "place": "Danville, Virginia",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00322",
+     "name": "Wilson*, David",
+     "first": 1940,
+     "last": 1940
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 36.58583,
+   "lon": -79.395,
+   "where": "city"
+  },
+  {
+   "name": "University of Virginia Hospital, Neuropsychiatric Child Guidance Clinic",
+   "place": "Charlottesville, Virginia",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00322",
+     "name": "Wilson*, David",
+     "first": 1940,
+     "last": 1940
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 38.02931,
+   "lon": -78.47668,
+   "where": "city"
+  },
+  {
+   "name": "Upper Peninsula Child Guidance Center, Michigan Department of Mental Health",
+   "place": "Marquette, Michigan",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00148",
+     "name": "Kane, Elizabeth",
+     "first": 1955,
+     "last": 1957
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 46.54354,
+   "lon": -87.39542,
+   "where": "city"
+  },
+  {
+   "name": "Valley Children's Hospital",
+   "place": "Fresno, California",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00273",
+     "name": "Shirley, Hale",
+     "first": 1953,
+     "last": 1959
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00273",
+     "name": "Shirley, Hale"
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": 36.74773,
+   "lon": -119.77237,
+   "where": "city"
+  },
+  {
+   "name": "Vanderbilt University Hospital, Mental Health Clinic",
+   "place": "Nashville, Tennessee",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00189",
+     "name": "Luton, Frank",
+     "first": 1947,
+     "last": 1963
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 36.16589,
+   "lon": -86.78444,
+   "where": "city"
+  },
+  {
+   "name": "Veterans Mental Hygiene Clinic",
+   "place": "Baltimore, Maryland",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00010",
+     "name": "Baker, Grace",
+     "first": 1948,
+     "last": 1950
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 39.29038,
+   "lon": -76.61219,
+   "where": "city"
+  },
+  {
+   "name": "Washington County Mental Hygiene Clinic",
+   "place": "Hagerstown, Maryland",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00270",
+     "name": "Seliger, Robert",
+     "first": 1936,
+     "last": 1950
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00270",
+     "name": "Seliger, Robert"
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": 39.64176,
+   "lon": -77.71999,
+   "where": "city"
+  },
+  {
+   "name": "Washington Life Adjustment Center",
+   "place": "Washington, D.C.",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00117",
+     "name": "Hall, Roscoe",
+     "first": 1917,
+     "last": 1950
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00117",
+     "name": "Hall, Roscoe"
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": 38.89511,
+   "lon": -77.03637,
+   "where": "city"
+  },
+  {
+   "name": "Washington University Vocational Analysis Clinic",
+   "place": "St. Louis, Missouri",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00263",
+     "name": "Satterfield, Val",
+     "first": 1926,
+     "last": 1950
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 38.62727,
+   "lon": -90.19789,
+   "where": "city"
+  },
+  {
+   "name": "Wellesley College",
+   "place": "Wellesley, Massachusetts",
+   "posts": 2,
+   "people": [
+    {
+     "pid": "00006",
+     "name": "Anthonisen (Rioch), Margaret",
+     "first": 1934,
+     "last": 1953
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 42.29649,
+   "lon": -71.29256,
+   "where": "city"
+  },
+  {
+   "name": "Westchester Cerebral Palsy Clinic",
+   "place": "White Plains, New York",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00165",
+     "name": "Lambert, John",
+     "first": 1950,
+     "last": 1950
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 41.03399,
+   "lon": -73.76291,
+   "where": "city"
+  },
+  {
+   "name": "Westchester County Department of Child Welfare, Psychiatric Clinic",
+   "place": "White Plains, New York",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00112",
+     "name": "Greenacre, Phyllis",
+     "first": 1928,
+     "last": 1932
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00112",
+     "name": "Greenacre, Phyllis"
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": 41.03399,
+   "lon": -73.76291,
+   "where": "city"
+  },
+  {
+   "name": "Westerly Mental Hygiene Clinic, High Street School",
+   "place": "Westerly, Rhode Island",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00319",
+     "name": "Williams*, Harold",
+     "first": 1940,
+     "last": 1940
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00319",
+     "name": "Williams*, Harold"
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": 41.3775,
+   "lon": -71.82722,
+   "where": "city"
+  },
+  {
+   "name": "Winnipeg Children's Hospital",
+   "place": "Winnipeg, Manitoba, Canada",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00198",
+     "name": "Mathers*, Alvin",
+     "first": 1924,
+     "last": 1941
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 49.8844,
+   "lon": -97.14704,
+   "where": "city"
+  },
+  {
+   "name": "Wisconsin State Department of Health",
+   "place": "Madison, Wisconsin",
+   "posts": 2,
+   "people": [
+    {
+     "pid": "00047",
+     "name": "Cameron, Eugenia",
+     "first": 1939,
+     "last": 1953
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00047",
+     "name": "Cameron, Eugenia"
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": 43.07305,
+   "lon": -89.40123,
+   "where": "city"
+  },
+  {
+   "name": "Women's and Children's Hospital",
+   "place": "Chicago, Illinois",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00196",
+     "name": "Masserman, Jules",
+     "first": 1946,
+     "last": 1950
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 41.85003,
+   "lon": -87.65005,
+   "where": "city"
+  },
+  {
+   "name": "Worcester State Hospital, Child Guidance Clinic",
+   "place": "Worcester, Massachusetts",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00132",
+     "name": "Hill, Julia",
+     "first": 1934,
+     "last": 1934
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 42.26259,
+   "lon": -71.80229,
+   "where": "city"
+  },
+  {
+   "name": "Yale University Child Study Center",
+   "place": "New Haven, Connecticut",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00047",
+     "name": "Cameron, Eugenia",
+     "first": 1953,
+     "last": 1963
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 41.30815,
+   "lon": -72.92816,
+   "where": "city"
+  },
+  {
+   "name": "Yonkers Family Service Society",
+   "place": "Yonkers, New York",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00123",
+     "name": "Hart, Henry",
+     "first": 1941,
+     "last": 1951
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 40.9304,
+   "lon": -73.89789,
+   "where": "city"
+  }
+ ]
+}

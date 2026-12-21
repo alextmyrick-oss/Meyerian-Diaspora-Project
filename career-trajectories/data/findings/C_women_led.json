@@ -1,0 +1,214 @@
+{
+ "source": "statistical_reports/C/code/data/C_people.csv",
+ "filter": "woman = 1 and head_reached = 1, sorted by head_years_after_md",
+ "people": [
+  {
+   "pid": "00074",
+   "name": "Doyle, Iracy",
+   "years": 0,
+   "year": 1935,
+   "title": "Director",
+   "institution": "Sanitarium for Mental Patients"
+  },
+  {
+   "pid": "00080",
+   "name": "Dunn, Miriam",
+   "years": 2,
+   "year": 1930,
+   "title": "Psychiatrist-in-Charge",
+   "institution": "Mercy Hospital, Baltimore"
+  },
+  {
+   "pid": "00021",
+   "name": "Bender, Lauretta",
+   "years": 4,
+   "year": 1930,
+   "title": "Psychiatrist-in-Charge",
+   "institution": "Bellevue Hospital"
+  },
+  {
+   "pid": "00109",
+   "name": "Goduco-Aguilar*, Cesarea",
+   "years": 4,
+   "year": 1937,
+   "title": "Chief - Female Service",
+   "institution": "National Mental Hospital"
+  },
+  {
+   "pid": "00116",
+   "name": "Gundry, Rachel",
+   "years": 4,
+   "year": 1935,
+   "title": "Director - County Mental Hygiene Clinic",
+   "institution": "Maryland State Health Department, Bureau of Child Hygiene"
+  },
+  {
+   "pid": "00197",
+   "name": "Mather (Stevenson/Behrendt/Eiden), Vera",
+   "years": 4,
+   "year": 1935,
+   "title": "Psychiatrist-in-Charge",
+   "institution": "New Haven Hospital"
+  },
+  {
+   "pid": "00141",
+   "name": "Ivey*, Evelyn",
+   "years": 5,
+   "year": 1945,
+   "title": "Director - Treatment Division",
+   "institution": "Manhattan Children's Court Psychiatric Clinic"
+  },
+  {
+   "pid": "00243",
+   "name": "Richards, Esther",
+   "years": 5,
+   "year": 1920,
+   "title": "Psychiatrist-in-Charge",
+   "institution": "Henry Phipps Psychiatric Clinic, Johns Hopkins Hospital, Out-Patient Department"
+  },
+  {
+   "pid": "00313",
+   "name": "Welsch, Exie",
+   "years": 5,
+   "year": 1937,
+   "title": "Director - Child Psychiatry",
+   "institution": "Indiana State Board of Health"
+  },
+  {
+   "pid": "00047",
+   "name": "Cameron, Eugenia",
+   "years": 7,
+   "year": 1941,
+   "title": "Director - Mental Health",
+   "institution": "Wisconsin State Department of Health"
+  },
+  {
+   "pid": "00065",
+   "name": "Cushing (McKinnis), Mary",
+   "years": 7,
+   "year": 1943,
+   "title": "Chief of Male Service",
+   "institution": "Sheppard and Enoch Pratt Hospital"
+  },
+  {
+   "pid": "00253",
+   "name": "Ross, Mabel",
+   "years": 7,
+   "year": 1939,
+   "title": "Director - Out-Patient Department and Child Guidance Clinic",
+   "institution": "Colorado Psychopathic Hospital, University of Colorado"
+  },
+  {
+   "pid": "00318",
+   "name": "Wilkin, Mabel",
+   "years": 7,
+   "year": 1944,
+   "title": "Director",
+   "institution": "Montgomery County Mental Hygiene Clinic"
+  },
+  {
+   "pid": "00044",
+   "name": "Burdick, Dorothy",
+   "years": 9,
+   "year": 1931,
+   "title": "Physician-in-Charge - Women's Service",
+   "institution": "New York Hospital, Westchester Division"
+  },
+  {
+   "pid": "00030",
+   "name": "Bolin*, Neatha",
+   "years": 11,
+   "year": 1947,
+   "title": "Director of Clinical Activities",
+   "institution": "Veterans Administration Hospital, Waco"
+  },
+  {
+   "pid": "00100",
+   "name": "Friedman (Buchman)*, Ethel",
+   "years": 13,
+   "year": 1936,
+   "title": "Director - Laboratory",
+   "institution": "Allentown State Hospital"
+  },
+  {
+   "pid": "00264",
+   "name": "Saunders, Eleanora",
+   "years": 13,
+   "year": 1920,
+   "title": "Psychiatrist - Supervisor of Junior Physicians",
+   "institution": "Sheppard and Enoch Pratt Hospital"
+  },
+  {
+   "pid": "00268",
+   "name": "Scott, Augusta",
+   "years": 13,
+   "year": 1926,
+   "title": "Director - Neuropsychiatric Clinic",
+   "institution": "Neuropsychiatric Clinic, New York Infirmary for Women and Children, Out-Patient Department"
+  },
+  {
+   "pid": "00091",
+   "name": "Firor*, Marion",
+   "years": 16,
+   "year": 1942,
+   "title": "Acting Director",
+   "institution": "Los Angeles Child Guidance Clinic"
+  },
+  {
+   "pid": "00112",
+   "name": "Greenacre, Phyllis",
+   "years": 16,
+   "year": 1932,
+   "title": "Psychiatrist-in-Chief",
+   "institution": "New York Hospital"
+  },
+  {
+   "pid": "00281",
+   "name": "Stannard*, Amy",
+   "years": 17,
+   "year": 1940,
+   "title": "Officer in Charge",
+   "institution": "Federal Reformatory for Women, Family Internment Camp for Enemy Aliens"
+  },
+  {
+   "pid": "00010",
+   "name": "Baker, Grace",
+   "years": 18,
+   "year": 1941,
+   "title": "Clinical Director",
+   "institution": "Merchant Seamen Rest Camps"
+  },
+  {
+   "pid": "00087",
+   "name": "Fairbank, Ruth",
+   "years": 18,
+   "year": 1934,
+   "title": "Head of Department of Mental Hygiene Research",
+   "institution": "Johns Hopkins University School of Medicine"
+  },
+  {
+   "pid": "00025",
+   "name": "Betz, Barbara",
+   "years": 24,
+   "year": 1962,
+   "title": "Director - Psychiatric Education",
+   "institution": "Spring Grove State Hospital"
+  },
+  {
+   "pid": "00235",
+   "name": "Putnam, Marian",
+   "years": 24,
+   "year": 1945,
+   "title": "Director - Well Baby Clinic",
+   "institution": "James Jackson Putnam Children's Center"
+  },
+  {
+   "pid": "00232",
+   "name": "Philbrook, Anna",
+   "years": 30,
+   "year": 1963,
+   "title": "Director",
+   "institution": "New Hampshire Mental Hygiene and Child Guidance Clinic, Hanover"
+  }
+ ]
+}

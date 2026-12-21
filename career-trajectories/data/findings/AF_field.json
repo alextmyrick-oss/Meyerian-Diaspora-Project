@@ -1,0 +1,705 @@
+{
+ "source": "statistical_reports/AF/code/data/AF_people.csv and AF_summary.json; institutes from the master's Psychoanalytic Affiliations sheet",
+ "ties": 71,
+ "rest": 256,
+ "flag": 49,
+ "inst_training": 51,
+ "analyses": 10,
+ "gap": 2.0,
+ "n_gap": 54,
+ "by_period": {
+  "1908-19": [
+   7,
+   56
+  ],
+  "1920-29": [
+   19,
+   91
+  ],
+  "1930-41": [
+   44,
+   173
+  ]
+ },
+ "rows_order": [
+  "New York Psychoanalytic Institute",
+  "Washington-Baltimore Psychoanalytic Institute",
+  "Chicago Institute for Psychoanalysis",
+  "William Alanson White Institute of Psychiatry",
+  "Another institute",
+  "No institute training"
+ ],
+ "institutes": [
+  [
+   "New York Psychoanalytic Institute",
+   11
+  ],
+  [
+   "Washington-Baltimore Psychoanalytic Institute",
+   7
+  ],
+  [
+   "Chicago Institute for Psychoanalysis",
+   6
+  ],
+  [
+   "William Alanson White Institute of Psychiatry",
+   5
+  ]
+ ],
+ "dots": [
+  {
+   "pid": "00049",
+   "name": "Cameron, Norman",
+   "year": null,
+   "row": "No institute training",
+   "trained": []
+  },
+  {
+   "pid": "00080",
+   "name": "Dunn, Miriam",
+   "year": null,
+   "row": "No institute training",
+   "trained": []
+  },
+  {
+   "pid": "00092",
+   "name": "Fleurnoy, Henry",
+   "year": null,
+   "row": "No institute training",
+   "trained": []
+  },
+  {
+   "pid": "00141",
+   "name": "Ivey*, Evelyn",
+   "year": null,
+   "row": "Another institute",
+   "trained": [
+    "Postgraduate Center for Psychotherapy"
+   ]
+  },
+  {
+   "pid": "00142",
+   "name": "Ivimey, Rhoda",
+   "year": null,
+   "row": "New York Psychoanalytic Institute",
+   "trained": [
+    "New York Psychoanalytic Institute"
+   ]
+  },
+  {
+   "pid": "00176",
+   "name": "Levy, Norman",
+   "year": null,
+   "row": "No institute training",
+   "trained": []
+  },
+  {
+   "pid": "00180",
+   "name": "Lewis, Nolan",
+   "year": null,
+   "row": "No institute training",
+   "trained": []
+  },
+  {
+   "pid": "00192",
+   "name": "Macfarlane, Donald",
+   "year": null,
+   "row": "No institute training",
+   "trained": []
+  },
+  {
+   "pid": "00199",
+   "name": "Matte, Ignacio",
+   "year": null,
+   "row": "No institute training",
+   "trained": []
+  },
+  {
+   "pid": "00222",
+   "name": "Owen, Joseph",
+   "year": null,
+   "row": "No institute training",
+   "trained": []
+  },
+  {
+   "pid": "00231",
+   "name": "Peck, Martin",
+   "year": null,
+   "row": "No institute training",
+   "trained": []
+  },
+  {
+   "pid": "00236",
+   "name": "Rahman, Lincoln",
+   "year": null,
+   "row": "No institute training",
+   "trained": []
+  },
+  {
+   "pid": "00245",
+   "name": "Robbins, Bernard",
+   "year": null,
+   "row": "No institute training",
+   "trained": []
+  },
+  {
+   "pid": "00254",
+   "name": "Rothschild, Lippman",
+   "year": null,
+   "row": "No institute training",
+   "trained": []
+  },
+  {
+   "pid": "00264",
+   "name": "Saunders, Eleanora",
+   "year": null,
+   "row": "No institute training",
+   "trained": []
+  },
+  {
+   "pid": "00323",
+   "name": "Wolfe, Theodore",
+   "year": null,
+   "row": "No institute training",
+   "trained": []
+  },
+  {
+   "pid": "00045",
+   "name": "Burrow, Trigant",
+   "year": 1911,
+   "row": "No institute training",
+   "trained": []
+  },
+  {
+   "pid": "00177",
+   "name": "Lewin, Bertram",
+   "year": 1926,
+   "row": "Another institute",
+   "trained": [
+    "Berlin Psychoanalytic Institute"
+   ]
+  },
+  {
+   "pid": "00238",
+   "name": "Raynolds (Ott), Evelyn",
+   "year": 1926,
+   "row": "Another institute",
+   "trained": [
+    "C. G. Jung"
+   ]
+  },
+  {
+   "pid": "00188",
+   "name": "Luehrs, Leslie",
+   "year": 1927,
+   "row": "Another institute",
+   "trained": [
+    "Unknown"
+   ]
+  },
+  {
+   "pid": "00162",
+   "name": "Kubie, Lawrence",
+   "year": 1928,
+   "row": "New York Psychoanalytic Institute",
+   "trained": [
+    "London Institute of Psychoanalysis",
+    "New York Psychoanalytic Institute"
+   ]
+  },
+  {
+   "pid": "00175",
+   "name": "Levine, Maurice",
+   "year": 1928,
+   "row": "Chicago Institute for Psychoanalysis",
+   "trained": [
+    "Chicago Institute for Psychoanalysis",
+    "Unknown"
+   ]
+  },
+  {
+   "pid": "00029",
+   "name": "Blanton, Smiley",
+   "year": 1929,
+   "row": "No institute training",
+   "trained": []
+  },
+  {
+   "pid": "00235",
+   "name": "Putnam, Marian",
+   "year": 1929,
+   "row": "Another institute",
+   "trained": [
+    "Unknown"
+   ]
+  },
+  {
+   "pid": "00017",
+   "name": "Bartemeier*, Leo",
+   "year": 1930,
+   "row": "Chicago Institute for Psychoanalysis",
+   "trained": [
+    "Chicago Institute for Psychoanalysis"
+   ]
+  },
+  {
+   "pid": "00130",
+   "name": "Herman, William",
+   "year": 1931,
+   "row": "No institute training",
+   "trained": []
+  },
+  {
+   "pid": "00266",
+   "name": "Schultz, Kathryn",
+   "year": 1931,
+   "row": "Another institute",
+   "trained": [
+    "Baltimore Psychoanalytic Institute",
+    "Boston Psychopathic Hospital",
+    "London Institute of Psychoanalysis"
+   ]
+  },
+  {
+   "pid": "00269",
+   "name": "Scott, W.",
+   "year": 1931,
+   "row": "Another institute",
+   "trained": [
+    "London Institute of Psychoanalysis"
+   ]
+  },
+  {
+   "pid": "00314",
+   "name": "Wertheimer (Wertham), Frederick",
+   "year": 1931,
+   "row": "Another institute",
+   "trained": [
+    "Unknown"
+   ]
+  },
+  {
+   "pid": "00121",
+   "name": "Harrington*, G.",
+   "year": 1933,
+   "row": "Chicago Institute for Psychoanalysis",
+   "trained": [
+    "Chicago Institute for Psychoanalysis"
+   ]
+  },
+  {
+   "pid": "00148",
+   "name": "Kane, Elizabeth",
+   "year": 1933,
+   "row": "Another institute",
+   "trained": [
+    "Unknown"
+   ]
+  },
+  {
+   "pid": "00326",
+   "name": "Wortis, Joseph",
+   "year": 1933,
+   "row": "Another institute",
+   "trained": [
+    "Unknown"
+   ]
+  },
+  {
+   "pid": "00159",
+   "name": "Klein, Henriette",
+   "year": 1934,
+   "row": "New York Psychoanalytic Institute",
+   "trained": [
+    "New York Psychoanalytic Institute"
+   ]
+  },
+  {
+   "pid": "00327",
+   "name": "Wortis, S.",
+   "year": 1934,
+   "row": "Another institute",
+   "trained": [
+    "Unknown"
+   ]
+  },
+  {
+   "pid": "00005",
+   "name": "Anthonisen, Niels",
+   "year": 1935,
+   "row": "No institute training",
+   "trained": []
+  },
+  {
+   "pid": "00014",
+   "name": "Barbu, Valer",
+   "year": 1935,
+   "row": "Another institute",
+   "trained": [
+    "American Institute for Psychoanalysis",
+    "Vienna Psychoanalytic Institute"
+   ]
+  },
+  {
+   "pid": "00196",
+   "name": "Masserman, Jules",
+   "year": 1935,
+   "row": "Chicago Institute for Psychoanalysis",
+   "trained": [
+    "Chicago Institute for Psychoanalysis"
+   ]
+  },
+  {
+   "pid": "00229",
+   "name": "Pavenstedt, Eleanor",
+   "year": 1935,
+   "row": "Another institute",
+   "trained": [
+    "Boston Psychoanalytic Society and Institute"
+   ]
+  },
+  {
+   "pid": "00295",
+   "name": "Thompson, Clara",
+   "year": 1935,
+   "row": "Another institute",
+   "trained": [
+    "Unknown"
+   ]
+  },
+  {
+   "pid": "00026",
+   "name": "Bieber, Irving",
+   "year": 1936,
+   "row": "New York Psychoanalytic Institute",
+   "trained": [
+    "New York Medical College",
+    "New York Psychoanalytic Institute"
+   ]
+  },
+  {
+   "pid": "00224",
+   "name": "Pappenheim, Else",
+   "year": 1936,
+   "row": "New York Psychoanalytic Institute",
+   "trained": [
+    "New York Psychoanalytic Institute",
+    "Vienna Psychoanalytic Institute"
+   ]
+  },
+  {
+   "pid": "00020",
+   "name": "Beckmann, Joseph",
+   "year": 1937,
+   "row": "Another institute",
+   "trained": [
+    "New York Psychoanalytic Society"
+   ]
+  },
+  {
+   "pid": "00112",
+   "name": "Greenacre, Phyllis",
+   "year": 1937,
+   "row": "New York Psychoanalytic Institute",
+   "trained": [
+    "New York Psychoanalytic Institute"
+   ]
+  },
+  {
+   "pid": "00123",
+   "name": "Hart, Henry",
+   "year": 1937,
+   "row": "New York Psychoanalytic Institute",
+   "trained": [
+    "New York Psychoanalytic Institute"
+   ]
+  },
+  {
+   "pid": "00051",
+   "name": "Challman, S.",
+   "year": 1938,
+   "row": "New York Psychoanalytic Institute",
+   "trained": [
+    "New York Psychoanalytic Institute"
+   ]
+  },
+  {
+   "pid": "00054",
+   "name": "Cohen, Robert",
+   "year": 1938,
+   "row": "Another institute",
+   "trained": [
+    "Washington Psychoanalytic Institute"
+   ]
+  },
+  {
+   "pid": "00290",
+   "name": "Taylor*, Charles",
+   "year": 1938,
+   "row": "Another institute",
+   "trained": [
+    "Washington School of Psychiatry"
+   ]
+  },
+  {
+   "pid": "00296",
+   "name": "Thorne, Lewis",
+   "year": 1939,
+   "row": "New York Psychoanalytic Institute",
+   "trained": [
+    "New York Psychoanalytic Institute"
+   ]
+  },
+  {
+   "pid": "00067",
+   "name": "Davidson, Susannah",
+   "year": 1940,
+   "row": "No institute training",
+   "trained": []
+  },
+  {
+   "pid": "00200",
+   "name": "Mays*, John",
+   "year": 1941,
+   "row": "Washington-Baltimore Psychoanalytic Institute",
+   "trained": [
+    "Washington-Baltimore Psychoanalytic Institute"
+   ]
+  },
+  {
+   "pid": "00250",
+   "name": "Rosen, Victor",
+   "year": 1941,
+   "row": "New York Psychoanalytic Institute",
+   "trained": [
+    "New York Psychoanalytic Institute"
+   ]
+  },
+  {
+   "pid": "00318",
+   "name": "Wilkin, Mabel",
+   "year": 1941,
+   "row": "Washington-Baltimore Psychoanalytic Institute",
+   "trained": [
+    "Washington-Baltimore Psychoanalytic Institute"
+   ]
+  },
+  {
+   "pid": "00010",
+   "name": "Baker, Grace",
+   "year": 1942,
+   "row": "Another institute",
+   "trained": [
+    "Washington School of Psychiatry"
+   ]
+  },
+  {
+   "pid": "00145",
+   "name": "Johnson, Adelaide",
+   "year": 1942,
+   "row": "Chicago Institute for Psychoanalysis",
+   "trained": [
+    "Chicago Institute for Psychoanalysis"
+   ]
+  },
+  {
+   "pid": "00308",
+   "name": "Wang, Richard",
+   "year": 1942,
+   "row": "William Alanson White Institute of Psychiatry",
+   "trained": [
+    "William Alanson White Institute of Psychiatry"
+   ]
+  },
+  {
+   "pid": "00065",
+   "name": "Cushing (McKinnis), Mary",
+   "year": 1943,
+   "row": "Washington-Baltimore Psychoanalytic Institute",
+   "trained": [
+    "Washington-Baltimore Psychoanalytic Institute"
+   ]
+  },
+  {
+   "pid": "00182",
+   "name": "Lidz, Ruth",
+   "year": 1943,
+   "row": "Washington-Baltimore Psychoanalytic Institute",
+   "trained": [
+    "Washington-Baltimore Psychoanalytic Institute"
+   ]
+  },
+  {
+   "pid": "00279",
+   "name": "Spiegel*, Herbert",
+   "year": 1943,
+   "row": "William Alanson White Institute of Psychiatry",
+   "trained": [
+    "William Alanson White Institute of Psychiatry"
+   ]
+  },
+  {
+   "pid": "00037",
+   "name": "Bross, Rachel",
+   "year": 1946,
+   "row": "Another institute",
+   "trained": [
+    "New York Medical College"
+   ]
+  },
+  {
+   "pid": "00074",
+   "name": "Doyle, Iracy",
+   "year": 1946,
+   "row": "William Alanson White Institute of Psychiatry",
+   "trained": [
+    "William Alanson White Institute of Psychiatry"
+   ]
+  },
+  {
+   "pid": "00096",
+   "name": "Fox, Henry",
+   "year": 1946,
+   "row": "Another institute",
+   "trained": [
+    "Boston Psychoanalytic Society and Institute"
+   ]
+  },
+  {
+   "pid": "00256",
+   "name": "Rubinstein*, Hyman",
+   "year": 1946,
+   "row": "Washington-Baltimore Psychoanalytic Institute",
+   "trained": [
+    "Washington School of Psychiatry",
+    "Washington-Baltimore Psychoanalytic Institute",
+    "William Alanson White Institute of Psychiatry"
+   ]
+  },
+  {
+   "pid": "00302",
+   "name": "Tuerke, Isadore",
+   "year": 1946,
+   "row": "Another institute",
+   "trained": [
+    "Baltimore Psychoanalytic Institute"
+   ]
+  },
+  {
+   "pid": "00097",
+   "name": "Frank, Jerome",
+   "year": 1947,
+   "row": "Washington-Baltimore Psychoanalytic Institute",
+   "trained": [
+    "Washington-Baltimore Psychoanalytic Institute"
+   ]
+  },
+  {
+   "pid": "00183",
+   "name": "Lidz, Theodore",
+   "year": 1947,
+   "row": "Another institute",
+   "trained": [
+    "Baltimore Psychoanalytic Institute",
+    "Western New England Institute for Psychoanalysis"
+   ]
+  },
+  {
+   "pid": "00289",
+   "name": "Tauber, Edward",
+   "year": 1947,
+   "row": "William Alanson White Institute of Psychiatry",
+   "trained": [
+    "William Alanson White Institute of Psychiatry"
+   ]
+  },
+  {
+   "pid": "00124",
+   "name": "Hartz, Jerome",
+   "year": 1948,
+   "row": "Washington-Baltimore Psychoanalytic Institute",
+   "trained": [
+    "Washington-Baltimore Psychoanalytic Institute"
+   ]
+  },
+  {
+   "pid": "00085",
+   "name": "Evans, B.",
+   "year": 1951,
+   "row": "New York Psychoanalytic Institute",
+   "trained": [
+    "New York Psychoanalytic Institute"
+   ]
+  },
+  {
+   "pid": "00233",
+   "name": "Prager, Helmut",
+   "year": 1952,
+   "row": "Another institute",
+   "trained": [
+    "Unknown"
+   ]
+  },
+  {
+   "pid": "00312",
+   "name": "Watters, Theodore",
+   "year": 1952,
+   "row": "Chicago Institute for Psychoanalysis",
+   "trained": [
+    "Chicago Institute for Psychoanalysis"
+   ]
+  },
+  {
+   "pid": "00127",
+   "name": "Hayman*, Max",
+   "year": 1956,
+   "row": "No institute training",
+   "trained": []
+  }
+ ],
+ "cmp": [
+  {
+   "key": "pp",
+   "label": "Private practice",
+   "ties": [
+    61,
+    71
+   ],
+   "rest": [
+    150,
+    256
+   ],
+   "p": 1.088333816334312e-05,
+   "q": 6.530002898005872e-05
+  },
+  {
+   "key": "woman",
+   "label": "Women",
+   "ties": [
+    22,
+    71
+   ],
+   "rest": [
+    44,
+    256
+   ],
+   "p": 0.018349045163099254,
+   "q": 0.055047135489297766
+  },
+  {
+   "key": "lead",
+   "label": "Head-level post",
+   "ties": [
+    40,
+    71
+   ],
+   "rest": [
+    179,
+    256
+   ],
+   "p": 0.033592802473195175,
+   "q": 0.06718560494639035
+  }
+ ]
+}

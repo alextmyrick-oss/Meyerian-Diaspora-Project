@@ -1,0 +1,2474 @@
+{
+ "source": "statistical_reports/AM/code/data/AM_posts.csv, placed with data/steps.json and data/places.json",
+ "rule": "one point per institution: the dashboard's exact site where the post matches a step (person, institution, start year, title), else its city point; the most common point if posts differ",
+ "head_label": "Head-level post",
+ "unknown_institution_posts": 0,
+ "unplaced_posts": 14,
+ "skipped_posts": 0,
+ "skip_reason": "",
+ "not_mapped": [
+  {
+   "name": "United States Public Health Service",
+   "place": "Washington, D.C.",
+   "posts": 15,
+   "people": [
+    {
+     "pid": "00028",
+     "name": "Billings, Edward",
+     "first": null,
+     "last": null
+    },
+    {
+     "pid": "00052",
+     "name": "Clark, Dean",
+     "first": 1939,
+     "last": 1945
+    },
+    {
+     "pid": "00058",
+     "name": "Conn, Jacob",
+     "first": 1942,
+     "last": 1943
+    },
+    {
+     "pid": "00082",
+     "name": "Ebaugh, Franklin",
+     "first": 1934,
+     "last": 1963
+    },
+    {
+     "pid": "00146",
+     "name": "Jones*, Kenneth",
+     "first": 1947,
+     "last": 1950
+    },
+    {
+     "pid": "00180",
+     "name": "Lewis, Nolan",
+     "first": null,
+     "last": null
+    },
+    {
+     "pid": "00184",
+     "name": "Lion*, Ernest",
+     "first": 1942,
+     "last": 1945
+    },
+    {
+     "pid": "00203",
+     "name": "McMeen, Claude",
+     "first": 1919,
+     "last": 1920
+    },
+    {
+     "pid": "00253",
+     "name": "Ross, Mabel",
+     "first": 1947,
+     "last": 1947
+    },
+    {
+     "pid": "00256",
+     "name": "Rubinstein*, Hyman",
+     "first": 1937,
+     "last": 1942
+    },
+    {
+     "pid": "00267",
+     "name": "Schumacher*, Henry",
+     "first": 1956,
+     "last": 1957
+    },
+    {
+     "pid": "00275",
+     "name": "Smith, Beverley",
+     "first": 1936,
+     "last": 1937
+    },
+    {
+     "pid": "00278",
+     "name": "Spear, Irving",
+     "first": null,
+     "last": null
+    },
+    {
+     "pid": "00327",
+     "name": "Wortis, S.",
+     "first": 1938,
+     "last": 1951
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00267",
+     "name": "Schumacher*, Henry"
+    }
+   ]
+  }
+ ],
+ "items": [
+  {
+   "name": "World Health Organization",
+   "place": "Geneva, Switzerland",
+   "posts": 11,
+   "people": [
+    {
+     "pid": "00017",
+     "name": "Bartemeier*, Leo",
+     "first": null,
+     "last": null
+    },
+    {
+     "pid": "00218",
+     "name": "Oedegaard, Oernulv",
+     "first": null,
+     "last": null
+    },
+    {
+     "pid": "00246",
+     "name": "Rodger, Thomas",
+     "first": 1948,
+     "last": 1963
+    },
+    {
+     "pid": "00297",
+     "name": "Tiebout, Harry",
+     "first": 1955,
+     "last": 1963
+    },
+    {
+     "pid": "00298",
+     "name": "Tooth, Geoffrey",
+     "first": 1959,
+     "last": 1960
+    },
+    {
+     "pid": "00327",
+     "name": "Wortis, S.",
+     "first": 1947,
+     "last": 1948
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 46.22667,
+   "lon": 6.14056,
+   "where": "site"
+  },
+  {
+   "name": "National Institute of Mental Health",
+   "place": "Bethesda, Maryland",
+   "posts": 7,
+   "people": [
+    {
+     "pid": "00054",
+     "name": "Cohen, Robert",
+     "first": 1952,
+     "last": 1953
+    },
+    {
+     "pid": "00175",
+     "name": "Levine, Maurice",
+     "first": 1953,
+     "last": 1957
+    },
+    {
+     "pid": "00183",
+     "name": "Lidz, Theodore",
+     "first": 1952,
+     "last": 1963
+    },
+    {
+     "pid": "00298",
+     "name": "Tooth, Geoffrey",
+     "first": 1969,
+     "last": 1970
+    },
+    {
+     "pid": "00327",
+     "name": "Wortis, S.",
+     "first": null,
+     "last": null
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00054",
+     "name": "Cohen, Robert"
+    }
+   ],
+   "unplaced_posts": 2,
+   "lat": 38.98067,
+   "lon": -77.10026,
+   "where": "city"
+  },
+  {
+   "name": "Baltimore City Public School System",
+   "place": "Baltimore, Maryland",
+   "posts": 4,
+   "people": [
+    {
+     "pid": "00079",
+     "name": "Dunham, Francis",
+     "first": null,
+     "last": null
+    },
+    {
+     "pid": "00287",
+     "name": "Suitt, Robert",
+     "first": 1939,
+     "last": 1940
+    },
+    {
+     "pid": "00294",
+     "name": "Thompson, Charles",
+     "first": null,
+     "last": null
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 39.31778,
+   "lon": -76.61681,
+   "where": "site"
+  },
+  {
+   "name": "Department of Hospitals, New York City",
+   "place": "New York City, New York",
+   "posts": 3,
+   "people": [
+    {
+     "pid": "00260",
+     "name": "Ryan, Charles",
+     "first": 1930,
+     "last": 1950
+    },
+    {
+     "pid": "00294",
+     "name": "Thompson, Charles",
+     "first": 1929,
+     "last": 1957
+    },
+    {
+     "pid": "00314",
+     "name": "Wertheimer (Wertham), Frederick",
+     "first": 1932,
+     "last": 1952
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 40.71427,
+   "lon": -74.00597,
+   "where": "city"
+  },
+  {
+   "name": "Maryland State Board of Mental Hygiene",
+   "place": "Baltimore, Maryland",
+   "posts": 3,
+   "people": [
+    {
+     "pid": "00024",
+     "name": "Berkley, Henry",
+     "first": 1915,
+     "last": 1930
+    },
+    {
+     "pid": "00105",
+     "name": "Gardner, Robert",
+     "first": 1949,
+     "last": 1950
+    },
+    {
+     "pid": "00234",
+     "name": "Preston, George",
+     "first": 1928,
+     "last": 1949
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 39.29351,
+   "lon": -76.61561,
+   "where": "site"
+  },
+  {
+   "name": "Maryland State Department of Health",
+   "place": "Baltimore, Maryland",
+   "posts": 3,
+   "people": [
+    {
+     "pid": "00146",
+     "name": "Jones*, Kenneth",
+     "first": 1947,
+     "last": 1949
+    },
+    {
+     "pid": "00173",
+     "name": "Lemkau, Paul",
+     "first": 1937,
+     "last": 1950
+    },
+    {
+     "pid": "00227",
+     "name": "Paton, Stewart",
+     "first": null,
+     "last": null
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00146",
+     "name": "Jones*, Kenneth"
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": 39.29038,
+   "lon": -76.61219,
+   "where": "city"
+  },
+  {
+   "name": "Board of Education, Bureau of Child Guidance",
+   "place": "New York City, New York",
+   "posts": 3,
+   "people": [
+    {
+     "pid": "00020",
+     "name": "Beckmann, Joseph",
+     "first": 1937,
+     "last": 1948
+    },
+    {
+     "pid": "00313",
+     "name": "Welsch, Exie",
+     "first": 1945,
+     "last": 1948
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00020",
+     "name": "Beckmann, Joseph"
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": 40.71427,
+   "lon": -74.00597,
+   "where": "city"
+  },
+  {
+   "name": "Board of Education, New York City",
+   "place": "New York City, New York",
+   "posts": 3,
+   "people": [
+    {
+     "pid": "00020",
+     "name": "Beckmann, Joseph",
+     "first": 1937,
+     "last": 1948
+    },
+    {
+     "pid": "00206",
+     "name": "Michael (Buyer), Edith",
+     "first": null,
+     "last": null
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00020",
+     "name": "Beckmann, Joseph"
+    },
+    {
+     "pid": "00206",
+     "name": "Michael (Buyer), Edith"
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": 40.75989,
+   "lon": -73.96689,
+   "where": "site"
+  },
+  {
+   "name": "District of Columbia Commission on Mental Health",
+   "place": "Washington, D.C.",
+   "posts": 2,
+   "people": [
+    {
+     "pid": "00055",
+     "name": "Cohen, Roger",
+     "first": 1938,
+     "last": 1941
+    },
+    {
+     "pid": "00080",
+     "name": "Dunn, Miriam",
+     "first": 1942,
+     "last": 1943
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 38.89511,
+   "lon": -77.03637,
+   "where": "city"
+  },
+  {
+   "name": "Helsedirektoratet (Norwegian Directorate of Health)",
+   "place": "Oslo, Norway",
+   "posts": 2,
+   "people": [
+    {
+     "pid": "00133",
+     "name": "Hoffmann, Wilhelm",
+     "first": 1946,
+     "last": 1948
+    },
+    {
+     "pid": "00218",
+     "name": "Oedegaard, Oernulv",
+     "first": 1932,
+     "last": 1936
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00133",
+     "name": "Hoffmann, Wilhelm"
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": 59.91273,
+   "lon": 10.74609,
+   "where": "city"
+  },
+  {
+   "name": "New York State Education Department",
+   "place": "Albany, New York",
+   "posts": 3,
+   "people": [
+    {
+     "pid": "00059",
+     "name": "Cornell, William",
+     "first": null,
+     "last": null
+    },
+    {
+     "pid": "00228",
+     "name": "Patry, Fred",
+     "first": 1931,
+     "last": 1938
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 42.65258,
+   "lon": -73.75623,
+   "where": "city"
+  },
+  {
+   "name": "United States Public Health Service Hospitals",
+   "place": "Washington, D.C.",
+   "posts": 2,
+   "people": [
+    {
+     "pid": "00032",
+     "name": "Boyd, William",
+     "first": 1920,
+     "last": 1927
+    },
+    {
+     "pid": "00168",
+     "name": "Langworthy*, Orthello",
+     "first": 1947,
+     "last": 1963
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 38.89511,
+   "lon": -77.03637,
+   "where": "city"
+  },
+  {
+   "name": "American Red Cross",
+   "place": "Washington, D.C.",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00240",
+     "name": "Rennie, Thomas",
+     "first": null,
+     "last": null
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 38.89511,
+   "lon": -77.03637,
+   "where": "city"
+  },
+  {
+   "name": "American Red Cross, Chicago Chapter",
+   "place": "Chicago, Illinois",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00176",
+     "name": "Levy, Norman",
+     "first": null,
+     "last": null
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 41.85003,
+   "lon": -87.65005,
+   "where": "city"
+  },
+  {
+   "name": "Baltimore County Health Department",
+   "place": "Baltimore, Maryland",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00173",
+     "name": "Lemkau, Paul",
+     "first": 1937,
+     "last": 1950
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 39.29038,
+   "lon": -76.61219,
+   "where": "city"
+  },
+  {
+   "name": "Baltimore Port Area Commission",
+   "place": "Baltimore, Maryland",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00010",
+     "name": "Baker, Grace",
+     "first": 1941,
+     "last": 1942
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 39.29038,
+   "lon": -76.61219,
+   "where": "city"
+  },
+  {
+   "name": "Board of Education",
+   "place": "New York City, New York",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00206",
+     "name": "Michael (Buyer), Edith",
+     "first": null,
+     "last": null
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00206",
+     "name": "Michael (Buyer), Edith"
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": 40.71427,
+   "lon": -74.00597,
+   "where": "city"
+  },
+  {
+   "name": "Board of Education, Philadelphia",
+   "place": "Philadelphia, Pennsylvania",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00003",
+     "name": "Allen, Frederick",
+     "first": 1956,
+     "last": 1957
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 39.95238,
+   "lon": -75.16362,
+   "where": "city"
+  },
+  {
+   "name": "Board of Education, Syracuse",
+   "place": "Syracuse, New York",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00274",
+     "name": "Siewers, Albert",
+     "first": null,
+     "last": null
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 43.04812,
+   "lon": -76.14742,
+   "where": "city"
+  },
+  {
+   "name": "Board of Health, Territory of Hawaii",
+   "place": "Honolulu, Hawaii",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00084",
+     "name": "Enright*, James",
+     "first": null,
+     "last": null
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00084",
+     "name": "Enright*, James"
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": 21.30694,
+   "lon": -157.85833,
+   "where": "city"
+  },
+  {
+   "name": "California Governor's Advisory Committee for Mental Health",
+   "place": "Sacramento, California",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00176",
+     "name": "Levy, Norman",
+     "first": null,
+     "last": null
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 38.58157,
+   "lon": -121.4944,
+   "where": "city"
+  },
+  {
+   "name": "Carnegie Institution of Washington",
+   "place": "Washington, D.C.",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00227",
+     "name": "Paton, Stewart",
+     "first": 1916,
+     "last": 1942
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 38.89511,
+   "lon": -77.03637,
+   "where": "city"
+  },
+  {
+   "name": "Chicago and North Western Railroad Company",
+   "place": "Chicago, Illinois",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00023",
+     "name": "Bennett*, Abram",
+     "first": 1933,
+     "last": 1950
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 41.85003,
+   "lon": -87.65005,
+   "where": "city"
+  },
+  {
+   "name": "Children's Bureau, Department of Health, Education, and Welfare",
+   "place": "Washington, D.C.",
+   "posts": 2,
+   "people": [
+    {
+     "pid": "00326",
+     "name": "Wortis, Joseph",
+     "first": 1958,
+     "last": 1963
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 38.89511,
+   "lon": -77.03637,
+   "where": "city"
+  },
+  {
+   "name": "City and County of Honolulu",
+   "place": "Honolulu, Hawaii",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00084",
+     "name": "Enright*, James",
+     "first": 1937,
+     "last": 1938
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 21.30694,
+   "lon": -157.85833,
+   "where": "city"
+  },
+  {
+   "name": "Cleveland Heights Board of Education",
+   "place": "Cleveland Heights, Ohio",
+   "posts": 2,
+   "people": [
+    {
+     "pid": "00265",
+     "name": "Schneider, Wilmot",
+     "first": 1947,
+     "last": 1964
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00265",
+     "name": "Schneider, Wilmot"
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": 41.52005,
+   "lon": -81.55624,
+   "where": "city"
+  },
+  {
+   "name": "Colonial Office",
+   "place": "Accra, Ghana",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00298",
+     "name": "Tooth, Geoffrey",
+     "first": 1948,
+     "last": 1952
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 5.55602,
+   "lon": -0.1969,
+   "where": "city"
+  },
+  {
+   "name": "Commissioner of Health",
+   "place": "Baltimore, Maryland",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00173",
+     "name": "Lemkau, Paul",
+     "first": 1937,
+     "last": 1950
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 39.29038,
+   "lon": -76.61219,
+   "where": "city"
+  },
+  {
+   "name": "Community Mental Health Board, New York City",
+   "place": "New York City, New York",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00173",
+     "name": "Lemkau, Paul",
+     "first": 1955,
+     "last": 1957
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00173",
+     "name": "Lemkau, Paul"
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": 40.71427,
+   "lon": -74.00597,
+   "where": "city"
+  },
+  {
+   "name": "Conseil de Surveillance des Alienes",
+   "place": "Geneva, Switzerland",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00092",
+     "name": "Fleurnoy, Henry",
+     "first": null,
+     "last": null
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 46.20222,
+   "lon": 6.14569,
+   "where": "city"
+  },
+  {
+   "name": "Dallas City-County",
+   "place": "Dallas, Texas",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00261",
+     "name": "Salmond*, Paul",
+     "first": 1942,
+     "last": 1944
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 32.78306,
+   "lon": -96.80667,
+   "where": "city"
+  },
+  {
+   "name": "Department of Health",
+   "place": "Washington, D.C.",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00164",
+     "name": "Lachman, Sander",
+     "first": 1953,
+     "last": 1978
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 38.89511,
+   "lon": -77.03637,
+   "where": "city"
+  },
+  {
+   "name": "Department of Health, Ontario",
+   "place": "Toronto, Ontario, Canada",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00016",
+     "name": "Barraclough*, William",
+     "first": 1929,
+     "last": 1941
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 43.70643,
+   "lon": -79.39864,
+   "where": "city"
+  },
+  {
+   "name": "Department of Pensions",
+   "place": "Winnipeg, Manitoba, Canada",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00198",
+     "name": "Mathers*, Alvin",
+     "first": 1924,
+     "last": 1941
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 49.8844,
+   "lon": -97.14704,
+   "where": "city"
+  },
+  {
+   "name": "Department of Public Welfare",
+   "place": "Baltimore, Maryland",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00243",
+     "name": "Richards, Esther",
+     "first": 1935,
+     "last": 1949
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 39.29038,
+   "lon": -76.61219,
+   "where": "city"
+  },
+  {
+   "name": "Fenn School",
+   "place": "Concord, Massachusetts",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00320",
+     "name": "Williams, Vernon",
+     "first": 1950,
+     "last": 1956
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 42.46037,
+   "lon": -71.34895,
+   "where": "city"
+  },
+  {
+   "name": "Foreign Office",
+   "place": "London, England",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00063",
+     "name": "Curran, Desmond",
+     "first": null,
+     "last": null
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 51.50853,
+   "lon": -0.12574,
+   "where": "city"
+  },
+  {
+   "name": "Foundations' Fund for Research in Psychiatry",
+   "place": "New Haven, Connecticut",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00054",
+     "name": "Cohen, Robert",
+     "first": 1960,
+     "last": 1963
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 41.30815,
+   "lon": -72.92816,
+   "where": "city"
+  },
+  {
+   "name": "General Board of Control",
+   "place": "Edinburgh, Scotland",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00246",
+     "name": "Rodger, Thomas",
+     "first": null,
+     "last": null
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 55.95206,
+   "lon": -3.19648,
+   "where": "city"
+  },
+  {
+   "name": "Government of Brazil",
+   "place": "Rio de Janeiro, Brazil",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00074",
+     "name": "Doyle, Iracy",
+     "first": 1939,
+     "last": 1940
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": -22.90642,
+   "lon": -43.18223,
+   "where": "city"
+  },
+  {
+   "name": "Government of Canada",
+   "place": "Ottawa, Ontario, Canada",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00089",
+     "name": "Farrar, Clarence",
+     "first": 1916,
+     "last": 1923
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00089",
+     "name": "Farrar, Clarence"
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": 45.41117,
+   "lon": -75.69812,
+   "where": "city"
+  },
+  {
+   "name": "Government of the City of New York",
+   "place": "New York City, New York",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00029",
+     "name": "Blanton, Smiley",
+     "first": 1937,
+     "last": 1950
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 40.71427,
+   "lon": -74.00597,
+   "where": "city"
+  },
+  {
+   "name": "Government of the Philippine Islands, Department of Health",
+   "place": "Manila, Philippines",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00109",
+     "name": "Goduco-Aguilar*, Cesarea",
+     "first": 1953,
+     "last": 1963
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 14.6042,
+   "lon": 120.9822,
+   "where": "city"
+  },
+  {
+   "name": "Hackley School",
+   "place": "Tarrytown, New York",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00111",
+     "name": "Gratwick, Mitchell",
+     "first": 1941,
+     "last": 1950
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00111",
+     "name": "Gratwick, Mitchell"
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": 41.07621,
+   "lon": -73.85875,
+   "where": "city"
+  },
+  {
+   "name": "Hamilton County Coroner",
+   "place": "Blue Ash, Ohio",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00093",
+     "name": "Foertmeyer*, Adolphus",
+     "first": 1913,
+     "last": 1914
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 39.232,
+   "lon": -84.37827,
+   "where": "city"
+  },
+  {
+   "name": "Hawaii Department of Health",
+   "place": "Honolulu, Hawaii",
+   "posts": 2,
+   "people": [
+    {
+     "pid": "00283",
+     "name": "Stevenson*, George",
+     "first": 1957,
+     "last": 1963
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00283",
+     "name": "Stevenson*, George"
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": 21.30694,
+   "lon": -157.85833,
+   "where": "city"
+  },
+  {
+   "name": "Health Insurance Plan of Greater New York (HIP)",
+   "place": "New York City, New York",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00052",
+     "name": "Clark, Dean",
+     "first": 1945,
+     "last": 1949
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00052",
+     "name": "Clark, Dean"
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": 40.71427,
+   "lon": -74.00597,
+   "where": "city"
+  },
+  {
+   "name": "Horace Mann School",
+   "place": "Riverdale, Bronx, New York",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00111",
+     "name": "Gratwick, Mitchell",
+     "first": 1950,
+     "last": 1968
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00111",
+     "name": "Gratwick, Mitchell"
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": 40.90056,
+   "lon": -73.90639,
+   "where": "city"
+  },
+  {
+   "name": "Illinois Central Railroad System",
+   "place": "Chicago, Illinois",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00312",
+     "name": "Watters, Theodore",
+     "first": null,
+     "last": null
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 41.85003,
+   "lon": -87.65005,
+   "where": "city"
+  },
+  {
+   "name": "Indiana Mental Health Council",
+   "place": "Jeffersonville, Indiana",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00276",
+     "name": "Smith*, E.",
+     "first": 1947,
+     "last": 1951
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00276",
+     "name": "Smith*, E."
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": 38.27757,
+   "lon": -85.73718,
+   "where": "city"
+  },
+  {
+   "name": "Indianapolis Motor Speedway",
+   "place": "Indianapolis, Indiana",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00276",
+     "name": "Smith*, E.",
+     "first": null,
+     "last": null
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00276",
+     "name": "Smith*, E."
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": 39.76838,
+   "lon": -86.15804,
+   "where": "city"
+  },
+  {
+   "name": "Iowa State Board of Eugenics",
+   "place": "Des Moines, Iowa",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00208",
+     "name": "Miller, Wilbur",
+     "first": null,
+     "last": null
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 41.60054,
+   "lon": -93.60911,
+   "where": "city"
+  },
+  {
+   "name": "Joint Commission on Mental Illness and Health",
+   "place": "Washington, D.C.",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00017",
+     "name": "Bartemeier*, Leo",
+     "first": 1955,
+     "last": 1956
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 38.89511,
+   "lon": -77.03637,
+   "where": "city"
+  },
+  {
+   "name": "Josiah Macy Jr. Foundation",
+   "place": "New York City, New York",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00227",
+     "name": "Paton, Stewart",
+     "first": null,
+     "last": null
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 40.71427,
+   "lon": -74.00597,
+   "where": "city"
+  },
+  {
+   "name": "Kansas City Southern Railway",
+   "place": "Kansas City, Missouri",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00078",
+     "name": "Duncan*, Ralph",
+     "first": null,
+     "last": null
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 39.09973,
+   "lon": -94.57857,
+   "where": "city"
+  },
+  {
+   "name": "Lancaster County Institution District",
+   "place": "Lancaster, Pennsylvania",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00118",
+     "name": "Hammers, James",
+     "first": 1935,
+     "last": 1950
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00118",
+     "name": "Hammers, James"
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": 40.03788,
+   "lon": -76.30551,
+   "where": "city"
+  },
+  {
+   "name": "Los Angeles School System",
+   "place": "Los Angeles, California",
+   "posts": 2,
+   "people": [
+    {
+     "pid": "00037",
+     "name": "Bross, Rachel",
+     "first": 1943,
+     "last": 1945
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 34.05223,
+   "lon": -118.24368,
+   "where": "city"
+  },
+  {
+   "name": "Maryland Department of Mental Hygiene",
+   "place": "Baltimore, Maryland",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00302",
+     "name": "Tuerke, Isadore",
+     "first": 1960,
+     "last": 1963
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 39.29038,
+   "lon": -76.61219,
+   "where": "city"
+  },
+  {
+   "name": "Maryland State Board of Labor and Statistics",
+   "place": "Baltimore, Maryland",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00079",
+     "name": "Dunham, Francis",
+     "first": null,
+     "last": null
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 39.29038,
+   "lon": -76.61219,
+   "where": "city"
+  },
+  {
+   "name": "Maryland State Health Department, Bureau of Child Hygiene",
+   "place": "Baltimore, Maryland",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00116",
+     "name": "Gundry, Rachel",
+     "first": 1935,
+     "last": 1941
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00116",
+     "name": "Gundry, Rachel"
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": 39.29038,
+   "lon": -76.61219,
+   "where": "city"
+  },
+  {
+   "name": "Massachusetts Industrial Accident Board",
+   "place": "Boston, Massachusetts",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00160",
+     "name": "Kozol, Harry",
+     "first": null,
+     "last": null
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 42.35843,
+   "lon": -71.05977,
+   "where": "city"
+  },
+  {
+   "name": "Medical Division of the Norwegian Ministry of Social Affairs",
+   "place": "New York City, New York",
+   "posts": 2,
+   "people": [
+    {
+     "pid": "00133",
+     "name": "Hoffmann, Wilhelm",
+     "first": 1942,
+     "last": 1946
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 40.71427,
+   "lon": -74.00597,
+   "where": "city"
+  },
+  {
+   "name": "Menands Union Free School District Board of Education",
+   "place": "Menands, New York",
+   "posts": 2,
+   "people": [
+    {
+     "pid": "00059",
+     "name": "Cornell, William",
+     "first": 1924,
+     "last": 1963
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 42.69202,
+   "lon": -73.72456,
+   "where": "city"
+  },
+  {
+   "name": "Metropolitan Life Insurance Company",
+   "place": "New York City, New York",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00268",
+     "name": "Scott, Augusta",
+     "first": 1922,
+     "last": 1926
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00268",
+     "name": "Scott, Augusta"
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": 40.71427,
+   "lon": -74.00597,
+   "where": "city"
+  },
+  {
+   "name": "Mills College of Education of New York",
+   "place": "New York City, New York",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00010",
+     "name": "Baker, Grace",
+     "first": 1948,
+     "last": 1957
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 40.71427,
+   "lon": -74.00597,
+   "where": "city"
+  },
+  {
+   "name": "Ministry of Health (England and Wales)",
+   "place": "London, England",
+   "posts": 2,
+   "people": [
+    {
+     "pid": "00298",
+     "name": "Tooth, Geoffrey",
+     "first": 1952,
+     "last": 1969
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00298",
+     "name": "Tooth, Geoffrey"
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": 51.50853,
+   "lon": -0.12574,
+   "where": "city"
+  },
+  {
+   "name": "Minneapolis Child Guidance Clinic, Board of Education",
+   "place": "Minneapolis, Minnesota",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00051",
+     "name": "Challman, S.",
+     "first": 1933,
+     "last": 1941
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00051",
+     "name": "Challman, S."
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": 44.97997,
+   "lon": -93.26384,
+   "where": "city"
+  },
+  {
+   "name": "Missouri Pacific Railroad",
+   "place": "Kansas City, Missouri",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00078",
+     "name": "Duncan*, Ralph",
+     "first": 1947,
+     "last": 1963
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 39.09973,
+   "lon": -94.57857,
+   "where": "city"
+  },
+  {
+   "name": "Montecito Fire Department",
+   "place": "Montecito, California",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00040",
+     "name": "Brush, Nathaniel",
+     "first": 1937,
+     "last": 1940
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 34.43666,
+   "lon": -119.63208,
+   "where": "city"
+  },
+  {
+   "name": "National Advisory Commission on Hospitals and Clinics",
+   "place": "Washington, D.C.",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00028",
+     "name": "Billings, Edward",
+     "first": 1960,
+     "last": 1963
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 38.89511,
+   "lon": -77.03637,
+   "where": "city"
+  },
+  {
+   "name": "National Advisory Mental Health Council",
+   "place": "Bethesda, Maryland",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00017",
+     "name": "Bartemeier*, Leo",
+     "first": 1948,
+     "last": 1950
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 38.98067,
+   "lon": -77.10026,
+   "where": "city"
+  },
+  {
+   "name": "National Committee on Maternal Health",
+   "place": "New York City, New York",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00327",
+     "name": "Wortis, S.",
+     "first": null,
+     "last": null
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00327",
+     "name": "Wortis, S."
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": 40.71427,
+   "lon": -74.00597,
+   "where": "city"
+  },
+  {
+   "name": "National Manpower Council",
+   "place": "New York City, New York",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00017",
+     "name": "Bartemeier*, Leo",
+     "first": 1952,
+     "last": 1953
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 40.71427,
+   "lon": -74.00597,
+   "where": "city"
+  },
+  {
+   "name": "New Hampshire State Council of Defense",
+   "place": "Concord, New Hampshire",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00232",
+     "name": "Philbrook, Anna",
+     "first": null,
+     "last": null
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 43.20814,
+   "lon": -71.53757,
+   "where": "city"
+  },
+  {
+   "name": "New Jersey State Department of Health",
+   "place": "Trenton, New Jersey",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00227",
+     "name": "Paton, Stewart",
+     "first": null,
+     "last": null
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 40.21705,
+   "lon": -74.74294,
+   "where": "city"
+  },
+  {
+   "name": "New Mexico Regional Medical Program",
+   "place": "Albuquerque, New Mexico",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00106",
+     "name": "Gay, James",
+     "first": 1968,
+     "last": 1974
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00106",
+     "name": "Gay, James"
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": 35.08449,
+   "lon": -106.65114,
+   "where": "city"
+  },
+  {
+   "name": "New York State",
+   "place": "New York City, New York",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00228",
+     "name": "Patry, Fred",
+     "first": 1931,
+     "last": 1938
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 40.71427,
+   "lon": -74.00597,
+   "where": "city"
+  },
+  {
+   "name": "New York State Department of Mental Hygiene",
+   "place": "New York City, New York",
+   "posts": 3,
+   "people": [
+    {
+     "pid": "00156",
+     "name": "Kinder, Elaine",
+     "first": null,
+     "last": null
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00156",
+     "name": "Kinder, Elaine"
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": 40.71537,
+   "lon": -74.00172,
+   "where": "site"
+  },
+  {
+   "name": "New York State Health System",
+   "place": "Albany, New York",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00011",
+     "name": "Ball, Josephine",
+     "first": 1948,
+     "last": 1950
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 42.65258,
+   "lon": -73.75623,
+   "where": "city"
+  },
+  {
+   "name": "New York State Psychological Intern Training Program",
+   "place": "Rockland County, New York",
+   "posts": 2,
+   "people": [
+    {
+     "pid": "00011",
+     "name": "Ball, Josephine",
+     "first": 1950,
+     "last": 1955
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00011",
+     "name": "Ball, Josephine"
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": 40.71427,
+   "lon": -74.00597,
+   "where": "city"
+  },
+  {
+   "name": "New York State Vocational Institute",
+   "place": "West Coxsackie, New York",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00228",
+     "name": "Patry, Fred",
+     "first": 1946,
+     "last": 1949
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 42.3606399,
+   "lon": -73.8167921,
+   "where": "city"
+  },
+  {
+   "name": "Nova Scotia, Department of Adult Education",
+   "place": "Halifax, Nova Scotia, Canada",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00147",
+     "name": "Jones, Robert",
+     "first": null,
+     "last": null
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 44.64269,
+   "lon": -63.57688,
+   "where": "city"
+  },
+  {
+   "name": "Office of Vocational Rehabilitation, Federal Security Agency",
+   "place": "Washington, D.C.",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00052",
+     "name": "Clark, Dean",
+     "first": null,
+     "last": null
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00052",
+     "name": "Clark, Dean"
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": 38.89511,
+   "lon": -77.03637,
+   "where": "city"
+  },
+  {
+   "name": "Oregon State Board of Control",
+   "place": "Salem, Oregon",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00333",
+     "name": "Waterman*, John",
+     "first": 1962,
+     "last": 1963
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00333",
+     "name": "Waterman*, John"
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": 44.9429,
+   "lon": -123.0351,
+   "where": "city"
+  },
+  {
+   "name": "Oregon State Board of Health",
+   "place": "Portland, Oregon",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00333",
+     "name": "Waterman*, John",
+     "first": 1952,
+     "last": 1962
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00333",
+     "name": "Waterman*, John"
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": 45.52345,
+   "lon": -122.67621,
+   "where": "city"
+  },
+  {
+   "name": "Parent-Teacher and Board of Education Clinics",
+   "place": "Los Angeles, California",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00091",
+     "name": "Firor*, Marion",
+     "first": 1948,
+     "last": 1959
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00091",
+     "name": "Firor*, Marion"
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": 34.05223,
+   "lon": -118.24368,
+   "where": "city"
+  },
+  {
+   "name": "Park School",
+   "place": "Brooklandville, Maryland",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00181",
+     "name": "Liberles, Lucille",
+     "first": 1924,
+     "last": 1977
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 39.420384,
+   "lon": -76.6699711,
+   "where": "city"
+  },
+  {
+   "name": "Province of Manitoba",
+   "place": "Winnipeg, Manitoba, Canada",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00198",
+     "name": "Mathers*, Alvin",
+     "first": null,
+     "last": null
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 49.8844,
+   "lon": -97.14704,
+   "where": "city"
+  },
+  {
+   "name": "Rockefeller Foundation",
+   "place": "Paris, France, and Europe generally",
+   "posts": 2,
+   "people": [
+    {
+     "pid": "00217",
+     "name": "O'Brien, Daniel",
+     "first": 1926,
+     "last": 1948
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 48.85341,
+   "lon": 2.3488,
+   "where": "city"
+  },
+  {
+   "name": "San Francisco Board of Health",
+   "place": "San Francisco, California",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00238",
+     "name": "Raynolds (Ott), Evelyn",
+     "first": 1927,
+     "last": 1928
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 37.77493,
+   "lon": -122.41942,
+   "where": "city"
+  },
+  {
+   "name": "Santa Barbara City Schools",
+   "place": "Santa Barbara, California",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00166",
+     "name": "Lambert, Richard",
+     "first": 1948,
+     "last": 1963
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 34.42083,
+   "lon": -119.69819,
+   "where": "city"
+  },
+  {
+   "name": "Scotland Regional Hospital Board",
+   "place": "Edinburgh, Scotland",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00193",
+     "name": "MacNiven, Angus",
+     "first": null,
+     "last": null
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 55.95206,
+   "lon": -3.19648,
+   "where": "city"
+  },
+  {
+   "name": "Sosialdepartementet (Norwegian Ministry of Social Affairs)",
+   "place": "Oslo, Norway",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00218",
+     "name": "Oedegaard, Oernulv",
+     "first": 1945,
+     "last": 1946
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 59.91273,
+   "lon": 10.74609,
+   "where": "city"
+  },
+  {
+   "name": "St. Christopher's School, Dobbs Ferry",
+   "place": "Dobbs Ferry, New York",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00222",
+     "name": "Owen, Joseph",
+     "first": null,
+     "last": null
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 41.01454,
+   "lon": -73.87264,
+   "where": "city"
+  },
+  {
+   "name": "State of Illinois",
+   "place": "Springfield, Illinois",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00161",
+     "name": "Kraines, Samuel",
+     "first": 1933,
+     "last": 1942
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 39.80172,
+   "lon": -89.64371,
+   "where": "city"
+  },
+  {
+   "name": "State of Iowa",
+   "place": "Des Moines, Iowa",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00208",
+     "name": "Miller, Wilbur",
+     "first": 1947,
+     "last": 1956
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00208",
+     "name": "Miller, Wilbur"
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": 41.60054,
+   "lon": -93.60911,
+   "where": "city"
+  },
+  {
+   "name": "Station Hospital, Picatinny Arsenal",
+   "place": "Dover, New Jersey",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00141",
+     "name": "Ivey*, Evelyn",
+     "first": 1943,
+     "last": 1945
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 40.88399,
+   "lon": -74.5621,
+   "where": "city"
+  },
+  {
+   "name": "The Anderson School",
+   "place": "Staatsburg-on-Hudson, New York",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00228",
+     "name": "Patry, Fred",
+     "first": 1938,
+     "last": 1941
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 41.8498151,
+   "lon": -73.9301365,
+   "where": "city"
+  },
+  {
+   "name": "The Northfield Schools",
+   "place": "East Northfield, Massachusetts",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00320",
+     "name": "Williams, Vernon",
+     "first": 1940,
+     "last": 1960
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 42.6959174,
+   "lon": -72.4528653,
+   "where": "city"
+  },
+  {
+   "name": "The Texas Company",
+   "place": "New York City, New York",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00312",
+     "name": "Watters, Theodore",
+     "first": null,
+     "last": null
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 40.71427,
+   "lon": -74.00597,
+   "where": "city"
+  },
+  {
+   "name": "U.S. Immigration Hospital for the Insane",
+   "place": "Ellis Island, New York",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00211",
+     "name": "Morphy*, Arthur",
+     "first": null,
+     "last": null
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 40.69944,
+   "lon": -74.03972,
+   "where": "city"
+  },
+  {
+   "name": "U.S. Penitentiary, United States Public Health Service",
+   "place": "Atlanta, Georgia",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00018",
+     "name": "Beall*, Charles",
+     "first": 1930,
+     "last": 1948
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 33.749,
+   "lon": -84.38798,
+   "where": "city"
+  },
+  {
+   "name": "U.S. Public Health Service",
+   "place": "Washington, D.C.",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00017",
+     "name": "Bartemeier*, Leo",
+     "first": 1947,
+     "last": 1950
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 38.89511,
+   "lon": -77.03637,
+   "where": "city"
+  },
+  {
+   "name": "UNESCO (United Nations Educational, Scientific and Cultural Organization)",
+   "place": "Paris, France",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00307",
+     "name": "Wang, Ging-Hsi",
+     "first": 1948,
+     "last": 1948
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00307",
+     "name": "Wang, Ging-Hsi"
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": 48.85341,
+   "lon": 2.3488,
+   "where": "city"
+  },
+  {
+   "name": "United Christian Missionary Society",
+   "place": "Indianapolis, Indiana",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00196",
+     "name": "Masserman, Jules",
+     "first": 1946,
+     "last": 1963
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 39.76838,
+   "lon": -86.15804,
+   "where": "city"
+  },
+  {
+   "name": "United States Public Health Service, National Mental Health Council",
+   "place": "Rockville, Maryland",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00051",
+     "name": "Challman, S.",
+     "first": 1946,
+     "last": 1950
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 39.084,
+   "lon": -77.15276,
+   "where": "city"
+  },
+  {
+   "name": "United States Public Health Service, Region X",
+   "place": "San Francisco, California",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00267",
+     "name": "Schumacher*, Henry",
+     "first": 1947,
+     "last": 1956
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00267",
+     "name": "Schumacher*, Henry"
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": 37.77493,
+   "lon": -122.41942,
+   "where": "city"
+  },
+  {
+   "name": "United States State Department, Bureau of Medical Services",
+   "place": "Washington, D.C.",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00168",
+     "name": "Langworthy*, Orthello",
+     "first": 1947,
+     "last": 1963
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 38.89511,
+   "lon": -77.03637,
+   "where": "city"
+  },
+  {
+   "name": "University of the Third Age, Bristol branch",
+   "place": "Bristol, England",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00013",
+     "name": "Barbour, Robert",
+     "first": 1969,
+     "last": 1989
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00013",
+     "name": "Barbour, Robert"
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": 51.45523,
+   "lon": -2.59665,
+   "where": "city"
+  },
+  {
+   "name": "War Production Board",
+   "place": "Washington, D.C.",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00056",
+     "name": "Coman, Francis",
+     "first": 1941,
+     "last": 1945
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 38.89511,
+   "lon": -77.03637,
+   "where": "city"
+  },
+  {
+   "name": "Wisconsin State Department of Health",
+   "place": "Madison, Wisconsin",
+   "posts": 3,
+   "people": [
+    {
+     "pid": "00047",
+     "name": "Cameron, Eugenia",
+     "first": 1939,
+     "last": 1953
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00047",
+     "name": "Cameron, Eugenia"
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": 43.07305,
+   "lon": -89.40123,
+   "where": "city"
+  },
+  {
+   "name": "Workmen’s Compensation Board of Manitoba",
+   "place": "Winnipeg, Manitoba, Canada",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00198",
+     "name": "Mathers*, Alvin",
+     "first": 1924,
+     "last": 1941
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 49.8844,
+   "lon": -97.14704,
+   "where": "city"
+  },
+  {
+   "name": "Workmen’s Compensation Board of Saskatchewan",
+   "place": "Regina, Saskatchewan, Canada",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00198",
+     "name": "Mathers*, Alvin",
+     "first": 1924,
+     "last": 1941
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 50.45008,
+   "lon": -104.6178,
+   "where": "city"
+  },
+  {
+   "name": "Works Progress Administration",
+   "place": "Washington, D.C.",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00245",
+     "name": "Robbins, Bernard",
+     "first": null,
+     "last": null
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 38.89511,
+   "lon": -77.03637,
+   "where": "city"
+  }
+ ]
+}

@@ -1,0 +1,220 @@
+{
+ "source": "Cohort_Master_Sheets_rev1127.16.xlsx",
+ "rungs": {
+  "No university rank": {
+   "n": 107,
+   "lead": 72,
+   "prof": 20,
+   "women": 20,
+   "1908-19": 31,
+   "1920-29": 26,
+   "1930-41": 43
+  },
+  "Assistant or fellow": {
+   "n": 134,
+   "lead": 81,
+   "prof": 28,
+   "women": 30,
+   "1908-19": 5,
+   "1920-29": 33,
+   "1930-41": 96
+  },
+  "Instructor": {
+   "n": 50,
+   "lead": 34,
+   "prof": 18,
+   "women": 11,
+   "1908-19": 7,
+   "1920-29": 21,
+   "1930-41": 22
+  },
+  "Associate": {
+   "n": 14,
+   "lead": 13,
+   "prof": 7,
+   "women": 2,
+   "1908-19": 8,
+   "1920-29": 3,
+   "1930-41": 3
+  },
+  "Assistant professor": {
+   "n": 6,
+   "lead": 5,
+   "prof": 3,
+   "women": 1,
+   "1908-19": 1,
+   "1920-29": 0,
+   "1930-41": 5
+  },
+  "Associate professor": {
+   "n": 11,
+   "lead": 10,
+   "prof": 7,
+   "women": 2,
+   "1908-19": 2,
+   "1920-29": 6,
+   "1930-41": 3
+  },
+  "Professor": {
+   "n": 5,
+   "lead": 4,
+   "prof": 5,
+   "women": 0,
+   "1908-19": 2,
+   "1920-29": 2,
+   "1930-41": 1
+  }
+ },
+ "rung_order": [
+  "No university rank",
+  "Assistant or fellow",
+  "Instructor",
+  "Associate",
+  "Assistant professor",
+  "Associate professor",
+  "Professor"
+ ],
+ "median_years_at_hopkins": 2.0,
+ "stayed_1yr_or_less": 148,
+ "stayed_over_10": 33,
+ "professors_at_hopkins": [
+  [
+   "Ballich, Nicholas",
+   "Assistant professor",
+   "1930-41"
+  ],
+  [
+   "Berkley, Henry",
+   "Professor",
+   "1908-19"
+  ],
+  [
+   "Betz, Barbara",
+   "Associate professor",
+   "1930-41"
+  ],
+  [
+   "Campbell, Charles",
+   "Associate professor",
+   "1908-19"
+  ],
+  [
+   "Conn, Jacob",
+   "Assistant professor",
+   "1930-41"
+  ],
+  [
+   "Diethelm, Oskar",
+   "Associate professor",
+   "1920-29"
+  ],
+  [
+   "Ford, Frank",
+   "Associate professor",
+   "1920-29"
+  ],
+  [
+   "Fox, Henry",
+   "Assistant professor",
+   "1930-41"
+  ],
+  [
+   "Frank, Jerome",
+   "Professor",
+   "1930-41"
+  ],
+  [
+   "Gantt, William",
+   "Associate professor",
+   "1920-29"
+  ],
+  [
+   "Gundry, Rachel",
+   "Assistant professor",
+   "1930-41"
+  ],
+  [
+   "Hartz, Jerome",
+   "Associate professor",
+   "1930-41"
+  ],
+  [
+   "Hohman, Leslie",
+   "Assistant professor",
+   "1908-19"
+  ],
+  [
+   "Kanner, Leo",
+   "Professor",
+   "1920-29"
+  ],
+  [
+   "Katzenelbogen, Solomon",
+   "Associate professor",
+   "1920-29"
+  ],
+  [
+   "Lidz, Theodore",
+   "Associate professor",
+   "1930-41"
+  ],
+  [
+   "Moore, Joseph",
+   "Professor",
+   "1908-19"
+  ],
+  [
+   "Muncie, Wendell",
+   "Associate professor",
+   "1920-29"
+  ],
+  [
+   "Richards, Esther",
+   "Associate professor",
+   "1908-19"
+  ],
+  [
+   "Richter, Curt",
+   "Professor",
+   "1920-29"
+  ],
+  [
+   "Seliger, Robert",
+   "Associate professor",
+   "1920-29"
+  ],
+  [
+   "Tuerke, Isadore",
+   "Assistant professor",
+   "1930-41"
+  ]
+ ],
+ "trend_lead": [
+  0.12027049495058975,
+  0.029639982778692644
+ ],
+ "trend_prof": [
+  0.3083028583888833,
+  2.4741023040054868e-08
+ ],
+ "gender": {
+  "women_prof": [
+   3,
+   66
+  ],
+  "men_prof": [
+   19,
+   261
+  ],
+  "p_prof": 0.5859452556372673,
+  "women_instr": [
+   16,
+   66
+  ],
+  "men_instr": [
+   70,
+   261
+  ],
+  "p_instr": 0.7553182440574979
+ }
+}

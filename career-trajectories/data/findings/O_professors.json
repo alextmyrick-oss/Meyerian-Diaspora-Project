@@ -1,0 +1,138 @@
+{
+ "source": "statistical_reports/O/code/data/O_people.csv",
+ "filter": "rung >= 4 (professorial rank at Hopkins)",
+ "people": [
+  {
+   "pid": "00024",
+   "name": "Berkley, Henry",
+   "rank": "Professor",
+   "period": "1908–19"
+  },
+  {
+   "pid": "00097",
+   "name": "Frank, Jerome",
+   "rank": "Professor",
+   "period": "1930–41"
+  },
+  {
+   "pid": "00149",
+   "name": "Kanner, Leo",
+   "rank": "Professor",
+   "period": "1920–29"
+  },
+  {
+   "pid": "00210",
+   "name": "Moore, Joseph",
+   "rank": "Professor",
+   "period": "1908–19"
+  },
+  {
+   "pid": "00244",
+   "name": "Richter, Curt",
+   "rank": "Professor",
+   "period": "1920–29"
+  },
+  {
+   "pid": "00025",
+   "name": "Betz, Barbara",
+   "rank": "Associate professor",
+   "period": "1930–41"
+  },
+  {
+   "pid": "00050",
+   "name": "Campbell, Charles",
+   "rank": "Associate professor",
+   "period": "1908–19"
+  },
+  {
+   "pid": "00072",
+   "name": "Diethelm, Oskar",
+   "rank": "Associate professor",
+   "period": "1920–29"
+  },
+  {
+   "pid": "00094",
+   "name": "Ford, Frank",
+   "rank": "Associate professor",
+   "period": "1920–29"
+  },
+  {
+   "pid": "00103",
+   "name": "Gantt, William",
+   "rank": "Associate professor",
+   "period": "1920–29"
+  },
+  {
+   "pid": "00124",
+   "name": "Hartz, Jerome",
+   "rank": "Associate professor",
+   "period": "1930–41"
+  },
+  {
+   "pid": "00150",
+   "name": "Katzenelbogen, Solomon",
+   "rank": "Associate professor",
+   "period": "1920–29"
+  },
+  {
+   "pid": "00183",
+   "name": "Lidz, Theodore",
+   "rank": "Associate professor",
+   "period": "1930–41"
+  },
+  {
+   "pid": "00212",
+   "name": "Muncie, Wendell",
+   "rank": "Associate professor",
+   "period": "1920–29"
+  },
+  {
+   "pid": "00243",
+   "name": "Richards, Esther",
+   "rank": "Associate professor",
+   "period": "1908–19"
+  },
+  {
+   "pid": "00270",
+   "name": "Seliger, Robert",
+   "rank": "Associate professor",
+   "period": "1920–29"
+  },
+  {
+   "pid": "00012",
+   "name": "Ballich, Nicholas",
+   "rank": "Assistant professor",
+   "period": "1930–41"
+  },
+  {
+   "pid": "00058",
+   "name": "Conn, Jacob",
+   "rank": "Assistant professor",
+   "period": "1930–41"
+  },
+  {
+   "pid": "00096",
+   "name": "Fox, Henry",
+   "rank": "Assistant professor",
+   "period": "1930–41"
+  },
+  {
+   "pid": "00116",
+   "name": "Gundry, Rachel",
+   "rank": "Assistant professor",
+   "period": "1930–41"
+  },
+  {
+   "pid": "00134",
+   "name": "Hohman, Leslie",
+   "rank": "Assistant professor",
+   "period": "1908–19"
+  },
+  {
+   "pid": "00302",
+   "name": "Tuerke, Isadore",
+   "rank": "Assistant professor",
+   "period": "1930–41"
+  }
+ ]
+}

@@ -1,0 +1,712 @@
+/* map.css: map styles from "The Meyer Correspondence Network", copied whole from
+   css/parchment-map.css, css/floating-map-chrome.css and css/census-drawer.css, plus the
+   deck.gl overlay rule from map_census.html. Comments are the original developers'.
+   Wrap each map in class="parchment-map". */
+
+#deck-overlay { position: absolute; top: 0; left: 0; bottom: 0; right: 0; pointer-events: none; z-index: 500; }
+
+
+/* ======================== css/parchment-map.css ======================== */
+
+/* parchment-map.css - shared aged-parchment palette for Leaflet-based maps.
+
+   Opt-in per map: add class="parchment-map" to the map container's outer
+   wrapper. The filter is scoped so that dashboards hosting an unfiltered
+   institutions map (js/geography.js) or a mini-map (js/institutions.js)
+   in the same document are NOT affected.
+
+   The ocean colour (#fae9d3) is CARTO Positron's raw ocean (#d4dadc)
+   passed through the same filter chain, so world-edge overhang past
+   +/-180 blends with the filtered tile ocean instead of showing a seam.
+
+   Palette rationale documented in map_diffusion.html + js/map_common.js. */
+
+.parchment-map,
+.parchment-map .leaflet-container {
+  background: #fae9d3;
+}
+
+.parchment-map .leaflet-tile-pane {
+  filter: sepia(0.4) saturate(1.2) hue-rotate(-10deg);
+}
+
+/* Shortened zoom animation. Leaflet's default .leaflet-zoom-animated
+   transition is 0.25s cubic-bezier(0,0,0.25,1); on the parchment maps
+   that produces a perceptibly slow "swim" per zoom step (measured
+   ~275-300 ms wall-clock on census and diffusion at zoom 2 -> 3).
+   0.12s halves perceived latency while keeping the ease-out curve so
+   the animation still feels weighted, not snapped. Scoped under
+   .parchment-map so only the census, diffusion, and institutions
+   maps get it - any un-classed Leaflet instance falls back to
+   Leaflet's default duration. */
+.parchment-map .leaflet-zoom-animated {
+  transition: transform 0.12s cubic-bezier(0, 0, 0.25, 1);
+}
+
+/* Wheel-only override. The smooth-wheel patch in
+   MD.map.createLeafletMap toggles .wheel-zoom-active on the Leaflet
+   container div for each wheel-driven zoom (added before the flush,
+   removed on zoomend). This selector wins on specificity (0,2,0 vs
+   the 0,2,0 above - .leaflet-container adds one more class), so
+   wheel flushes get 0.06 s linear and the +/- buttons + keyboard +
+   setView keep the 0.12 s ease-out from the rule above.
+
+   Linear (not cubic-bezier ease-out): the ease-out was what caused
+   the perceived staccato at 0.12 s - visual velocity decays to zero
+   between flushes. Linear at 0.06 s keeps the tile pane moving at
+   constant speed across the whole cover window, so back-to-back
+   flushes glide instead of visibly settling.
+
+   Duration rationale: the point of the animation is to keep the
+   PREVIOUS-zoom tile pane CSS-transformed and visible while the
+   new-zoom tiles fetch. Cache-warm fetches on CARTO Positron
+   typically decode in 20-40 ms locally, so 60 ms covers the common
+   case; cold cache tiles taking 100-300 ms will still produce a
+   brief blank near the end of the animation. If that residual
+   blank is observed regularly, the next step is to raise this to
+   0.10 s (still noticeably smoother than the pre-part20 0.12 s)
+   rather than paper over it with heavier keepBuffer settings. */
+.leaflet-container.wheel-zoom-active .leaflet-zoom-animated {
+  transition: transform 0.06s linear;
+}
+
+/* Fullscreen toggle. Sits directly under Leaflet's zoom buttons in
+   the top-left `leaflet-bar` stack; matches their 26x26 chrome. The
+   svg is centred with flexbox rather than line-height so both the
+   'enter fullscreen' and 'exit fullscreen' icons sit on the same
+   baseline. The is-fs class flips which icon is visible. */
+.md-fs-control { margin-top: 12px !important; }   /* small gap under zoom */
+.md-fullscreen-btn {
+  display: flex !important;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+}
+.md-fullscreen-btn .fs-exit  { display: none; }
+.md-fs-control.is-fs .md-fullscreen-btn .fs-enter { display: none; }
+.md-fs-control.is-fs .md-fullscreen-btn .fs-exit  { display: block; }
+/* Browser fullscreen backdrop is jet-black by default and shows for
+   an eyeblink before tiles paint. Match it to the parchment ocean so
+   the transition reads as continuous rather than a flash. */
+.parchment-map:fullscreen,
+:fullscreen .parchment-map {
+  background: #fae9d3;
+}
+
+/* ======================== css/floating-map-chrome.css ======================== */
+
+/* floating-map-chrome.css — navy banner + floating panel/legend/stats
+   shared between map_census.html (source, part-58 Variant C) and the
+   Institutions map (js/geography.js, hosted in index.html, part-62).
+
+   Extracted from map_census.html at part-62 so both maps share the
+   same navy banner, floating filter panel, legend card, and stats
+   strip. Uses .map-* class selectors so it can drop into either host
+   without ID collisions in index.html; the census map keeps its
+   existing #filters / #legend / #stats IDs (its JS depends on them)
+   and additionally carries .map-filters / .map-legend / .map-stats
+   classes so this file's rules apply.
+
+   Palette tokens (--tt-*) are provided by css/census-drawer.css when
+   the drawer is loaded on the same page; the census map still
+   defines them at :root for its own use, and index.html loads the
+   drawer CSS which scopes them to .census-drawer. The rules in this
+   file therefore include explicit fallbacks (var(--tt-jhu, #002D72)
+   etc.) so the panel renders correctly on hosts without the tokens
+   at :root scope. */
+
+/* ─── Navy banner ─────────────────────────────────────────────── */
+
+.map-header {
+  padding: 12px 20px;
+  background: #002D72;
+  color: #f4ecd8;
+  font-family: "Inter", system-ui, -apple-system, sans-serif;
+}
+.map-header h1 {
+  font-size: 18px; margin: 0; font-weight: 500;
+  letter-spacing: 0.5px; font-family: Georgia, serif;
+}
+.map-header p {
+  margin: 4px 0 0; font-size: 12px; opacity: 0.85;
+}
+
+/* ─── Map wrap ────────────────────────────────────────────────── */
+
+.map-wrap {
+  position: relative; width: 100%; overflow: hidden;
+}
+
+/* ─── Floating filter panel (top-left) ─────────────────────────── */
+
+.map-filters {
+  /* Positioning-only wrapper; the visual weight lives on the child
+     cards (.panel-head, .section). Column-flex with 10 px gap so
+     cards stack. */
+  position: absolute; top: 10px; left: 50px;
+  width: 320px; z-index: 600;
+  max-height: calc(100% - 20px);
+  overflow-y: auto;
+  display: flex; flex-direction: column; gap: 10px;
+  font-size: 12px; line-height: 1.4;
+  padding: 0;
+  font-family: "Inter", system-ui, -apple-system, sans-serif;
+}
+
+.map-filters .panel-head,
+.map-filters .section {
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(10px) saturate(1.4);
+  -webkit-backdrop-filter: blur(10px) saturate(1.4);
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  border-radius: 10px;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+}
+.map-filters .panel-head {
+  display: flex; align-items: center;
+  padding: 10px 14px;
+}
+.map-filters .panel-title {
+  flex: 1 1 auto;
+  font-weight: 600; font-size: 12.5px; letter-spacing: 0.02em;
+  color: var(--tt-txt, #1A1A1A);
+}
+.map-filters .panel-reset {
+  background: transparent; color: var(--tt-txt-mut, #6B6B6B);
+  border: 0; padding: 3px 8px;
+  font-family: inherit; font-size: 10.5px;
+  border-radius: 5px; cursor: pointer;
+}
+.map-filters .panel-reset:hover {
+  background: rgba(0,0,0,0.05); color: var(--tt-jhu, #002D72);
+}
+
+.map-filters .section-head {
+  display: flex; align-items: center; gap: 6px;
+  padding: 8px 12px 6px;
+  cursor: pointer; user-select: none;
+  position: relative;
+}
+.map-filters .section-head:hover {
+  background: rgba(0,0,0,0.03);
+  border-top-left-radius: 10px; border-top-right-radius: 10px;
+}
+.map-filters .chevron {
+  flex: 0 0 auto;
+  width: 14px; height: 14px;
+  transition: transform 0.15s ease;
+  color: var(--tt-txt-mut, #6B6B6B);
+}
+.map-filters .section[data-open="false"] .chevron { transform: rotate(-90deg); }
+.map-filters .section[data-open="false"] .section-body { display: none; }
+.map-filters .section-title {
+  flex: 1 1 auto;
+  font-weight: 600; font-size: 11.5px;
+  color: var(--tt-jhu-mid, #003D9C);
+  letter-spacing: 0.01em;
+}
+.map-filters .section-badge {
+  flex: 0 0 auto;
+  font-family: var(--tt-font-mono, ui-monospace, "SF Mono", Menlo, monospace);
+  font-size: 10.5px;
+  color: var(--tt-txt-mid, #3A3A3A);
+  background: rgba(0,0,0,0.04);
+  padding: 1px 6px; border-radius: 4px;
+  white-space: nowrap;
+}
+.map-filters .info-btn {
+  flex: 0 0 auto;
+  width: 15px; height: 15px;
+  border: 1px solid rgba(0,0,0,0.15);
+  background: transparent; color: var(--tt-txt-mut, #6B6B6B);
+  border-radius: 50%; cursor: pointer;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 10px; font-style: italic;
+  line-height: 1; padding: 0;
+  display: inline-flex; align-items: center; justify-content: center;
+}
+.map-filters .info-btn:hover,
+.map-filters .info-btn.on {
+  color: var(--tt-jhu, #002D72); border-color: var(--tt-jhu, #002D72);
+  background: rgba(0, 45, 114, 0.05);
+}
+.map-filters .info-popover {
+  position: absolute; top: 32px; right: 8px;
+  z-index: 20;
+  background: #FFFFFF; color: var(--tt-txt-mid, #3A3A3A);
+  border: 1px solid rgba(0,0,0,0.12);
+  border-radius: 6px; padding: 8px 10px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.10);
+  font-size: 10.5px; line-height: 1.45;
+  width: 260px;
+}
+.map-filters .info-popover[hidden] { display: none; }
+.map-filters .info-popover b { color: var(--tt-txt, #1A1A1A); }
+
+.map-filters .section-actions {
+  flex: 0 0 auto; display: inline-flex; gap: 4px;
+}
+.map-filters .mini-btn {
+  background: transparent; color: var(--tt-txt-mut, #6B6B6B);
+  border: 1px solid rgba(0,0,0,0.10);
+  border-radius: 5px; padding: 1px 6px;
+  font-family: inherit; font-size: 10px; line-height: 1.3;
+  cursor: pointer;
+}
+.map-filters .mini-btn:hover {
+  background: rgba(0,0,0,0.05); color: var(--tt-jhu, #002D72);
+  border-color: rgba(0,45,114,0.30);
+}
+
+.map-filters .section-body { padding: 2px 12px 10px; }
+.map-filters .row {
+  display: flex; align-items: center; gap: 8px;
+  padding: 4px 4px; border-radius: 4px;
+  cursor: pointer;
+}
+.map-filters .row:hover { background: rgba(0,0,0,0.03); }
+.map-filters .row input[type=checkbox] { margin: 0; flex: 0 0 auto; }
+.map-filters .row .pip {
+  width: 10px; height: 10px; border-radius: 50%;
+  display: inline-block; flex: 0 0 auto;
+  border: 0.5px solid rgba(0,0,0,0.20);
+}
+.map-filters .row .lbl {
+  flex: 1 1 auto; min-width: 0;
+  overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
+  font-size: 11.5px; color: var(--tt-txt, #1A1A1A);
+}
+.map-filters .row .badge {
+  flex: 0 0 auto;
+  font-family: var(--tt-font-mono, ui-monospace, "SF Mono", Menlo, monospace);
+  font-size: 10.5px;
+  color: var(--tt-txt-mid, #3A3A3A);
+  background: rgba(0,0,0,0.04);
+  padding: 1px 6px; border-radius: 4px;
+  white-space: nowrap;
+}
+.map-filters .listbox {
+  max-height: 340px; overflow-y: auto;
+  padding: 2px 0;
+  scrollbar-width: thin;
+}
+.map-filters .listbox::-webkit-scrollbar { width: 6px; }
+.map-filters .listbox::-webkit-scrollbar-thumb {
+  background: rgba(0,0,0,0.15); border-radius: 3px;
+}
+
+/* Institutions map — click-to-isolate row states (part-63). No
+   checkboxes; each row is a toggle button. */
+.map-filters .row {
+  background: transparent;
+  border: 1px solid transparent;
+  color: inherit;
+  font-family: inherit;
+  text-align: left;
+  width: 100%;
+  transition: background 0.08s ease-out, border-color 0.08s ease-out,
+              opacity 0.08s ease-out;
+}
+.map-filters .row.is-active {
+  background: rgba(0, 45, 114, 0.10);
+  border-color: rgba(0, 45, 114, 0.30);
+  color: var(--tt-jhu, #002D72);
+}
+.map-filters .row.is-active .lbl { font-weight: 600; }
+.map-filters .row.is-dim { opacity: 0.45; }
+.map-filters .row.is-dim:hover { opacity: 0.85; }
+
+/* Chip strip (top of section-body). Shows one chip per active type
+   with an × close, plus a Show-all clear-all control. Hidden when
+   activeTypes is empty. */
+.map-filters .chip-strip {
+  display: flex; flex-wrap: wrap; gap: 4px;
+  padding: 6px 2px 8px;
+  border-bottom: 1px dashed rgba(0,0,0,0.12);
+  margin-bottom: 4px;
+}
+.map-filters .chip-strip[hidden] { display: none; }
+.map-filters .filter-chip {
+  display: inline-flex; align-items: center; gap: 5px;
+  padding: 2px 6px 2px 4px;
+  background: #fff;
+  border: 1px solid rgba(0, 45, 114, 0.25);
+  border-radius: 999px;
+  font-family: inherit;
+  font-size: 10.5px;
+  color: var(--tt-txt-mid, #3A3A3A);
+  cursor: pointer;
+}
+.map-filters .filter-chip:hover {
+  border-color: rgba(143, 0, 26, 0.6);
+  color: #8b2a1a;
+}
+.map-filters .chip-swatch {
+  display: inline-block;
+  width: 8px; height: 8px;
+  border-radius: 50%;
+  flex: 0 0 auto;
+}
+.map-filters .chip-x {
+  font-size: 12px; line-height: 1;
+  color: #8a8a86; padding-left: 2px;
+}
+.map-filters .clear-all {
+  margin-left: auto;
+  background: transparent;
+  border: 1px solid rgba(0, 45, 114, 0.35);
+  border-radius: 4px;
+  color: var(--tt-jhu, #002D72);
+  font-family: inherit;
+  font-size: 10px;
+  padding: 2px 8px;
+  cursor: pointer;
+}
+.map-filters .clear-all:hover {
+  background: var(--tt-jhu, #002D72);
+  color: #FFFFFF;
+}
+
+/* deck.gl hover tooltip for the Institutions map (part-63). Sits
+   inside .map-wrap as a sibling of the map mount so the tooltip's
+   container-relative positioning works. pointer-events: none so
+   the tooltip never steals the mousemove/mouseout that drives it. */
+.map-wrap .deck-tooltip {
+  position: absolute; z-index: 700;
+  background: rgba(255, 255, 255, 0.96);
+  border: 1px solid rgba(0, 0, 0, 0.10);
+  border-radius: 4px;
+  padding: 6px 9px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+  font-family: "Inter", system-ui, -apple-system, sans-serif;
+  font-size: 11.5px;
+  line-height: 1.4;
+  color: var(--tt-txt, #1A1A1A);
+  pointer-events: none;
+  max-width: 260px;
+}
+.map-wrap .deck-tooltip[hidden] { display: none; }
+.map-wrap .deck-tooltip b { color: var(--tt-jhu, #002D72); }
+
+/* ─── Floating legend card (top-right) ─────────────────────────── */
+
+.map-legend {
+  position: absolute; top: 10px; right: 10px;
+  background: rgba(255, 255, 255, 0.90);
+  backdrop-filter: blur(10px) saturate(1.4);
+  -webkit-backdrop-filter: blur(10px) saturate(1.4);
+  padding: 12px 14px;
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  border-radius: 10px;
+  box-shadow: 0 1px 6px rgba(0,0,0,0.10);
+  font-size: 11px;
+  max-width: 300px; z-index: 600;
+  line-height: 1.4;
+  max-height: calc(100% - 20px);
+  overflow-y: auto;
+  font-family: "Inter", system-ui, -apple-system, sans-serif;
+}
+.map-legend h3 {
+  font-size: 11px; margin: 0 0 6px;
+  font-weight: 700; letter-spacing: 0.5px;
+  text-transform: uppercase; color: var(--tt-txt-mid, #333);
+  display: flex; align-items: center; gap: 6px;
+}
+.map-legend h3.sub { margin-top: 10px; }
+.map-legend .legend-collapse {
+  margin-left: auto;
+  background: transparent; border: 0; cursor: pointer;
+  color: var(--tt-txt-mut, #6B6B6B); font-size: 12px;
+  padding: 0 2px; line-height: 1;
+}
+.map-legend .legend-collapse:hover { color: var(--tt-jhu, #002D72); }
+.map-legend[data-open="false"] .legend-body { display: none; }
+.map-legend p {
+  margin: 6px 0 0; color: var(--tt-txt, #1A1A1A);
+  font-size: 11px; line-height: 1.5;
+}
+.map-legend p.legend-note {
+  font-size: 10px; color: var(--tt-txt-mut, #666); margin-top: 6px;
+  font-style: italic;
+}
+.map-legend .swatch-row {
+  display: flex; align-items: center; margin-bottom: 3px;
+}
+.map-legend .swatch {
+  width: 14px; height: 14px; margin-right: 8px; border-radius: 50%;
+}
+.map-legend .swatch-square { border-radius: 2px; }
+
+/* ─── Floating stats strip (bottom-left) ───────────────────────── */
+
+.map-stats {
+  position: absolute; bottom: 10px; left: 10px;
+  background: rgba(255, 255, 255, 0.95);
+  padding: 6px 12px;
+  border-radius: 4px;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.12);
+  font-size: 11px; z-index: 600;
+  font-family: var(--tt-font-mono, ui-monospace, "SF Mono", Menlo, Consolas, monospace);
+  color: var(--tt-txt, #1A1A1A);
+}
+
+/* ─── Drawer host inside the floating layout ───────────────────
+   Drawers dock right-aligned inside .map-wrap; the map mount inside
+   .map-wrap gets its right offset bumped to make room. */
+.map-wrap > .geo-map-mount {
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+  width: auto; height: auto;
+  min-height: 0;
+}
+
+/* ─── deck.gl overlay div ─────────────────────────────────────
+   MD.map.attachDeckOverlay creates #deck-overlay inside the mount
+   wrap and constructs Deck with `parent: overlayDiv`. Without an
+   explicit positioning + size rule the div is `position: static;
+   height: 0` and Deck's canvas has no measurable parent to size
+   against, so no layer ever renders. This rule pins the overlay
+   to the full .map-wrap so Deck can measure and draw. z-index 500
+   places the WebGL canvas above Leaflet's tile pane (200) and
+   default overlay pane (400) but below the floating filter panel
+   (600) and drawer stack (650). pointer-events: none lets Leaflet
+   receive mousemove / click through the overlay; the handlers
+   route hits back through deckInstance.pickObject(). */
+.map-wrap #deck-overlay {
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+  pointer-events: none;
+  z-index: 500;
+}
+
+/* ======================== css/census-drawer.css ======================== */
+
+/* census-drawer.css — right-docked, sortable, stackable prosopography drawer.
+   Extracted from map_census.html at part-61 so the Institutions map
+   (js/geography.js, hosted inside index.html) can share the same
+   .census-drawer chrome + sort headers + cyan click-highlight surface as
+   the census map.
+
+   Consumers:
+     - map_census.html                (loaded in the census subtab iframe)
+     - index.html + js/geography.js   (institutions subtab, hosted in the
+                                       Geography tab layout — see the
+                                       .institution-drawer subclass at
+                                       the bottom of this file)
+
+   Palette tokens are scoped to .census-drawer so this file can be linked
+   without polluting the host document's :root — index.html does not
+   otherwise define --tt-* variables, and map_census.html's own :root
+   definitions still apply to its filter/legend/tooltip surfaces. */
+
+.census-drawer {
+  --tt-jhu:            #002D72;
+  --tt-jhu-mid:        #003D9C;
+  --tt-txt:            #1A1A1A;
+  --tt-txt-mid:        #3A3A3A;
+  --tt-txt-mut:        #6B6B6B;
+  --tt-border:         #D8D4CC;
+  --tt-border-lt:      #ECEAE6;
+  --tt-strat-i-bd:     #002D72;
+  --tt-strat-ii-bd:    #B58820;
+  --tt-strat-iii-bd:   #4A6741;
+  --tt-strat-i-bg:     #EAF0F7;
+  --tt-font-head:      Georgia, "Times New Roman", serif;
+  --tt-font-body:      "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --tt-font-mono:      ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+}
+
+/* Right-docked 380 px panel. Multiple drawers stack right-aligned,
+   newest rightmost; the host container squeezes the map's right edge
+   to make room. */
+.census-drawer {
+  position: absolute; top: 0; bottom: 0; width: 380px;
+  box-sizing: border-box;
+  background: #FFFFFF;
+  border-left: 1px solid var(--tt-border);
+  box-shadow: -4px 0 14px rgba(0,0,0,0.08);
+  display: flex; flex-direction: column;
+  font-family: var(--tt-font-body); color: var(--tt-txt);
+  z-index: 650;
+  line-height: 1.35;
+}
+.census-drawer * { box-sizing: border-box; }
+.census-drawer .dw-header {
+  padding: 14px 16px; border-bottom: 1px solid var(--tt-border-lt);
+  display: flex; align-items: flex-start; gap: 10px;
+  background: linear-gradient(180deg, var(--tt-strat-i-bg) 0%, #FFFFFF 100%);
+}
+.census-drawer .dw-header .title-block { flex: 1; min-width: 0; }
+.census-drawer .dw-header .place {
+  font-family: var(--tt-font-head); font-size: 18px; font-weight: 500;
+  color: var(--tt-jhu); line-height: 1.15;
+}
+.census-drawer .dw-header .subtitle {
+  font-size: 11px; color: var(--tt-txt-mut); text-transform: uppercase;
+  letter-spacing: 0.06em; margin-top: 3px;
+}
+.census-drawer .dw-header .stats {
+  margin-top: 8px; display: flex; gap: 14px;
+  font-family: var(--tt-font-mono); font-size: 11px; color: var(--tt-txt-mid);
+}
+.census-drawer .dw-header .stats .n {
+  color: var(--tt-jhu); font-weight: 600; font-size: 13px; display: block;
+}
+.census-drawer .dw-header .stats .k {
+  display: block; color: var(--tt-txt-mut); font-size: 9.5px;
+  letter-spacing: 0.04em; text-transform: uppercase;
+  font-family: var(--tt-font-body); margin-top: 1px;
+}
+.census-drawer .dw-header .dw-series-line {
+  margin-top: 6px; display: flex; flex-wrap: wrap;
+  gap: 4px 10px; font-family: var(--tt-font-mono); font-size: 11px;
+  color: var(--tt-txt-mid);
+}
+.census-drawer .dw-header .dw-series-line .ps-cell {
+  display: inline-flex; align-items: center;
+}
+.census-drawer .dw-header .dw-series-line .ps-cell::before {
+  content: ''; display: inline-block; width: 8px; height: 8px;
+  border-radius: 50%; margin-right: 5px;
+}
+.census-drawer .dw-header .dw-series-line .ps-cell.s-i::before   { background: var(--tt-strat-i-bd); }
+.census-drawer .dw-header .dw-series-line .ps-cell.s-ii::before  { background: var(--tt-strat-ii-bd); }
+.census-drawer .dw-header .dw-series-line .ps-cell.s-iii::before { background: var(--tt-strat-iii-bd); }
+.census-drawer .dw-header .dw-filter-note {
+  margin-top: 6px; font-family: var(--tt-font-body); font-size: 10.5px;
+  color: var(--tt-txt-mut); font-style: italic;
+}
+.census-drawer .dw-close {
+  background: transparent; border: 1px solid var(--tt-border);
+  border-radius: 3px;
+  width: 24px; height: 24px; color: var(--tt-txt-mid); cursor: pointer;
+  font-size: 16px; line-height: 1; padding: 0;
+  display: inline-flex; align-items: center; justify-content: center;
+}
+.census-drawer .dw-close:hover {
+  color: var(--tt-jhu); border-color: var(--tt-jhu);
+  background: var(--tt-strat-i-bg);
+}
+
+.census-drawer .dw-table-wrap {
+  flex: 1 1 auto;
+  overflow-y: auto; overflow-x: hidden;
+  min-width: 0;
+}
+.census-drawer .dw-table {
+  width: 100%; border-collapse: collapse;
+  font-size: 12px;
+  table-layout: fixed;
+}
+.census-drawer .dw-table col.c-name    { width: auto; }
+.census-drawer .dw-table col.c-years   { width: 66px; }
+.census-drawer .dw-table col.c-folders { width: 76px; }
+.census-drawer .dw-table col.c-series  { width: 42px; }
+.census-drawer .dw-table col.c-trace   { width: 30px; }
+.census-drawer .dw-table thead th {
+  position: sticky; top: 0; z-index: 2;
+  background: #FFFFFF; border-bottom: 1px solid var(--tt-border);
+  padding: 8px 10px; text-align: left;
+  font-family: var(--tt-font-body); font-size: 10px; font-weight: 600;
+  text-transform: uppercase; letter-spacing: 0.06em; color: var(--tt-txt-mut);
+  cursor: pointer; user-select: none; white-space: nowrap;
+}
+.census-drawer .dw-table thead th:hover      { color: var(--tt-jhu); }
+.census-drawer .dw-table thead th.sort-active{ color: var(--tt-jhu); }
+.census-drawer .dw-table thead th .arrow     { font-size: 8px; margin-left: 4px; opacity: 0.6; }
+.census-drawer .dw-table thead th.trace-cell { cursor: default; text-align: center; width: 28px; }
+.census-drawer .dw-table thead th.trace-cell:hover { color: var(--tt-txt-mut); }
+.census-drawer .dw-table tbody td {
+  padding: 8px 10px; border-bottom: 1px solid var(--tt-border-lt);
+  vertical-align: middle;
+}
+.census-drawer .dw-table tbody tr:hover { background: var(--tt-strat-i-bg); }
+
+.census-drawer .dw-name    {
+  font-size: 12px; color: var(--tt-txt);
+  overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
+}
+.census-drawer .dw-name[data-unit]        { cursor: pointer; color: var(--tt-jhu-mid); }
+.census-drawer .dw-name[data-unit]:hover  {
+  text-decoration: underline;
+  text-decoration-color: var(--tt-jhu);
+}
+.census-drawer .dw-name-highlighted {
+  background: #E6F7FB;
+  color: var(--tt-jhu);
+  font-weight: 600;
+  box-shadow: inset 3px 0 0 #00B4D8;
+}
+.census-drawer .dw-years   {
+  font-family: var(--tt-font-mono); font-size: 11px;
+  color: var(--tt-txt); white-space: nowrap;
+}
+.census-drawer .dw-folder  {
+  font-family: var(--tt-font-mono); font-size: 11px; color: var(--tt-txt-mid);
+  overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
+}
+.census-drawer .dw-folder .code { color: var(--tt-txt-mut); margin-left: 6px; }
+.census-drawer .dw-series {
+  display: inline-flex; align-items: center; gap: 6px;
+  font-size: 11px; color: var(--tt-txt-mid);
+}
+.census-drawer .dw-series::before {
+  content: ''; display: inline-block; width: 8px; height: 8px; border-radius: 50%;
+}
+.census-drawer .dw-series.s-i::before   { background: var(--tt-strat-i-bd); }
+.census-drawer .dw-series.s-ii::before  { background: var(--tt-strat-ii-bd); }
+.census-drawer .dw-series.s-iii::before { background: var(--tt-strat-iii-bd); }
+.census-drawer .dw-table .trace-cell { text-align: center; padding: 0 6px; width: 28px; }
+.census-drawer .dw-trace-btn {
+  background: transparent; border: none; padding: 4px; cursor: pointer;
+  color: var(--tt-txt-mut); border-radius: 3px;
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 22px; height: 22px;
+}
+.census-drawer .dw-trace-btn:hover      { color: #8F001A; background: #F8E4E6; }
+.census-drawer .dw-trace-btn.stub       { color: transparent; cursor: default; }
+.census-drawer .dw-trace-btn.stub::after{ content: '·'; color: var(--tt-border); }
+.census-drawer .dw-trace-btn.is-active,
+#map-tooltip .tt-trace-btn.is-active {
+  background: #8F001A;
+  color: #FFFFFF;
+  border-radius: 3px;
+}
+
+.census-drawer .dw-footer {
+  border-top: 1px solid var(--tt-border-lt);
+  padding: 10px 14px;
+  display: flex; align-items: center; justify-content: space-between;
+  background: #FFFFFF;
+  font-size: 11px; color: var(--tt-txt-mut);
+  gap: 8px;
+}
+.census-drawer .dw-footer .range { flex: 1; }
+
+/* Institutions-map subclass — same chrome, different column mix.
+   Overrides the census column widths for the Institutions drawer's
+   4-column layout (Name, Role, Series, Folders). */
+.census-drawer.institution-drawer .dw-table col.c-name    { width: auto; }
+.census-drawer.institution-drawer .dw-table col.c-role    { width: 130px; }
+.census-drawer.institution-drawer .dw-table col.c-series  { width: 42px; }
+.census-drawer.institution-drawer .dw-table col.c-folders { width: 58px; }
+.census-drawer.institution-drawer .dw-role {
+  font-family: var(--tt-font-body); font-size: 11px; color: var(--tt-txt-mid);
+  overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
+}
+
+/* Drawer stack host + squeezed-map plumbing.
+   .geo-map-cell is a positioned wrapper introduced at part-61 so the
+   Institutions map can dock drawers on its right side without breaking
+   the grid layout. .geo-map-mount fills the cell; each drawer sits
+   inside the cell (position: absolute) with an inline right offset. */
+.geo-map-cell {
+  position: relative;
+  min-width: 0;
+}
+.geo-map-cell > .geo-map-mount {
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+  width: auto; height: auto;
+  min-height: 0;
+}

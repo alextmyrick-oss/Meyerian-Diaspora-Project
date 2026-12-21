@@ -1,0 +1,492 @@
+{
+ "source": "Cohort_Master_Sheets_rev1127.16.xlsx",
+ "women": 66,
+ "men": 261,
+ "comparisons": [
+  {
+   "key": "foreign",
+   "measure": "Non-American national",
+   "test": "Fisher's exact",
+   "women": {
+    "yes": 16,
+    "n": 60,
+    "value": 0.267
+   },
+   "men": {
+    "yes": 80,
+    "n": 254,
+    "value": 0.315
+   },
+   "p": 0.53465,
+   "q": 0.6365,
+   "solid": false
+  },
+  {
+   "key": "hopmd",
+   "measure": "M.D. from Johns Hopkins",
+   "test": "Fisher's exact",
+   "women": {
+    "yes": 19,
+    "n": 66,
+    "value": 0.288
+   },
+   "men": {
+    "yes": 50,
+    "n": 261,
+    "value": 0.192
+   },
+   "p": 0.09322,
+   "q": 0.1665,
+   "solid": false
+  },
+  {
+   "key": "longstay",
+   "measure": "Stayed at Hopkins more than 2 years",
+   "test": "Fisher's exact",
+   "women": {
+    "yes": 28,
+    "n": 66,
+    "value": 0.424
+   },
+   "men": {
+    "yes": 84,
+    "n": 261,
+    "value": 0.322
+   },
+   "p": 0.14614,
+   "q": 0.2085,
+   "solid": false
+  },
+  {
+   "key": "k_Asylum and state institution",
+   "measure": "Worked in asylum and state institution",
+   "test": "Fisher's exact",
+   "women": {
+    "yes": 19,
+    "n": 66,
+    "value": 0.288
+   },
+   "men": {
+    "yes": 84,
+    "n": 261,
+    "value": 0.322
+   },
+   "p": 0.65792,
+   "q": 0.6888,
+   "solid": false
+  },
+  {
+   "key": "k_Psychiatric clinic",
+   "measure": "Worked in psychiatric clinic",
+   "test": "Fisher's exact",
+   "women": {
+    "yes": 26,
+    "n": 66,
+    "value": 0.394
+   },
+   "men": {
+    "yes": 131,
+    "n": 261,
+    "value": 0.502
+   },
+   "p": 0.13037,
+   "q": 0.2037,
+   "solid": false
+  },
+  {
+   "key": "k_General hospital",
+   "measure": "Worked in general hospital",
+   "test": "Fisher's exact",
+   "women": {
+    "yes": 30,
+    "n": 66,
+    "value": 0.455
+   },
+   "men": {
+    "yes": 157,
+    "n": 261,
+    "value": 0.602
+   },
+   "p": 0.03678,
+   "q": 0.0784,
+   "solid": false
+  },
+  {
+   "key": "k_University and teaching",
+   "measure": "Worked in university and teaching",
+   "test": "Fisher's exact",
+   "women": {
+    "yes": 40,
+    "n": 66,
+    "value": 0.606
+   },
+   "men": {
+    "yes": 174,
+    "n": 261,
+    "value": 0.667
+   },
+   "p": 0.38587,
+   "q": 0.5077,
+   "solid": false
+  },
+  {
+   "key": "k_Community, child and mental hygiene",
+   "measure": "Worked in community, child and mental hygiene",
+   "test": "Fisher's exact",
+   "women": {
+    "yes": 37,
+    "n": 66,
+    "value": 0.561
+   },
+   "men": {
+    "yes": 102,
+    "n": 261,
+    "value": 0.391
+   },
+   "p": 0.01742,
+   "q": 0.0532,
+   "solid": false
+  },
+  {
+   "key": "k_Government, military and legal",
+   "measure": "Worked in government, military and legal",
+   "test": "Fisher's exact",
+   "women": {
+    "yes": 24,
+    "n": 66,
+    "value": 0.364
+   },
+   "men": {
+    "yes": 166,
+    "n": 261,
+    "value": 0.636
+   },
+   "p": 8e-05,
+   "q": 0.002,
+   "solid": true
+  },
+  {
+   "key": "k_Research",
+   "measure": "Worked in research",
+   "test": "Fisher's exact",
+   "women": {
+    "yes": 10,
+    "n": 66,
+    "value": 0.152
+   },
+   "men": {
+    "yes": 49,
+    "n": 261,
+    "value": 0.188
+   },
+   "p": 0.59248,
+   "q": 0.6733,
+   "solid": false
+  },
+  {
+   "key": "k_Other",
+   "measure": "Worked in other",
+   "test": "Fisher's exact",
+   "women": {
+    "yes": 3,
+    "n": 66,
+    "value": 0.045
+   },
+   "men": {
+    "yes": 8,
+    "n": 261,
+    "value": 0.031
+   },
+   "p": 0.46896,
+   "q": 0.5862,
+   "solid": false
+  },
+  {
+   "key": "pp",
+   "measure": "Private practice",
+   "test": "Fisher's exact",
+   "women": {
+    "yes": 37,
+    "n": 66,
+    "value": 0.561
+   },
+   "men": {
+    "yes": 174,
+    "n": 261,
+    "value": 0.667
+   },
+   "p": 0.115,
+   "q": 0.1917,
+   "solid": false
+  },
+  {
+   "key": "lead",
+   "measure": "Held a head-level leadership post",
+   "test": "Fisher's exact",
+   "women": {
+    "yes": 32,
+    "n": 66,
+    "value": 0.485
+   },
+   "men": {
+    "yes": 187,
+    "n": 261,
+    "value": 0.716
+   },
+   "p": 0.00066,
+   "q": 0.0043,
+   "solid": true
+  },
+  {
+   "key": "prof",
+   "measure": "Became a full professor",
+   "test": "Fisher's exact",
+   "women": {
+    "yes": 10,
+    "n": 66,
+    "value": 0.152
+   },
+   "men": {
+    "yes": 78,
+    "n": 261,
+    "value": 0.299
+   },
+   "p": 0.01914,
+   "q": 0.0532,
+   "solid": false
+  },
+  {
+   "key": "apa",
+   "measure": "APA member",
+   "test": "Fisher's exact",
+   "women": {
+    "yes": 49,
+    "n": 66,
+    "value": 0.742
+   },
+   "men": {
+    "yes": 190,
+    "n": 261,
+    "value": 0.728
+   },
+   "p": 0.87745,
+   "q": 0.8774,
+   "solid": false
+  },
+  {
+   "key": "fel",
+   "measure": "APA Fellow or higher",
+   "test": "Fisher's exact",
+   "women": {
+    "yes": 21,
+    "n": 66,
+    "value": 0.318
+   },
+   "men": {
+    "yes": 147,
+    "n": 261,
+    "value": 0.563
+   },
+   "p": 0.00051,
+   "q": 0.0043,
+   "solid": true
+  },
+  {
+   "key": "board",
+   "measure": "Board certified",
+   "test": "Fisher's exact",
+   "women": {
+    "yes": 25,
+    "n": 66,
+    "value": 0.379
+   },
+   "men": {
+    "yes": 142,
+    "n": 261,
+    "value": 0.544
+   },
+   "p": 0.01911,
+   "q": 0.0532,
+   "solid": false
+  },
+  {
+   "key": "md_year",
+   "measure": "Year of M.D.",
+   "test": "Mann-Whitney",
+   "women": {
+    "yes": null,
+    "n": 55,
+    "value": 1928
+   },
+   "men": {
+    "yes": null,
+    "n": 235,
+    "value": 1925
+   },
+   "p": 0.01694,
+   "q": 0.0532,
+   "solid": false
+  },
+  {
+   "key": "age_md",
+   "measure": "Age at M.D.",
+   "test": "Mann-Whitney",
+   "women": {
+    "yes": null,
+    "n": 54,
+    "value": 26.5
+   },
+   "men": {
+    "yes": null,
+    "n": 234,
+    "value": 25.0
+   },
+   "p": 0.01031,
+   "q": 0.0516,
+   "solid": false
+  },
+  {
+   "key": "age_entry",
+   "measure": "Age on arriving at Hopkins",
+   "test": "Mann-Whitney",
+   "women": {
+    "yes": null,
+    "n": 55,
+    "value": 30.0
+   },
+   "men": {
+    "yes": null,
+    "n": 234,
+    "value": 29.0
+   },
+   "p": 0.66129,
+   "q": 0.6888,
+   "solid": false
+  },
+  {
+   "key": "stay",
+   "measure": "Years at Hopkins",
+   "test": "Mann-Whitney",
+   "women": {
+    "yes": null,
+    "n": 66,
+    "value": 2.0
+   },
+   "men": {
+    "yes": null,
+    "n": 261,
+    "value": 2.0
+   },
+   "p": 0.04499,
+   "q": 0.0865,
+   "solid": false
+  },
+  {
+   "key": "career",
+   "measure": "Years of career after Hopkins",
+   "test": "Mann-Whitney",
+   "women": {
+    "yes": null,
+    "n": 65,
+    "value": 20.0
+   },
+   "men": {
+    "yes": null,
+    "n": 255,
+    "value": 24.0
+   },
+   "p": 0.02475,
+   "q": 0.0619,
+   "solid": false
+  },
+  {
+   "key": "nposts",
+   "measure": "Number of posts",
+   "test": "Mann-Whitney",
+   "women": {
+    "yes": null,
+    "n": 66,
+    "value": 15.0
+   },
+   "men": {
+    "yes": null,
+    "n": 261,
+    "value": 16.0
+   },
+   "p": 0.15014,
+   "q": 0.2085,
+   "solid": false
+  },
+  {
+   "key": "ninst",
+   "measure": "Number of institutions",
+   "test": "Mann-Whitney",
+   "women": {
+    "yes": null,
+    "n": 66,
+    "value": 8.0
+   },
+   "men": {
+    "yes": null,
+    "n": 261,
+    "value": 11.0
+   },
+   "p": 0.00069,
+   "q": 0.0043,
+   "solid": true
+  },
+  {
+   "key": "death_age",
+   "measure": "Age at death",
+   "test": "Mann-Whitney",
+   "women": {
+    "yes": null,
+    "n": 45,
+    "value": 82.0
+   },
+   "men": {
+    "yes": null,
+    "n": 209,
+    "value": 75.0
+   },
+   "p": 0.03764,
+   "q": 0.0784,
+   "solid": false
+  }
+ ],
+ "ranks": [
+  {
+   "grade": "Professor",
+   "women": 11,
+   "men": 87
+  },
+  {
+   "grade": "Associate professor",
+   "women": 6,
+   "men": 29
+  },
+  {
+   "grade": "Assistant professor",
+   "women": 6,
+   "men": 29
+  },
+  {
+   "grade": "Instructor, assistant or lecturer",
+   "women": 35,
+   "men": 93
+  },
+  {
+   "grade": "No academic rank recorded",
+   "women": 8,
+   "men": 23
+  }
+ ],
+ "society_offices": {
+  "women": 5,
+  "men": 62
+ },
+ "society_presidencies": {
+  "women": 0,
+  "men": 35
+ }
+}

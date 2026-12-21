@@ -1,0 +1,668 @@
+{
+ "source": "statistical_reports/G/code/data/G_canadian_posts_rev1127.20.csv",
+ "head_label": "first head",
+ "items": [
+  {
+   "name": "Toronto",
+   "place": "Toronto, Ontario, Canada",
+   "lat": 43.70643,
+   "lon": -79.39864,
+   "where": "city",
+   "posts": 42,
+   "people": [
+    {
+     "pid": "00006",
+     "name": "Anthonisen (Rioch), Margaret",
+     "first": 1926,
+     "last": 1927
+    },
+    {
+     "pid": "00016",
+     "name": "Barraclough*, William",
+     "first": 1929,
+     "last": 1941
+    },
+    {
+     "pid": "00034",
+     "name": "Branscombe*, Grace",
+     "first": 1933,
+     "last": 1935
+    },
+    {
+     "pid": "00046",
+     "name": "Cameron, Donald",
+     "first": 1943,
+     "last": 1946
+    },
+    {
+     "pid": "00069",
+     "name": "Dewan*, John",
+     "first": 1933,
+     "last": 1963
+    },
+    {
+     "pid": "00089",
+     "name": "Farrar, Clarence",
+     "first": 1925,
+     "last": 1950
+    },
+    {
+     "pid": "00147",
+     "name": "Jones, Robert",
+     "first": null,
+     "last": null
+    },
+    {
+     "pid": "00179",
+     "name": "Lewis*, Edmund",
+     "first": 1913,
+     "last": 1941
+    },
+    {
+     "pid": "00198",
+     "name": "Mathers*, Alvin",
+     "first": null,
+     "last": null
+    },
+    {
+     "pid": "00283",
+     "name": "Stevenson*, George",
+     "first": 1917,
+     "last": 1918
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00089",
+     "name": "Farrar, Clarence"
+    }
+   ]
+  },
+  {
+   "name": "Montreal",
+   "place": "Montreal, Quebec, Canada",
+   "lat": 45.50884,
+   "lon": -73.58781,
+   "where": "city",
+   "posts": 25,
+   "people": [
+    {
+     "pid": "00046",
+     "name": "Cameron, Donald",
+     "first": 1943,
+     "last": 1963
+    },
+    {
+     "pid": "00123",
+     "name": "Hart, Henry",
+     "first": 1922,
+     "last": 1923
+    },
+    {
+     "pid": "00157",
+     "name": "King*, S.",
+     "first": null,
+     "last": null
+    },
+    {
+     "pid": "00201",
+     "name": "McCausland*, Archibald",
+     "first": 1912,
+     "last": 1913
+    },
+    {
+     "pid": "00211",
+     "name": "Morphy*, Arthur",
+     "first": 1915,
+     "last": 1941
+    },
+    {
+     "pid": "00215",
+     "name": "Mussen, Aubrey",
+     "first": 1917,
+     "last": 1919
+    },
+    {
+     "pid": "00228",
+     "name": "Patry, Fred",
+     "first": 1924,
+     "last": 1925
+    },
+    {
+     "pid": "00260",
+     "name": "Ryan, Charles",
+     "first": 1924,
+     "last": 1925
+    },
+    {
+     "pid": "00269",
+     "name": "Scott, W.",
+     "first": 1954,
+     "last": 1963
+    },
+    {
+     "pid": "00271",
+     "name": "Sharp, Lewis",
+     "first": 1934,
+     "last": 1936
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00046",
+     "name": "Cameron, Donald"
+    }
+   ]
+  },
+  {
+   "name": "Canada",
+   "place": "Canada",
+   "lat": 45.41117,
+   "lon": -75.69812,
+   "where": "city",
+   "posts": 7,
+   "people": [
+    {
+     "pid": "00069",
+     "name": "Dewan*, John",
+     "first": 1943,
+     "last": 1946
+    },
+    {
+     "pid": "00089",
+     "name": "Farrar, Clarence",
+     "first": 1916,
+     "last": 1919
+    },
+    {
+     "pid": "00198",
+     "name": "Mathers*, Alvin",
+     "first": 1916,
+     "last": 1918
+    },
+    {
+     "pid": "00201",
+     "name": "McCausland*, Archibald",
+     "first": 1915,
+     "last": 1919
+    },
+    {
+     "pid": "00211",
+     "name": "Morphy*, Arthur",
+     "first": 1885,
+     "last": 1886
+    },
+    {
+     "pid": "00214",
+     "name": "Musgrove*, Wilfred",
+     "first": 1940,
+     "last": 1946
+    },
+    {
+     "pid": "00283",
+     "name": "Stevenson*, George",
+     "first": 1915,
+     "last": 1916
+    }
+   ],
+   "heads": []
+  },
+  {
+   "name": "Winnipeg",
+   "place": "Winnipeg, Manitoba, Canada",
+   "lat": 49.8844,
+   "lon": -97.14704,
+   "where": "city",
+   "posts": 27,
+   "people": [
+    {
+     "pid": "00006",
+     "name": "Anthonisen (Rioch), Margaret",
+     "first": 1923,
+     "last": 1926
+    },
+    {
+     "pid": "00123",
+     "name": "Hart, Henry",
+     "first": 1923,
+     "last": 1924
+    },
+    {
+     "pid": "00127",
+     "name": "Hayman*, Max",
+     "first": 1934,
+     "last": 1935
+    },
+    {
+     "pid": "00198",
+     "name": "Mathers*, Alvin",
+     "first": 1913,
+     "last": 1949
+    },
+    {
+     "pid": "00214",
+     "name": "Musgrove*, Wilfred",
+     "first": 1921,
+     "last": 1950
+    },
+    {
+     "pid": "00261",
+     "name": "Salmond*, Paul",
+     "first": 1919,
+     "last": 1920
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00198",
+     "name": "Mathers*, Alvin"
+    }
+   ]
+  },
+  {
+   "name": "Ontario",
+   "place": "Ontario, Canada",
+   "lat": 49.250135627,
+   "lon": -84.499834324,
+   "where": "city",
+   "posts": 4,
+   "people": [
+    {
+     "pid": "00016",
+     "name": "Barraclough*, William",
+     "first": 1929,
+     "last": 1941
+    },
+    {
+     "pid": "00089",
+     "name": "Farrar, Clarence",
+     "first": null,
+     "last": null
+    },
+    {
+     "pid": "00201",
+     "name": "McCausland*, Archibald",
+     "first": 1925,
+     "last": 1941
+    }
+   ],
+   "heads": []
+  },
+  {
+   "name": "Guelph",
+   "place": "Guelph, Ontario, Canada",
+   "lat": 43.54594,
+   "lon": -80.25599,
+   "where": "city",
+   "posts": 4,
+   "people": [
+    {
+     "pid": "00089",
+     "name": "Farrar, Clarence",
+     "first": 1923,
+     "last": 1925
+    },
+    {
+     "pid": "00201",
+     "name": "McCausland*, Archibald",
+     "first": null,
+     "last": null
+    },
+    {
+     "pid": "00254",
+     "name": "Rothschild, Lippman",
+     "first": 1916,
+     "last": 1917
+    }
+   ],
+   "heads": []
+  },
+  {
+   "name": "Manitoba",
+   "place": "Manitoba, Canada",
+   "lat": 55.000191905,
+   "lon": -97.00049444,
+   "where": "city",
+   "posts": 3,
+   "people": [
+    {
+     "pid": "00046",
+     "name": "Cameron, Donald",
+     "first": 1933,
+     "last": 1936
+    },
+    {
+     "pid": "00198",
+     "name": "Mathers*, Alvin",
+     "first": 1919,
+     "last": 1924
+    }
+   ],
+   "heads": []
+  },
+  {
+   "name": "Hamilton",
+   "place": "Hamilton, Ontario, Canada",
+   "lat": 43.25011,
+   "lon": -79.84963,
+   "where": "city",
+   "posts": 3,
+   "people": [
+    {
+     "pid": "00069",
+     "name": "Dewan*, John",
+     "first": 1932,
+     "last": 1933
+    },
+    {
+     "pid": "00228",
+     "name": "Patry, Fred",
+     "first": 1924,
+     "last": 1925
+    }
+   ],
+   "heads": []
+  },
+  {
+   "name": "Ottawa",
+   "place": "Ottawa, Ontario, Canada",
+   "lat": 45.41117,
+   "lon": -75.69812,
+   "where": "city",
+   "posts": 3,
+   "people": [
+    {
+     "pid": "00089",
+     "name": "Farrar, Clarence",
+     "first": 1916,
+     "last": 1923
+    },
+    {
+     "pid": "00147",
+     "name": "Jones, Robert",
+     "first": 1954,
+     "last": 1956
+    }
+   ],
+   "heads": []
+  },
+  {
+   "name": "Halifax",
+   "place": "Halifax, Nova Scotia, Canada",
+   "lat": 44.64269,
+   "lon": -63.57688,
+   "where": "city",
+   "posts": 11,
+   "people": [
+    {
+     "pid": "00133",
+     "name": "Hoffmann, Wilhelm",
+     "first": 1942,
+     "last": 1946
+    },
+    {
+     "pid": "00147",
+     "name": "Jones, Robert",
+     "first": 1936,
+     "last": 1963
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00147",
+     "name": "Jones, Robert"
+    }
+   ]
+  },
+  {
+   "name": "London",
+   "place": "London, Ontario, Canada",
+   "lat": 42.98339,
+   "lon": -81.23304,
+   "where": "city",
+   "posts": 10,
+   "people": [
+    {
+     "pid": "00201",
+     "name": "McCausland*, Archibald",
+     "first": 1914,
+     "last": 1963
+    },
+    {
+     "pid": "00283",
+     "name": "Stevenson*, George",
+     "first": 1921,
+     "last": 1953
+    }
+   ],
+   "heads": []
+  },
+  {
+   "name": "Whitby",
+   "place": "Whitby, Ontario, Canada",
+   "lat": 43.88342,
+   "lon": -78.93287,
+   "where": "city",
+   "posts": 5,
+   "people": [
+    {
+     "pid": "00228",
+     "name": "Patry, Fred",
+     "first": 1922,
+     "last": 1923
+    },
+    {
+     "pid": "00283",
+     "name": "Stevenson*, George",
+     "first": 1919,
+     "last": 1934
+    }
+   ],
+   "heads": []
+  },
+  {
+   "name": "Weston",
+   "place": "Weston, Ontario, Canada",
+   "lat": 43.70359,
+   "lon": -79.51513,
+   "where": "city",
+   "posts": 2,
+   "people": [
+    {
+     "pid": "00034",
+     "name": "Branscombe*, Grace",
+     "first": 1934,
+     "last": 1935
+    }
+   ],
+   "heads": []
+  },
+  {
+   "name": "Galt",
+   "place": "Galt, Ontario, Canada",
+   "lat": 43.35583,
+   "lon": -80.31056,
+   "where": "city",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00034",
+     "name": "Branscombe*, Grace",
+     "first": 1926,
+     "last": 1927
+    }
+   ],
+   "heads": []
+  },
+  {
+   "name": "Brandon",
+   "place": "Brandon, Manitoba, Canada",
+   "lat": 49.84692,
+   "lon": -99.95306,
+   "where": "city",
+   "posts": 3,
+   "people": [
+    {
+     "pid": "00046",
+     "name": "Cameron, Donald",
+     "first": 1929,
+     "last": 1936
+    }
+   ],
+   "heads": []
+  },
+  {
+   "name": "Dartmouth",
+   "place": "Dartmouth, Nova Scotia, Canada",
+   "lat": 44.67134,
+   "lon": -63.57719,
+   "where": "city",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00147",
+     "name": "Jones, Robert",
+     "first": 1957,
+     "last": 1963
+    }
+   ],
+   "heads": []
+  },
+  {
+   "name": "Saint John",
+   "place": "Saint John, New Brunswick, Canada",
+   "lat": 45.27076,
+   "lon": -66.05616,
+   "where": "city",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00157",
+     "name": "King*, S.",
+     "first": 1920,
+     "last": 1922
+    }
+   ],
+   "heads": []
+  },
+  {
+   "name": "Ninette",
+   "place": "Ninette, Manitoba, Canada",
+   "lat": 49.400019246,
+   "lon": -99.629432091,
+   "where": "city",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00198",
+     "name": "Mathers*, Alvin",
+     "first": 1916,
+     "last": 1917
+    }
+   ],
+   "heads": []
+  },
+  {
+   "name": "Regina",
+   "place": "Regina, Saskatchewan, Canada",
+   "lat": 50.45008,
+   "lon": -104.6178,
+   "where": "city",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00198",
+     "name": "Mathers*, Alvin",
+     "first": 1924,
+     "last": 1941
+    }
+   ],
+   "heads": []
+  },
+  {
+   "name": "Kingston",
+   "place": "Kingston, Ontario, Canada",
+   "lat": 44.22976,
+   "lon": -76.48098,
+   "where": "city",
+   "posts": 4,
+   "people": [
+    {
+     "pid": "00201",
+     "name": "McCausland*, Archibald",
+     "first": 1911,
+     "last": 1930
+    }
+   ],
+   "heads": []
+  },
+  {
+   "name": "Lachine",
+   "place": "Lachine, Quebec, Canada",
+   "lat": 45.43176831440736,
+   "lon": -73.66899490356445,
+   "where": "city",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00211",
+     "name": "Morphy*, Arthur",
+     "first": null,
+     "last": null
+    }
+   ],
+   "heads": []
+  },
+  {
+   "name": "Lancaster",
+   "place": "Lancaster, Ontario, Canada",
+   "lat": 45.250087628,
+   "lon": -74.499256897,
+   "where": "city",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00211",
+     "name": "Morphy*, Arthur",
+     "first": 1930,
+     "last": 1941
+    }
+   ],
+   "heads": []
+  },
+  {
+   "name": "New Market",
+   "place": "New Market, Ontario, Canada",
+   "lat": 44.05011,
+   "lon": -79.46631,
+   "where": "city",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00283",
+     "name": "Stevenson*, George",
+     "first": 1918,
+     "last": 1919
+    }
+   ],
+   "heads": []
+  },
+  {
+   "name": "Vancouver",
+   "place": "Vancouver, British Columbia, Canada",
+   "lat": 49.24966,
+   "lon": -123.11934,
+   "where": "city",
+   "posts": 2,
+   "people": [
+    {
+     "pid": "00283",
+     "name": "Stevenson*, George",
+     "first": 1953,
+     "last": 1956
+    }
+   ],
+   "heads": []
+  }
+ ]
+}

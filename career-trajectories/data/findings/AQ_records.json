@@ -1,0 +1,531 @@
+{
+ "source": "statistical_reports/AQ/code/data/AQ_records.json and AQ_profiles.csv; most countries from the rev1127.20 master",
+ "tiles": [
+  {
+   "label": "Longest-lived",
+   "value": 102,
+   "unit": "years",
+   "people": [
+    {
+     "name": "Harry Kozol",
+     "pid": "00160"
+    },
+    {
+     "name": "Aubrey Mussen",
+     "pid": "00215"
+    }
+   ]
+  },
+  {
+   "label": "Oldest on arrival",
+   "value": 58,
+   "unit": "years old",
+   "people": [
+    {
+     "name": "Erich Benjamin",
+     "pid": "00022"
+    }
+   ]
+  },
+  {
+   "label": "Youngest on arrival",
+   "value": 22,
+   "unit": "years old",
+   "people": [
+    {
+     "name": "Phyllis Greenacre",
+     "pid": "00112"
+    }
+   ]
+  },
+  {
+   "label": "Longest career",
+   "value": 63,
+   "unit": "years",
+   "people": [
+    {
+     "name": "William Gantt",
+     "pid": "00103"
+    }
+   ]
+  },
+  {
+   "label": "Most positions",
+   "value": 58,
+   "unit": "positions",
+   "people": [
+    {
+     "name": "Robert Seliger",
+     "pid": "00270"
+    }
+   ]
+  },
+  {
+   "label": "Most institutions",
+   "value": 34,
+   "unit": "institutions",
+   "people": [
+    {
+     "name": "Leo Bartemeier",
+     "pid": "00017"
+    },
+    {
+     "name": "John Larson",
+     "pid": "00169"
+    }
+   ]
+  },
+  {
+   "label": "Most countries worked in",
+   "value": 8,
+   "unit": "countries",
+   "people": [
+    {
+     "name": "Cesarea Goduco-Aguilar",
+     "pid": "00109"
+    },
+    {
+     "name": "S. Wortis",
+     "pid": "00327"
+    }
+   ]
+  },
+  {
+   "label": "Most articles",
+   "value": 283,
+   "unit": "research articles",
+   "people": [
+    {
+     "name": "Harold Wolff",
+     "pid": "00325"
+    }
+   ]
+  },
+  {
+   "label": "Most books",
+   "value": 23,
+   "unit": "books",
+   "people": [
+    {
+     "name": "Jules Masserman",
+     "pid": "00196"
+    }
+   ]
+  },
+  {
+   "label": "Most later psychiatrists trained",
+   "value": 329,
+   "unit": "trainees",
+   "people": [
+    {
+     "name": "Lauretta Bender",
+     "pid": "00021"
+    }
+   ]
+  },
+  {
+   "label": "Largest papers",
+   "value": 1115,
+   "unit": "linear feet",
+   "people": [
+    {
+     "name": "Curt Richter",
+     "pid": "00244"
+    }
+   ]
+  },
+  {
+   "label": "Lived past 2000",
+   "value": 15,
+   "unit": "people",
+   "people": []
+  },
+  {
+   "label": "Last to die",
+   "value": 2015,
+   "unit": "",
+   "people": [
+    {
+     "name": "James Gay",
+     "pid": "00106"
+    }
+   ]
+  },
+  {
+   "label": "Founders",
+   "value": 57,
+   "unit": "people (Report V)",
+   "people": []
+  }
+ ],
+ "profiles": [
+  {
+   "pid": "00314",
+   "name": "Frederick Ignace Wertheimer (Wertham)",
+   "birth": 1895,
+   "death": 1981,
+   "arrive": 1922,
+   "leave": 1930,
+   "nationality": "Germany",
+   "md": [
+    "Germany",
+    1921
+   ],
+   "rank": "Assistant Professor",
+   "positions": 32,
+   "institutions": 16,
+   "countries": "Austria; France; Germany; United Kingdom; United States",
+   "languages": 3,
+   "specialism": "X",
+   "articles": 31,
+   "trainees": 1,
+   "founder": true,
+   "feet": 90.0
+  },
+  {
+   "pid": "00007",
+   "name": "Amparo M. Arcaya",
+   "birth": 1901,
+   "death": 2001,
+   "arrive": 1939,
+   "leave": 1941,
+   "nationality": "Chile",
+   "md": [
+    "Chile",
+    1926
+   ],
+   "rank": "Instructor",
+   "positions": 14,
+   "institutions": 10,
+   "countries": "Chile; United States",
+   "languages": 2,
+   "specialism": "Epilepsy and Convulsive Disorders",
+   "articles": 3,
+   "trainees": 0,
+   "founder": false,
+   "feet": 0.03
+  },
+  {
+   "pid": "00021",
+   "name": "Lauretta X Bender",
+   "birth": 1897,
+   "death": 1987,
+   "arrive": 1929,
+   "leave": 1930,
+   "nationality": "United States of America",
+   "md": [
+    "United States",
+    1926
+   ],
+   "rank": "Professor",
+   "positions": 20,
+   "institutions": 15,
+   "countries": "Netherlands; United States",
+   "languages": 2,
+   "specialism": "Child Psychiatry",
+   "articles": 104,
+   "trainees": 329,
+   "founder": false,
+   "feet": 33.11
+  },
+  {
+   "pid": "00022",
+   "name": "Erich X Benjamin",
+   "birth": 1880,
+   "death": 1943,
+   "arrive": 1938,
+   "leave": 1942,
+   "nationality": "Germany",
+   "md": [
+    "Germany",
+    1905
+   ],
+   "rank": "Professor",
+   "positions": 17,
+   "institutions": 13,
+   "countries": "Austria; Germany; United States; Western Front - France and Belgium",
+   "languages": 2,
+   "specialism": "Child Psychiatry",
+   "articles": 5,
+   "trainees": 0,
+   "founder": true,
+   "feet": 0.0
+  },
+  {
+   "pid": "00046",
+   "name": "Donald Ewen Cameron",
+   "birth": 1901,
+   "death": 1967,
+   "arrive": 1926,
+   "leave": 1928,
+   "nationality": "United Kingdom",
+   "md": [
+    "United Kingdom",
+    1924
+   ],
+   "rank": "Professor",
+   "positions": 28,
+   "institutions": 17,
+   "countries": "Canada; Switzerland; United Kingdom; United States",
+   "languages": 3,
+   "specialism": "Clinical Therapy",
+   "articles": 120,
+   "trainees": 23,
+   "founder": true,
+   "feet": 5.38
+  },
+  {
+   "pid": "00089",
+   "name": "Clarence Briscoe Farrar",
+   "birth": 1874,
+   "death": 1970,
+   "arrive": 1904,
+   "leave": 1913,
+   "nationality": "United States of America",
+   "md": [
+    "United States",
+    1900
+   ],
+   "rank": "Professor",
+   "positions": 23,
+   "institutions": 14,
+   "countries": "Canada; Germany; United States",
+   "languages": 5,
+   "specialism": "Forensic Psychiatry",
+   "articles": 45,
+   "trainees": 32,
+   "founder": true,
+   "feet": 49.115
+  },
+  {
+   "pid": "00103",
+   "name": "William Horsley Gantt",
+   "birth": 1892,
+   "death": 1980,
+   "arrive": 1929,
+   "leave": 1942,
+   "nationality": "United States of America",
+   "md": [
+    "United States",
+    1920
+   ],
+   "rank": "Professor",
+   "positions": 27,
+   "institutions": 18,
+   "countries": "Germany; Puerto Rico; Russia; United Kingdom; United States",
+   "languages": 4,
+   "specialism": "Psychosomatic Medicine",
+   "articles": 109,
+   "trainees": 0,
+   "founder": true,
+   "feet": 166.05
+  },
+  {
+   "pid": "00109",
+   "name": "Cesarea Mendoza Goduco-Aguilar",
+   "birth": 1907,
+   "death": null,
+   "arrive": 1935,
+   "leave": 1936,
+   "nationality": "The Philippines",
+   "md": [
+    "Philippines",
+    1933
+   ],
+   "rank": "Assistant Professor",
+   "positions": 24,
+   "institutions": 30,
+   "countries": "Austria; France; Germany; Italy; Philippines; Switzerland; United Kingdom; United States",
+   "languages": 1,
+   "specialism": "X",
+   "articles": 0,
+   "trainees": 0,
+   "founder": false,
+   "feet": 0.0
+  },
+  {
+   "pid": "00112",
+   "name": "Phyllis X Greenacre",
+   "birth": 1894,
+   "death": 1989,
+   "arrive": 1916,
+   "leave": 1928,
+   "nationality": "United States of America",
+   "md": [
+    "United States",
+    1916
+   ],
+   "rank": "Professor",
+   "positions": 17,
+   "institutions": 7,
+   "countries": "United States",
+   "languages": 3,
+   "specialism": "Psychoanalysis",
+   "articles": 62,
+   "trainees": 30,
+   "founder": false,
+   "feet": 4.855
+  },
+  {
+   "pid": "00147",
+   "name": "Robert O. Jones",
+   "birth": 1914,
+   "death": 1984,
+   "arrive": 1939,
+   "leave": 1941,
+   "nationality": "Canada",
+   "md": [
+    "Canada",
+    1937
+   ],
+   "rank": "Professor",
+   "positions": 24,
+   "institutions": 15,
+   "countries": "Canada; United Kingdom; United States",
+   "languages": 1,
+   "specialism": "Psychiatry",
+   "articles": 13,
+   "trainees": 6,
+   "founder": true,
+   "feet": 98.4
+  },
+  {
+   "pid": "00149",
+   "name": "Leo X Kanner",
+   "birth": 1894,
+   "death": 1981,
+   "arrive": 1929,
+   "leave": 1980,
+   "nationality": "Austro-Hungarian Monarchy",
+   "md": [
+    "Germany",
+    1919
+   ],
+   "rank": "Professor",
+   "positions": 40,
+   "institutions": 12,
+   "countries": "Germany; United States",
+   "languages": 8,
+   "specialism": "Child Psychiatry",
+   "articles": 104,
+   "trainees": 0,
+   "founder": true,
+   "feet": 6.545
+  },
+  {
+   "pid": "00171",
+   "name": "Alexander Hamilton Leighton",
+   "birth": 1908,
+   "death": 2007,
+   "arrive": 1936,
+   "leave": 1942,
+   "nationality": "United States of America",
+   "md": [
+    "United States",
+    1936
+   ],
+   "rank": "Professor",
+   "positions": 26,
+   "institutions": 10,
+   "countries": "United States",
+   "languages": 2,
+   "specialism": "Social Psychiatry",
+   "articles": 69,
+   "trainees": 0,
+   "founder": true,
+   "feet": 58.89
+  },
+  {
+   "pid": "00215",
+   "name": "Aubrey X Mussen",
+   "birth": 1873,
+   "death": 1975,
+   "arrive": 1917,
+   "leave": 1934,
+   "nationality": "Canada",
+   "md": [
+    "Canada",
+    1900
+   ],
+   "rank": "Associate",
+   "positions": 18,
+   "institutions": 9,
+   "countries": "Canada; Germany; United Kingdom; United States",
+   "languages": 1,
+   "specialism": "Neurology",
+   "articles": 3,
+   "trainees": 0,
+   "founder": false,
+   "feet": 0.131
+  },
+  {
+   "pid": "00244",
+   "name": "Curt Paul Richter",
+   "birth": 1894,
+   "death": 1988,
+   "arrive": 1921,
+   "leave": 1988,
+   "nationality": "United States of America",
+   "md": [
+    "Unknown",
+    null
+   ],
+   "rank": "Professor",
+   "positions": 11,
+   "institutions": 3,
+   "countries": "United States",
+   "languages": 2,
+   "specialism": "Psychobiology",
+   "articles": 169,
+   "trainees": 0,
+   "founder": true,
+   "feet": 1115.1
+  },
+  {
+   "pid": "00270",
+   "name": "Robert Victor Seliger",
+   "birth": 1900,
+   "death": 1953,
+   "arrive": 1927,
+   "leave": 1942,
+   "nationality": "United States of America",
+   "md": [
+    "United States",
+    1924
+   ],
+   "rank": "Associate Professor",
+   "positions": 58,
+   "institutions": 13,
+   "countries": "United States",
+   "languages": 1,
+   "specialism": "Addiction",
+   "articles": 24,
+   "trainees": 1,
+   "founder": false,
+   "feet": 0.0
+  },
+  {
+   "pid": "00325",
+   "name": "Harold G. Wolff",
+   "birth": 1898,
+   "death": 1962,
+   "arrive": 1930,
+   "leave": 1931,
+   "nationality": "United States of America",
+   "md": [
+    "United States",
+    1923
+   ],
+   "rank": "Professor",
+   "positions": 26,
+   "institutions": 17,
+   "countries": "Austria; United States",
+   "languages": 3,
+   "specialism": "Neurology",
+   "articles": 283,
+   "trainees": 0,
+   "founder": false,
+   "feet": 14.93
+  }
+ ]
+}

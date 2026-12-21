@@ -1,0 +1,2182 @@
+{
+ "source": "statistical_reports/I/code/data/I_geography.json and S_people.csv",
+ "people": 294,
+ "abroad": 81,
+ "all_md": 16,
+ "decades": [
+  "1920s",
+  "1930s",
+  "1940s",
+  "1950s"
+ ],
+ "totals": [
+  572,
+  1530,
+  2813,
+  1974
+ ],
+ "groups": [
+  {
+   "name": "New York and New Jersey",
+   "years": [
+    136,
+    387,
+    570,
+    423
+   ]
+  },
+  {
+   "name": "Maryland",
+   "years": [
+    85,
+    183,
+    298,
+    253
+   ]
+  },
+  {
+   "name": "New England",
+   "years": [
+    56,
+    198,
+    239,
+    248
+   ]
+  },
+  {
+   "name": "Midwest",
+   "years": [
+    70,
+    182,
+    289,
+    192
+   ]
+  },
+  {
+   "name": "South",
+   "years": [
+    20,
+    60,
+    225,
+    167
+   ]
+  },
+  {
+   "name": "West",
+   "years": [
+    17,
+    85,
+    193,
+    184
+   ]
+  },
+  {
+   "name": "Other United States",
+   "years": [
+    72,
+    168,
+    629,
+    243
+   ]
+  },
+  {
+   "name": "Canada",
+   "years": [
+    52,
+    77,
+    67,
+    44
+   ]
+  },
+  {
+   "name": "Elsewhere abroad",
+   "years": [
+    64,
+    190,
+    303,
+    220
+   ]
+  }
+ ],
+ "medians": {
+  "posts": 7,
+  "institutions": 5,
+  "cities": 3,
+  "countries": 1,
+  "median_km": 443,
+  "max_km": 1077,
+  "moved_km": 807
+ },
+ "women": {
+  "n": 54,
+  "moved": 218,
+  "max": 525
+ },
+ "men": {
+  "n": 240,
+  "moved": 1057,
+  "max": 1176
+ },
+ "p_moved": 0.0068975511363588635,
+ "p_max": 0.02116670665422514,
+ "dots": [
+  {
+   "pid": "00001",
+   "name": "Adler, Justin",
+   "woman": false,
+   "max": 1478,
+   "moved": 5270
+  },
+  {
+   "pid": "00003",
+   "name": "Allen, Frederick",
+   "woman": false,
+   "max": 144,
+   "moved": 0
+  },
+  {
+   "pid": "00004",
+   "name": "Androp, Serge",
+   "woman": false,
+   "max": 3965,
+   "moved": 4348
+  },
+  {
+   "pid": "00005",
+   "name": "Anthonisen, Niels",
+   "woman": false,
+   "max": 608,
+   "moved": 844
+  },
+  {
+   "pid": "00006",
+   "name": "Anthonisen (Rioch), Margaret",
+   "woman": true,
+   "max": 608,
+   "moved": 206
+  },
+  {
+   "pid": "00007",
+   "name": "Arcaya, Amparo",
+   "woman": true,
+   "max": 8112,
+   "moved": 103
+  },
+  {
+   "pid": "00009",
+   "name": "Bagley Jr., Charles",
+   "woman": false,
+   "max": 6097,
+   "moved": 12250
+  },
+  {
+   "pid": "00010",
+   "name": "Baker, Grace",
+   "woman": true,
+   "max": 273,
+   "moved": 387
+  },
+  {
+   "pid": "00011",
+   "name": "Ball, Josephine",
+   "woman": true,
+   "max": 444,
+   "moved": 1537
+  },
+  {
+   "pid": "00012",
+   "name": "Ballich, Nicholas",
+   "woman": false,
+   "max": 0,
+   "moved": 0
+  },
+  {
+   "pid": "00013",
+   "name": "Barbour, Robert",
+   "woman": false,
+   "max": 10050,
+   "moved": 15349
+  },
+  {
+   "pid": "00014",
+   "name": "Barbu, Valer",
+   "woman": false,
+   "max": 273,
+   "moved": 0
+  },
+  {
+   "pid": "00015",
+   "name": "Barelare Jr., Bruno",
+   "woman": false,
+   "max": 1114,
+   "moved": 0
+  },
+  {
+   "pid": "00016",
+   "name": "Barraclough*, William",
+   "woman": false,
+   "max": 1272,
+   "moved": 729
+  },
+  {
+   "pid": "00017",
+   "name": "Bartemeier*, Leo",
+   "woman": false,
+   "max": 6349,
+   "moved": 23795
+  },
+  {
+   "pid": "00018",
+   "name": "Beall*, Charles",
+   "woman": false,
+   "max": 1118,
+   "moved": 1935
+  },
+  {
+   "pid": "00019",
+   "name": "Beck, Gilbert",
+   "woman": false,
+   "max": 5842,
+   "moved": 6674
+  },
+  {
+   "pid": "00020",
+   "name": "Beckmann, Joseph",
+   "woman": false,
+   "max": 1176,
+   "moved": 1973
+  },
+  {
+   "pid": "00021",
+   "name": "Bender, Lauretta",
+   "woman": true,
+   "max": 300,
+   "moved": 85
+  },
+  {
+   "pid": "00023",
+   "name": "Bennett*, Abram",
+   "woman": false,
+   "max": 3945,
+   "moved": 16194
+  },
+  {
+   "pid": "00024",
+   "name": "Berkley, Henry",
+   "woman": false,
+   "max": 57,
+   "moved": 129
+  },
+  {
+   "pid": "00025",
+   "name": "Betz, Barbara",
+   "woman": true,
+   "max": 11,
+   "moved": 11
+  },
+  {
+   "pid": "00026",
+   "name": "Bieber, Irving",
+   "woman": false,
+   "max": 9294,
+   "moved": 18098
+  },
+  {
+   "pid": "00027",
+   "name": "Bigalow, Rena",
+   "woman": true,
+   "max": 273,
+   "moved": 0
+  },
+  {
+   "pid": "00028",
+   "name": "Billings, Edward",
+   "woman": false,
+   "max": 13829,
+   "moved": 34770
+  },
+  {
+   "pid": "00029",
+   "name": "Blanton, Smiley",
+   "woman": false,
+   "max": 1508,
+   "moved": 5354
+  },
+  {
+   "pid": "00030",
+   "name": "Bolin*, Neatha",
+   "woman": true,
+   "max": 2044,
+   "moved": 1995
+  },
+  {
+   "pid": "00031",
+   "name": "Booth, Marion",
+   "woman": true,
+   "max": 475,
+   "moved": 0
+  },
+  {
+   "pid": "00032",
+   "name": "Boyd, William",
+   "woman": false,
+   "max": 7739,
+   "moved": 15520
+  },
+  {
+   "pid": "00033",
+   "name": "Bradley, John",
+   "woman": false,
+   "max": 910,
+   "moved": 1418
+  },
+  {
+   "pid": "00034",
+   "name": "Branscombe*, Grace",
+   "woman": true,
+   "max": 93,
+   "moved": 0
+  },
+  {
+   "pid": "00036",
+   "name": "Brogden, Wilfred",
+   "woman": false,
+   "max": 1148,
+   "moved": 5555
+  },
+  {
+   "pid": "00037",
+   "name": "Bross, Rachel",
+   "woman": true,
+   "max": 3787,
+   "moved": 16499
+  },
+  {
+   "pid": "00038",
+   "name": "Brown, Felix",
+   "woman": false,
+   "max": 5842,
+   "moved": 0
+  },
+  {
+   "pid": "00040",
+   "name": "Brush, Nathaniel",
+   "woman": false,
+   "max": 3829,
+   "moved": 3128
+  },
+  {
+   "pid": "00043",
+   "name": "Burdick*, Charles",
+   "woman": false,
+   "max": 1176,
+   "moved": 2281
+  },
+  {
+   "pid": "00044",
+   "name": "Burdick, Dorothy",
+   "woman": true,
+   "max": 310,
+   "moved": 302
+  },
+  {
+   "pid": "00045",
+   "name": "Burrow, Trigant",
+   "woman": false,
+   "max": 345,
+   "moved": 345
+  },
+  {
+   "pid": "00046",
+   "name": "Cameron, Donald",
+   "woman": false,
+   "max": 6597,
+   "moved": 10621
+  },
+  {
+   "pid": "00047",
+   "name": "Cameron, Eugenia",
+   "woman": true,
+   "max": 1148,
+   "moved": 2517
+  },
+  {
+   "pid": "00048",
+   "name": "Cameron, Kenneth",
+   "woman": false,
+   "max": 5842,
+   "moved": 0
+  },
+  {
+   "pid": "00049",
+   "name": "Cameron, Norman",
+   "woman": false,
+   "max": 1148,
+   "moved": 2707
+  },
+  {
+   "pid": "00050",
+   "name": "Campbell, Charles",
+   "woman": false,
+   "max": 578,
+   "moved": 0
+  },
+  {
+   "pid": "00051",
+   "name": "Challman, S.",
+   "woman": false,
+   "max": 1515,
+   "moved": 7788
+  },
+  {
+   "pid": "00052",
+   "name": "Clark, Dean",
+   "woman": false,
+   "max": 578,
+   "moved": 1870
+  },
+  {
+   "pid": "00053",
+   "name": "Cobb, Stanley",
+   "woman": false,
+   "max": 5842,
+   "moved": 11189
+  },
+  {
+   "pid": "00054",
+   "name": "Cohen, Robert",
+   "woman": false,
+   "max": 385,
+   "moved": 542
+  },
+  {
+   "pid": "00055",
+   "name": "Cohen, Roger",
+   "woman": false,
+   "max": 57,
+   "moved": 0
+  },
+  {
+   "pid": "00056",
+   "name": "Coman, Francis",
+   "woman": false,
+   "max": 14220,
+   "moved": 14169
+  },
+  {
+   "pid": "00057",
+   "name": "Conn, Howard",
+   "woman": false,
+   "max": 57,
+   "moved": 0
+  },
+  {
+   "pid": "00058",
+   "name": "Conn, Jacob",
+   "woman": false,
+   "max": 57,
+   "moved": 256
+  },
+  {
+   "pid": "00059",
+   "name": "Cornell, William",
+   "woman": false,
+   "max": 449,
+   "moved": 0
+  },
+  {
+   "pid": "00060",
+   "name": "Corson, Harold",
+   "woman": false,
+   "max": 522,
+   "moved": 656
+  },
+  {
+   "pid": "00061",
+   "name": "Cotton Jr., Henry",
+   "woman": false,
+   "max": 249,
+   "moved": 71
+  },
+  {
+   "pid": "00062",
+   "name": "Crispell*, Raymond",
+   "woman": false,
+   "max": 928,
+   "moved": 3592
+  },
+  {
+   "pid": "00063",
+   "name": "Curran, Desmond",
+   "woman": false,
+   "max": 5842,
+   "moved": 0
+  },
+  {
+   "pid": "00064",
+   "name": "Cushing, Jean",
+   "woman": false,
+   "max": 529,
+   "moved": 664
+  },
+  {
+   "pid": "00065",
+   "name": "Cushing (McKinnis), Mary",
+   "woman": true,
+   "max": 529,
+   "moved": 767
+  },
+  {
+   "pid": "00066",
+   "name": "Danziger, Lewis",
+   "woman": false,
+   "max": 1040,
+   "moved": 1041
+  },
+  {
+   "pid": "00067",
+   "name": "Davidson, Susannah",
+   "woman": true,
+   "max": 5853,
+   "moved": 572
+  },
+  {
+   "pid": "00068",
+   "name": "Dawson*, William",
+   "woman": false,
+   "max": 15987,
+   "moved": 247
+  },
+  {
+   "pid": "00070",
+   "name": "Dickel, Herman",
+   "woman": false,
+   "max": 3880,
+   "moved": 4408
+  },
+  {
+   "pid": "00071",
+   "name": "Dickinson, Porter",
+   "woman": false,
+   "max": 6760,
+   "moved": 0
+  },
+  {
+   "pid": "00072",
+   "name": "Diethelm, Oskar",
+   "woman": false,
+   "max": 273,
+   "moved": 0
+  },
+  {
+   "pid": "00073",
+   "name": "Donley-Dowd, Dorothy",
+   "woman": true,
+   "max": 1355,
+   "moved": 4457
+  },
+  {
+   "pid": "00074",
+   "name": "Doyle, Iracy",
+   "woman": true,
+   "max": 7740,
+   "moved": 18517
+  },
+  {
+   "pid": "00075",
+   "name": "Drewry Jr., Patrick",
+   "woman": false,
+   "max": 324,
+   "moved": 1044
+  },
+  {
+   "pid": "00076",
+   "name": "Duffy Jr., Edward",
+   "woman": false,
+   "max": 263,
+   "moved": 86
+  },
+  {
+   "pid": "00077",
+   "name": "Duncan, Herbert",
+   "woman": false,
+   "max": 3713,
+   "moved": 3680
+  },
+  {
+   "pid": "00078",
+   "name": "Duncan*, Ralph",
+   "woman": false,
+   "max": 1546,
+   "moved": 1571
+  },
+  {
+   "pid": "00080",
+   "name": "Dunn, Miriam",
+   "woman": true,
+   "max": 57,
+   "moved": 0
+  },
+  {
+   "pid": "00081",
+   "name": "Dunton Jr., William",
+   "woman": false,
+   "max": 57,
+   "moved": 99
+  },
+  {
+   "pid": "00082",
+   "name": "Ebaugh, Franklin",
+   "woman": false,
+   "max": 11633,
+   "moved": 31163
+  },
+  {
+   "pid": "00083",
+   "name": "Eidson, Joseph",
+   "woman": false,
+   "max": 310,
+   "moved": 408
+  },
+  {
+   "pid": "00086",
+   "name": "Ewerhardt, Paul",
+   "woman": false,
+   "max": 522,
+   "moved": 1099
+  },
+  {
+   "pid": "00087",
+   "name": "Fairbank, Ruth",
+   "woman": true,
+   "max": 474,
+   "moved": 35
+  },
+  {
+   "pid": "00089",
+   "name": "Farrar, Clarence",
+   "woman": false,
+   "max": 685,
+   "moved": 1284
+  },
+  {
+   "pid": "00090",
+   "name": "Ferris, Charles",
+   "woman": false,
+   "max": 12,
+   "moved": 0
+  },
+  {
+   "pid": "00091",
+   "name": "Firor*, Marion",
+   "woman": true,
+   "max": 3725,
+   "moved": 3725
+  },
+  {
+   "pid": "00092",
+   "name": "Fleurnoy, Henry",
+   "woman": false,
+   "max": 6489,
+   "moved": 0
+  },
+  {
+   "pid": "00094",
+   "name": "Ford, Frank",
+   "woman": false,
+   "max": 0,
+   "moved": 0
+  },
+  {
+   "pid": "00095",
+   "name": "Foster*, Ruth",
+   "woman": true,
+   "max": 5842,
+   "moved": 6136
+  },
+  {
+   "pid": "00096",
+   "name": "Fox, Henry",
+   "woman": false,
+   "max": 578,
+   "moved": 634
+  },
+  {
+   "pid": "00097",
+   "name": "Frank, Jerome",
+   "woman": false,
+   "max": 57,
+   "moved": 172
+  },
+  {
+   "pid": "00098",
+   "name": "Frankl, Georg",
+   "woman": false,
+   "max": 1550,
+   "moved": 2801
+  },
+  {
+   "pid": "00099",
+   "name": "Freedom*, Leon",
+   "woman": false,
+   "max": 53,
+   "moved": 106
+  },
+  {
+   "pid": "00100",
+   "name": "Friedman (Buchman)*, Ethel",
+   "woman": true,
+   "max": 175,
+   "moved": 232
+  },
+  {
+   "pid": "00101",
+   "name": "Friedman*, Maurice",
+   "woman": false,
+   "max": 496,
+   "moved": 27
+  },
+  {
+   "pid": "00103",
+   "name": "Gantt, William",
+   "woman": false,
+   "max": 6654,
+   "moved": 12319
+  },
+  {
+   "pid": "00104",
+   "name": "Gardiner, Sprague",
+   "woman": false,
+   "max": 820,
+   "moved": 790
+  },
+  {
+   "pid": "00105",
+   "name": "Gardner, Robert",
+   "woman": false,
+   "max": 93,
+   "moved": 247
+  },
+  {
+   "pid": "00106",
+   "name": "Gay, James",
+   "woman": false,
+   "max": 2689,
+   "moved": 4161
+  },
+  {
+   "pid": "00107",
+   "name": "Germann, Hildegarde",
+   "woman": true,
+   "max": 1268,
+   "moved": 0
+  },
+  {
+   "pid": "00108",
+   "name": "Gillespie, Robert",
+   "woman": false,
+   "max": 5874,
+   "moved": 1322
+  },
+  {
+   "pid": "00109",
+   "name": "Goduco-Aguilar*, Cesarea",
+   "woman": true,
+   "max": 13750,
+   "moved": 42113
+  },
+  {
+   "pid": "00111",
+   "name": "Gratwick, Mitchell",
+   "woman": false,
+   "max": 307,
+   "moved": 20
+  },
+  {
+   "pid": "00112",
+   "name": "Greenacre, Phyllis",
+   "woman": true,
+   "max": 319,
+   "moved": 53
+  },
+  {
+   "pid": "00113",
+   "name": "Greist, John",
+   "woman": false,
+   "max": 820,
+   "moved": 1580
+  },
+  {
+   "pid": "00114",
+   "name": "Griffiths, Gwenvron",
+   "woman": true,
+   "max": 5747,
+   "moved": 0
+  },
+  {
+   "pid": "00115",
+   "name": "Gross, Martin",
+   "woman": false,
+   "max": 385,
+   "moved": 870
+  },
+  {
+   "pid": "00116",
+   "name": "Gundry, Rachel",
+   "woman": true,
+   "max": 36,
+   "moved": 120
+  },
+  {
+   "pid": "00117",
+   "name": "Hall, Roscoe",
+   "woman": false,
+   "max": 6097,
+   "moved": 6153
+  },
+  {
+   "pid": "00118",
+   "name": "Hammers, James",
+   "woman": false,
+   "max": 6073,
+   "moved": 15370
+  },
+  {
+   "pid": "00120",
+   "name": "Harms, Herbert",
+   "woman": false,
+   "max": 3932,
+   "moved": 14979
+  },
+  {
+   "pid": "00121",
+   "name": "Harrington*, G.",
+   "woman": false,
+   "max": 1822,
+   "moved": 2826
+  },
+  {
+   "pid": "00122",
+   "name": "Harrowes, William",
+   "woman": false,
+   "max": 5520,
+   "moved": 0
+  },
+  {
+   "pid": "00123",
+   "name": "Hart, Henry",
+   "woman": false,
+   "max": 385,
+   "moved": 874
+  },
+  {
+   "pid": "00124",
+   "name": "Hartz, Jerome",
+   "woman": false,
+   "max": 57,
+   "moved": 114
+  },
+  {
+   "pid": "00125",
+   "name": "Hausman, Louis",
+   "woman": false,
+   "max": 273,
+   "moved": 0
+  },
+  {
+   "pid": "00127",
+   "name": "Hayman*, Max",
+   "woman": false,
+   "max": 3730,
+   "moved": 4056
+  },
+  {
+   "pid": "00128",
+   "name": "Helfand*, Max",
+   "woman": false,
+   "max": 273,
+   "moved": 17
+  },
+  {
+   "pid": "00129",
+   "name": "Henderson, David",
+   "woman": false,
+   "max": 5513,
+   "moved": 67
+  },
+  {
+   "pid": "00133",
+   "name": "Hoffmann, Wilhelm",
+   "woman": false,
+   "max": 6176,
+   "moved": 5985
+  },
+  {
+   "pid": "00134",
+   "name": "Hohman, Leslie",
+   "woman": false,
+   "max": 418,
+   "moved": 482
+  },
+  {
+   "pid": "00135",
+   "name": "Hough, Heloise",
+   "woman": true,
+   "max": 433,
+   "moved": 82
+  },
+  {
+   "pid": "00136",
+   "name": "Hsü, En-Hsi",
+   "woman": false,
+   "max": 57,
+   "moved": 0
+  },
+  {
+   "pid": "00139",
+   "name": "Hurst*, Daniel",
+   "woman": false,
+   "max": 638,
+   "moved": 0
+  },
+  {
+   "pid": "00140",
+   "name": "Hutchens, Wendell",
+   "woman": false,
+   "max": 3802,
+   "moved": 7417
+  },
+  {
+   "pid": "00141",
+   "name": "Ivey*, Evelyn",
+   "woman": true,
+   "max": 273,
+   "moved": 193
+  },
+  {
+   "pid": "00142",
+   "name": "Ivimey, Rhoda",
+   "woman": true,
+   "max": 273,
+   "moved": 0
+  },
+  {
+   "pid": "00143",
+   "name": "Jahrreiss, Walter",
+   "woman": false,
+   "max": 6325,
+   "moved": 12878
+  },
+  {
+   "pid": "00144",
+   "name": "Jenkins, Richard",
+   "woman": false,
+   "max": 1287,
+   "moved": 3735
+  },
+  {
+   "pid": "00145",
+   "name": "Johnson, Adelaide",
+   "woman": true,
+   "max": 1508,
+   "moved": 571
+  },
+  {
+   "pid": "00146",
+   "name": "Jones*, Kenneth",
+   "woman": false,
+   "max": 307,
+   "moved": 1337
+  },
+  {
+   "pid": "00147",
+   "name": "Jones, Robert",
+   "woman": false,
+   "max": 1230,
+   "moved": 1914
+  },
+  {
+   "pid": "00148",
+   "name": "Kane, Elizabeth",
+   "woman": true,
+   "max": 1190,
+   "moved": 230
+  },
+  {
+   "pid": "00149",
+   "name": "Kanner, Leo",
+   "woman": false,
+   "max": 3945,
+   "moved": 4197
+  },
+  {
+   "pid": "00150",
+   "name": "Katzenelbogen, Solomon",
+   "woman": false,
+   "max": 57,
+   "moved": 0
+  },
+  {
+   "pid": "00151",
+   "name": "Keller, William",
+   "woman": false,
+   "max": 5842,
+   "moved": 8069
+  },
+  {
+   "pid": "00152",
+   "name": "Kemp, Malcolm",
+   "woman": false,
+   "max": 529,
+   "moved": 648
+  },
+  {
+   "pid": "00153",
+   "name": "Kempf, Edward",
+   "woman": false,
+   "max": 331,
+   "moved": 386
+  },
+  {
+   "pid": "00154",
+   "name": "Kennedy, Alexander",
+   "woman": false,
+   "max": 10050,
+   "moved": 12197
+  },
+  {
+   "pid": "00155",
+   "name": "Keyser, Tedrow",
+   "woman": false,
+   "max": 7921,
+   "moved": 10307
+  },
+  {
+   "pid": "00157",
+   "name": "King*, S.",
+   "woman": false,
+   "max": 319,
+   "moved": 53
+  },
+  {
+   "pid": "00158",
+   "name": "Klein, Elmer",
+   "woman": false,
+   "max": 313,
+   "moved": 688
+  },
+  {
+   "pid": "00159",
+   "name": "Klein, Henriette",
+   "woman": true,
+   "max": 331,
+   "moved": 143
+  },
+  {
+   "pid": "00160",
+   "name": "Kozol, Harry",
+   "woman": false,
+   "max": 578,
+   "moved": 1269
+  },
+  {
+   "pid": "00161",
+   "name": "Kraines, Samuel",
+   "woman": false,
+   "max": 1118,
+   "moved": 2209
+  },
+  {
+   "pid": "00162",
+   "name": "Kubie, Lawrence",
+   "woman": false,
+   "max": 5842,
+   "moved": 11649
+  },
+  {
+   "pid": "00164",
+   "name": "Lachman, Sander",
+   "woman": false,
+   "max": 57,
+   "moved": 0
+  },
+  {
+   "pid": "00165",
+   "name": "Lambert, John",
+   "woman": false,
+   "max": 331,
+   "moved": 968
+  },
+  {
+   "pid": "00166",
+   "name": "Lambert, Richard",
+   "woman": false,
+   "max": 3945,
+   "moved": 446
+  },
+  {
+   "pid": "00167",
+   "name": "Langford, William",
+   "woman": false,
+   "max": 273,
+   "moved": 657
+  },
+  {
+   "pid": "00168",
+   "name": "Langworthy*, Orthello",
+   "woman": false,
+   "max": 57,
+   "moved": 166
+  },
+  {
+   "pid": "00169",
+   "name": "Larson, John",
+   "woman": false,
+   "max": 7798,
+   "moved": 31696
+  },
+  {
+   "pid": "00170",
+   "name": "LaVallee*, Joseph",
+   "woman": false,
+   "max": 1024,
+   "moved": 3402
+  },
+  {
+   "pid": "00171",
+   "name": "Leighton, Alexander",
+   "woman": false,
+   "max": 350,
+   "moved": 2137
+  },
+  {
+   "pid": "00172",
+   "name": "Leighton, Dorothea",
+   "woman": true,
+   "max": 350,
+   "moved": 565
+  },
+  {
+   "pid": "00173",
+   "name": "Lemkau, Paul",
+   "woman": false,
+   "max": 273,
+   "moved": 443
+  },
+  {
+   "pid": "00174",
+   "name": "Levin, Max",
+   "woman": false,
+   "max": 320,
+   "moved": 1130
+  },
+  {
+   "pid": "00175",
+   "name": "Levine, Maurice",
+   "woman": false,
+   "max": 681,
+   "moved": 1358
+  },
+  {
+   "pid": "00176",
+   "name": "Levy, Norman",
+   "woman": false,
+   "max": 7574,
+   "moved": 19292
+  },
+  {
+   "pid": "00177",
+   "name": "Lewin, Bertram",
+   "woman": false,
+   "max": 273,
+   "moved": 0
+  },
+  {
+   "pid": "00178",
+   "name": "Lewis*, Aubrey",
+   "woman": false,
+   "max": 5842,
+   "moved": 0
+  },
+  {
+   "pid": "00179",
+   "name": "Lewis*, Edmund",
+   "woman": false,
+   "max": 543,
+   "moved": 0
+  },
+  {
+   "pid": "00180",
+   "name": "Lewis, Nolan",
+   "woman": false,
+   "max": 273,
+   "moved": 608
+  },
+  {
+   "pid": "00181",
+   "name": "Liberles, Lucille",
+   "woman": true,
+   "max": 15,
+   "moved": 15
+  },
+  {
+   "pid": "00182",
+   "name": "Lidz, Ruth",
+   "woman": true,
+   "max": 0,
+   "moved": 0
+  },
+  {
+   "pid": "00183",
+   "name": "Lidz, Theodore",
+   "woman": false,
+   "max": 13058,
+   "moved": 30851
+  },
+  {
+   "pid": "00184",
+   "name": "Lion*, Ernest",
+   "woman": false,
+   "max": 3945,
+   "moved": 12042
+  },
+  {
+   "pid": "00185",
+   "name": "Loewenbach, Hans",
+   "woman": false,
+   "max": 418,
+   "moved": 362
+  },
+  {
+   "pid": "00186",
+   "name": "Loucks, Roger",
+   "woman": false,
+   "max": 3747,
+   "moved": 0
+  },
+  {
+   "pid": "00187",
+   "name": "Lovell, Harold",
+   "woman": false,
+   "max": 1287,
+   "moved": 1551
+  },
+  {
+   "pid": "00188",
+   "name": "Luehrs, Leslie",
+   "woman": false,
+   "max": 273,
+   "moved": 0
+  },
+  {
+   "pid": "00189",
+   "name": "Luton, Frank",
+   "woman": false,
+   "max": 5842,
+   "moved": 13516
+  },
+  {
+   "pid": "00190",
+   "name": "Lutz, Jacob",
+   "woman": false,
+   "max": 6597,
+   "moved": 0
+  },
+  {
+   "pid": "00191",
+   "name": "Lyman, Richard",
+   "woman": false,
+   "max": 12769,
+   "moved": 42819
+  },
+  {
+   "pid": "00192",
+   "name": "Macfarlane, Donald",
+   "woman": false,
+   "max": 3945,
+   "moved": 27
+  },
+  {
+   "pid": "00193",
+   "name": "MacNiven, Angus",
+   "woman": false,
+   "max": 5513,
+   "moved": 67
+  },
+  {
+   "pid": "00194",
+   "name": "Marshall, Berry",
+   "woman": false,
+   "max": 1176,
+   "moved": 1176
+  },
+  {
+   "pid": "00195",
+   "name": "Masotti, George",
+   "woman": false,
+   "max": 443,
+   "moved": 470
+  },
+  {
+   "pid": "00196",
+   "name": "Masserman, Jules",
+   "woman": false,
+   "max": 1003,
+   "moved": 637
+  },
+  {
+   "pid": "00197",
+   "name": "Mather (Stevenson/Behrendt/Eiden), Vera",
+   "woman": true,
+   "max": 1646,
+   "moved": 2382
+  },
+  {
+   "pid": "00198",
+   "name": "Mathers*, Alvin",
+   "woman": false,
+   "max": 2510,
+   "moved": 2209
+  },
+  {
+   "pid": "00199",
+   "name": "Matte, Ignacio",
+   "woman": false,
+   "max": 8112,
+   "moved": 0
+  },
+  {
+   "pid": "00201",
+   "name": "McCausland*, Archibald",
+   "woman": false,
+   "max": 5782,
+   "moved": 12783
+  },
+  {
+   "pid": "00202",
+   "name": "McGowan, Lillian",
+   "woman": true,
+   "max": 273,
+   "moved": 0
+  },
+  {
+   "pid": "00203",
+   "name": "McMeen, Claude",
+   "woman": false,
+   "max": 57,
+   "moved": 35
+  },
+  {
+   "pid": "00206",
+   "name": "Michael (Buyer), Edith",
+   "woman": true,
+   "max": 522,
+   "moved": 948
+  },
+  {
+   "pid": "00208",
+   "name": "Miller, Wilbur",
+   "woman": false,
+   "max": 5842,
+   "moved": 20489
+  },
+  {
+   "pid": "00209",
+   "name": "Molloy Jr., James",
+   "woman": false,
+   "max": 2012,
+   "moved": 2075
+  },
+  {
+   "pid": "00210",
+   "name": "Moore, Joseph",
+   "woman": false,
+   "max": 6097,
+   "moved": 6153
+  },
+  {
+   "pid": "00211",
+   "name": "Morphy*, Arthur",
+   "woman": false,
+   "max": 735,
+   "moved": 154
+  },
+  {
+   "pid": "00212",
+   "name": "Muncie, Wendell",
+   "woman": false,
+   "max": 57,
+   "moved": 89
+  },
+  {
+   "pid": "00213",
+   "name": "Munro, Thomas",
+   "woman": false,
+   "max": 13407,
+   "moved": 18235
+  },
+  {
+   "pid": "00215",
+   "name": "Mussen, Aubrey",
+   "woman": false,
+   "max": 735,
+   "moved": 788
+  },
+  {
+   "pid": "00216",
+   "name": "Neymann, Clarence",
+   "woman": false,
+   "max": 6249,
+   "moved": 13551
+  },
+  {
+   "pid": "00217",
+   "name": "O'Brien, Daniel",
+   "woman": false,
+   "max": 6565,
+   "moved": 5069
+  },
+  {
+   "pid": "00218",
+   "name": "Oedegaard, Oernulv",
+   "woman": false,
+   "max": 6176,
+   "moved": 6384
+  },
+  {
+   "pid": "00219",
+   "name": "Oliver, John",
+   "woman": false,
+   "max": 0,
+   "moved": 0
+  },
+  {
+   "pid": "00220",
+   "name": "Olsen*, Clarence",
+   "woman": false,
+   "max": 3737,
+   "moved": 109
+  },
+  {
+   "pid": "00221",
+   "name": "Overton Jr., James",
+   "woman": false,
+   "max": 3965,
+   "moved": 2519
+  },
+  {
+   "pid": "00222",
+   "name": "Owen, Joseph",
+   "woman": false,
+   "max": 273,
+   "moved": 657
+  },
+  {
+   "pid": "00224",
+   "name": "Pappenheim, Else",
+   "woman": true,
+   "max": 424,
+   "moved": 594
+  },
+  {
+   "pid": "00225",
+   "name": "Partridge, Maurice",
+   "woman": false,
+   "max": 5842,
+   "moved": 195
+  },
+  {
+   "pid": "00226",
+   "name": "Paterson, Arthur",
+   "woman": false,
+   "max": 6760,
+   "moved": 2007
+  },
+  {
+   "pid": "00227",
+   "name": "Paton, Stewart",
+   "woman": false,
+   "max": 7349,
+   "moved": 20210
+  },
+  {
+   "pid": "00228",
+   "name": "Patry, Fred",
+   "woman": false,
+   "max": 1422,
+   "moved": 7158
+  },
+  {
+   "pid": "00229",
+   "name": "Pavenstedt, Eleanor",
+   "woman": true,
+   "max": 578,
+   "moved": 0
+  },
+  {
+   "pid": "00230",
+   "name": "Pearce, Louise",
+   "woman": true,
+   "max": 11110,
+   "moved": 43061
+  },
+  {
+   "pid": "00231",
+   "name": "Peck, Martin",
+   "woman": false,
+   "max": 578,
+   "moved": 0
+  },
+  {
+   "pid": "00232",
+   "name": "Philbrook, Anna",
+   "woman": true,
+   "max": 608,
+   "moved": 327
+  },
+  {
+   "pid": "00233",
+   "name": "Prager, Helmut",
+   "woman": false,
+   "max": 103,
+   "moved": 108
+  },
+  {
+   "pid": "00234",
+   "name": "Preston, George",
+   "woman": false,
+   "max": 3945,
+   "moved": 10199
+  },
+  {
+   "pid": "00235",
+   "name": "Putnam, Marian",
+   "woman": true,
+   "max": 578,
+   "moved": 203
+  },
+  {
+   "pid": "00236",
+   "name": "Rahman, Lincoln",
+   "woman": false,
+   "max": 273,
+   "moved": 328
+  },
+  {
+   "pid": "00237",
+   "name": "Raphael, Theophile",
+   "woman": false,
+   "max": 686,
+   "moved": 0
+  },
+  {
+   "pid": "00238",
+   "name": "Raynolds (Ott), Evelyn",
+   "woman": true,
+   "max": 3945,
+   "moved": 47
+  },
+  {
+   "pid": "00239",
+   "name": "Reitzel*, Elbert",
+   "woman": false,
+   "max": 57,
+   "moved": 0
+  },
+  {
+   "pid": "00240",
+   "name": "Rennie, Thomas",
+   "woman": false,
+   "max": 1508,
+   "moved": 3549
+  },
+  {
+   "pid": "00241",
+   "name": "Rew*, Kenneth",
+   "woman": false,
+   "max": 3945,
+   "moved": 13041
+  },
+  {
+   "pid": "00242",
+   "name": "Reynolds, Chester",
+   "woman": false,
+   "max": 2816,
+   "moved": 10616
+  },
+  {
+   "pid": "00243",
+   "name": "Richards, Esther",
+   "woman": true,
+   "max": 0,
+   "moved": 0
+  },
+  {
+   "pid": "00245",
+   "name": "Robbins, Bernard",
+   "woman": false,
+   "max": 273,
+   "moved": 273
+  },
+  {
+   "pid": "00246",
+   "name": "Rodger, Thomas",
+   "woman": false,
+   "max": 6489,
+   "moved": 3144
+  },
+  {
+   "pid": "00247",
+   "name": "Rogerson, Cuthbert",
+   "woman": false,
+   "max": 5874,
+   "moved": 5894
+  },
+  {
+   "pid": "00248",
+   "name": "Rogowski, Bernhard",
+   "woman": false,
+   "max": 385,
+   "moved": 0
+  },
+  {
+   "pid": "00249",
+   "name": "Rose, Jerzy",
+   "woman": false,
+   "max": 13750,
+   "moved": 23931
+  },
+  {
+   "pid": "00250",
+   "name": "Rosen, Victor",
+   "woman": false,
+   "max": 6349,
+   "moved": 6116
+  },
+  {
+   "pid": "00251",
+   "name": "Rosenberg, Seymour",
+   "woman": false,
+   "max": 367,
+   "moved": 312
+  },
+  {
+   "pid": "00252",
+   "name": "Ross, Charles",
+   "woman": false,
+   "max": 5694,
+   "moved": 0
+  },
+  {
+   "pid": "00253",
+   "name": "Ross, Mabel",
+   "woman": true,
+   "max": 2424,
+   "moved": 2682
+  },
+  {
+   "pid": "00254",
+   "name": "Rothschild, Lippman",
+   "woman": false,
+   "max": 273,
+   "moved": 0
+  },
+  {
+   "pid": "00255",
+   "name": "Royal*, Paul",
+   "woman": false,
+   "max": 1712,
+   "moved": 1686
+  },
+  {
+   "pid": "00256",
+   "name": "Rubinstein*, Hyman",
+   "woman": false,
+   "max": 57,
+   "moved": 206
+  },
+  {
+   "pid": "00257",
+   "name": "Ruby, Carl",
+   "woman": false,
+   "max": 3725,
+   "moved": 0
+  },
+  {
+   "pid": "00259",
+   "name": "Russell, Ernest",
+   "woman": false,
+   "max": 3835,
+   "moved": 4432
+  },
+  {
+   "pid": "00260",
+   "name": "Ryan, Charles",
+   "woman": false,
+   "max": 6597,
+   "moved": 12370
+  },
+  {
+   "pid": "00261",
+   "name": "Salmond*, Paul",
+   "woman": false,
+   "max": 2012,
+   "moved": 7344
+  },
+  {
+   "pid": "00262",
+   "name": "Sargent, George",
+   "woman": false,
+   "max": 23,
+   "moved": 70
+  },
+  {
+   "pid": "00263",
+   "name": "Satterfield, Val",
+   "woman": false,
+   "max": 1323,
+   "moved": 5583
+  },
+  {
+   "pid": "00265",
+   "name": "Schneider, Wilmot",
+   "woman": false,
+   "max": 496,
+   "moved": 12
+  },
+  {
+   "pid": "00266",
+   "name": "Schultz, Kathryn",
+   "woman": true,
+   "max": 514,
+   "moved": 1339
+  },
+  {
+   "pid": "00267",
+   "name": "Schumacher*, Henry",
+   "woman": false,
+   "max": 3945,
+   "moved": 8175
+  },
+  {
+   "pid": "00268",
+   "name": "Scott, Augusta",
+   "woman": true,
+   "max": 273,
+   "moved": 0
+  },
+  {
+   "pid": "00269",
+   "name": "Scott, W.",
+   "woman": false,
+   "max": 5874,
+   "moved": 5308
+  },
+  {
+   "pid": "00270",
+   "name": "Seliger, Robert",
+   "woman": false,
+   "max": 103,
+   "moved": 256
+  },
+  {
+   "pid": "00271",
+   "name": "Sharp, Lewis",
+   "woman": false,
+   "max": 431,
+   "moved": 1139
+  },
+  {
+   "pid": "00273",
+   "name": "Shirley, Hale",
+   "woman": false,
+   "max": 3945,
+   "moved": 2923
+  },
+  {
+   "pid": "00274",
+   "name": "Siewers, Albert",
+   "woman": false,
+   "max": 496,
+   "moved": 976
+  },
+  {
+   "pid": "00275",
+   "name": "Smith, Beverley",
+   "woman": false,
+   "max": 6349,
+   "moved": 14784
+  },
+  {
+   "pid": "00276",
+   "name": "Smith*, E.",
+   "woman": false,
+   "max": 928,
+   "moved": 1898
+  },
+  {
+   "pid": "00277",
+   "name": "Snedeker, Alfred",
+   "woman": false,
+   "max": 646,
+   "moved": 945
+  },
+  {
+   "pid": "00278",
+   "name": "Spear, Irving",
+   "woman": false,
+   "max": 0,
+   "moved": 0
+  },
+  {
+   "pid": "00279",
+   "name": "Spiegel*, Herbert",
+   "woman": false,
+   "max": 974,
+   "moved": 3997
+  },
+  {
+   "pid": "00281",
+   "name": "Stannard*, Amy",
+   "woman": true,
+   "max": 3945,
+   "moved": 8221
+  },
+  {
+   "pid": "00282",
+   "name": "Starks, Hamlin",
+   "woman": false,
+   "max": 336,
+   "moved": 545
+  },
+  {
+   "pid": "00283",
+   "name": "Stevenson*, George",
+   "woman": false,
+   "max": 7798,
+   "moved": 9534
+  },
+  {
+   "pid": "00284",
+   "name": "Stevenson, George",
+   "woman": false,
+   "max": 1508,
+   "moved": 3414
+  },
+  {
+   "pid": "00285",
+   "name": "Stuart, Daniel",
+   "woman": false,
+   "max": 57,
+   "moved": 0
+  },
+  {
+   "pid": "00286",
+   "name": "Suh, Tsung-Hwa",
+   "woman": false,
+   "max": 11955,
+   "moved": 11734
+  },
+  {
+   "pid": "00287",
+   "name": "Suitt, Robert",
+   "woman": false,
+   "max": 666,
+   "moved": 1085
+  },
+  {
+   "pid": "00288",
+   "name": "Syz, Hans",
+   "woman": false,
+   "max": 345,
+   "moved": 72
+  },
+  {
+   "pid": "00289",
+   "name": "Tauber, Edward",
+   "woman": false,
+   "max": 273,
+   "moved": 0
+  },
+  {
+   "pid": "00290",
+   "name": "Taylor*, Charles",
+   "woman": false,
+   "max": 1912,
+   "moved": 3025
+  },
+  {
+   "pid": "00291",
+   "name": "Taylor*, Wesley",
+   "woman": false,
+   "max": 454,
+   "moved": 0
+  },
+  {
+   "pid": "00292",
+   "name": "Tenney*, Luman",
+   "woman": false,
+   "max": 666,
+   "moved": 1361
+  },
+  {
+   "pid": "00294",
+   "name": "Thompson, Charles",
+   "woman": false,
+   "max": 345,
+   "moved": 417
+  },
+  {
+   "pid": "00295",
+   "name": "Thompson, Clara",
+   "woman": true,
+   "max": 352,
+   "moved": 0
+  },
+  {
+   "pid": "00296",
+   "name": "Thorne, Lewis",
+   "woman": false,
+   "max": 385,
+   "moved": 440
+  },
+  {
+   "pid": "00297",
+   "name": "Tiebout, Harry",
+   "woman": false,
+   "max": 6489,
+   "moved": 6355
+  },
+  {
+   "pid": "00298",
+   "name": "Tooth, Geoffrey",
+   "woman": false,
+   "max": 8449,
+   "moved": 12400
+  },
+  {
+   "pid": "00300",
+   "name": "Trawick Jr., John",
+   "woman": false,
+   "max": 801,
+   "moved": 761
+  },
+  {
+   "pid": "00301",
+   "name": "Truitt, Ralph",
+   "woman": false,
+   "max": 974,
+   "moved": 2375
+  },
+  {
+   "pid": "00302",
+   "name": "Tuerke, Isadore",
+   "woman": false,
+   "max": 57,
+   "moved": 202
+  },
+  {
+   "pid": "00303",
+   "name": "Uhler, Claude",
+   "woman": false,
+   "max": 1949,
+   "moved": 3741
+  },
+  {
+   "pid": "00304",
+   "name": "Ulrich*, Alfred",
+   "woman": false,
+   "max": 443,
+   "moved": 0
+  },
+  {
+   "pid": "00305",
+   "name": "Valentine, James",
+   "woman": false,
+   "max": 5675,
+   "moved": 19
+  },
+  {
+   "pid": "00306",
+   "name": "Wadsworth, Harvey",
+   "woman": false,
+   "max": 467,
+   "moved": 0
+  },
+  {
+   "pid": "00307",
+   "name": "Wang, Ging-Hsi",
+   "woman": false,
+   "max": 13000,
+   "moved": 11410
+  },
+  {
+   "pid": "00308",
+   "name": "Wang, Richard",
+   "woman": false,
+   "max": 578,
+   "moved": 1046
+  },
+  {
+   "pid": "00309",
+   "name": "Wang, Robert",
+   "woman": false,
+   "max": 11955,
+   "moved": 0
+  },
+  {
+   "pid": "00310",
+   "name": "Watana*, Arie",
+   "woman": false,
+   "max": 13541,
+   "moved": 0
+  },
+  {
+   "pid": "00311",
+   "name": "Watson, Grace",
+   "woman": true,
+   "max": 5842,
+   "moved": 7
+  },
+  {
+   "pid": "00312",
+   "name": "Watters, Theodore",
+   "woman": false,
+   "max": 1608,
+   "moved": 0
+  },
+  {
+   "pid": "00313",
+   "name": "Welsch, Exie",
+   "woman": true,
+   "max": 844,
+   "moved": 2191
+  },
+  {
+   "pid": "00314",
+   "name": "Wertheimer (Wertham), Frederick",
+   "woman": false,
+   "max": 6760,
+   "moved": 7457
+  },
+  {
+   "pid": "00315",
+   "name": "Wheeler, Morris",
+   "woman": false,
+   "max": 2168,
+   "moved": 8610
+  },
+  {
+   "pid": "00316",
+   "name": "White, Paul",
+   "woman": false,
+   "max": 2168,
+   "moved": 5199
+  },
+  {
+   "pid": "00318",
+   "name": "Wilkin, Mabel",
+   "woman": true,
+   "max": 2168,
+   "moved": 2540
+  },
+  {
+   "pid": "00319",
+   "name": "Williams*, Harold",
+   "woman": false,
+   "max": 527,
+   "moved": 1262
+  },
+  {
+   "pid": "00320",
+   "name": "Williams, Vernon",
+   "woman": false,
+   "max": 718,
+   "moved": 451
+  },
+  {
+   "pid": "00321",
+   "name": "Willie, James",
+   "woman": false,
+   "max": 1891,
+   "moved": 2566
+  },
+  {
+   "pid": "00322",
+   "name": "Wilson*, David",
+   "woman": false,
+   "max": 3917,
+   "moved": 3793
+  },
+  {
+   "pid": "00323",
+   "name": "Wolfe, Theodore",
+   "woman": false,
+   "max": 273,
+   "moved": 0
+  },
+  {
+   "pid": "00325",
+   "name": "Wolff, Harold",
+   "woman": false,
+   "max": 310,
+   "moved": 1067
+  },
+  {
+   "pid": "00326",
+   "name": "Wortis, Joseph",
+   "woman": false,
+   "max": 273,
+   "moved": 665
+  },
+  {
+   "pid": "00327",
+   "name": "Wortis, S.",
+   "woman": false,
+   "max": 11633,
+   "moved": 43942
+  },
+  {
+   "pid": "00328",
+   "name": "Wuth, Otto",
+   "woman": false,
+   "max": 6654,
+   "moved": 620
+  },
+  {
+   "pid": "00329",
+   "name": "Yorshis*, Morris",
+   "woman": false,
+   "max": 605,
+   "moved": 185
+  },
+  {
+   "pid": "00330",
+   "name": "Young, Richard",
+   "woman": false,
+   "max": 6565,
+   "moved": 7576
+  },
+  {
+   "pid": "00331",
+   "name": "Yu, Poe-Eng",
+   "woman": false,
+   "max": 420,
+   "moved": 823
+  },
+  {
+   "pid": "00332",
+   "name": "Ziegler, Lloyd",
+   "woman": false,
+   "max": 1508,
+   "moved": 3048
+  },
+  {
+   "pid": "00333",
+   "name": "Waterman*, John",
+   "woman": false,
+   "max": 3827,
+   "moved": 9251
+  }
+ ]
+}

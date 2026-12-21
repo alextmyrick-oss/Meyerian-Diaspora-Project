@@ -1,0 +1,2414 @@
+{
+ "source": "Cohort_Master_Sheets_rev1127.16.xlsx",
+ "people": 295,
+ "institutions_total": 938,
+ "institutions_one_member": 722,
+ "institutions_5plus": 42,
+ "people_at_5plus": 189,
+ "worked_alongside_another": 230,
+ "national_services": [
+  {
+   "service": "United States Army",
+   "members": 61
+  },
+  {
+   "service": "Veterans Administration",
+   "members": 59
+  },
+  {
+   "service": "United States Navy",
+   "members": 21
+  },
+  {
+   "service": "United States Public Health Service",
+   "members": 20
+  }
+ ],
+ "cities": [
+  {
+   "city": "New York City",
+   "country": "United States",
+   "members": 84
+  },
+  {
+   "city": "Baltimore",
+   "country": "United States",
+   "members": 59
+  },
+  {
+   "city": "Washington",
+   "country": "United States",
+   "members": 46
+  },
+  {
+   "city": "London",
+   "country": "United Kingdom",
+   "members": 32
+  },
+  {
+   "city": "Boston",
+   "country": "United States",
+   "members": 28
+  },
+  {
+   "city": "New Haven",
+   "country": "United States",
+   "members": 17
+  },
+  {
+   "city": "Chicago",
+   "country": "United States",
+   "members": 16
+  },
+  {
+   "city": "Catonsville",
+   "country": "United States",
+   "members": 14
+  },
+  {
+   "city": "San Francisco",
+   "country": "United States",
+   "members": 13
+  },
+  {
+   "city": "Towson",
+   "country": "United States",
+   "members": 10
+  },
+  {
+   "city": "White Plains",
+   "country": "United States",
+   "members": 10
+  },
+  {
+   "city": "Philadelphia",
+   "country": "United States",
+   "members": 10
+  },
+  {
+   "city": "Sykesville",
+   "country": "United States",
+   "members": 10
+  },
+  {
+   "city": "Durham",
+   "country": "United States",
+   "members": 10
+  },
+  {
+   "city": "Cambridge",
+   "country": "United States",
+   "members": 9
+  },
+  {
+   "city": "Cleveland",
+   "country": "United States",
+   "members": 8
+  },
+  {
+   "city": "Minneapolis",
+   "country": "United States",
+   "members": 8
+  },
+  {
+   "city": "Trenton",
+   "country": "United States",
+   "members": 7
+  },
+  {
+   "city": "Rochester",
+   "country": "United States",
+   "members": 7
+  },
+  {
+   "city": "Denver",
+   "country": "United States",
+   "members": 7
+  },
+  {
+   "city": "Iowa City",
+   "country": "United States",
+   "members": 7
+  },
+  {
+   "city": "The Bronx",
+   "country": "United States",
+   "members": 7
+  },
+  {
+   "city": "Madison",
+   "country": "United States",
+   "members": 6
+  },
+  {
+   "city": "Indianapolis",
+   "country": "United States",
+   "members": 6
+  },
+  {
+   "city": "Buffalo",
+   "country": "United States",
+   "members": 6
+  }
+ ],
+ "countries": [
+  {
+   "country": "United States",
+   "members": 265
+  },
+  {
+   "country": "United Kingdom",
+   "members": 39
+  },
+  {
+   "country": "Canada",
+   "members": 13
+  },
+  {
+   "country": "Germany",
+   "members": 10
+  },
+  {
+   "country": "Switzerland",
+   "members": 10
+  },
+  {
+   "country": "France",
+   "members": 7
+  },
+  {
+   "country": "China",
+   "members": 5
+  },
+  {
+   "country": "Austria",
+   "members": 3
+  },
+  {
+   "country": "Norway",
+   "members": 3
+  },
+  {
+   "country": "Philippines",
+   "members": 2
+  },
+  {
+   "country": "Chile",
+   "members": 2
+  },
+  {
+   "country": "Italy",
+   "members": 1
+  },
+  {
+   "country": "Democratic Republic of the Congo",
+   "members": 1
+  },
+  {
+   "country": "Australia",
+   "members": 1
+  },
+  {
+   "country": "Antarctica",
+   "members": 1
+  },
+  {
+   "country": "Belgium",
+   "members": 1
+  },
+  {
+   "country": "Thailand",
+   "members": 1
+  },
+  {
+   "country": "Brazil",
+   "members": 1
+  },
+  {
+   "country": "New Caledonia (France)",
+   "members": 1
+  },
+  {
+   "country": "Hungary",
+   "members": 1
+  }
+ ],
+ "institutions_5plus_list": [
+  {
+   "institution": "Cornell University (incl. Medical College)",
+   "members": 24,
+   "city": "New York City",
+   "country": "United States",
+   "lat": 42.4492,
+   "lon": -76.4839,
+   "point": "site",
+   "peak_members": 16,
+   "peak_year": 1949,
+   "person_years": 347,
+   "people": [
+    {
+     "pid": "00011",
+     "name": "Ball, Josephine"
+    },
+    {
+     "pid": "00014",
+     "name": "Barbu, Valer"
+    },
+    {
+     "pid": "00029",
+     "name": "Blanton, Smiley"
+    },
+    {
+     "pid": "00049",
+     "name": "Cameron, Norman"
+    },
+    {
+     "pid": "00072",
+     "name": "Diethelm, Oskar"
+    },
+    {
+     "pid": "00083",
+     "name": "Eidson, Joseph"
+    },
+    {
+     "pid": "00112",
+     "name": "Greenacre, Phyllis"
+    },
+    {
+     "pid": "00125",
+     "name": "Hausman, Louis"
+    },
+    {
+     "pid": "00171",
+     "name": "Leighton, Alexander"
+    },
+    {
+     "pid": "00172",
+     "name": "Leighton, Dorothea"
+    },
+    {
+     "pid": "00177",
+     "name": "Lewin, Bertram"
+    },
+    {
+     "pid": "00187",
+     "name": "Lovell, Harold"
+    },
+    {
+     "pid": "00188",
+     "name": "Luehrs, Leslie"
+    },
+    {
+     "pid": "00222",
+     "name": "Owen, Joseph"
+    },
+    {
+     "pid": "00236",
+     "name": "Rahman, Lincoln"
+    },
+    {
+     "pid": "00240",
+     "name": "Rennie, Thomas"
+    },
+    {
+     "pid": "00241",
+     "name": "Rew*, Kenneth"
+    },
+    {
+     "pid": "00260",
+     "name": "Ryan, Charles"
+    },
+    {
+     "pid": "00284",
+     "name": "Stevenson, George"
+    },
+    {
+     "pid": "00288",
+     "name": "Syz, Hans"
+    },
+    {
+     "pid": "00297",
+     "name": "Tiebout, Harry"
+    },
+    {
+     "pid": "00308",
+     "name": "Wang, Richard"
+    },
+    {
+     "pid": "00313",
+     "name": "Welsch, Exie"
+    },
+    {
+     "pid": "00325",
+     "name": "Wolff, Harold"
+    }
+   ]
+  },
+  {
+   "institution": "New York Hospital (incl. Payne Whitney Clinic)",
+   "members": 23,
+   "city": "New York City",
+   "country": "United States",
+   "lat": 40.73676,
+   "lon": -73.9935,
+   "point": "site",
+   "peak_members": 12,
+   "peak_year": 1932,
+   "person_years": 280,
+   "people": [
+    {
+     "pid": "00014",
+     "name": "Barbu, Valer"
+    },
+    {
+     "pid": "00049",
+     "name": "Cameron, Norman"
+    },
+    {
+     "pid": "00072",
+     "name": "Diethelm, Oskar"
+    },
+    {
+     "pid": "00083",
+     "name": "Eidson, Joseph"
+    },
+    {
+     "pid": "00085",
+     "name": "Evans, B."
+    },
+    {
+     "pid": "00112",
+     "name": "Greenacre, Phyllis"
+    },
+    {
+     "pid": "00125",
+     "name": "Hausman, Louis"
+    },
+    {
+     "pid": "00142",
+     "name": "Ivimey, Rhoda"
+    },
+    {
+     "pid": "00157",
+     "name": "King*, S."
+    },
+    {
+     "pid": "00187",
+     "name": "Lovell, Harold"
+    },
+    {
+     "pid": "00188",
+     "name": "Luehrs, Leslie"
+    },
+    {
+     "pid": "00202",
+     "name": "McGowan, Lillian"
+    },
+    {
+     "pid": "00222",
+     "name": "Owen, Joseph"
+    },
+    {
+     "pid": "00236",
+     "name": "Rahman, Lincoln"
+    },
+    {
+     "pid": "00240",
+     "name": "Rennie, Thomas"
+    },
+    {
+     "pid": "00241",
+     "name": "Rew*, Kenneth"
+    },
+    {
+     "pid": "00260",
+     "name": "Ryan, Charles"
+    },
+    {
+     "pid": "00282",
+     "name": "Starks, Hamlin"
+    },
+    {
+     "pid": "00288",
+     "name": "Syz, Hans"
+    },
+    {
+     "pid": "00297",
+     "name": "Tiebout, Harry"
+    },
+    {
+     "pid": "00308",
+     "name": "Wang, Richard"
+    },
+    {
+     "pid": "00313",
+     "name": "Welsch, Exie"
+    },
+    {
+     "pid": "00325",
+     "name": "Wolff, Harold"
+    }
+   ]
+  },
+  {
+   "institution": "Columbia University (incl. College of Physicians and Surgeons)",
+   "members": 22,
+   "city": "New York City",
+   "country": "United States",
+   "lat": 40.77001,
+   "lon": -73.98644,
+   "point": "site",
+   "peak_members": 12,
+   "peak_year": 1940,
+   "person_years": 249,
+   "people": [
+    {
+     "pid": "00010",
+     "name": "Baker, Grace"
+    },
+    {
+     "pid": "00021",
+     "name": "Bender, Lauretta"
+    },
+    {
+     "pid": "00029",
+     "name": "Blanton, Smiley"
+    },
+    {
+     "pid": "00076",
+     "name": "Duffy Jr., Edward"
+    },
+    {
+     "pid": "00123",
+     "name": "Hart, Henry"
+    },
+    {
+     "pid": "00127",
+     "name": "Hayman*, Max"
+    },
+    {
+     "pid": "00128",
+     "name": "Helfand*, Max"
+    },
+    {
+     "pid": "00141",
+     "name": "Ivey*, Evelyn"
+    },
+    {
+     "pid": "00159",
+     "name": "Klein, Henriette"
+    },
+    {
+     "pid": "00162",
+     "name": "Kubie, Lawrence"
+    },
+    {
+     "pid": "00165",
+     "name": "Lambert, John"
+    },
+    {
+     "pid": "00167",
+     "name": "Langford, William"
+    },
+    {
+     "pid": "00171",
+     "name": "Leighton, Alexander"
+    },
+    {
+     "pid": "00172",
+     "name": "Leighton, Dorothea"
+    },
+    {
+     "pid": "00180",
+     "name": "Lewis, Nolan"
+    },
+    {
+     "pid": "00268",
+     "name": "Scott, Augusta"
+    },
+    {
+     "pid": "00279",
+     "name": "Spiegel*, Herbert"
+    },
+    {
+     "pid": "00289",
+     "name": "Tauber, Edward"
+    },
+    {
+     "pid": "00294",
+     "name": "Thompson, Charles"
+    },
+    {
+     "pid": "00313",
+     "name": "Welsch, Exie"
+    },
+    {
+     "pid": "00323",
+     "name": "Wolfe, Theodore"
+    },
+    {
+     "pid": "00326",
+     "name": "Wortis, Joseph"
+    }
+   ]
+  },
+  {
+   "institution": "University of Maryland (incl. School of Medicine and Hospital)",
+   "members": 21,
+   "city": "Baltimore",
+   "country": "United States",
+   "lat": 39.28677,
+   "lon": -76.62398,
+   "point": "site",
+   "peak_members": 8,
+   "peak_year": 1949,
+   "person_years": 164,
+   "people": [
+    {
+     "pid": "00001",
+     "name": "Adler, Justin"
+    },
+    {
+     "pid": "00005",
+     "name": "Anthonisen, Niels"
+    },
+    {
+     "pid": "00009",
+     "name": "Bagley Jr., Charles"
+    },
+    {
+     "pid": "00017",
+     "name": "Bartemeier*, Leo"
+    },
+    {
+     "pid": "00047",
+     "name": "Cameron, Eugenia"
+    },
+    {
+     "pid": "00064",
+     "name": "Cushing, Jean"
+    },
+    {
+     "pid": "00078",
+     "name": "Duncan*, Ralph"
+    },
+    {
+     "pid": "00086",
+     "name": "Ewerhardt, Paul"
+    },
+    {
+     "pid": "00095",
+     "name": "Foster*, Ruth"
+    },
+    {
+     "pid": "00099",
+     "name": "Freedom*, Leon"
+    },
+    {
+     "pid": "00115",
+     "name": "Gross, Martin"
+    },
+    {
+     "pid": "00124",
+     "name": "Hartz, Jerome"
+    },
+    {
+     "pid": "00146",
+     "name": "Jones*, Kenneth"
+    },
+    {
+     "pid": "00162",
+     "name": "Kubie, Lawrence"
+    },
+    {
+     "pid": "00242",
+     "name": "Reynolds, Chester"
+    },
+    {
+     "pid": "00256",
+     "name": "Rubinstein*, Hyman"
+    },
+    {
+     "pid": "00261",
+     "name": "Salmond*, Paul"
+    },
+    {
+     "pid": "00266",
+     "name": "Schultz, Kathryn"
+    },
+    {
+     "pid": "00278",
+     "name": "Spear, Irving"
+    },
+    {
+     "pid": "00301",
+     "name": "Truitt, Ralph"
+    },
+    {
+     "pid": "00302",
+     "name": "Tuerke, Isadore"
+    }
+   ]
+  },
+  {
+   "institution": "National Hospital for Neurology and Neurosurgery, Queen Square",
+   "members": 16,
+   "city": "London",
+   "country": "United Kingdom",
+   "lat": 51.52221,
+   "lon": -0.1219,
+   "point": "site",
+   "peak_members": 5,
+   "peak_year": 1928,
+   "person_years": null,
+   "people": [
+    {
+     "pid": "00016",
+     "name": "Barraclough*, William"
+    },
+    {
+     "pid": "00019",
+     "name": "Beck, Gilbert"
+    },
+    {
+     "pid": "00020",
+     "name": "Beckmann, Joseph"
+    },
+    {
+     "pid": "00053",
+     "name": "Cobb, Stanley"
+    },
+    {
+     "pid": "00095",
+     "name": "Foster*, Ruth"
+    },
+    {
+     "pid": "00151",
+     "name": "Keller, William"
+    },
+    {
+     "pid": "00161",
+     "name": "Kraines, Samuel"
+    },
+    {
+     "pid": "00162",
+     "name": "Kubie, Lawrence"
+    },
+    {
+     "pid": "00178",
+     "name": "Lewis*, Aubrey"
+    },
+    {
+     "pid": "00179",
+     "name": "Lewis*, Edmund"
+    },
+    {
+     "pid": "00183",
+     "name": "Lidz, Theodore"
+    },
+    {
+     "pid": "00189",
+     "name": "Luton, Frank"
+    },
+    {
+     "pid": "00191",
+     "name": "Lyman, Richard"
+    },
+    {
+     "pid": "00208",
+     "name": "Miller, Wilbur"
+    },
+    {
+     "pid": "00260",
+     "name": "Ryan, Charles"
+    },
+    {
+     "pid": "00314",
+     "name": "Wertheimer (Wertham), Frederick"
+    }
+   ]
+  },
+  {
+   "institution": "Yale University",
+   "members": 16,
+   "city": "New Haven",
+   "country": "United States",
+   "lat": 41.303,
+   "lon": -72.93324,
+   "point": "site",
+   "peak_members": 7,
+   "peak_year": 1953,
+   "person_years": 148,
+   "people": [
+    {
+     "pid": "00047",
+     "name": "Cameron, Eugenia"
+    },
+    {
+     "pid": "00049",
+     "name": "Cameron, Norman"
+    },
+    {
+     "pid": "00115",
+     "name": "Gross, Martin"
+    },
+    {
+     "pid": "00123",
+     "name": "Hart, Henry"
+    },
+    {
+     "pid": "00162",
+     "name": "Kubie, Lawrence"
+    },
+    {
+     "pid": "00183",
+     "name": "Lidz, Theodore"
+    },
+    {
+     "pid": "00184",
+     "name": "Lion*, Ernest"
+    },
+    {
+     "pid": "00197",
+     "name": "Mather (Stevenson/Behrendt/Eiden), Vera"
+    },
+    {
+     "pid": "00224",
+     "name": "Pappenheim, Else"
+    },
+    {
+     "pid": "00227",
+     "name": "Paton, Stewart"
+    },
+    {
+     "pid": "00235",
+     "name": "Putnam, Marian"
+    },
+    {
+     "pid": "00248",
+     "name": "Rogowski, Bernhard"
+    },
+    {
+     "pid": "00259",
+     "name": "Russell, Ernest"
+    },
+    {
+     "pid": "00263",
+     "name": "Satterfield, Val"
+    },
+    {
+     "pid": "00296",
+     "name": "Thorne, Lewis"
+    },
+    {
+     "pid": "00318",
+     "name": "Wilkin, Mabel"
+    }
+   ]
+  },
+  {
+   "institution": "Presbyterian Hospital / Columbia-Presbyterian Medical Center, New York",
+   "members": 16,
+   "city": "New York City",
+   "country": "United States",
+   "lat": 40.8407,
+   "lon": -73.9406,
+   "point": "site",
+   "peak_members": 8,
+   "peak_year": 1940,
+   "person_years": 173,
+   "people": [
+    {
+     "pid": "00073",
+     "name": "Donley-Dowd, Dorothy"
+    },
+    {
+     "pid": "00076",
+     "name": "Duffy Jr., Edward"
+    },
+    {
+     "pid": "00091",
+     "name": "Firor*, Marion"
+    },
+    {
+     "pid": "00095",
+     "name": "Foster*, Ruth"
+    },
+    {
+     "pid": "00123",
+     "name": "Hart, Henry"
+    },
+    {
+     "pid": "00127",
+     "name": "Hayman*, Max"
+    },
+    {
+     "pid": "00165",
+     "name": "Lambert, John"
+    },
+    {
+     "pid": "00167",
+     "name": "Langford, William"
+    },
+    {
+     "pid": "00180",
+     "name": "Lewis, Nolan"
+    },
+    {
+     "pid": "00268",
+     "name": "Scott, Augusta"
+    },
+    {
+     "pid": "00279",
+     "name": "Spiegel*, Herbert"
+    },
+    {
+     "pid": "00282",
+     "name": "Starks, Hamlin"
+    },
+    {
+     "pid": "00289",
+     "name": "Tauber, Edward"
+    },
+    {
+     "pid": "00294",
+     "name": "Thompson, Charles"
+    },
+    {
+     "pid": "00313",
+     "name": "Welsch, Exie"
+    },
+    {
+     "pid": "00323",
+     "name": "Wolfe, Theodore"
+    }
+   ]
+  },
+  {
+   "institution": "Bellevue Hospital",
+   "members": 15,
+   "city": "New York City",
+   "country": "United States",
+   "lat": 40.7393,
+   "lon": -73.9753,
+   "point": "site",
+   "peak_members": 8,
+   "peak_year": 1940,
+   "person_years": 167,
+   "people": [
+    {
+     "pid": "00021",
+     "name": "Bender, Lauretta"
+    },
+    {
+     "pid": "00026",
+     "name": "Bieber, Irving"
+    },
+    {
+     "pid": "00109",
+     "name": "Goduco-Aguilar*, Cesarea"
+    },
+    {
+     "pid": "00125",
+     "name": "Hausman, Louis"
+    },
+    {
+     "pid": "00142",
+     "name": "Ivimey, Rhoda"
+    },
+    {
+     "pid": "00144",
+     "name": "Jenkins, Richard"
+    },
+    {
+     "pid": "00222",
+     "name": "Owen, Joseph"
+    },
+    {
+     "pid": "00271",
+     "name": "Sharp, Lewis"
+    },
+    {
+     "pid": "00277",
+     "name": "Snedeker, Alfred"
+    },
+    {
+     "pid": "00292",
+     "name": "Tenney*, Luman"
+    },
+    {
+     "pid": "00294",
+     "name": "Thompson, Charles"
+    },
+    {
+     "pid": "00314",
+     "name": "Wertheimer (Wertham), Frederick"
+    },
+    {
+     "pid": "00326",
+     "name": "Wortis, Joseph"
+    },
+    {
+     "pid": "00327",
+     "name": "Wortis, S."
+    },
+    {
+     "pid": "00330",
+     "name": "Young, Richard"
+    }
+   ]
+  },
+  {
+   "institution": "New York University (incl. School of Medicine)",
+   "members": 14,
+   "city": "New York City",
+   "country": "United States",
+   "lat": 40.7393,
+   "lon": -73.978,
+   "point": "site",
+   "peak_members": 9,
+   "peak_year": 1950,
+   "person_years": 166,
+   "people": [
+    {
+     "pid": "00021",
+     "name": "Bender, Lauretta"
+    },
+    {
+     "pid": "00026",
+     "name": "Bieber, Irving"
+    },
+    {
+     "pid": "00037",
+     "name": "Bross, Rachel"
+    },
+    {
+     "pid": "00125",
+     "name": "Hausman, Louis"
+    },
+    {
+     "pid": "00142",
+     "name": "Ivimey, Rhoda"
+    },
+    {
+     "pid": "00157",
+     "name": "King*, S."
+    },
+    {
+     "pid": "00222",
+     "name": "Owen, Joseph"
+    },
+    {
+     "pid": "00224",
+     "name": "Pappenheim, Else"
+    },
+    {
+     "pid": "00271",
+     "name": "Sharp, Lewis"
+    },
+    {
+     "pid": "00289",
+     "name": "Tauber, Edward"
+    },
+    {
+     "pid": "00294",
+     "name": "Thompson, Charles"
+    },
+    {
+     "pid": "00314",
+     "name": "Wertheimer (Wertham), Frederick"
+    },
+    {
+     "pid": "00326",
+     "name": "Wortis, Joseph"
+    },
+    {
+     "pid": "00327",
+     "name": "Wortis, S."
+    }
+   ]
+  },
+  {
+   "institution": "Spring Grove State Hospital",
+   "members": 12,
+   "city": "Catonsville",
+   "country": "United States",
+   "lat": 39.26472,
+   "lon": -76.7225,
+   "point": "site",
+   "peak_members": 5,
+   "peak_year": 1939,
+   "person_years": null,
+   "people": [
+    {
+     "pid": "00004",
+     "name": "Androp, Serge"
+    },
+    {
+     "pid": "00013",
+     "name": "Barbour, Robert"
+    },
+    {
+     "pid": "00025",
+     "name": "Betz, Barbara"
+    },
+    {
+     "pid": "00030",
+     "name": "Bolin*, Neatha"
+    },
+    {
+     "pid": "00037",
+     "name": "Bross, Rachel"
+    },
+    {
+     "pid": "00066",
+     "name": "Danziger, Lewis"
+    },
+    {
+     "pid": "00105",
+     "name": "Gardner, Robert"
+    },
+    {
+     "pid": "00120",
+     "name": "Harms, Herbert"
+    },
+    {
+     "pid": "00152",
+     "name": "Kemp, Malcolm"
+    },
+    {
+     "pid": "00173",
+     "name": "Lemkau, Paul"
+    },
+    {
+     "pid": "00224",
+     "name": "Pappenheim, Else"
+    },
+    {
+     "pid": "00302",
+     "name": "Tuerke, Isadore"
+    }
+   ]
+  },
+  {
+   "institution": "Neurological Institute of New York",
+   "members": 11,
+   "city": "New York City",
+   "country": "United States",
+   "lat": 40.76716,
+   "lon": -73.96413,
+   "point": "site",
+   "peak_members": 4,
+   "peak_year": 1936,
+   "person_years": 95,
+   "people": [
+    {
+     "pid": "00091",
+     "name": "Firor*, Marion"
+    },
+    {
+     "pid": "00123",
+     "name": "Hart, Henry"
+    },
+    {
+     "pid": "00127",
+     "name": "Hayman*, Max"
+    },
+    {
+     "pid": "00142",
+     "name": "Ivimey, Rhoda"
+    },
+    {
+     "pid": "00155",
+     "name": "Keyser, Tedrow"
+    },
+    {
+     "pid": "00162",
+     "name": "Kubie, Lawrence"
+    },
+    {
+     "pid": "00180",
+     "name": "Lewis, Nolan"
+    },
+    {
+     "pid": "00188",
+     "name": "Luehrs, Leslie"
+    },
+    {
+     "pid": "00234",
+     "name": "Preston, George"
+    },
+    {
+     "pid": "00308",
+     "name": "Wang, Richard"
+    },
+    {
+     "pid": "00327",
+     "name": "Wortis, S."
+    }
+   ]
+  },
+  {
+   "institution": "Harvard University",
+   "members": 10,
+   "city": "Boston",
+   "country": "United States",
+   "lat": 42.33692,
+   "lon": -71.10389,
+   "point": "site",
+   "peak_members": 5,
+   "peak_year": 1939,
+   "person_years": 143,
+   "people": [
+    {
+     "pid": "00005",
+     "name": "Anthonisen, Niels"
+    },
+    {
+     "pid": "00036",
+     "name": "Brogden, Wilfred"
+    },
+    {
+     "pid": "00050",
+     "name": "Campbell, Charles"
+    },
+    {
+     "pid": "00053",
+     "name": "Cobb, Stanley"
+    },
+    {
+     "pid": "00096",
+     "name": "Fox, Henry"
+    },
+    {
+     "pid": "00160",
+     "name": "Kozol, Harry"
+    },
+    {
+     "pid": "00231",
+     "name": "Peck, Martin"
+    },
+    {
+     "pid": "00283",
+     "name": "Stevenson*, George"
+    },
+    {
+     "pid": "00320",
+     "name": "Williams, Vernon"
+    },
+    {
+     "pid": "00329",
+     "name": "Yorshis*, Morris"
+    }
+   ]
+  },
+  {
+   "institution": "Springfield State Hospital",
+   "members": 10,
+   "city": "Sykesville",
+   "country": "United States",
+   "lat": 39.39408,
+   "lon": -76.95806,
+   "point": "site",
+   "peak_members": 3,
+   "peak_year": 1936,
+   "person_years": 72,
+   "people": [
+    {
+     "pid": "00034",
+     "name": "Branscombe*, Grace"
+    },
+    {
+     "pid": "00066",
+     "name": "Danziger, Lewis"
+    },
+    {
+     "pid": "00105",
+     "name": "Gardner, Robert"
+    },
+    {
+     "pid": "00115",
+     "name": "Gross, Martin"
+    },
+    {
+     "pid": "00141",
+     "name": "Ivey*, Evelyn"
+    },
+    {
+     "pid": "00182",
+     "name": "Lidz, Ruth"
+    },
+    {
+     "pid": "00212",
+     "name": "Muncie, Wendell"
+    },
+    {
+     "pid": "00233",
+     "name": "Prager, Helmut"
+    },
+    {
+     "pid": "00270",
+     "name": "Seliger, Robert"
+    },
+    {
+     "pid": "00290",
+     "name": "Taylor*, Charles"
+    }
+   ]
+  },
+  {
+   "institution": "Duke University (incl. School of Medicine and Hospital)",
+   "members": 10,
+   "city": "Durham",
+   "country": "United States",
+   "lat": 36.00292,
+   "lon": -78.93695,
+   "point": "site",
+   "peak_members": 6,
+   "peak_year": 1940,
+   "person_years": 102,
+   "people": [
+    {
+     "pid": "00033",
+     "name": "Bradley, John"
+    },
+    {
+     "pid": "00062",
+     "name": "Crispell*, Raymond"
+    },
+    {
+     "pid": "00064",
+     "name": "Cushing, Jean"
+    },
+    {
+     "pid": "00065",
+     "name": "Cushing (McKinnis), Mary"
+    },
+    {
+     "pid": "00134",
+     "name": "Hohman, Leslie"
+    },
+    {
+     "pid": "00152",
+     "name": "Kemp, Malcolm"
+    },
+    {
+     "pid": "00185",
+     "name": "Loewenbach, Hans"
+    },
+    {
+     "pid": "00191",
+     "name": "Lyman, Richard"
+    },
+    {
+     "pid": "00275",
+     "name": "Smith, Beverley"
+    },
+    {
+     "pid": "00287",
+     "name": "Suitt, Robert"
+    }
+   ]
+  },
+  {
+   "institution": "Seton Institute",
+   "members": 10,
+   "city": "Baltimore",
+   "country": "United States",
+   "lat": 39.34424,
+   "lon": -76.70712,
+   "point": "site",
+   "peak_members": 8,
+   "peak_year": 1948,
+   "person_years": 159,
+   "people": [
+    {
+     "pid": "00012",
+     "name": "Ballich, Nicholas"
+    },
+    {
+     "pid": "00017",
+     "name": "Bartemeier*, Leo"
+    },
+    {
+     "pid": "00058",
+     "name": "Conn, Jacob"
+    },
+    {
+     "pid": "00064",
+     "name": "Cushing, Jean"
+    },
+    {
+     "pid": "00065",
+     "name": "Cushing (McKinnis), Mary"
+    },
+    {
+     "pid": "00109",
+     "name": "Goduco-Aguilar*, Cesarea"
+    },
+    {
+     "pid": "00116",
+     "name": "Gundry, Rachel"
+    },
+    {
+     "pid": "00143",
+     "name": "Jahrreiss, Walter"
+    },
+    {
+     "pid": "00212",
+     "name": "Muncie, Wendell"
+    },
+    {
+     "pid": "00247",
+     "name": "Rogerson, Cuthbert"
+    }
+   ]
+  },
+  {
+   "institution": "Sheppard and Enoch Pratt Hospital",
+   "members": 9,
+   "city": "Towson",
+   "country": "United States",
+   "lat": 39.39111,
+   "lon": -76.61917,
+   "point": "site",
+   "peak_members": 3,
+   "peak_year": 1943,
+   "person_years": null,
+   "people": [
+    {
+     "pid": "00005",
+     "name": "Anthonisen, Niels"
+    },
+    {
+     "pid": "00054",
+     "name": "Cohen, Robert"
+    },
+    {
+     "pid": "00064",
+     "name": "Cushing, Jean"
+    },
+    {
+     "pid": "00065",
+     "name": "Cushing (McKinnis), Mary"
+    },
+    {
+     "pid": "00089",
+     "name": "Farrar, Clarence"
+    },
+    {
+     "pid": "00090",
+     "name": "Ferris, Charles"
+    },
+    {
+     "pid": "00162",
+     "name": "Kubie, Lawrence"
+    },
+    {
+     "pid": "00262",
+     "name": "Sargent, George"
+    },
+    {
+     "pid": "00290",
+     "name": "Taylor*, Charles"
+    }
+   ]
+  },
+  {
+   "institution": "Bloomingdale Hospital / New York Hospital, Westchester Division",
+   "members": 9,
+   "city": "White Plains",
+   "country": "United States",
+   "lat": 41.02626,
+   "lon": -73.75166,
+   "point": "site",
+   "peak_members": 4,
+   "peak_year": 1936,
+   "person_years": 71,
+   "people": [
+    {
+     "pid": "00044",
+     "name": "Burdick, Dorothy"
+    },
+    {
+     "pid": "00083",
+     "name": "Eidson, Joseph"
+    },
+    {
+     "pid": "00151",
+     "name": "Keller, William"
+    },
+    {
+     "pid": "00155",
+     "name": "Keyser, Tedrow"
+    },
+    {
+     "pid": "00260",
+     "name": "Ryan, Charles"
+    },
+    {
+     "pid": "00266",
+     "name": "Schultz, Kathryn"
+    },
+    {
+     "pid": "00282",
+     "name": "Starks, Hamlin"
+    },
+    {
+     "pid": "00297",
+     "name": "Tiebout, Harry"
+    },
+    {
+     "pid": "00325",
+     "name": "Wolff, Harold"
+    }
+   ]
+  },
+  {
+   "institution": "Boston Psychopathic Hospital",
+   "members": 9,
+   "city": "Boston",
+   "country": "United States",
+   "lat": 42.33556,
+   "lon": -71.10861,
+   "point": "site",
+   "peak_members": 4,
+   "peak_year": 1932,
+   "person_years": null,
+   "people": [
+    {
+     "pid": "00013",
+     "name": "Barbour, Robert"
+    },
+    {
+     "pid": "00018",
+     "name": "Beall*, Charles"
+    },
+    {
+     "pid": "00050",
+     "name": "Campbell, Charles"
+    },
+    {
+     "pid": "00157",
+     "name": "King*, S."
+    },
+    {
+     "pid": "00161",
+     "name": "Kraines, Samuel"
+    },
+    {
+     "pid": "00178",
+     "name": "Lewis*, Aubrey"
+    },
+    {
+     "pid": "00198",
+     "name": "Mathers*, Alvin"
+    },
+    {
+     "pid": "00231",
+     "name": "Peck, Martin"
+    },
+    {
+     "pid": "00269",
+     "name": "Scott, W."
+    }
+   ]
+  },
+  {
+   "institution": "Massachusetts General Hospital",
+   "members": 8,
+   "city": "Boston",
+   "country": "United States",
+   "lat": 42.36356,
+   "lon": -71.06794,
+   "point": "site",
+   "peak_members": 4,
+   "peak_year": 1934,
+   "person_years": 76,
+   "people": [
+    {
+     "pid": "00005",
+     "name": "Anthonisen, Niels"
+    },
+    {
+     "pid": "00006",
+     "name": "Anthonisen (Rioch), Margaret"
+    },
+    {
+     "pid": "00052",
+     "name": "Clark, Dean"
+    },
+    {
+     "pid": "00053",
+     "name": "Cobb, Stanley"
+    },
+    {
+     "pid": "00160",
+     "name": "Kozol, Harry"
+    },
+    {
+     "pid": "00229",
+     "name": "Pavenstedt, Eleanor"
+    },
+    {
+     "pid": "00260",
+     "name": "Ryan, Charles"
+    },
+    {
+     "pid": "00320",
+     "name": "Williams, Vernon"
+    }
+   ]
+  },
+  {
+   "institution": "New York State Psychiatric Institute",
+   "members": 8,
+   "city": "New York City",
+   "country": "United States",
+   "lat": 40.78917,
+   "lon": -73.92972,
+   "point": "site",
+   "peak_members": 4,
+   "peak_year": 1935,
+   "person_years": null,
+   "people": [
+    {
+     "pid": "00091",
+     "name": "Firor*, Marion"
+    },
+    {
+     "pid": "00127",
+     "name": "Hayman*, Max"
+    },
+    {
+     "pid": "00159",
+     "name": "Klein, Henriette"
+    },
+    {
+     "pid": "00177",
+     "name": "Lewin, Bertram"
+    },
+    {
+     "pid": "00180",
+     "name": "Lewis, Nolan"
+    },
+    {
+     "pid": "00284",
+     "name": "Stevenson, George"
+    },
+    {
+     "pid": "00288",
+     "name": "Syz, Hans"
+    },
+    {
+     "pid": "00323",
+     "name": "Wolfe, Theodore"
+    }
+   ]
+  },
+  {
+   "institution": "Maudsley Hospital",
+   "members": 8,
+   "city": "London",
+   "country": "United Kingdom",
+   "lat": 51.46889,
+   "lon": -0.09111,
+   "point": "site",
+   "peak_members": 3,
+   "peak_year": 1936,
+   "person_years": null,
+   "people": [
+    {
+     "pid": "00013",
+     "name": "Barbour, Robert"
+    },
+    {
+     "pid": "00048",
+     "name": "Cameron, Kenneth"
+    },
+    {
+     "pid": "00075",
+     "name": "Drewry Jr., Patrick"
+    },
+    {
+     "pid": "00154",
+     "name": "Kennedy, Alexander"
+    },
+    {
+     "pid": "00178",
+     "name": "Lewis*, Aubrey"
+    },
+    {
+     "pid": "00213",
+     "name": "Munro, Thomas"
+    },
+    {
+     "pid": "00226",
+     "name": "Paterson, Arthur"
+    },
+    {
+     "pid": "00269",
+     "name": "Scott, W."
+    }
+   ]
+  },
+  {
+   "institution": "New Jersey State Hospital",
+   "members": 7,
+   "city": "Trenton",
+   "country": "United States",
+   "lat": 40.24399,
+   "lon": -74.80614,
+   "point": "site",
+   "peak_members": 3,
+   "peak_year": 1913,
+   "person_years": null,
+   "people": [
+    {
+     "pid": "00061",
+     "name": "Cotton Jr., Henry"
+    },
+    {
+     "pid": "00082",
+     "name": "Ebaugh, Franklin"
+    },
+    {
+     "pid": "00089",
+     "name": "Farrar, Clarence"
+    },
+    {
+     "pid": "00146",
+     "name": "Jones*, Kenneth"
+    },
+    {
+     "pid": "00227",
+     "name": "Paton, Stewart"
+    },
+    {
+     "pid": "00292",
+     "name": "Tenney*, Luman"
+    },
+    {
+     "pid": "00308",
+     "name": "Wang, Richard"
+    }
+   ]
+  },
+  {
+   "institution": "Mount Sinai Hospital, Baltimore",
+   "members": 7,
+   "city": "Baltimore",
+   "country": "United States",
+   "lat": 39.29845,
+   "lon": -76.59222,
+   "point": "site",
+   "peak_members": 4,
+   "peak_year": 1941,
+   "person_years": 105,
+   "people": [
+    {
+     "pid": "00058",
+     "name": "Conn, Jacob"
+    },
+    {
+     "pid": "00174",
+     "name": "Levin, Max"
+    },
+    {
+     "pid": "00181",
+     "name": "Liberles, Lucille"
+    },
+    {
+     "pid": "00245",
+     "name": "Robbins, Bernard"
+    },
+    {
+     "pid": "00256",
+     "name": "Rubinstein*, Hyman"
+    },
+    {
+     "pid": "00270",
+     "name": "Seliger, Robert"
+    },
+    {
+     "pid": "00294",
+     "name": "Thompson, Charles"
+    }
+   ]
+  },
+  {
+   "institution": "University of Minnesota Medical School",
+   "members": 7,
+   "city": "Minneapolis",
+   "country": "United States",
+   "lat": 44.97358,
+   "lon": -93.23331,
+   "point": "site",
+   "peak_members": 3,
+   "peak_year": 1926,
+   "person_years": null,
+   "people": [
+    {
+     "pid": "00029",
+     "name": "Blanton, Smiley"
+    },
+    {
+     "pid": "00051",
+     "name": "Challman, S."
+    },
+    {
+     "pid": "00145",
+     "name": "Johnson, Adelaide"
+    },
+    {
+     "pid": "00149",
+     "name": "Kanner, Leo"
+    },
+    {
+     "pid": "00197",
+     "name": "Mather (Stevenson/Behrendt/Eiden), Vera"
+    },
+    {
+     "pid": "00284",
+     "name": "Stevenson, George"
+    },
+    {
+     "pid": "00332",
+     "name": "Ziegler, Lloyd"
+    }
+   ]
+  },
+  {
+   "institution": "Baltimore City Hospitals",
+   "members": 7,
+   "city": "Baltimore",
+   "country": "United States",
+   "lat": 39.2929,
+   "lon": -76.5513,
+   "point": "site",
+   "peak_members": 5,
+   "peak_year": 1935,
+   "person_years": null,
+   "people": [
+    {
+     "pid": "00001",
+     "name": "Adler, Justin"
+    },
+    {
+     "pid": "00094",
+     "name": "Ford, Frank"
+    },
+    {
+     "pid": "00095",
+     "name": "Foster*, Ruth"
+    },
+    {
+     "pid": "00196",
+     "name": "Masserman, Jules"
+    },
+    {
+     "pid": "00240",
+     "name": "Rennie, Thomas"
+    },
+    {
+     "pid": "00242",
+     "name": "Reynolds, Chester"
+    },
+    {
+     "pid": "00243",
+     "name": "Richards, Esther"
+    }
+   ]
+  },
+  {
+   "institution": "St. Elizabeths Hospital, Washington",
+   "members": 6,
+   "city": "Washington",
+   "country": "United States",
+   "lat": 38.85458,
+   "lon": -76.99986,
+   "point": "site",
+   "peak_members": 3,
+   "peak_year": 1919,
+   "person_years": 95,
+   "people": [
+    {
+     "pid": "00100",
+     "name": "Friedman (Buchman)*, Ethel"
+    },
+    {
+     "pid": "00117",
+     "name": "Hall, Roscoe"
+    },
+    {
+     "pid": "00150",
+     "name": "Katzenelbogen, Solomon"
+    },
+    {
+     "pid": "00153",
+     "name": "Kempf, Edward"
+    },
+    {
+     "pid": "00180",
+     "name": "Lewis, Nolan"
+    },
+    {
+     "pid": "00279",
+     "name": "Spiegel*, Herbert"
+    }
+   ]
+  },
+  {
+   "institution": "Boston City Hospital",
+   "members": 6,
+   "city": "Boston",
+   "country": "United States",
+   "lat": 42.33512,
+   "lon": -71.07313,
+   "point": "site",
+   "peak_members": 2,
+   "peak_year": 1931,
+   "person_years": null,
+   "people": [
+    {
+     "pid": "00053",
+     "name": "Cobb, Stanley"
+    },
+    {
+     "pid": "00118",
+     "name": "Hammers, James"
+    },
+    {
+     "pid": "00160",
+     "name": "Kozol, Harry"
+    },
+    {
+     "pid": "00189",
+     "name": "Luton, Frank"
+    },
+    {
+     "pid": "00229",
+     "name": "Pavenstedt, Eleanor"
+    },
+    {
+     "pid": "00286",
+     "name": "Suh, Tsung-Hwa"
+    }
+   ]
+  },
+  {
+   "institution": "New York Medical College",
+   "members": 6,
+   "city": "New York City",
+   "country": "United States",
+   "lat": 40.79375,
+   "lon": -73.95094,
+   "point": "site",
+   "peak_members": 5,
+   "peak_year": 1963,
+   "person_years": null,
+   "people": [
+    {
+     "pid": "00026",
+     "name": "Bieber, Irving"
+    },
+    {
+     "pid": "00037",
+     "name": "Bross, Rachel"
+    },
+    {
+     "pid": "00128",
+     "name": "Helfand*, Max"
+    },
+    {
+     "pid": "00174",
+     "name": "Levin, Max"
+    },
+    {
+     "pid": "00187",
+     "name": "Lovell, Harold"
+    },
+    {
+     "pid": "00245",
+     "name": "Robbins, Bernard"
+    }
+   ]
+  },
+  {
+   "institution": "George Washington University School of Medicine",
+   "members": 5,
+   "city": "Washington",
+   "country": "United States",
+   "lat": 38.90029,
+   "lon": -77.03082,
+   "point": "site",
+   "peak_members": 4,
+   "peak_year": 1947,
+   "person_years": 107,
+   "people": [
+    {
+     "pid": "00073",
+     "name": "Donley-Dowd, Dorothy"
+    },
+    {
+     "pid": "00086",
+     "name": "Ewerhardt, Paul"
+    },
+    {
+     "pid": "00117",
+     "name": "Hall, Roscoe"
+    },
+    {
+     "pid": "00150",
+     "name": "Katzenelbogen, Solomon"
+    },
+    {
+     "pid": "00180",
+     "name": "Lewis, Nolan"
+    }
+   ]
+  },
+  {
+   "institution": "Maryland Mental Hygiene Society",
+   "members": 5,
+   "city": "Baltimore",
+   "country": "United States",
+   "lat": 39.2962,
+   "lon": -76.5918,
+   "point": "site",
+   "peak_members": 2,
+   "peak_year": 1947,
+   "person_years": null,
+   "people": [
+    {
+     "pid": "00234",
+     "name": "Preston, George"
+    },
+    {
+     "pid": "00266",
+     "name": "Schultz, Kathryn"
+    },
+    {
+     "pid": "00294",
+     "name": "Thompson, Charles"
+    },
+    {
+     "pid": "00301",
+     "name": "Truitt, Ralph"
+    },
+    {
+     "pid": "00318",
+     "name": "Wilkin, Mabel"
+    }
+   ]
+  },
+  {
+   "institution": "National Committee for Mental Hygiene",
+   "members": 5,
+   "city": "New York City",
+   "country": "United States",
+   "lat": 40.74887,
+   "lon": -73.9924,
+   "point": "site",
+   "peak_members": 3,
+   "peak_year": 1941,
+   "person_years": null,
+   "people": [
+    {
+     "pid": "00082",
+     "name": "Ebaugh, Franklin"
+    },
+    {
+     "pid": "00240",
+     "name": "Rennie, Thomas"
+    },
+    {
+     "pid": "00267",
+     "name": "Schumacher*, Henry"
+    },
+    {
+     "pid": "00284",
+     "name": "Stevenson, George"
+    },
+    {
+     "pid": "00297",
+     "name": "Tiebout, Harry"
+    }
+   ]
+  },
+  {
+   "institution": "Mount Sinai Hospital, New York City",
+   "members": 5,
+   "city": "New York City",
+   "country": "United States",
+   "lat": 40.79007,
+   "lon": -73.95325,
+   "point": "site",
+   "peak_members": 3,
+   "peak_year": 1946,
+   "person_years": 79,
+   "people": [
+    {
+     "pid": "00026",
+     "name": "Bieber, Irving"
+    },
+    {
+     "pid": "00037",
+     "name": "Bross, Rachel"
+    },
+    {
+     "pid": "00162",
+     "name": "Kubie, Lawrence"
+    },
+    {
+     "pid": "00250",
+     "name": "Rosen, Victor"
+    },
+    {
+     "pid": "00254",
+     "name": "Rothschild, Lippman"
+    }
+   ]
+  },
+  {
+   "institution": "University of Colorado School of Medicine",
+   "members": 5,
+   "city": "Denver",
+   "country": "United States",
+   "lat": 39.7409,
+   "lon": -104.996,
+   "point": "site",
+   "peak_members": 4,
+   "peak_year": 1939,
+   "person_years": null,
+   "people": [
+    {
+     "pid": "00028",
+     "name": "Billings, Edward"
+    },
+    {
+     "pid": "00082",
+     "name": "Ebaugh, Franklin"
+    },
+    {
+     "pid": "00120",
+     "name": "Harms, Herbert"
+    },
+    {
+     "pid": "00242",
+     "name": "Reynolds, Chester"
+    },
+    {
+     "pid": "00253",
+     "name": "Ross, Mabel"
+    }
+   ]
+  },
+  {
+   "institution": "Colorado Psychopathic Hospital, University of Colorado",
+   "members": 5,
+   "city": "Denver",
+   "country": "United States",
+   "lat": 39.72905,
+   "lon": -104.9379,
+   "point": "site",
+   "peak_members": 3,
+   "peak_year": 1935,
+   "person_years": null,
+   "people": [
+    {
+     "pid": "00082",
+     "name": "Ebaugh, Franklin"
+    },
+    {
+     "pid": "00140",
+     "name": "Hutchens, Wendell"
+    },
+    {
+     "pid": "00242",
+     "name": "Reynolds, Chester"
+    },
+    {
+     "pid": "00253",
+     "name": "Ross, Mabel"
+    },
+    {
+     "pid": "00332",
+     "name": "Ziegler, Lloyd"
+    }
+   ]
+  },
+  {
+   "institution": "Worcester State Hospital",
+   "members": 5,
+   "city": "Worcester",
+   "country": "United States",
+   "lat": 42.27867,
+   "lon": -71.76931,
+   "point": "site",
+   "peak_members": 3,
+   "peak_year": 1936,
+   "person_years": null,
+   "people": [
+    {
+     "pid": "00046",
+     "name": "Cameron, Donald"
+    },
+    {
+     "pid": "00109",
+     "name": "Goduco-Aguilar*, Cesarea"
+    },
+    {
+     "pid": "00208",
+     "name": "Miller, Wilbur"
+    },
+    {
+     "pid": "00303",
+     "name": "Uhler, Claude"
+    },
+    {
+     "pid": "00321",
+     "name": "Willie, James"
+    }
+   ]
+  },
+  {
+   "institution": "State University of Iowa College of Medicine",
+   "members": 5,
+   "city": "Iowa City",
+   "country": "United States",
+   "lat": 41.662,
+   "lon": -91.5315,
+   "point": "site",
+   "peak_members": 3,
+   "peak_year": 1938,
+   "person_years": null,
+   "people": [
+    {
+     "pid": "00144",
+     "name": "Jenkins, Richard"
+    },
+    {
+     "pid": "00169",
+     "name": "Larson, John"
+    },
+    {
+     "pid": "00187",
+     "name": "Lovell, Harold"
+    },
+    {
+     "pid": "00208",
+     "name": "Miller, Wilbur"
+    },
+    {
+     "pid": "00273",
+     "name": "Shirley, Hale"
+    }
+   ]
+  },
+  {
+   "institution": "National Research Council",
+   "members": 5,
+   "city": "Washington",
+   "country": "United States",
+   "lat": 38.90842,
+   "lon": -77.0388,
+   "point": "site",
+   "peak_members": 3,
+   "peak_year": 1941,
+   "person_years": null,
+   "people": [
+    {
+     "pid": "00028",
+     "name": "Billings, Edward"
+    },
+    {
+     "pid": "00082",
+     "name": "Ebaugh, Franklin"
+    },
+    {
+     "pid": "00210",
+     "name": "Moore, Joseph"
+    },
+    {
+     "pid": "00230",
+     "name": "Pearce, Louise"
+    },
+    {
+     "pid": "00327",
+     "name": "Wortis, S."
+    }
+   ]
+  },
+  {
+   "institution": "Institute for Juvenile Research",
+   "members": 5,
+   "city": "Chicago",
+   "country": "United States",
+   "lat": 41.87026,
+   "lon": -87.67362,
+   "point": "site",
+   "peak_members": 3,
+   "peak_year": 1939,
+   "person_years": null,
+   "people": [
+    {
+     "pid": "00054",
+     "name": "Cohen, Robert"
+    },
+    {
+     "pid": "00144",
+     "name": "Jenkins, Richard"
+    },
+    {
+     "pid": "00145",
+     "name": "Johnson, Adelaide"
+    },
+    {
+     "pid": "00209",
+     "name": "Molloy Jr., James"
+    },
+    {
+     "pid": "00242",
+     "name": "Reynolds, Chester"
+    }
+   ]
+  },
+  {
+   "institution": "Georgetown University School of Medicine",
+   "members": 5,
+   "city": "Washington",
+   "country": "United States",
+   "lat": 38.89973,
+   "lon": -77.02447,
+   "point": "site",
+   "peak_members": 3,
+   "peak_year": 1950,
+   "person_years": null,
+   "people": [
+    {
+     "pid": "00017",
+     "name": "Bartemeier*, Leo"
+    },
+    {
+     "pid": "00073",
+     "name": "Donley-Dowd, Dorothy"
+    },
+    {
+     "pid": "00251",
+     "name": "Rosenberg, Seymour"
+    },
+    {
+     "pid": "00275",
+     "name": "Smith, Beverley"
+    },
+    {
+     "pid": "00285",
+     "name": "Stuart, Daniel"
+    }
+   ]
+  },
+  {
+   "institution": "Montefiore Hospital",
+   "members": 5,
+   "city": "The Bronx",
+   "country": "United States",
+   "lat": 40.88038,
+   "lon": -73.87908,
+   "point": "site",
+   "peak_members": 2,
+   "peak_year": 1936,
+   "person_years": null,
+   "people": [
+    {
+     "pid": "00026",
+     "name": "Bieber, Irving"
+    },
+    {
+     "pid": "00091",
+     "name": "Firor*, Marion"
+    },
+    {
+     "pid": "00250",
+     "name": "Rosen, Victor"
+    },
+    {
+     "pid": "00327",
+     "name": "Wortis, S."
+    },
+    {
+     "pid": "00331",
+     "name": "Yu, Poe-Eng"
+    }
+   ]
+  },
+  {
+   "institution": "Pinebluff Sanitarium",
+   "members": 5,
+   "city": "Pinebluff",
+   "country": "United States",
+   "lat": 35.10889,
+   "lon": -79.47139,
+   "point": "site",
+   "peak_members": 4,
+   "peak_year": 1942,
+   "person_years": null,
+   "people": [
+    {
+     "pid": "00064",
+     "name": "Cushing, Jean"
+    },
+    {
+     "pid": "00065",
+     "name": "Cushing (McKinnis), Mary"
+    },
+    {
+     "pid": "00152",
+     "name": "Kemp, Malcolm"
+    },
+    {
+     "pid": "00233",
+     "name": "Prager, Helmut"
+    },
+    {
+     "pid": "00275",
+     "name": "Smith, Beverley"
+    }
+   ]
+  },
+  {
+   "institution": "Eastern Shore State Hospital",
+   "members": 5,
+   "city": "Cambridge",
+   "country": "United States",
+   "lat": 38.56204,
+   "lon": -76.04838,
+   "point": "site",
+   "peak_members": 3,
+   "peak_year": 1939,
+   "person_years": null,
+   "people": [
+    {
+     "pid": "00034",
+     "name": "Branscombe*, Grace"
+    },
+    {
+     "pid": "00105",
+     "name": "Gardner, Robert"
+    },
+    {
+     "pid": "00146",
+     "name": "Jones*, Kenneth"
+    },
+    {
+     "pid": "00290",
+     "name": "Taylor*, Charles"
+    },
+    {
+     "pid": "00302",
+     "name": "Tuerke, Isadore"
+    }
+   ]
+  }
+ ]
+}

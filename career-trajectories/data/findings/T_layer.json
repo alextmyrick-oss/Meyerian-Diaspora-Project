@@ -1,0 +1,2342 @@
+{
+ "source": "statistical_reports/T/code/data/T_final_cities.json",
+ "head_label": "",
+ "items": [
+  {
+   "name": "New York City",
+   "place": "New York City, United States",
+   "lat": 40.71427,
+   "lon": -74.00597,
+   "where": "city",
+   "posts": 37,
+   "heads": [],
+   "people": [
+    {
+     "pid": "00010",
+     "name": "Baker, Grace",
+     "first": 1948,
+     "last": 1963
+    },
+    {
+     "pid": "00014",
+     "name": "Barbu, Valer",
+     "first": 1936,
+     "last": 1960
+    },
+    {
+     "pid": "00020",
+     "name": "Beckmann, Joseph",
+     "first": 1937,
+     "last": 1948
+    },
+    {
+     "pid": "00021",
+     "name": "Bender, Lauretta",
+     "first": 1930,
+     "last": 1963
+    },
+    {
+     "pid": "00026",
+     "name": "Bieber, Irving",
+     "first": 1934,
+     "last": 1963
+    },
+    {
+     "pid": "00027",
+     "name": "Bigalow, Rena",
+     "first": 1931,
+     "last": 1949
+    },
+    {
+     "pid": "00072",
+     "name": "Diethelm, Oskar",
+     "first": 1936,
+     "last": 1963
+    },
+    {
+     "pid": "00083",
+     "name": "Eidson, Joseph",
+     "first": 1923,
+     "last": 1934
+    },
+    {
+     "pid": "00095",
+     "name": "Foster*, Ruth",
+     "first": 1940,
+     "last": 1950
+    },
+    {
+     "pid": "00112",
+     "name": "Greenacre, Phyllis",
+     "first": 1932,
+     "last": 1963
+    },
+    {
+     "pid": "00123",
+     "name": "Hart, Henry",
+     "first": 1928,
+     "last": 1963
+    },
+    {
+     "pid": "00125",
+     "name": "Hausman, Louis",
+     "first": 1945,
+     "last": 1963
+    },
+    {
+     "pid": "00128",
+     "name": "Helfand*, Max",
+     "first": 1933,
+     "last": 1963
+    },
+    {
+     "pid": "00142",
+     "name": "Ivimey, Rhoda",
+     "first": 1926,
+     "last": 1936
+    },
+    {
+     "pid": "00157",
+     "name": "King*, S.",
+     "first": 1924,
+     "last": 1933
+    },
+    {
+     "pid": "00159",
+     "name": "Klein, Henriette",
+     "first": 1935,
+     "last": 1964
+    },
+    {
+     "pid": "00165",
+     "name": "Lambert, John",
+     "first": 1940,
+     "last": 1964
+    },
+    {
+     "pid": "00167",
+     "name": "Langford, William",
+     "first": 1935,
+     "last": 1964
+    },
+    {
+     "pid": "00171",
+     "name": "Leighton, Alexander",
+     "first": 1946,
+     "last": 1966
+    },
+    {
+     "pid": "00174",
+     "name": "Levin, Max",
+     "first": 1946,
+     "last": 1963
+    },
+    {
+     "pid": "00177",
+     "name": "Lewin, Bertram",
+     "first": 1922,
+     "last": 1950
+    },
+    {
+     "pid": "00180",
+     "name": "Lewis, Nolan",
+     "first": 1936,
+     "last": 1963
+    },
+    {
+     "pid": "00187",
+     "name": "Lovell, Harold",
+     "first": 1942,
+     "last": 1963
+    },
+    {
+     "pid": "00188",
+     "name": "Luehrs, Leslie",
+     "first": 1926,
+     "last": 1950
+    },
+    {
+     "pid": "00224",
+     "name": "Pappenheim, Else",
+     "first": 1953,
+     "last": 1964
+    },
+    {
+     "pid": "00230",
+     "name": "Pearce, Louise",
+     "first": 1913,
+     "last": 1951
+    },
+    {
+     "pid": "00250",
+     "name": "Rosen, Victor",
+     "first": 1946,
+     "last": 1964
+    },
+    {
+     "pid": "00254",
+     "name": "Rothschild, Lippman",
+     "first": 1924,
+     "last": 1936
+    },
+    {
+     "pid": "00260",
+     "name": "Ryan, Charles",
+     "first": 1930,
+     "last": 1950
+    },
+    {
+     "pid": "00271",
+     "name": "Sharp, Lewis",
+     "first": 1940,
+     "last": 1964
+    },
+    {
+     "pid": "00284",
+     "name": "Stevenson, George",
+     "first": 1926,
+     "last": 1959
+    },
+    {
+     "pid": "00289",
+     "name": "Tauber, Edward",
+     "first": 1936,
+     "last": 1963
+    },
+    {
+     "pid": "00313",
+     "name": "Welsch, Exie",
+     "first": 1945,
+     "last": 1963
+    },
+    {
+     "pid": "00314",
+     "name": "Wertheimer (Wertham), Frederick",
+     "first": 1932,
+     "last": 1963
+    },
+    {
+     "pid": "00323",
+     "name": "Wolfe, Theodore",
+     "first": 1933,
+     "last": 1950
+    },
+    {
+     "pid": "00325",
+     "name": "Wolff, Harold",
+     "first": 1932,
+     "last": 1951
+    },
+    {
+     "pid": "00327",
+     "name": "Wortis, S.",
+     "first": 1929,
+     "last": 1963
+    }
+   ]
+  },
+  {
+   "name": "Baltimore",
+   "place": "Baltimore, United States",
+   "lat": 39.29038,
+   "lon": -76.61219,
+   "where": "city",
+   "posts": 30,
+   "heads": [],
+   "people": [
+    {
+     "pid": "00009",
+     "name": "Bagley Jr., Charles",
+     "first": 1906,
+     "last": 1957
+    },
+    {
+     "pid": "00012",
+     "name": "Ballich, Nicholas",
+     "first": 1939,
+     "last": 1963
+    },
+    {
+     "pid": "00017",
+     "name": "Bartemeier*, Leo",
+     "first": 1954,
+     "last": 1980
+    },
+    {
+     "pid": "00024",
+     "name": "Berkley, Henry",
+     "first": 1896,
+     "last": 1940
+    },
+    {
+     "pid": "00025",
+     "name": "Betz, Barbara",
+     "first": 1939,
+     "last": 1965
+    },
+    {
+     "pid": "00058",
+     "name": "Conn, Jacob",
+     "first": 1931,
+     "last": 1970
+    },
+    {
+     "pid": "00065",
+     "name": "Cushing (McKinnis), Mary",
+     "first": 1946,
+     "last": 1964
+    },
+    {
+     "pid": "00094",
+     "name": "Ford, Frank",
+     "first": 1923,
+     "last": 1970
+    },
+    {
+     "pid": "00097",
+     "name": "Frank, Jerome",
+     "first": 1940,
+     "last": 1974
+    },
+    {
+     "pid": "00099",
+     "name": "Freedom*, Leon",
+     "first": 1928,
+     "last": 1963
+    },
+    {
+     "pid": "00103",
+     "name": "Gantt, William",
+     "first": 1930,
+     "last": 1980
+    },
+    {
+     "pid": "00116",
+     "name": "Gundry, Rachel",
+     "first": 1932,
+     "last": 1971
+    },
+    {
+     "pid": "00124",
+     "name": "Hartz, Jerome",
+     "first": 1939,
+     "last": 1964
+    },
+    {
+     "pid": "00143",
+     "name": "Jahrreiss, Walter",
+     "first": 1936,
+     "last": 1963
+    },
+    {
+     "pid": "00149",
+     "name": "Kanner, Leo",
+     "first": 1929,
+     "last": 1980
+    },
+    {
+     "pid": "00173",
+     "name": "Lemkau, Paul",
+     "first": 1936,
+     "last": 1964
+    },
+    {
+     "pid": "00181",
+     "name": "Liberles, Lucille",
+     "first": 1930,
+     "last": 1980
+    },
+    {
+     "pid": "00182",
+     "name": "Lidz, Ruth",
+     "first": 1936,
+     "last": 1952
+    },
+    {
+     "pid": "00194",
+     "name": "Marshall, Berry",
+     "first": 1928,
+     "last": 1957
+    },
+    {
+     "pid": "00210",
+     "name": "Moore, Joseph",
+     "first": 1919,
+     "last": 1957
+    },
+    {
+     "pid": "00212",
+     "name": "Muncie, Wendell",
+     "first": 1929,
+     "last": 1963
+    },
+    {
+     "pid": "00215",
+     "name": "Mussen, Aubrey",
+     "first": 1920,
+     "last": 1934
+    },
+    {
+     "pid": "00219",
+     "name": "Oliver, John",
+     "first": 1917,
+     "last": 1940
+    },
+    {
+     "pid": "00243",
+     "name": "Richards, Esther",
+     "first": 1916,
+     "last": 1956
+    },
+    {
+     "pid": "00244",
+     "name": "Richter, Curt",
+     "first": 1921,
+     "last": 1980
+    },
+    {
+     "pid": "00256",
+     "name": "Rubinstein*, Hyman",
+     "first": 1954,
+     "last": 1963
+    },
+    {
+     "pid": "00266",
+     "name": "Schultz, Kathryn",
+     "first": 1942,
+     "last": 1963
+    },
+    {
+     "pid": "00270",
+     "name": "Seliger, Robert",
+     "first": 1927,
+     "last": 1953
+    },
+    {
+     "pid": "00278",
+     "name": "Spear, Irving",
+     "first": 1910,
+     "last": 1951
+    },
+    {
+     "pid": "00302",
+     "name": "Tuerke, Isadore",
+     "first": 1946,
+     "last": 1963
+    }
+   ]
+  },
+  {
+   "name": "Washington",
+   "place": "Washington, United States",
+   "lat": 38.89511,
+   "lon": -77.03637,
+   "where": "city",
+   "posts": 12,
+   "heads": [],
+   "people": [
+    {
+     "pid": "00073",
+     "name": "Donley-Dowd, Dorothy",
+     "first": 1943,
+     "last": 1962
+    },
+    {
+     "pid": "00080",
+     "name": "Dunn, Miriam",
+     "first": 1934,
+     "last": 1943
+    },
+    {
+     "pid": "00082",
+     "name": "Ebaugh, Franklin",
+     "first": 1934,
+     "last": 1963
+    },
+    {
+     "pid": "00086",
+     "name": "Ewerhardt, Paul",
+     "first": 1930,
+     "last": 1963
+    },
+    {
+     "pid": "00100",
+     "name": "Friedman (Buchman)*, Ethel",
+     "first": 1946,
+     "last": 1963
+    },
+    {
+     "pid": "00117",
+     "name": "Hall, Roscoe",
+     "first": 1917,
+     "last": 1950
+    },
+    {
+     "pid": "00150",
+     "name": "Katzenelbogen, Solomon",
+     "first": 1938,
+     "last": 1957
+    },
+    {
+     "pid": "00158",
+     "name": "Klein, Elmer",
+     "first": 1936,
+     "last": 1963
+    },
+    {
+     "pid": "00164",
+     "name": "Lachman, Sander",
+     "first": 1937,
+     "last": 1978
+    },
+    {
+     "pid": "00168",
+     "name": "Langworthy*, Orthello",
+     "first": 1947,
+     "last": 1963
+    },
+    {
+     "pid": "00227",
+     "name": "Paton, Stewart",
+     "first": 1916,
+     "last": 1942
+    },
+    {
+     "pid": "00275",
+     "name": "Smith, Beverley",
+     "first": 1936,
+     "last": 1950
+    }
+   ]
+  },
+  {
+   "name": "Boston",
+   "place": "Boston, United States",
+   "lat": 42.35843,
+   "lon": -71.05977,
+   "where": "city",
+   "posts": 8,
+   "heads": [],
+   "people": [
+    {
+     "pid": "00050",
+     "name": "Campbell, Charles",
+     "first": 1920,
+     "last": 1941
+    },
+    {
+     "pid": "00053",
+     "name": "Cobb, Stanley",
+     "first": 1919,
+     "last": 1963
+    },
+    {
+     "pid": "00096",
+     "name": "Fox, Henry",
+     "first": 1946,
+     "last": 1963
+    },
+    {
+     "pid": "00160",
+     "name": "Kozol, Harry",
+     "first": 1936,
+     "last": 1951
+    },
+    {
+     "pid": "00229",
+     "name": "Pavenstedt, Eleanor",
+     "first": 1936,
+     "last": 1963
+    },
+    {
+     "pid": "00231",
+     "name": "Peck, Martin",
+     "first": 1923,
+     "last": 1937
+    },
+    {
+     "pid": "00235",
+     "name": "Putnam, Marian",
+     "first": 1945,
+     "last": 1955
+    },
+    {
+     "pid": "00320",
+     "name": "Williams, Vernon",
+     "first": 1932,
+     "last": 1963
+    }
+   ]
+  },
+  {
+   "name": "Toronto, Canada",
+   "place": "Toronto, Canada",
+   "lat": 43.70643,
+   "lon": -79.39864,
+   "where": "city",
+   "posts": 4,
+   "heads": [],
+   "people": [
+    {
+     "pid": "00016",
+     "name": "Barraclough*, William",
+     "first": 1929,
+     "last": 1941
+    },
+    {
+     "pid": "00069",
+     "name": "Dewan*, John",
+     "first": 1946,
+     "last": 1963
+    },
+    {
+     "pid": "00089",
+     "name": "Farrar, Clarence",
+     "first": 1925,
+     "last": 1950
+    },
+    {
+     "pid": "00179",
+     "name": "Lewis*, Edmund",
+     "first": 1919,
+     "last": 1941
+    }
+   ]
+  },
+  {
+   "name": "New Haven",
+   "place": "New Haven, United States",
+   "lat": 41.30815,
+   "lon": -72.92816,
+   "where": "city",
+   "posts": 4,
+   "heads": [],
+   "people": [
+    {
+     "pid": "00047",
+     "name": "Cameron, Eugenia",
+     "first": 1953,
+     "last": 1963
+    },
+    {
+     "pid": "00049",
+     "name": "Cameron, Norman",
+     "first": 1953,
+     "last": 1963
+    },
+    {
+     "pid": "00183",
+     "name": "Lidz, Theodore",
+     "first": 1951,
+     "last": 1963
+    },
+    {
+     "pid": "00248",
+     "name": "Rogowski, Bernhard",
+     "first": 1928,
+     "last": 1963
+    }
+   ]
+  },
+  {
+   "name": "Los Angeles",
+   "place": "Los Angeles, United States",
+   "lat": 34.05223,
+   "lon": -118.24368,
+   "where": "city",
+   "posts": 4,
+   "heads": [],
+   "people": [
+    {
+     "pid": "00091",
+     "name": "Firor*, Marion",
+     "first": 1930,
+     "last": 1963
+    },
+    {
+     "pid": "00127",
+     "name": "Hayman*, Max",
+     "first": 1946,
+     "last": 1963
+    },
+    {
+     "pid": "00176",
+     "name": "Levy, Norman",
+     "first": 1949,
+     "last": 1963
+    },
+    {
+     "pid": "00220",
+     "name": "Olsen*, Clarence",
+     "first": 1934,
+     "last": 1963
+    }
+   ]
+  },
+  {
+   "name": "London, United Kingdom",
+   "place": "London, United Kingdom",
+   "lat": 51.50853,
+   "lon": -0.12574,
+   "where": "city",
+   "posts": 4,
+   "heads": [],
+   "people": [
+    {
+     "pid": "00108",
+     "name": "Gillespie, Robert",
+     "first": 1926,
+     "last": 1941
+    },
+    {
+     "pid": "00178",
+     "name": "Lewis*, Aubrey",
+     "first": 1936,
+     "last": 1963
+    },
+    {
+     "pid": "00225",
+     "name": "Partridge, Maurice",
+     "first": 1949,
+     "last": 1963
+    },
+    {
+     "pid": "00226",
+     "name": "Paterson, Arthur",
+     "first": 1936,
+     "last": 1963
+    }
+   ]
+  },
+  {
+   "name": "Buffalo",
+   "place": "Buffalo, United States",
+   "lat": 42.88645,
+   "lon": -78.87837,
+   "where": "city",
+   "posts": 3,
+   "heads": [],
+   "people": [
+    {
+     "pid": "00019",
+     "name": "Beck, Gilbert",
+     "first": 1930,
+     "last": 1951
+    },
+    {
+     "pid": "00195",
+     "name": "Masotti, George",
+     "first": 1935,
+     "last": 1963
+    },
+    {
+     "pid": "00304",
+     "name": "Ulrich*, Alfred",
+     "first": 1930,
+     "last": 1950
+    }
+   ]
+  },
+  {
+   "name": "Westport",
+   "place": "Westport, United States",
+   "lat": 41.14149,
+   "lon": -73.3579,
+   "where": "city",
+   "posts": 3,
+   "heads": [],
+   "people": [
+    {
+     "pid": "00045",
+     "name": "Burrow, Trigant",
+     "first": 1927,
+     "last": 1950
+    },
+    {
+     "pid": "00288",
+     "name": "Syz, Hans",
+     "first": 1927,
+     "last": 1963
+    },
+    {
+     "pid": "00294",
+     "name": "Thompson, Charles",
+     "first": 1932,
+     "last": 1963
+    }
+   ]
+  },
+  {
+   "name": "Montréal, Canada",
+   "place": "Montréal, Canada",
+   "lat": 45.50884,
+   "lon": -73.58781,
+   "where": "city",
+   "posts": 3,
+   "heads": [],
+   "people": [
+    {
+     "pid": "00046",
+     "name": "Cameron, Donald",
+     "first": 1943,
+     "last": 1963
+    },
+    {
+     "pid": "00211",
+     "name": "Morphy*, Arthur",
+     "first": 1915,
+     "last": 1941
+    },
+    {
+     "pid": "00269",
+     "name": "Scott, W.",
+     "first": 1954,
+     "last": 1963
+    }
+   ]
+  },
+  {
+   "name": "Portland",
+   "place": "Portland, United States",
+   "lat": 45.52345,
+   "lon": -122.67621,
+   "where": "city",
+   "posts": 3,
+   "heads": [],
+   "people": [
+    {
+     "pid": "00070",
+     "name": "Dickel, Herman",
+     "first": 1942,
+     "last": 1963
+    },
+    {
+     "pid": "00140",
+     "name": "Hutchens, Wendell",
+     "first": 1932,
+     "last": 1963
+    },
+    {
+     "pid": "00333",
+     "name": "Waterman*, John",
+     "first": 1952,
+     "last": 1963
+    }
+   ]
+  },
+  {
+   "name": "Durham",
+   "place": "Durham, United States",
+   "lat": 35.99403,
+   "lon": -78.89862,
+   "where": "city",
+   "posts": 3,
+   "heads": [],
+   "people": [
+    {
+     "pid": "00134",
+     "name": "Hohman, Leslie",
+     "first": 1943,
+     "last": 1972
+    },
+    {
+     "pid": "00185",
+     "name": "Loewenbach, Hans",
+     "first": 1940,
+     "last": 1963
+    },
+    {
+     "pid": "00191",
+     "name": "Lyman, Richard",
+     "first": 1940,
+     "last": 1950
+    }
+   ]
+  },
+  {
+   "name": "San Francisco",
+   "place": "San Francisco, United States",
+   "lat": 37.77493,
+   "lon": -122.41942,
+   "where": "city",
+   "posts": 3,
+   "heads": [],
+   "people": [
+    {
+     "pid": "00184",
+     "name": "Lion*, Ernest",
+     "first": 1938,
+     "last": 1963
+    },
+    {
+     "pid": "00241",
+     "name": "Rew*, Kenneth",
+     "first": 1939,
+     "last": 1950
+    },
+    {
+     "pid": "00273",
+     "name": "Shirley, Hale",
+     "first": 1939,
+     "last": 1963
+    }
+   ]
+  },
+  {
+   "name": "Hanover",
+   "place": "Hanover, United States",
+   "lat": 43.70229,
+   "lon": -72.28954,
+   "where": "city",
+   "posts": 2,
+   "heads": [],
+   "people": [
+    {
+     "pid": "00006",
+     "name": "Anthonisen (Rioch), Margaret",
+     "first": 1950,
+     "last": 1970
+    },
+    {
+     "pid": "00005",
+     "name": "Anthonisen, Niels",
+     "first": 1947,
+     "last": 1973
+    }
+   ]
+  },
+  {
+   "name": "Nashville",
+   "place": "Nashville, United States",
+   "lat": 36.16589,
+   "lon": -86.78444,
+   "where": "city",
+   "posts": 2,
+   "heads": [],
+   "people": [
+    {
+     "pid": "00029",
+     "name": "Blanton, Smiley",
+     "first": 1941,
+     "last": 1963
+    },
+    {
+     "pid": "00189",
+     "name": "Luton, Frank",
+     "first": 1927,
+     "last": 1964
+    }
+   ]
+  },
+  {
+   "name": "Madison",
+   "place": "Madison, United States",
+   "lat": 43.07305,
+   "lon": -89.40123,
+   "where": "city",
+   "posts": 2,
+   "heads": [],
+   "people": [
+    {
+     "pid": "00036",
+     "name": "Brogden, Wilfred",
+     "first": 1939,
+     "last": 1973
+    },
+    {
+     "pid": "00249",
+     "name": "Rose, Jerzy",
+     "first": 1959,
+     "last": 1980
+    }
+   ]
+  },
+  {
+   "name": "Kansas City",
+   "place": "Kansas City, United States",
+   "lat": 39.11417,
+   "lon": -94.62746,
+   "where": "city",
+   "posts": 2,
+   "heads": [],
+   "people": [
+    {
+     "pid": "00078",
+     "name": "Duncan*, Ralph",
+     "first": 1947,
+     "last": 1963
+    },
+    {
+     "pid": "00121",
+     "name": "Harrington*, G.",
+     "first": 1930,
+     "last": 1950
+    }
+   ]
+  },
+  {
+   "name": "Sykesville",
+   "place": "Sykesville, United States",
+   "lat": 39.37371,
+   "lon": -76.96776,
+   "where": "city",
+   "posts": 2,
+   "heads": [],
+   "people": [
+    {
+     "pid": "00105",
+     "name": "Gardner, Robert",
+     "first": 1947,
+     "last": 1963
+    },
+    {
+     "pid": "00115",
+     "name": "Gross, Martin",
+     "first": 1947,
+     "last": 1964
+    }
+   ]
+  },
+  {
+   "name": "Indianapolis",
+   "place": "Indianapolis, United States",
+   "lat": 39.76838,
+   "lon": -86.15804,
+   "where": "city",
+   "posts": 2,
+   "heads": [],
+   "people": [
+    {
+     "pid": "00113",
+     "name": "Greist, John",
+     "first": 1935,
+     "last": 1963
+    },
+    {
+     "pid": "00276",
+     "name": "Smith*, E.",
+     "first": 1922,
+     "last": 1963
+    }
+   ]
+  },
+  {
+   "name": "Edinburgh, United Kingdom",
+   "place": "Edinburgh, United Kingdom",
+   "lat": 55.95206,
+   "lon": -3.19648,
+   "where": "city",
+   "posts": 2,
+   "heads": [],
+   "people": [
+    {
+     "pid": "00129",
+     "name": "Henderson, David",
+     "first": 1932,
+     "last": 1954
+    },
+    {
+     "pid": "00213",
+     "name": "Munro, Thomas",
+     "first": 1955,
+     "last": 1966
+    }
+   ]
+  },
+  {
+   "name": "Detroit",
+   "place": "Detroit, United States",
+   "lat": 42.33143,
+   "lon": -83.04575,
+   "where": "city",
+   "posts": 2,
+   "heads": [],
+   "people": [
+    {
+     "pid": "00131",
+     "name": "Hershey*, Lynn",
+     "first": 1929,
+     "last": 1941
+    },
+    {
+     "pid": "00139",
+     "name": "Hurst*, Daniel",
+     "first": 1928,
+     "last": 1956
+    }
+   ]
+  },
+  {
+   "name": "Oslo, Norway",
+   "place": "Oslo, Norway",
+   "lat": 59.91273,
+   "lon": 10.74609,
+   "where": "city",
+   "posts": 2,
+   "heads": [],
+   "people": [
+    {
+     "pid": "00133",
+     "name": "Hoffmann, Wilhelm",
+     "first": 1946,
+     "last": 1955
+    },
+    {
+     "pid": "00218",
+     "name": "Oedegaard, Oernulv",
+     "first": 1938,
+     "last": 1972
+    }
+   ]
+  },
+  {
+   "name": "Louisville",
+   "place": "Louisville, United States",
+   "lat": 38.25424,
+   "lon": -85.75941,
+   "where": "city",
+   "posts": 2,
+   "heads": [],
+   "people": [
+    {
+     "pid": "00151",
+     "name": "Keller, William",
+     "first": 1939,
+     "last": 1963
+    },
+    {
+     "pid": "00300",
+     "name": "Trawick Jr., John",
+     "first": 1946,
+     "last": 1964
+    }
+   ]
+  },
+  {
+   "name": "Chicago",
+   "place": "Chicago, United States",
+   "lat": 41.85003,
+   "lon": -87.65005,
+   "where": "city",
+   "posts": 2,
+   "heads": [],
+   "people": [
+    {
+     "pid": "00161",
+     "name": "Kraines, Samuel",
+     "first": 1933,
+     "last": 1950
+    },
+    {
+     "pid": "00196",
+     "name": "Masserman, Jules",
+     "first": 1935,
+     "last": 1963
+    }
+   ]
+  },
+  {
+   "name": "Santa Barbara",
+   "place": "Santa Barbara, United States",
+   "lat": 34.42083,
+   "lon": -119.69819,
+   "where": "city",
+   "posts": 2,
+   "heads": [],
+   "people": [
+    {
+     "pid": "00166",
+     "name": "Lambert, Richard",
+     "first": 1946,
+     "last": 1963
+    },
+    {
+     "pid": "00259",
+     "name": "Russell, Ernest",
+     "first": 1937,
+     "last": 1963
+    }
+   ]
+  },
+  {
+   "name": "Cincinnati",
+   "place": "Cincinnati, United States",
+   "lat": 39.12711,
+   "lon": -84.51439,
+   "where": "city",
+   "posts": 2,
+   "heads": [],
+   "people": [
+    {
+     "pid": "00170",
+     "name": "LaVallee*, Joseph",
+     "first": 1938,
+     "last": 1962
+    },
+    {
+     "pid": "00175",
+     "name": "Levine, Maurice",
+     "first": 1932,
+     "last": 1963
+    }
+   ]
+  },
+  {
+   "name": "Providence",
+   "place": "Providence, United States",
+   "lat": 41.82399,
+   "lon": -71.41283,
+   "where": "city",
+   "posts": 2,
+   "heads": [],
+   "people": [
+    {
+     "pid": "00197",
+     "name": "Mather (Stevenson/Behrendt/Eiden), Vera",
+     "first": 1947,
+     "last": 1963
+    },
+    {
+     "pid": "00319",
+     "name": "Williams*, Harold",
+     "first": 1941,
+     "last": 1963
+    }
+   ]
+  },
+  {
+   "name": "Austin",
+   "place": "Austin, United States",
+   "lat": 30.26715,
+   "lon": -97.74306,
+   "where": "city",
+   "posts": 2,
+   "heads": [],
+   "people": [
+    {
+     "pid": "00242",
+     "name": "Reynolds, Chester",
+     "first": 1954,
+     "last": 1963
+    },
+    {
+     "pid": "00316",
+     "name": "White, Paul",
+     "first": 1938,
+     "last": 1948
+    }
+   ]
+  },
+  {
+   "name": "Towson",
+   "place": "Towson, United States",
+   "lat": 39.4015,
+   "lon": -76.60191,
+   "where": "city",
+   "posts": 2,
+   "heads": [],
+   "people": [
+    {
+     "pid": "00262",
+     "name": "Sargent, George",
+     "first": 1919,
+     "last": 1950
+    },
+    {
+     "pid": "00264",
+     "name": "Saunders, Eleanora",
+     "first": 1920,
+     "last": 1933
+    }
+   ]
+  },
+  {
+   "name": "Memphis",
+   "place": "Memphis, United States",
+   "lat": 35.14953,
+   "lon": -90.04898,
+   "where": "city",
+   "posts": 1,
+   "heads": [],
+   "people": [
+    {
+     "pid": "00001",
+     "name": "Adler, Justin",
+     "first": 1937,
+     "last": 1963
+    }
+   ]
+  },
+  {
+   "name": "Philadelphia",
+   "place": "Philadelphia, United States",
+   "lat": 39.95238,
+   "lon": -75.16362,
+   "where": "city",
+   "posts": 1,
+   "heads": [],
+   "people": [
+    {
+     "pid": "00003",
+     "name": "Allen, Frederick",
+     "first": 1925,
+     "last": 1963
+    }
+   ]
+  },
+  {
+   "name": "Valparaíso, Chile",
+   "place": "Valparaíso, Chile",
+   "lat": -33.036,
+   "lon": -71.62963,
+   "where": "city",
+   "posts": 1,
+   "heads": [],
+   "people": [
+    {
+     "pid": "00007",
+     "name": "Arcaya, Amparo",
+     "first": 1957,
+     "last": 1998
+    }
+   ]
+  },
+  {
+   "name": "Perry Point",
+   "place": "Perry Point, United States",
+   "lat": 39.5542797,
+   "lon": -76.071894,
+   "where": "city",
+   "posts": 1,
+   "heads": [],
+   "people": [
+    {
+     "pid": "00011",
+     "name": "Ball, Josephine",
+     "first": 1955,
+     "last": 1967
+    }
+   ]
+  },
+  {
+   "name": "Bristol, United Kingdom",
+   "place": "Bristol, United Kingdom",
+   "lat": 51.45523,
+   "lon": -2.59665,
+   "where": "city",
+   "posts": 1,
+   "heads": [],
+   "people": [
+    {
+     "pid": "00013",
+     "name": "Barbour, Robert",
+     "first": 1944,
+     "last": 1989
+    }
+   ]
+  },
+  {
+   "name": "Atlanta",
+   "place": "Atlanta, United States",
+   "lat": 33.749,
+   "lon": -84.38798,
+   "where": "city",
+   "posts": 1,
+   "heads": [],
+   "people": [
+    {
+     "pid": "00018",
+     "name": "Beall*, Charles",
+     "first": 1930,
+     "last": 1963
+    }
+   ]
+  },
+  {
+   "name": "Berkeley",
+   "place": "Berkeley, United States",
+   "lat": 37.87159,
+   "lon": -122.27275,
+   "where": "city",
+   "posts": 1,
+   "heads": [],
+   "people": [
+    {
+     "pid": "00023",
+     "name": "Bennett*, Abram",
+     "first": 1942,
+     "last": 1963
+    }
+   ]
+  },
+  {
+   "name": "Denver",
+   "place": "Denver, United States",
+   "lat": 39.73915,
+   "lon": -104.9847,
+   "where": "city",
+   "posts": 1,
+   "heads": [],
+   "people": [
+    {
+     "pid": "00028",
+     "name": "Billings, Edward",
+     "first": 1934,
+     "last": 1963
+    }
+   ]
+  },
+  {
+   "name": "Northampton",
+   "place": "Northampton, United States",
+   "lat": 42.32509,
+   "lon": -72.6412,
+   "where": "city",
+   "posts": 1,
+   "heads": [],
+   "people": [
+    {
+     "pid": "00031",
+     "name": "Booth, Marion",
+     "first": 1941,
+     "last": 1962
+    }
+   ]
+  },
+  {
+   "name": "Asheville",
+   "place": "Asheville, United States",
+   "lat": 35.60095,
+   "lon": -82.55402,
+   "where": "city",
+   "posts": 1,
+   "heads": [],
+   "people": [
+    {
+     "pid": "00033",
+     "name": "Bradley, John",
+     "first": 1948,
+     "last": 1963
+    }
+   ]
+  },
+  {
+   "name": "Cambridge",
+   "place": "Cambridge, United States",
+   "lat": 42.3751,
+   "lon": -71.10561,
+   "where": "city",
+   "posts": 1,
+   "heads": [],
+   "people": [
+    {
+     "pid": "00034",
+     "name": "Branscombe*, Grace",
+     "first": 1939,
+     "last": 1950
+    }
+   ]
+  },
+  {
+   "name": "White Plains",
+   "place": "White Plains, United States",
+   "lat": 41.03399,
+   "lon": -73.76291,
+   "where": "city",
+   "posts": 1,
+   "heads": [],
+   "people": [
+    {
+     "pid": "00044",
+     "name": "Burdick, Dorothy",
+     "first": 1931,
+     "last": 1961
+    }
+   ]
+  },
+  {
+   "name": "Golden Valley",
+   "place": "Golden Valley, United States",
+   "lat": 45.00969,
+   "lon": -93.34912,
+   "where": "city",
+   "posts": 1,
+   "heads": [],
+   "people": [
+    {
+     "pid": "00051",
+     "name": "Challman, S.",
+     "first": 1940,
+     "last": 1950
+    }
+   ]
+  },
+  {
+   "name": "Pittsburgh",
+   "place": "Pittsburgh, United States",
+   "lat": 40.44062,
+   "lon": -79.99589,
+   "where": "city",
+   "posts": 1,
+   "heads": [],
+   "people": [
+    {
+     "pid": "00052",
+     "name": "Clark, Dean",
+     "first": 1962,
+     "last": 1980
+    }
+   ]
+  },
+  {
+   "name": "Menands",
+   "place": "Menands, United States",
+   "lat": 42.69202,
+   "lon": -73.72456,
+   "where": "city",
+   "posts": 1,
+   "heads": [],
+   "people": [
+    {
+     "pid": "00059",
+     "name": "Cornell, William",
+     "first": 1924,
+     "last": 1963
+    }
+   ]
+  },
+  {
+   "name": "Stockbridge",
+   "place": "Stockbridge, United States",
+   "lat": 42.28759,
+   "lon": -73.32039,
+   "where": "city",
+   "posts": 1,
+   "heads": [],
+   "people": [
+    {
+     "pid": "00060",
+     "name": "Corson, Harold",
+     "first": 1936,
+     "last": 1950
+    }
+   ]
+  },
+  {
+   "name": "Milwaukee",
+   "place": "Milwaukee, United States",
+   "lat": 43.0389,
+   "lon": -87.90647,
+   "where": "city",
+   "posts": 1,
+   "heads": [],
+   "people": [
+    {
+     "pid": "00066",
+     "name": "Danziger, Lewis",
+     "first": 1942,
+     "last": 1963
+    }
+   ]
+  },
+  {
+   "name": "Sydney, Australia",
+   "place": "Sydney, Australia",
+   "lat": -33.86785,
+   "lon": 151.20732,
+   "where": "city",
+   "posts": 1,
+   "heads": [],
+   "people": [
+    {
+     "pid": "00068",
+     "name": "Dawson*, William",
+     "first": 1927,
+     "last": 1951
+    }
+   ]
+  },
+  {
+   "name": "Rio de Janeiro, Brazil",
+   "place": "Rio de Janeiro, Brazil",
+   "lat": -22.90642,
+   "lon": -43.18223,
+   "where": "city",
+   "posts": 1,
+   "heads": [],
+   "people": [
+    {
+     "pid": "00074",
+     "name": "Doyle, Iracy",
+     "first": 1935,
+     "last": 1956
+    }
+   ]
+  },
+  {
+   "name": "Richmond",
+   "place": "Richmond, United States",
+   "lat": 37.55376,
+   "lon": -77.46026,
+   "where": "city",
+   "posts": 1,
+   "heads": [],
+   "people": [
+    {
+     "pid": "00075",
+     "name": "Drewry Jr., Patrick",
+     "first": 1940,
+     "last": 1963
+    }
+   ]
+  },
+  {
+   "name": "Pasadena",
+   "place": "Pasadena, United States",
+   "lat": 34.14778,
+   "lon": -118.14452,
+   "where": "city",
+   "posts": 1,
+   "heads": [],
+   "people": [
+    {
+     "pid": "00077",
+     "name": "Duncan, Herbert",
+     "first": 1946,
+     "last": 1963
+    }
+   ]
+  },
+  {
+   "name": "Laurel",
+   "place": "Laurel, United States",
+   "lat": 39.09928,
+   "lon": -76.84831,
+   "where": "city",
+   "posts": 1,
+   "heads": [],
+   "people": [
+    {
+     "pid": "00081",
+     "name": "Dunton Jr., William",
+     "first": 1939,
+     "last": 1950
+    }
+   ]
+  },
+  {
+   "name": "South Hadley",
+   "place": "South Hadley, United States",
+   "lat": 42.25842,
+   "lon": -72.57453,
+   "where": "city",
+   "posts": 1,
+   "heads": [],
+   "people": [
+    {
+     "pid": "00087",
+     "name": "Fairbank, Ruth",
+     "first": 1938,
+     "last": 1963
+    }
+   ]
+  },
+  {
+   "name": "Youngstown",
+   "place": "Youngstown, United States",
+   "lat": 41.09978,
+   "lon": -80.64952,
+   "where": "city",
+   "posts": 1,
+   "heads": [],
+   "people": [
+    {
+     "pid": "00101",
+     "name": "Friedman*, Maurice",
+     "first": 1932,
+     "last": 1950
+    }
+   ]
+  },
+  {
+   "name": "Albuquerque",
+   "place": "Albuquerque, United States",
+   "lat": 35.08449,
+   "lon": -106.65114,
+   "where": "city",
+   "posts": 1,
+   "heads": [],
+   "people": [
+    {
+     "pid": "00106",
+     "name": "Gay, James",
+     "first": 1961,
+     "last": 1974
+    }
+   ]
+  },
+  {
+   "name": "Quincy",
+   "place": "Quincy, United States",
+   "lat": 39.9356,
+   "lon": -91.40987,
+   "where": "city",
+   "posts": 1,
+   "heads": [],
+   "people": [
+    {
+     "pid": "00107",
+     "name": "Germann, Hildegarde",
+     "first": 1940,
+     "last": 1985
+    }
+   ]
+  },
+  {
+   "name": "Manila, Philippines",
+   "place": "Manila, Philippines",
+   "lat": 14.6042,
+   "lon": 120.9822,
+   "where": "city",
+   "posts": 1,
+   "heads": [],
+   "people": [
+    {
+     "pid": "00109",
+     "name": "Goduco-Aguilar*, Cesarea",
+     "first": 1937,
+     "last": 1963
+    }
+   ]
+  },
+  {
+   "name": "Riverdale",
+   "place": "Riverdale, United States",
+   "lat": 40.90056,
+   "lon": -73.90639,
+   "where": "city",
+   "posts": 1,
+   "heads": [],
+   "people": [
+    {
+     "pid": "00111",
+     "name": "Gratwick, Mitchell",
+     "first": 1950,
+     "last": 1968
+    }
+   ]
+  },
+  {
+   "name": "Rossmere",
+   "place": "Rossmere, United States",
+   "lat": 40.0562084,
+   "lon": -76.2969026,
+   "where": "city",
+   "posts": 1,
+   "heads": [],
+   "people": [
+    {
+     "pid": "00118",
+     "name": "Hammers, James",
+     "first": 1935,
+     "last": 1950
+    }
+   ]
+  },
+  {
+   "name": "Oakland",
+   "place": "Oakland, United States",
+   "lat": 37.80437,
+   "lon": -122.2708,
+   "where": "city",
+   "posts": 1,
+   "heads": [],
+   "people": [
+    {
+     "pid": "00120",
+     "name": "Harms, Herbert",
+     "first": 1942,
+     "last": 1963
+    }
+   ]
+  },
+  {
+   "name": "Lasswade, United Kingdom",
+   "place": "Lasswade, United Kingdom",
+   "lat": 55.88343893889103,
+   "lon": -3.114979591390241,
+   "where": "city",
+   "posts": 1,
+   "heads": [],
+   "people": [
+    {
+     "pid": "00122",
+     "name": "Harrowes, William",
+     "first": 1933,
+     "last": 1954
+    }
+   ]
+  },
+  {
+   "name": "Morristown",
+   "place": "Morristown, United States",
+   "lat": 40.79677,
+   "lon": -74.48154,
+   "where": "city",
+   "posts": 1,
+   "heads": [],
+   "people": [
+    {
+     "pid": "00141",
+     "name": "Ivey*, Evelyn",
+     "first": 1946,
+     "last": 1963
+    }
+   ]
+  },
+  {
+   "name": "Halifax, Canada",
+   "place": "Halifax, Canada",
+   "lat": 44.64269,
+   "lon": -63.57688,
+   "where": "city",
+   "posts": 1,
+   "heads": [],
+   "people": [
+    {
+     "pid": "00147",
+     "name": "Jones, Robert",
+     "first": 1941,
+     "last": 1963
+    }
+   ]
+  },
+  {
+   "name": "Pinebluff",
+   "place": "Pinebluff, United States",
+   "lat": 35.10988,
+   "lon": -79.47226,
+   "where": "city",
+   "posts": 1,
+   "heads": [],
+   "people": [
+    {
+     "pid": "00152",
+     "name": "Kemp, Malcolm",
+     "first": 1936,
+     "last": 1963
+    }
+   ]
+  },
+  {
+   "name": "Seattle",
+   "place": "Seattle, United States",
+   "lat": 47.60621,
+   "lon": -122.33207,
+   "where": "city",
+   "posts": 1,
+   "heads": [],
+   "people": [
+    {
+     "pid": "00186",
+     "name": "Loucks, Roger",
+     "first": 1936,
+     "last": 1969
+    }
+   ]
+  },
+  {
+   "name": "Zürich, Switzerland",
+   "place": "Zürich, Switzerland",
+   "lat": 47.36667,
+   "lon": 8.55,
+   "where": "city",
+   "posts": 1,
+   "heads": [],
+   "people": [
+    {
+     "pid": "00190",
+     "name": "Lutz, Jacob",
+     "first": 1929,
+     "last": 1970
+    }
+   ]
+  },
+  {
+   "name": "Glasgow, United Kingdom",
+   "place": "Glasgow, United Kingdom",
+   "lat": 55.86515,
+   "lon": -4.25763,
+   "where": "city",
+   "posts": 1,
+   "heads": [],
+   "people": [
+    {
+     "pid": "00193",
+     "name": "MacNiven, Angus",
+     "first": 1932,
+     "last": 1965
+    }
+   ]
+  },
+  {
+   "name": "Winnipeg, Canada",
+   "place": "Winnipeg, Canada",
+   "lat": 49.8844,
+   "lon": -97.14704,
+   "where": "city",
+   "posts": 1,
+   "heads": [],
+   "people": [
+    {
+     "pid": "00198",
+     "name": "Mathers*, Alvin",
+     "first": 1919,
+     "last": 1949
+    }
+   ]
+  },
+  {
+   "name": "Santiago, Chile",
+   "place": "Santiago, Chile",
+   "lat": -33.45694,
+   "lon": -70.64827,
+   "where": "city",
+   "posts": 1,
+   "heads": [],
+   "people": [
+    {
+     "pid": "00199",
+     "name": "Matte, Ignacio",
+     "first": 1949,
+     "last": 1966
+    }
+   ]
+  },
+  {
+   "name": "London, Canada",
+   "place": "London, Canada",
+   "lat": 42.98339,
+   "lon": -81.23304,
+   "where": "city",
+   "posts": 1,
+   "heads": [],
+   "people": [
+    {
+     "pid": "00201",
+     "name": "McCausland*, Archibald",
+     "first": 1930,
+     "last": 1959
+    }
+   ]
+  },
+  {
+   "name": "Paris, France",
+   "place": "Paris, France",
+   "lat": 48.85341,
+   "lon": 2.3488,
+   "where": "city",
+   "posts": 1,
+   "heads": [],
+   "people": [
+    {
+     "pid": "00217",
+     "name": "O'Brien, Daniel",
+     "first": 1926,
+     "last": 1948
+    }
+   ]
+  },
+  {
+   "name": "Albany",
+   "place": "Albany, United States",
+   "lat": 42.65258,
+   "lon": -73.75623,
+   "where": "city",
+   "posts": 1,
+   "heads": [],
+   "people": [
+    {
+     "pid": "00228",
+     "name": "Patry, Fred",
+     "first": 1931,
+     "last": 1963
+    }
+   ]
+  },
+  {
+   "name": "Concord",
+   "place": "Concord, United States",
+   "lat": 43.20814,
+   "lon": -71.53757,
+   "where": "city",
+   "posts": 1,
+   "heads": [],
+   "people": [
+    {
+     "pid": "00232",
+     "name": "Philbrook, Anna",
+     "first": 1934,
+     "last": 1964
+    }
+   ]
+  },
+  {
+   "name": "Hagerstown",
+   "place": "Hagerstown, United States",
+   "lat": 39.64176,
+   "lon": -77.71999,
+   "where": "city",
+   "posts": 1,
+   "heads": [],
+   "people": [
+    {
+     "pid": "00233",
+     "name": "Prager, Helmut",
+     "first": 1947,
+     "last": 1958
+    }
+   ]
+  },
+  {
+   "name": "Ann Arbor",
+   "place": "Ann Arbor, United States",
+   "lat": 42.27756,
+   "lon": -83.74088,
+   "where": "city",
+   "posts": 1,
+   "heads": [],
+   "people": [
+    {
+     "pid": "00237",
+     "name": "Raphael, Theophile",
+     "first": 1919,
+     "last": 1963
+    }
+   ]
+  },
+  {
+   "name": "Minneapolis",
+   "place": "Minneapolis, United States",
+   "lat": 44.97997,
+   "lon": -93.26384,
+   "where": "city",
+   "posts": 1,
+   "heads": [],
+   "people": [
+    {
+     "pid": "00240",
+     "name": "Rennie, Thomas",
+     "first": 1941,
+     "last": 1950
+    }
+   ]
+  },
+  {
+   "name": "Geneva, Switzerland",
+   "place": "Geneva, Switzerland",
+   "lat": 46.20222,
+   "lon": 6.14569,
+   "where": "city",
+   "posts": 1,
+   "heads": [],
+   "people": [
+    {
+     "pid": "00246",
+     "name": "Rodger, Thomas",
+     "first": 1948,
+     "last": 1963
+    }
+   ]
+  },
+  {
+   "name": "Birmingham, United Kingdom",
+   "place": "Birmingham, United Kingdom",
+   "lat": 52.48142,
+   "lon": -1.89983,
+   "where": "city",
+   "posts": 1,
+   "heads": [],
+   "people": [
+    {
+     "pid": "00252",
+     "name": "Ross, Charles",
+     "first": 1949,
+     "last": 1971
+    }
+   ]
+  },
+  {
+   "name": "College Park",
+   "place": "College Park, United States",
+   "lat": 38.98067,
+   "lon": -76.93692,
+   "where": "city",
+   "posts": 1,
+   "heads": [],
+   "people": [
+    {
+     "pid": "00253",
+     "name": "Ross, Mabel",
+     "first": 1948,
+     "last": 1963
+    }
+   ]
+  },
+  {
+   "name": "St. Louis",
+   "place": "St. Louis, United States",
+   "lat": 38.62727,
+   "lon": -90.19789,
+   "where": "city",
+   "posts": 1,
+   "heads": [],
+   "people": [
+    {
+     "pid": "00263",
+     "name": "Satterfield, Val",
+     "first": 1926,
+     "last": 1963
+    }
+   ]
+  },
+  {
+   "name": "Cleveland Heights",
+   "place": "Cleveland Heights, United States",
+   "lat": 41.52005,
+   "lon": -81.55624,
+   "where": "city",
+   "posts": 1,
+   "heads": [],
+   "people": [
+    {
+     "pid": "00265",
+     "name": "Schneider, Wilmot",
+     "first": 1947,
+     "last": 1964
+    }
+   ]
+  },
+  {
+   "name": "Syracuse",
+   "place": "Syracuse, United States",
+   "lat": 43.04812,
+   "lon": -76.14742,
+   "where": "city",
+   "posts": 1,
+   "heads": [],
+   "people": [
+    {
+     "pid": "00274",
+     "name": "Siewers, Albert",
+     "first": 1921,
+     "last": 1950
+    }
+   ]
+  },
+  {
+   "name": "Palo Alto",
+   "place": "Palo Alto, United States",
+   "lat": 37.44188,
+   "lon": -122.14302,
+   "where": "city",
+   "posts": 1,
+   "heads": [],
+   "people": [
+    {
+     "pid": "00281",
+     "name": "Stannard*, Amy",
+     "first": 1947,
+     "last": 1956
+    }
+   ]
+  },
+  {
+   "name": "Orangeburg",
+   "place": "Orangeburg, United States",
+   "lat": 41.04649,
+   "lon": -73.94958,
+   "where": "city",
+   "posts": 1,
+   "heads": [],
+   "people": [
+    {
+     "pid": "00282",
+     "name": "Starks, Hamlin",
+     "first": 1934,
+     "last": 1943
+    }
+   ]
+  },
+  {
+   "name": "Greensboro",
+   "place": "Greensboro, United States",
+   "lat": 36.07264,
+   "lon": -79.79198,
+   "where": "city",
+   "posts": 1,
+   "heads": [],
+   "people": [
+    {
+     "pid": "00291",
+     "name": "Taylor*, Wesley",
+     "first": 1940,
+     "last": 1950
+    }
+   ]
+  },
+  {
+   "name": "Burley in Wharfedale, United Kingdom",
+   "place": "Burley in Wharfedale, United Kingdom",
+   "lat": 53.9102,
+   "lon": -1.75798,
+   "where": "city",
+   "posts": 1,
+   "heads": [],
+   "people": [
+    {
+     "pid": "00305",
+     "name": "Valentine, James",
+     "first": 1939,
+     "last": 1971
+    }
+   ]
+  },
+  {
+   "name": "Chiang Mai, Thailand",
+   "place": "Chiang Mai, Thailand",
+   "lat": 18.79038,
+   "lon": 98.98468,
+   "where": "city",
+   "posts": 1,
+   "heads": [],
+   "people": [
+    {
+     "pid": "00310",
+     "name": "Watana*, Arie",
+     "first": 1938,
+     "last": 1963
+    }
+   ]
+  },
+  {
+   "name": "New Orleans",
+   "place": "New Orleans, United States",
+   "lat": 29.95465,
+   "lon": -90.07507,
+   "where": "city",
+   "posts": 1,
+   "heads": [],
+   "people": [
+    {
+     "pid": "00312",
+     "name": "Watters, Theodore",
+     "first": 1935,
+     "last": 1963
+    }
+   ]
+  },
+  {
+   "name": "Oklahoma City",
+   "place": "Oklahoma City, United States",
+   "lat": 35.46756,
+   "lon": -97.51643,
+   "where": "city",
+   "posts": 1,
+   "heads": [],
+   "people": [
+    {
+     "pid": "00321",
+     "name": "Willie, James",
+     "first": 1937,
+     "last": 1946
+    }
+   ]
+  },
+  {
+   "name": "Charlottesville",
+   "place": "Charlottesville, United States",
+   "lat": 38.02931,
+   "lon": -78.47668,
+   "where": "city",
+   "posts": 1,
+   "heads": [],
+   "people": [
+    {
+     "pid": "00322",
+     "name": "Wilson*, David",
+     "first": 1929,
+     "last": 1963
+    }
+   ]
+  },
+  {
+   "name": "Brooklyn",
+   "place": "Brooklyn, United States",
+   "lat": 40.6501,
+   "lon": -73.94958,
+   "where": "city",
+   "posts": 1,
+   "heads": [],
+   "people": [
+    {
+     "pid": "00326",
+     "name": "Wortis, Joseph",
+     "first": 1949,
+     "last": 1963
+    }
+   ]
+  },
+  {
+   "name": "Berlin, Germany",
+   "place": "Berlin, Germany",
+   "lat": 52.52437,
+   "lon": 13.41053,
+   "where": "city",
+   "posts": 1,
+   "heads": [],
+   "people": [
+    {
+     "pid": "00328",
+     "name": "Wuth, Otto",
+     "first": 1935,
+     "last": 1945
+    }
+   ]
+  },
+  {
+   "name": "Lawrence",
+   "place": "Lawrence, United States",
+   "lat": 38.97167,
+   "lon": -95.23525,
+   "where": "city",
+   "posts": 1,
+   "heads": [],
+   "people": [
+    {
+     "pid": "00329",
+     "name": "Yorshis*, Morris",
+     "first": 1947,
+     "last": 1963
+    }
+   ]
+  },
+  {
+   "name": "Omaha",
+   "place": "Omaha, United States",
+   "lat": 41.25626,
+   "lon": -95.94043,
+   "where": "city",
+   "posts": 1,
+   "heads": [],
+   "people": [
+    {
+     "pid": "00330",
+     "name": "Young, Richard",
+     "first": 1933,
+     "last": 1950
+    }
+   ]
+  }
+ ]
+}

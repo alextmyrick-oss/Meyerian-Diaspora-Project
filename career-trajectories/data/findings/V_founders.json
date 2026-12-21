@@ -1,0 +1,714 @@
+{
+ "source": "statistical_reports/V/code/data/V_foundings.csv and V_summary.json",
+ "founders": 57,
+ "women": 9,
+ "foundings": 74,
+ "dated": 63,
+ "first_head": 30,
+ "kinds": [
+  [
+   "Psychiatric clinic or hospital psychiatric service",
+   15
+  ],
+  [
+   "Hospital or sanitarium",
+   14
+  ],
+  [
+   "Medical school department of psychiatry",
+   10
+  ],
+  [
+   "Government or wartime unit",
+   9
+  ],
+  [
+   "Other programme or service",
+   9
+  ],
+  [
+   "Professional or scientific society",
+   8
+  ],
+  [
+   "Division within a medical school or university",
+   6
+  ],
+  [
+   "Institute or foundation",
+   3
+  ]
+ ],
+ "timing": [
+  7,
+  2,
+  38
+ ],
+ "by_period": [
+  [
+   11,
+   56
+  ],
+  [
+   22,
+   91
+  ],
+  [
+   24,
+   173
+  ]
+ ],
+ "periods": [
+  "1908-19",
+  "1920-29",
+  "1930-41"
+ ],
+ "rows": [
+  {
+   "label": "Full professor",
+   "a": [
+    28,
+    57
+   ],
+   "b": [
+    60,
+    270
+   ],
+   "p": 0.00011079208763619225
+  },
+  {
+   "label": "APA Fellow or higher",
+   "a": [
+    30,
+    57
+   ],
+   "b": [
+    138,
+    270
+   ],
+   "p": 0.8845967032485056
+  }
+ ],
+ "items": [
+  {
+   "pid": "00013",
+   "name": "Barbour, Robert",
+   "year": 1969,
+   "year_text": "1969",
+   "what": "Founder and Lecturer - University of the Third Age, Bristol branch",
+   "kind": "Other programme or service"
+  },
+  {
+   "pid": "00017",
+   "name": "Bartemeier*, Leo",
+   "year": 1938,
+   "year_text": "1938",
+   "what": "Founder - Detroit Psychoanalytic Society",
+   "kind": "Professional or scientific society"
+  },
+  {
+   "pid": "00022",
+   "name": "Benjamin, Erich",
+   "year": 1921,
+   "year_text": "1921",
+   "what": "Proprietor and Director - Kindersanatorium Zell",
+   "kind": "Hospital or sanitarium"
+  },
+  {
+   "pid": "00023",
+   "name": "Bennett*, Abram",
+   "year": 1933,
+   "year_text": "1933",
+   "what": "Organizer and Director - Fever Therapy Research Department - University of Nebraska Fever Therapy Research Department",
+   "kind": "Division within a medical school or university"
+  },
+  {
+   "pid": "00052",
+   "name": "Clark, Dean",
+   "year": 1948,
+   "year_text": "1948",
+   "what": "Founding member - American Public Health Association, Medical Care Section",
+   "kind": "Professional or scientific society"
+  },
+  {
+   "pid": "00063",
+   "name": "Curran, Desmond",
+   "year": 1934,
+   "year_text": "1934",
+   "what": "St George's Hospital, London: first consultant psychiatrist (c.1934), who with Eliot Slater built its department of psychiatry",
+   "kind": "Psychiatric clinic or hospital psychiatric service"
+  },
+  {
+   "pid": "00074",
+   "name": "Doyle, Iracy",
+   "year": 1943,
+   "year_text": "1943",
+   "what": "Founder - Clinica de Repouso da Tijuca",
+   "kind": "Hospital or sanitarium"
+  },
+  {
+   "pid": "00074",
+   "name": "Doyle, Iracy",
+   "year": 1952,
+   "year_text": "1952",
+   "what": "Founder - Instituto de Medicina Psicologica",
+   "kind": "Psychiatric clinic or hospital psychiatric service"
+  },
+  {
+   "pid": "00105",
+   "name": "Gardner, Robert",
+   "year": 1935,
+   "year_text": "1935",
+   "what": "Owner and Medical Director - Elmwood Sanitarium",
+   "kind": "Hospital or sanitarium"
+  },
+  {
+   "pid": "00209",
+   "name": "Molloy Jr., James",
+   "year": 1943,
+   "year_text": "1943",
+   "what": "Co-owner - Montrose Hospital",
+   "kind": "Hospital or sanitarium"
+  },
+  {
+   "pid": "00211",
+   "name": "Morphy*, Arthur",
+   "year": 1917,
+   "year_text": "1917",
+   "what": "Organizer - Psychiatric Clinic - Royal Victoria Hospital",
+   "kind": "Psychiatric clinic or hospital psychiatric service"
+  },
+  {
+   "pid": "00213",
+   "name": "Munro, Thomas",
+   "year": 1946,
+   "year_text": "1946",
+   "what": "Founder - Indian Psychiatric Society, joint,",
+   "kind": "Professional or scientific society"
+  },
+  {
+   "pid": "00235",
+   "name": "Putnam, Marian",
+   "year": 1943,
+   "year_text": "1943",
+   "what": "Founder and Co-Director - James Jackson Putnam Children's Center",
+   "kind": "Psychiatric clinic or hospital psychiatric service"
+  },
+  {
+   "pid": "00244",
+   "name": "Richter, Curt",
+   "year": 1942,
+   "year_text": "1942",
+   "what": "Organiser and director, city-wide experimental anti-plague rat-control campaign, Baltimore, under the Office of Scientific Research and Development",
+   "kind": "Government or wartime unit"
+  },
+  {
+   "pid": "00264",
+   "name": "Saunders, Eleanora",
+   "year": 1915,
+   "year_text": "1915",
+   "what": "Co-founder and half owner - Waverley Sanitarium",
+   "kind": "Hospital or sanitarium"
+  },
+  {
+   "pid": "00268",
+   "name": "Scott, Augusta",
+   "year": 1922,
+   "year_text": "1922",
+   "what": "Founder - Neuropsychiatric Service for Employees - Metropolitan Life Insurance Company",
+   "kind": "Psychiatric clinic or hospital psychiatric service"
+  },
+  {
+   "pid": "00314",
+   "name": "Wertheimer (Wertham), Frederick",
+   "year": 1932,
+   "year_text": "1932",
+   "what": "Psychiatric Clinic of the Court of General Sessions, New York, organiser and first director (\"first clinic of its kind in the United States\", his own account)",
+   "kind": "Government or wartime unit"
+  },
+  {
+   "pid": "00247",
+   "name": "Rogerson, Cuthbert",
+   "year": 1946,
+   "year_text": "1946",
+   "what": "First medical director of the Seton Institute, Baltimore, from 1946, when the old Mount Hope Retreat reopened under that name",
+   "kind": "Hospital or sanitarium"
+  },
+  {
+   "pid": "00028",
+   "name": "Billings, Edward",
+   "year": 1930,
+   "year_text": "1930-31",
+   "what": "Organised and directed the first medical, diabetic and neurological out-patient clinic, Indiana University Hospital",
+   "kind": "Other programme or service"
+  },
+  {
+   "pid": "00045",
+   "name": "Burrow, Trigant",
+   "year": 1927,
+   "year_text": "1927",
+   "what": "Lifwynn Foundation, incorporated 1927, with Burrow as scientific director",
+   "kind": "Institute or foundation"
+  },
+  {
+   "pid": "00190",
+   "name": "Lutz, Jacob",
+   "year": 1947,
+   "year_text": "1947",
+   "what": "Took over the Stephansburg children's ward (1928/29), built the canton of Zurich's child psychiatric service and became its first chief physician (1947)",
+   "kind": "Psychiatric clinic or hospital psychiatric service"
+  },
+  {
+   "pid": "00191",
+   "name": "Lyman, Richard",
+   "year": 1931,
+   "year_text": "1931-37 (PUMC)",
+   "what": "Founding Duke Professor of Neuropsychiatry; established academic psychiatry at Peking Union Medical College",
+   "kind": "Medical school department of psychiatry"
+  },
+  {
+   "pid": "00295",
+   "name": "Thompson, Clara",
+   "year": 1943,
+   "year_text": "1943",
+   "what": "William Alanson White Institute: co-founder (1943, with Fromm, Fromm-Reichmann, Sullivan, David and Janet Rioch) and first director; incorporated under that name 1946",
+   "kind": "Institute or foundation"
+  },
+  {
+   "pid": "00028",
+   "name": "Billings, Edward",
+   "year": 1934,
+   "year_text": "1934",
+   "what": "Head of Department of Psychiatry - Liaison Psychiatry, University of Colorado School of Medicine",
+   "kind": "Division within a medical school or university"
+  },
+  {
+   "pid": "00046",
+   "name": "Cameron, Donald",
+   "year": 1943,
+   "year_text": "1943",
+   "what": "Director, Allan Memorial Institute of Psychiatry",
+   "kind": "Hospital or sanitarium"
+  },
+  {
+   "pid": "00046",
+   "name": "Cameron, Donald",
+   "year": 1943,
+   "year_text": "1943",
+   "what": "First chair, Department of Psychiatry, McGill University",
+   "kind": "Medical school department of psychiatry"
+  },
+  {
+   "pid": "00053",
+   "name": "Cobb, Stanley",
+   "year": 1934,
+   "year_text": "1934",
+   "what": "Chairman - Section on Diseases of the Nervous System, Massachusetts General Hospital",
+   "kind": "Psychiatric clinic or hospital psychiatric service"
+  },
+  {
+   "pid": "00062",
+   "name": "Crispell*, Raymond",
+   "year": 1933,
+   "year_text": "1933",
+   "what": "Head of the Division of Neuropsychiatry, Department of Medicine, Duke (a 1931 department under E. M. Poate is recorded in one Duke caption)",
+   "kind": "Division within a medical school or university"
+  },
+  {
+   "pid": "00063",
+   "name": "Curran, Desmond",
+   "year": 1961,
+   "year_text": "1961",
+   "what": "First professor of psychiatry, St George's Hospital Medical School",
+   "kind": "Medical school department of psychiatry"
+  },
+  {
+   "pid": "00089",
+   "name": "Farrar, Clarence",
+   "year": 1925,
+   "year_text": "1925",
+   "what": "Director, Toronto Psychiatric Hospital",
+   "kind": "Hospital or sanitarium"
+  },
+  {
+   "pid": "00103",
+   "name": "Gantt, William",
+   "year": 1930,
+   "year_text": "1930",
+   "what": "Pavlovian Laboratory, Henry Phipps Psychiatric Clinic: founder and director (1930-64)",
+   "kind": "Division within a medical school or university"
+  },
+  {
+   "pid": "00103",
+   "name": "Gantt, William",
+   "year": 1948,
+   "year_text": "1948",
+   "what": "Psychological Research Laboratory, Veterans Administration Hospital, Perry Point, Maryland: co-founder, with William Reese",
+   "kind": "Government or wartime unit"
+  },
+  {
+   "pid": "00103",
+   "name": "Gantt, William",
+   "year": 1955,
+   "year_text": "1955",
+   "what": "Pavlovian Society: founder and president (1955-65)",
+   "kind": "Professional or scientific society"
+  },
+  {
+   "pid": "00133",
+   "name": "Hoffmann, Wilhelm",
+   "year": 1946,
+   "year_text": "1946",
+   "what": "First chief physician for psychiatry, postwar Norwegian Directorate of Health",
+   "kind": "Government or wartime unit"
+  },
+  {
+   "pid": "00147",
+   "name": "Jones, Robert",
+   "year": 1947,
+   "year_text": "1947",
+   "what": "Head of Department of Psychiatry, Dalhousie University Faculty of Medicine",
+   "kind": "Medical school department of psychiatry"
+  },
+  {
+   "pid": "00147",
+   "name": "Jones, Robert",
+   "year": 1957,
+   "year_text": "1957",
+   "what": "Psychiatrist-in-Chief, Victoria General Hospital",
+   "kind": "Psychiatric clinic or hospital psychiatric service"
+  },
+  {
+   "pid": "00149",
+   "name": "Kanner, Leo",
+   "year": 1930,
+   "year_text": "1930",
+   "what": "Child psychiatry clinic, Harriet Lane Home, Johns Hopkins Hospital: founder and director; the first child psychiatric clinic in the United States",
+   "kind": "Psychiatric clinic or hospital psychiatric service"
+  },
+  {
+   "pid": "00152",
+   "name": "Kemp, Malcolm",
+   "year": 1936,
+   "year_text": "1936",
+   "what": "Pinebluff Sanitarium, North Carolina, co-founder with Claude A. Boseman",
+   "kind": "Hospital or sanitarium"
+  },
+  {
+   "pid": "00171",
+   "name": "Leighton, Alexander",
+   "year": 1945,
+   "year_text": "1945",
+   "what": "Head (director) of the Foreign Morale Analysis Division, Office of War Information",
+   "kind": "Government or wartime unit"
+  },
+  {
+   "pid": "00173",
+   "name": "Lemkau, Paul",
+   "year": 1941,
+   "year_text": "1941",
+   "what": "Founding director, mental hygiene unit, Johns Hopkins School of Hygiene and Public Health",
+   "kind": "Division within a medical school or university"
+  },
+  {
+   "pid": "00191",
+   "name": "Lyman, Richard",
+   "year": 1940,
+   "year_text": "1940",
+   "what": "Founding chairman of the Department of Neuropsychiatry (later Psychiatry), Duke, 1940; a Division of Neuropsychiatry in the Department of Medicine existed from 1933 (Crispell)",
+   "kind": "Medical school department of psychiatry"
+  },
+  {
+   "pid": "00208",
+   "name": "Miller, Wilbur",
+   "year": 1947,
+   "year_text": "1947",
+   "what": "Head of the Iowa Mental Health Authority from its establishment (ex officio)",
+   "kind": "Government or wartime unit"
+  },
+  {
+   "pid": "00219",
+   "name": "Oliver, John",
+   "year": 1917,
+   "year_text": "1917/18",
+   "what": "First chief medical officer, Supreme Bench of Baltimore",
+   "kind": "Government or wartime unit"
+  },
+  {
+   "pid": "00227",
+   "name": "Paton, Stewart",
+   "year": 1910,
+   "year_text": "1910",
+   "what": "First student mental health centre, Princeton University",
+   "kind": "Psychiatric clinic or hospital psychiatric service"
+  },
+  {
+   "pid": "00244",
+   "name": "Richter, Curt",
+   "year": 1922,
+   "year_text": "1922",
+   "what": "Psychobiology Laboratory, Henry Phipps Psychiatric Clinic: first director under its new name (1922-57), succeeding John B. Watson; the laboratory dated from 1908 as the psychology laboratory",
+   "kind": "Division within a medical school or university"
+  },
+  {
+   "pid": "00246",
+   "name": "Rodger, Thomas",
+   "year": 1948,
+   "year_text": "1948",
+   "what": "Head of Department of Psychological Medicine, University of Glasgow Faculty of Medicine",
+   "kind": "Medical school department of psychiatry"
+  },
+  {
+   "pid": "00281",
+   "name": "Stannard*, Amy",
+   "year": 1942,
+   "year_text": "1942",
+   "what": "First head, Seagoville internment camp, Texas (not the first warden of the reformatory)",
+   "kind": "Government or wartime unit"
+  },
+  {
+   "pid": "00307",
+   "name": "Wang, Ging-Hsi",
+   "year": 1927,
+   "year_text": "1927",
+   "what": "Founded the psychology department, National Sun Yat-sen University, with Fu Sinian's support",
+   "kind": "Other programme or service"
+  },
+  {
+   "pid": "00307",
+   "name": "Wang, Ging-Hsi",
+   "year": 1924,
+   "year_text": "1924",
+   "what": "First head, Education Department, Zhongzhou University",
+   "kind": "Other programme or service"
+  },
+  {
+   "pid": "00310",
+   "name": "Watana*, Arie",
+   "year": 1938,
+   "year_text": "1938",
+   "what": "First director, Northern Psychiatric Hospital, Lampang, Thailand (moved to Chiang Mai 1947; renamed Suanprung 1954)",
+   "kind": "Hospital or sanitarium"
+  },
+  {
+   "pid": "00314",
+   "name": "Wertheimer (Wertham), Frederick",
+   "year": 1946,
+   "year_text": "1946",
+   "what": "Lafargue Clinic, Harlem, the first mental hygiene clinic in Harlem: founder, with Richard Wright and Earl Brown (Rev. Shelton Hale Bishop also credited), and director",
+   "kind": "Psychiatric clinic or hospital psychiatric service"
+  },
+  {
+   "pid": "00322",
+   "name": "Wilson*, David",
+   "year": 1929,
+   "year_text": "1929",
+   "what": "Founding head of the department of neurology and psychiatry, University of Virginia (associate professor 1929, professor 1935)",
+   "kind": "Medical school department of psychiatry"
+  },
+  {
+   "pid": "00322",
+   "name": "Wilson*, David",
+   "year": 1921,
+   "year_text": "1921",
+   "what": "Psychiatrist-in-Chief, Clifton Springs Sanitarium",
+   "kind": "Psychiatric clinic or hospital psychiatric service"
+  },
+  {
+   "pid": "00312",
+   "name": "Watters, Theodore",
+   "year": 1936,
+   "year_text": "1936",
+   "what": "Tulane's Division of Psychiatry, Department of Medicine: organised it from 1936, building its Rockefeller-funded psychiatric out-patient clinic; head of the Department of Psychiatry 1942-45 (master); reorganised under Robert Heath as the Department of Psychiatry and Neurology, 1949. Not Tulane's first teacher of psychiatry (Holbrook, Cazanavette, Connely taught neuropsychiatry before him)",
+   "kind": "Medical school department of psychiatry"
+  },
+  {
+   "pid": "00003",
+   "name": "Allen, Frederick",
+   "year": 1925,
+   "year_text": "1925",
+   "what": "First director, Philadelphia Child Guidance Clinic, hired as director of the newly founded clinic",
+   "kind": "Psychiatric clinic or hospital psychiatric service"
+  },
+  {
+   "pid": "00052",
+   "name": "Clark, Dean",
+   "year": 1946,
+   "year_text": "1946",
+   "what": "First medical director, Health Insurance Plan of Greater New York, from its organisation (before it began operating in 1947)",
+   "kind": "Other programme or service"
+  },
+  {
+   "pid": "00082",
+   "name": "Ebaugh, Franklin",
+   "year": 1924,
+   "year_text": "1924",
+   "what": "Founder and first director, Colorado Psychopathic Hospital (appointed director December 1924, before its 1925 opening), and founding head of the University of Colorado department of psychiatry",
+   "kind": "Hospital or sanitarium"
+  },
+  {
+   "pid": "00082",
+   "name": "Ebaugh, Franklin",
+   "year": 1924,
+   "year_text": "1924",
+   "what": "Founding head, Department of Psychiatry, University of Colorado School of Medicine (professor of psychiatry from 1924)",
+   "kind": "Medical school department of psychiatry"
+  },
+  {
+   "pid": "00198",
+   "name": "Mathers*, Alvin",
+   "year": 1919,
+   "year_text": "1919",
+   "what": "First director, Winnipeg Psychopathic Hospital, from its opening",
+   "kind": "Hospital or sanitarium"
+  },
+  {
+   "pid": "00234",
+   "name": "Preston, George",
+   "year": 1921,
+   "year_text": "1921",
+   "what": "First superintendent, Georgia State Training School for the Mentally Defective, Gracewood, from its opening in July 1921",
+   "kind": "Hospital or sanitarium"
+  },
+  {
+   "pid": "00273",
+   "name": "Shirley, Hale",
+   "year": 1939,
+   "year_text": "1939",
+   "what": "Executive director of the Psychiatric Pediatric (later Child Psychiatry) Unit, Stanford, from its opening",
+   "kind": "Psychiatric clinic or hospital psychiatric service"
+  },
+  {
+   "pid": "00288",
+   "name": "Syz, Hans",
+   "year": 1927,
+   "year_text": "1927",
+   "what": "Lifwynn Foundation for Laboratory Research in Analytic and Social Psychiatry: co-founder with Trigant Burrow and Clarence Shields; secretary 1927-50, president 1951-91",
+   "kind": "Institute or foundation"
+  },
+  {
+   "pid": "00257",
+   "name": "Ruby, Carl",
+   "year": 1939,
+   "year_text": "1939",
+   "what": "Director of a new personal-service department, Jewish Community Center, Hollenbeck Heights, Los Angeles, announced on his return from Johns Hopkins",
+   "kind": "Other programme or service"
+  }
+ ],
+ "undated": [
+  {
+   "pid": "00009",
+   "name": "Bagley Jr., Charles",
+   "what": "Organised and headed the Section on Head Surgery, Office of the Surgeon General (his own account, as recorded in the master)"
+  },
+  {
+   "pid": "00035",
+   "name": "Brickner, Ruth",
+   "what": "Co-founder - Riverdale Mental Health Association"
+  },
+  {
+   "pid": "00036",
+   "name": "Brogden, Wilfred",
+   "what": "Founder; Chairman - Psychonomic Society"
+  },
+  {
+   "pid": "00052",
+   "name": "Clark, Dean",
+   "what": "Founding leader - Cooperative Health Federation of America (predecessor of the Group Health Association of America)"
+  },
+  {
+   "pid": "00059",
+   "name": "Cornell, William",
+   "what": "Owner - Private sanitarium, Menands (not otherwise named)"
+  },
+  {
+   "pid": "00074",
+   "name": "Doyle, Iracy",
+   "what": "Founder and Organiser - Centro de Estudos e Orientacao Psicologica, Hospital Geral Jesus"
+  },
+  {
+   "pid": "00156",
+   "name": "Kinder, Elaine",
+   "what": "Founder - Internship Programme for Psychologists - New York State Department of Mental Hygiene"
+  },
+  {
+   "pid": "00181",
+   "name": "Liberles, Lucille",
+   "what": "Founder - Pediatrician - Baltimore City Health Department, Well-Baby Clinics"
+  },
+  {
+   "pid": "00106",
+   "name": "Gay, James",
+   "what": "Congress of Neurological Surgeons, founding member; president 1954"
+  },
+  {
+   "pid": "00147",
+   "name": "Jones, Robert",
+   "what": "Founding chair of psychiatry, Dalhousie University; head of psychiatry, Victoria General Hospital, Halifax"
+  },
+  {
+   "pid": "00332",
+   "name": "Ziegler, Lloyd",
+   "what": "American Board of Psychiatry and Neurology, founding board member (as stated in his 1945 obituary; not independently confirmed)"
+  }
+ ],
+ "founder_pids": [
+  "00003",
+  "00009",
+  "00013",
+  "00017",
+  "00022",
+  "00023",
+  "00028",
+  "00035",
+  "00036",
+  "00045",
+  "00046",
+  "00052",
+  "00053",
+  "00059",
+  "00062",
+  "00063",
+  "00074",
+  "00082",
+  "00089",
+  "00103",
+  "00105",
+  "00106",
+  "00133",
+  "00147",
+  "00149",
+  "00152",
+  "00156",
+  "00171",
+  "00173",
+  "00181",
+  "00190",
+  "00191",
+  "00198",
+  "00208",
+  "00209",
+  "00211",
+  "00213",
+  "00219",
+  "00227",
+  "00234",
+  "00235",
+  "00244",
+  "00246",
+  "00247",
+  "00257",
+  "00264",
+  "00268",
+  "00273",
+  "00281",
+  "00288",
+  "00295",
+  "00307",
+  "00310",
+  "00312",
+  "00314",
+  "00322",
+  "00332"
+ ]
+}

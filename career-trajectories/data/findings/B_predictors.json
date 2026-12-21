@@ -1,0 +1,596 @@
+{
+ "source": "Cohort_Master_Sheets_rev1127.16.xlsx",
+ "n": 307,
+ "comparisons": [
+  {
+   "outcome": "Became a full professor",
+   "factor": "Stayed at Hopkins more than 2 years",
+   "with_factor": {
+    "yes": 44,
+    "n": 108,
+    "pct": 40.7
+   },
+   "without_factor": {
+    "yes": 42,
+    "n": 199,
+    "pct": 21.1
+   },
+   "p": 0.00025
+  },
+  {
+   "outcome": "Became a full professor",
+   "factor": "M.D. from Johns Hopkins",
+   "with_factor": {
+    "yes": 19,
+    "n": 68,
+    "pct": 27.9
+   },
+   "without_factor": {
+    "yes": 67,
+    "n": 239,
+    "pct": 28.0
+   },
+   "p": 0.98807
+  },
+  {
+   "outcome": "Became a full professor",
+   "factor": "Woman",
+   "with_factor": {
+    "yes": 10,
+    "n": 59,
+    "pct": 16.9
+   },
+   "without_factor": {
+    "yes": 76,
+    "n": 248,
+    "pct": 30.6
+   },
+   "p": 0.03524
+  },
+  {
+   "outcome": "Became a full professor",
+   "factor": "Non-American national",
+   "with_factor": {
+    "yes": 27,
+    "n": 94,
+    "pct": 28.7
+   },
+   "without_factor": {
+    "yes": 59,
+    "n": 213,
+    "pct": 27.7
+   },
+   "p": 0.85391
+  },
+  {
+   "outcome": "Became a full professor",
+   "factor": "More than one Meyer correspondence folder",
+   "with_factor": {
+    "yes": 50,
+    "n": 148,
+    "pct": 33.8
+   },
+   "without_factor": {
+    "yes": 36,
+    "n": 159,
+    "pct": 22.6
+   },
+   "p": 0.02983
+  },
+  {
+   "outcome": "Became a full professor",
+   "factor": "Recorded foundation funding",
+   "with_factor": {
+    "yes": 13,
+    "n": 39,
+    "pct": 33.3
+   },
+   "without_factor": {
+    "yes": 73,
+    "n": 268,
+    "pct": 27.2
+   },
+   "p": 0.42843
+  },
+  {
+   "outcome": "Held a head-level leadership post",
+   "factor": "Stayed at Hopkins more than 2 years",
+   "with_factor": {
+    "yes": 78,
+    "n": 108,
+    "pct": 72.2
+   },
+   "without_factor": {
+    "yes": 131,
+    "n": 199,
+    "pct": 65.8
+   },
+   "p": 0.2512
+  },
+  {
+   "outcome": "Held a head-level leadership post",
+   "factor": "M.D. from Johns Hopkins",
+   "with_factor": {
+    "yes": 43,
+    "n": 68,
+    "pct": 63.2
+   },
+   "without_factor": {
+    "yes": 166,
+    "n": 239,
+    "pct": 69.5
+   },
+   "p": 0.33159
+  },
+  {
+   "outcome": "Held a head-level leadership post",
+   "factor": "Woman",
+   "with_factor": {
+    "yes": 30,
+    "n": 59,
+    "pct": 50.8
+   },
+   "without_factor": {
+    "yes": 179,
+    "n": 248,
+    "pct": 72.2
+   },
+   "p": 0.00158
+  },
+  {
+   "outcome": "Held a head-level leadership post",
+   "factor": "Non-American national",
+   "with_factor": {
+    "yes": 65,
+    "n": 94,
+    "pct": 69.1
+   },
+   "without_factor": {
+    "yes": 144,
+    "n": 213,
+    "pct": 67.6
+   },
+   "p": 0.7892
+  },
+  {
+   "outcome": "Held a head-level leadership post",
+   "factor": "More than one Meyer correspondence folder",
+   "with_factor": {
+    "yes": 101,
+    "n": 148,
+    "pct": 68.2
+   },
+   "without_factor": {
+    "yes": 108,
+    "n": 159,
+    "pct": 67.9
+   },
+   "p": 0.95227
+  },
+  {
+   "outcome": "Held a head-level leadership post",
+   "factor": "Recorded foundation funding",
+   "with_factor": {
+    "yes": 26,
+    "n": 39,
+    "pct": 66.7
+   },
+   "without_factor": {
+    "yes": 183,
+    "n": 268,
+    "pct": 68.3
+   },
+   "p": 0.83962
+  },
+  {
+   "outcome": "Reached APA Fellow or higher",
+   "factor": "Stayed at Hopkins more than 2 years",
+   "with_factor": {
+    "yes": 64,
+    "n": 108,
+    "pct": 59.3
+   },
+   "without_factor": {
+    "yes": 101,
+    "n": 199,
+    "pct": 50.8
+   },
+   "p": 0.15349
+  },
+  {
+   "outcome": "Reached APA Fellow or higher",
+   "factor": "M.D. from Johns Hopkins",
+   "with_factor": {
+    "yes": 36,
+    "n": 68,
+    "pct": 52.9
+   },
+   "without_factor": {
+    "yes": 129,
+    "n": 239,
+    "pct": 54.0
+   },
+   "p": 0.8801
+  },
+  {
+   "outcome": "Reached APA Fellow or higher",
+   "factor": "Woman",
+   "with_factor": {
+    "yes": 20,
+    "n": 59,
+    "pct": 33.9
+   },
+   "without_factor": {
+    "yes": 145,
+    "n": 248,
+    "pct": 58.5
+   },
+   "p": 0.00067
+  },
+  {
+   "outcome": "Reached APA Fellow or higher",
+   "factor": "Non-American national",
+   "with_factor": {
+    "yes": 44,
+    "n": 94,
+    "pct": 46.8
+   },
+   "without_factor": {
+    "yes": 121,
+    "n": 213,
+    "pct": 56.8
+   },
+   "p": 0.10533
+  },
+  {
+   "outcome": "Reached APA Fellow or higher",
+   "factor": "More than one Meyer correspondence folder",
+   "with_factor": {
+    "yes": 88,
+    "n": 148,
+    "pct": 59.5
+   },
+   "without_factor": {
+    "yes": 77,
+    "n": 159,
+    "pct": 48.4
+   },
+   "p": 0.05273
+  },
+  {
+   "outcome": "Reached APA Fellow or higher",
+   "factor": "Recorded foundation funding",
+   "with_factor": {
+    "yes": 22,
+    "n": 39,
+    "pct": 56.4
+   },
+   "without_factor": {
+    "yes": 143,
+    "n": 268,
+    "pct": 53.4
+   },
+   "p": 0.72097
+  }
+ ],
+ "model": [
+  {
+   "outcome": "Became a full professor",
+   "factor": "Meyer exposure year (per decade later)",
+   "odds_ratio": 0.9,
+   "ci95": [
+    0.65,
+    1.25
+   ],
+   "p": 0.51839,
+   "q": 0.6548,
+   "solid": false
+  },
+  {
+   "outcome": "Became a full professor",
+   "factor": "Stayed at Hopkins more than 2 years",
+   "odds_ratio": 3.88,
+   "ci95": [
+    2.11,
+    7.14
+   ],
+   "p": 1e-05,
+   "q": 0.0002,
+   "solid": true
+  },
+  {
+   "outcome": "Became a full professor",
+   "factor": "M.D. from Johns Hopkins",
+   "odds_ratio": 0.61,
+   "ci95": [
+    0.3,
+    1.24
+   ],
+   "p": 0.17029,
+   "q": 0.2921,
+   "solid": false
+  },
+  {
+   "outcome": "Became a full professor",
+   "factor": "Woman",
+   "odds_ratio": 0.44,
+   "ci95": [
+    0.2,
+    0.96
+   ],
+   "p": 0.03943,
+   "q": 0.0789,
+   "solid": false
+  },
+  {
+   "outcome": "Became a full professor",
+   "factor": "Non-American national",
+   "odds_ratio": 0.94,
+   "ci95": [
+    0.51,
+    1.73
+   ],
+   "p": 0.83579,
+   "q": 0.8721,
+   "solid": false
+  },
+  {
+   "outcome": "Became a full professor",
+   "factor": "More than one Meyer correspondence folder",
+   "odds_ratio": 1.48,
+   "ci95": [
+    0.85,
+    2.57
+   ],
+   "p": 0.17041,
+   "q": 0.2921,
+   "solid": false
+  },
+  {
+   "outcome": "Became a full professor",
+   "factor": "Recorded foundation funding",
+   "odds_ratio": 1.51,
+   "ci95": [
+    0.69,
+    3.33
+   ],
+   "p": 0.30399,
+   "q": 0.4292,
+   "solid": false
+  },
+  {
+   "outcome": "Became a full professor",
+   "factor": "Career after Hopkins (per decade longer)",
+   "odds_ratio": 1.55,
+   "ci95": [
+    1.23,
+    1.97
+   ],
+   "p": 0.00027,
+   "q": 0.0016,
+   "solid": true
+  },
+  {
+   "outcome": "Held a head-level leadership post",
+   "factor": "Meyer exposure year (per decade later)",
+   "odds_ratio": 1.23,
+   "ci95": [
+    0.9,
+    1.68
+   ],
+   "p": 0.2014,
+   "q": 0.3222,
+   "solid": false
+  },
+  {
+   "outcome": "Held a head-level leadership post",
+   "factor": "Stayed at Hopkins more than 2 years",
+   "odds_ratio": 2.14,
+   "ci95": [
+    1.19,
+    3.87
+   ],
+   "p": 0.01142,
+   "q": 0.0308,
+   "solid": true
+  },
+  {
+   "outcome": "Held a head-level leadership post",
+   "factor": "M.D. from Johns Hopkins",
+   "odds_ratio": 0.69,
+   "ci95": [
+    0.36,
+    1.33
+   ],
+   "p": 0.27005,
+   "q": 0.4051,
+   "solid": false
+  },
+  {
+   "outcome": "Held a head-level leadership post",
+   "factor": "Woman",
+   "odds_ratio": 0.39,
+   "ci95": [
+    0.21,
+    0.72
+   ],
+   "p": 0.00275,
+   "q": 0.011,
+   "solid": true
+  },
+  {
+   "outcome": "Held a head-level leadership post",
+   "factor": "Non-American national",
+   "odds_ratio": 0.92,
+   "ci95": [
+    0.51,
+    1.63
+   ],
+   "p": 0.76596,
+   "q": 0.871,
+   "solid": false
+  },
+  {
+   "outcome": "Held a head-level leadership post",
+   "factor": "More than one Meyer correspondence folder",
+   "odds_ratio": 0.98,
+   "ci95": [
+    0.58,
+    1.65
+   ],
+   "p": 0.94266,
+   "q": 0.9427,
+   "solid": false
+  },
+  {
+   "outcome": "Held a head-level leadership post",
+   "factor": "Recorded foundation funding",
+   "odds_ratio": 0.91,
+   "ci95": [
+    0.42,
+    1.94
+   ],
+   "p": 0.79841,
+   "q": 0.871,
+   "solid": false
+  },
+  {
+   "outcome": "Held a head-level leadership post",
+   "factor": "Career after Hopkins (per decade longer)",
+   "odds_ratio": 1.52,
+   "ci95": [
+    1.23,
+    1.89
+   ],
+   "p": 0.00013,
+   "q": 0.001,
+   "solid": true
+  },
+  {
+   "outcome": "Reached APA Fellow or higher",
+   "factor": "Meyer exposure year (per decade later)",
+   "odds_ratio": 1.4,
+   "ci95": [
+    1.03,
+    1.9
+   ],
+   "p": 0.03152,
+   "q": 0.0756,
+   "solid": false
+  },
+  {
+   "outcome": "Reached APA Fellow or higher",
+   "factor": "Stayed at Hopkins more than 2 years",
+   "odds_ratio": 2.21,
+   "ci95": [
+    1.26,
+    3.9
+   ],
+   "p": 0.00583,
+   "q": 0.02,
+   "solid": true
+  },
+  {
+   "outcome": "Reached APA Fellow or higher",
+   "factor": "M.D. from Johns Hopkins",
+   "odds_ratio": 0.74,
+   "ci95": [
+    0.39,
+    1.42
+   ],
+   "p": 0.3651,
+   "q": 0.4868,
+   "solid": false
+  },
+  {
+   "outcome": "Reached APA Fellow or higher",
+   "factor": "Woman",
+   "odds_ratio": 0.32,
+   "ci95": [
+    0.17,
+    0.62
+   ],
+   "p": 0.00062,
+   "q": 0.003,
+   "solid": true
+  },
+  {
+   "outcome": "Reached APA Fellow or higher",
+   "factor": "Non-American national",
+   "odds_ratio": 0.49,
+   "ci95": [
+    0.28,
+    0.85
+   ],
+   "p": 0.01157,
+   "q": 0.0308,
+   "solid": true
+  },
+  {
+   "outcome": "Reached APA Fellow or higher",
+   "factor": "More than one Meyer correspondence folder",
+   "odds_ratio": 1.7,
+   "ci95": [
+    1.03,
+    2.81
+   ],
+   "p": 0.03935,
+   "q": 0.0789,
+   "solid": false
+  },
+  {
+   "outcome": "Reached APA Fellow or higher",
+   "factor": "Recorded foundation funding",
+   "odds_ratio": 1.12,
+   "ci95": [
+    0.53,
+    2.35
+   ],
+   "p": 0.77183,
+   "q": 0.871,
+   "solid": false
+  },
+  {
+   "outcome": "Reached APA Fellow or higher",
+   "factor": "Career after Hopkins (per decade longer)",
+   "odds_ratio": 1.61,
+   "ci95": [
+    1.3,
+    1.99
+   ],
+   "p": 1e-05,
+   "q": 0.0002,
+   "solid": true
+  }
+ ],
+ "long_stay_by_gender": [
+  {
+   "group": "Women, stayed > 2 years",
+   "n": 25,
+   "fullprof": 8,
+   "head": 14,
+   "fellow": 14
+  },
+  {
+   "group": "Women, stayed 2 years or less",
+   "n": 34,
+   "fullprof": 2,
+   "head": 16,
+   "fellow": 6
+  },
+  {
+   "group": "Men, stayed > 2 years",
+   "n": 83,
+   "fullprof": 36,
+   "head": 64,
+   "fellow": 50
+  },
+  {
+   "group": "Men, stayed 2 years or less",
+   "n": 165,
+   "fullprof": 40,
+   "head": 115,
+   "fellow": 95
+  }
+ ]
+}

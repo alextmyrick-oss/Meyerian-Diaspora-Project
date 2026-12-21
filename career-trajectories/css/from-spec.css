@@ -1,0 +1,134 @@
+/* from-spec.css: rules the kit does not include, copied from design_handoff/DESIGN_SPEC.css.
+   Declarations are verbatim. Only selectors changed: the source styled these by element ID
+   (#controls, #year-slider, #year-display, #arc-count-display), which would collide when two maps
+   share one page, so they are classes here. Nothing else is new.
+   - §29 Animated arcs map: controls strip (map_diffusion.html lines 12-79)
+   - §21 Radial chart area: search box and suggestion list (.star-search, .star-hits, .star-hit) */
+
+/* §29 controls strip */
+.ink-controls {
+  position: absolute; bottom: 10px; left: 60px; right: 10px;
+  background: rgba(245, 232, 210, 0.92); padding: 8px 14px; border-radius: 4px;
+  box-shadow: 0 1px 6px rgba(0,0,0,0.18); z-index: 600;
+  display: flex; align-items: center; gap: 12px; font-size: 12px;
+  font-family: monospace;
+  color: #3B2A1D; backdrop-filter: blur(2px);
+}
+.ink-controls button {
+  background: #3B2A1D; color: #f4ecd8; border: none; border-radius: 3px;
+  padding: 6px 12px; font-size: 12px; cursor: pointer; min-width: 50px;
+}
+.ink-controls button:hover { background: #5A4128; }
+.ink-controls .year-slider { flex: 1; min-width: 200px; }
+.ink-controls .year-display { min-width: 60px; font-weight: bold; font-size: 14px; color: #3B2A1D; }
+.ink-controls .speed { width: 100px; }
+.ink-controls .speed-display { min-width: 70px; color: #6B5843; }
+.ink-controls .count-display { min-width: 100px; text-align: right; color: #3B2A1D; font-weight: bold; }
+.ink-controls .control-label { color: #6B5843; font-size: 10px; text-transform: uppercase; letter-spacing: 0.5px; }
+
+/* §21 search and suggestions */
+.star-search { position: relative; }
+.star-search .table-search {
+  border: 1px solid var(--border, #dfd8ca); border-radius: 4px; padding: 6px 10px;
+  font: inherit; font-size: 0.88rem; min-width: 300px;
+}
+.star-hits {
+  position: absolute; top: 100%; left: 0; right: 0; z-index: 20; margin-top: 2px; background: #fff;
+  border: 1px solid var(--border, #dfd8ca); border-radius: 4px; box-shadow: 0 6px 20px rgba(0,0,0,0.12);
+  max-height: 300px; overflow-y: auto;
+}
+.star-hits[hidden] { display: none; }
+.star-hit {
+  display: flex; justify-content: space-between; gap: 10px; width: 100%; text-align: left; font: inherit;
+  font-size: 0.84rem; padding: 6px 10px; border: 0; border-bottom: 1px solid var(--border-lt, #f4f0e6);
+  background: transparent; color: var(--txt, #1A1A1A); cursor: pointer;
+}
+.star-hit:hover, .star-hit:focus { background: var(--border-lt, #f4f0e6); outline: none; }
+.star-hit .m { color: var(--txt-muted, #6B6B6B); font-size: 0.76rem; white-space: nowrap; }
+.star-hit-empty { font-size: 0.82rem; color: var(--txt-muted, #6B6B6B); padding: 8px 10px; }
+
+/* §30 Hotspot map: pinned map card (#map-tooltip, .pinned, .close-btn, .anchor, .place-line, .meta-grid).
+   Selector changed from #map-tooltip to .map-card; its token block, which the source put on :root, is
+   scoped to the card. One adaptation, not verbatim: the source coloured .series-mark dots by a series
+   class; here each row's dot takes the step's colour from an inline custom property, --mark. */
+.map-card {
+  --tt-jhu:       #002D72;
+  --tt-jhu-mid:   #003D9C;
+  --tt-sage:      #4A6741;
+  --tt-txt:       #1A1A1A;
+  --tt-txt-mid:   #3A3A3A;
+  --tt-txt-mut:   #6B6B6B;
+  --tt-border:    #D8D4CC;
+  --tt-border-lt: #ECEAE6;
+  --tt-strat-i-bd:   #002D72;
+  --tt-strat-ii-bd:  #B58820;
+  --tt-strat-iii-bd: #4A6741;
+  --tt-strat-i-bg:   #EAF0F7;
+  --tt-shadow-lg: 0 4px 14px rgba(0,0,0,0.10);
+  --tt-font-head: Georgia, "Times New Roman", serif;
+  --tt-font-body: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --tt-font-mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+}
+.map-card {
+  position: absolute; z-index: 700; display: none;
+  pointer-events: auto;
+  background: #FFFFFF;
+  border: 1px solid var(--tt-border);
+  box-shadow: var(--tt-shadow-lg);
+  border-radius: 4px;
+  padding: 14px 16px;
+  min-width: 240px; max-width: 320px;
+  font-family: var(--tt-font-body); color: var(--tt-txt);
+  line-height: 1.35;
+}
+.map-card .corner-icons {
+  position: absolute; top: 12px; right: 12px;
+  display: flex; align-items: center; gap: 6px;
+}
+.map-card .anchor {
+  font-family: var(--tt-font-head); font-weight: 500; color: var(--tt-txt);
+  line-height: 1.1; padding-right: 40px;
+}
+.map-card .anchor.singleton { font-size: 20px; }
+.map-card .anchor.multi     { font-size: 30px; letter-spacing: -0.01em; }
+.map-card .place-line {
+  font-family: var(--tt-font-body); font-size: 11px; letter-spacing: 0.06em;
+  text-transform: uppercase; color: var(--tt-jhu); font-weight: 500;
+  margin: 4px 0 6px;
+}
+.map-card .meta-grid {
+  display: grid; grid-template-columns: max-content 1fr;
+  gap: 5px 12px;
+  font-family: var(--tt-font-mono); font-size: 11px; color: var(--tt-txt-mid);
+}
+.map-card .meta-grid .k {
+  color: var(--tt-txt-mut); letter-spacing: 0.04em; text-transform: uppercase;
+  font-size: 9.5px; align-self: center;
+  font-family: var(--tt-font-body);
+}
+.map-card .meta-grid .v.series-mark {
+  display: inline-flex; align-items: center; gap: 6px;
+  font-family: var(--tt-font-body);
+}
+.map-card .meta-grid .v.series-mark::before {
+  content: ''; display: inline-block; width: 8px; height: 8px; border-radius: 50%;
+  background: var(--mark);   /* adaptation: per-step colour */
+  flex: 0 0 auto;
+}
+.map-card.pinned {
+  border-left: 3px solid var(--tt-jhu);
+  padding-left: 13px;   /* 16 - 3 so text metrics stay put */
+}
+.map-card .close-btn {
+  background: transparent; border: none; padding: 0; margin: 0;
+  color: var(--tt-txt-mut);
+  font-family: var(--tt-font-body);
+  font-size: 20px; line-height: 1;
+  width: 16px; height: 16px;
+  display: inline-flex; align-items: center; justify-content: center;
+  cursor: pointer; border-radius: 50%;
+  transition: color 0.12s linear, background 0.12s linear;
+}
+.map-card .close-btn:hover { color: var(--tt-jhu); background: var(--tt-strat-i-bg); }
+/* Adaptation, not in the source: a card listing many steps is capped to the map's height and scrolls. */
+.map-card { max-height: calc(100% - 16px); overflow-y: auto; }

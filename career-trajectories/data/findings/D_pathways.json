@@ -1,0 +1,184 @@
+{
+ "source": "statistical_reports/D/code/data/D_pathways.json and D_people.csv",
+ "people": 295,
+ "mixed": 177,
+ "median_kinds": 4,
+ "kinds": [
+  "Asylum and state institution",
+  "Psychiatric clinic",
+  "General hospital",
+  "University and teaching",
+  "Community, child and mental hygiene",
+  "Government, military and legal",
+  "Research",
+  "Other"
+ ],
+ "main_base": [
+  [
+   "Mixed",
+   177,
+   29,
+   148
+  ],
+  [
+   "Asylum and state institution",
+   15,
+   3,
+   12
+  ],
+  [
+   "Psychiatric clinic",
+   17,
+   6,
+   11
+  ],
+  [
+   "General hospital",
+   15,
+   2,
+   13
+  ],
+  [
+   "University and teaching",
+   29,
+   4,
+   25
+  ],
+  [
+   "Community, child and mental hygiene",
+   17,
+   8,
+   9
+  ],
+  [
+   "Government, military and legal",
+   21,
+   2,
+   19
+  ],
+  [
+   "Research",
+   3,
+   1,
+   2
+  ],
+  [
+   "Other",
+   1,
+   0,
+   1
+  ]
+ ],
+ "women_n": 55,
+ "men_n": 240,
+ "p": 0.0534,
+ "moves": [
+  [
+   "University and teaching",
+   "General hospital",
+   132
+  ],
+  [
+   "Government, military and legal",
+   "University and teaching",
+   85
+  ],
+  [
+   "General hospital",
+   "University and teaching",
+   83
+  ],
+  [
+   "Community, child and mental hygiene",
+   "Government, military and legal",
+   74
+  ],
+  [
+   "General hospital",
+   "Psychiatric clinic",
+   72
+  ],
+  [
+   "General hospital",
+   "Government, military and legal",
+   71
+  ],
+  [
+   "University and teaching",
+   "Psychiatric clinic",
+   66
+  ],
+  [
+   "University and teaching",
+   "Community, child and mental hygiene",
+   66
+  ],
+  [
+   "Community, child and mental hygiene",
+   "University and teaching",
+   61
+  ],
+  [
+   "Psychiatric clinic",
+   "University and teaching",
+   61
+  ],
+  [
+   "General hospital",
+   "Community, child and mental hygiene",
+   50
+  ],
+  [
+   "Psychiatric clinic",
+   "General hospital",
+   49
+  ],
+  [
+   "Government, military and legal",
+   "General hospital",
+   41
+  ],
+  [
+   "Psychiatric clinic",
+   "Community, child and mental hygiene",
+   41
+  ]
+ ],
+ "stay": [
+  [
+   "Asylum and state institution",
+   10,
+   40
+  ],
+  [
+   "Psychiatric clinic",
+   12,
+   52
+  ],
+  [
+   "General hospital",
+   16,
+   63
+  ],
+  [
+   "University and teaching",
+   38,
+   64
+  ],
+  [
+   "Community, child and mental hygiene",
+   4,
+   26
+  ],
+  [
+   "Government, military and legal",
+   10,
+   38
+  ],
+  [
+   "Research",
+   2,
+   12
+  ]
+ ]
+}

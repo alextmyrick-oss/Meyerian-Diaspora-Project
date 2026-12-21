@@ -1,0 +1,5499 @@
+{
+ "source": "statistical_reports/AH/code/data/AH_posts.csv, placed with data/steps.json and data/places.json",
+ "rule": "one point per institution: the dashboard's exact site where the post matches a step (person, institution, start year, title), else its city point; the most common point if posts differ",
+ "head_label": "Head-level post",
+ "unknown_institution_posts": 10,
+ "unplaced_posts": 5,
+ "skipped_posts": 0,
+ "skip_reason": "",
+ "not_mapped": [],
+ "items": [
+  {
+   "name": "Cornell University Medical College",
+   "place": "New York City, New York",
+   "posts": 34,
+   "people": [
+    {
+     "pid": "00014",
+     "name": "Barbu, Valer",
+     "first": 1932,
+     "last": 1960
+    },
+    {
+     "pid": "00029",
+     "name": "Blanton, Smiley",
+     "first": 1933,
+     "last": 1937
+    },
+    {
+     "pid": "00049",
+     "name": "Cameron, Norman",
+     "first": 1938,
+     "last": 1950
+    },
+    {
+     "pid": "00072",
+     "name": "Diethelm, Oskar",
+     "first": 1936,
+     "last": 1963
+    },
+    {
+     "pid": "00083",
+     "name": "Eidson, Joseph",
+     "first": 1928,
+     "last": 1934
+    },
+    {
+     "pid": "00102",
+     "name": "Friess, Constance",
+     "first": null,
+     "last": null
+    },
+    {
+     "pid": "00112",
+     "name": "Greenacre, Phyllis",
+     "first": 1932,
+     "last": 1963
+    },
+    {
+     "pid": "00125",
+     "name": "Hausman, Louis",
+     "first": 1945,
+     "last": 1963
+    },
+    {
+     "pid": "00171",
+     "name": "Leighton, Alexander",
+     "first": 1946,
+     "last": 1966
+    },
+    {
+     "pid": "00172",
+     "name": "Leighton, Dorothea",
+     "first": 1949,
+     "last": 1963
+    },
+    {
+     "pid": "00177",
+     "name": "Lewin, Bertram",
+     "first": 1924,
+     "last": 1950
+    },
+    {
+     "pid": "00187",
+     "name": "Lovell, Harold",
+     "first": 1942,
+     "last": 1950
+    },
+    {
+     "pid": "00188",
+     "name": "Luehrs, Leslie",
+     "first": 1932,
+     "last": 1950
+    },
+    {
+     "pid": "00222",
+     "name": "Owen, Joseph",
+     "first": 1937,
+     "last": 1945
+    },
+    {
+     "pid": "00236",
+     "name": "Rahman, Lincoln",
+     "first": 1936,
+     "last": 1944
+    },
+    {
+     "pid": "00240",
+     "name": "Rennie, Thomas",
+     "first": 1941,
+     "last": 1950
+    },
+    {
+     "pid": "00241",
+     "name": "Rew*, Kenneth",
+     "first": 1937,
+     "last": 1939
+    },
+    {
+     "pid": "00260",
+     "name": "Ryan, Charles",
+     "first": 1930,
+     "last": 1950
+    },
+    {
+     "pid": "00284",
+     "name": "Stevenson, George",
+     "first": 1920,
+     "last": 1934
+    },
+    {
+     "pid": "00288",
+     "name": "Syz, Hans",
+     "first": 1933,
+     "last": 1962
+    },
+    {
+     "pid": "00297",
+     "name": "Tiebout, Harry",
+     "first": 1932,
+     "last": 1935
+    },
+    {
+     "pid": "00308",
+     "name": "Wang, Richard",
+     "first": 1947,
+     "last": 1950
+    },
+    {
+     "pid": "00313",
+     "name": "Welsch, Exie",
+     "first": 1949,
+     "last": 1950
+    },
+    {
+     "pid": "00325",
+     "name": "Wolff, Harold",
+     "first": 1941,
+     "last": 1950
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 40.76484,
+   "lon": -73.95476,
+   "where": "site"
+  },
+  {
+   "name": "Columbia University College of Physicians and Surgeons",
+   "place": "New York City, New York",
+   "posts": 29,
+   "people": [
+    {
+     "pid": "00021",
+     "name": "Bender, Lauretta",
+     "first": 1959,
+     "last": 1963
+    },
+    {
+     "pid": "00029",
+     "name": "Blanton, Smiley",
+     "first": 1932,
+     "last": 1934
+    },
+    {
+     "pid": "00076",
+     "name": "Duffy Jr., Edward",
+     "first": 1938,
+     "last": 1940
+    },
+    {
+     "pid": "00123",
+     "name": "Hart, Henry",
+     "first": 1928,
+     "last": 1951
+    },
+    {
+     "pid": "00127",
+     "name": "Hayman*, Max",
+     "first": 1939,
+     "last": 1942
+    },
+    {
+     "pid": "00159",
+     "name": "Klein, Henriette",
+     "first": 1935,
+     "last": 1964
+    },
+    {
+     "pid": "00162",
+     "name": "Kubie, Lawrence",
+     "first": 1930,
+     "last": 1960
+    },
+    {
+     "pid": "00165",
+     "name": "Lambert, John",
+     "first": 1940,
+     "last": 1964
+    },
+    {
+     "pid": "00167",
+     "name": "Langford, William",
+     "first": 1935,
+     "last": 1964
+    },
+    {
+     "pid": "00180",
+     "name": "Lewis, Nolan",
+     "first": 1936,
+     "last": 1954
+    },
+    {
+     "pid": "00206",
+     "name": "Michael (Buyer), Edith",
+     "first": null,
+     "last": null
+    },
+    {
+     "pid": "00227",
+     "name": "Paton, Stewart",
+     "first": null,
+     "last": null
+    },
+    {
+     "pid": "00245",
+     "name": "Robbins, Bernard",
+     "first": null,
+     "last": null
+    },
+    {
+     "pid": "00268",
+     "name": "Scott, Augusta",
+     "first": 1920,
+     "last": 1941
+    },
+    {
+     "pid": "00279",
+     "name": "Spiegel*, Herbert",
+     "first": 1960,
+     "last": 1963
+    },
+    {
+     "pid": "00289",
+     "name": "Tauber, Edward",
+     "first": 1947,
+     "last": 1963
+    },
+    {
+     "pid": "00294",
+     "name": "Thompson, Charles",
+     "first": 1927,
+     "last": 1929
+    },
+    {
+     "pid": "00313",
+     "name": "Welsch, Exie",
+     "first": 1948,
+     "last": 1949
+    },
+    {
+     "pid": "00323",
+     "name": "Wolfe, Theodore",
+     "first": 1933,
+     "last": 1950
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 40.84152,
+   "lon": -73.94114,
+   "where": "site"
+  },
+  {
+   "name": "University of Maryland School of Medicine",
+   "place": "Baltimore, Maryland",
+   "posts": 27,
+   "people": [
+    {
+     "pid": "00001",
+     "name": "Adler, Justin",
+     "first": 1935,
+     "last": 1936
+    },
+    {
+     "pid": "00005",
+     "name": "Anthonisen, Niels",
+     "first": 1929,
+     "last": 1931
+    },
+    {
+     "pid": "00009",
+     "name": "Bagley Jr., Charles",
+     "first": 1931,
+     "last": 1957
+    },
+    {
+     "pid": "00017",
+     "name": "Bartemeier*, Leo",
+     "first": 1961,
+     "last": 1963
+    },
+    {
+     "pid": "00064",
+     "name": "Cushing, Jean",
+     "first": 1943,
+     "last": 1950
+    },
+    {
+     "pid": "00086",
+     "name": "Ewerhardt, Paul",
+     "first": 1922,
+     "last": 1923
+    },
+    {
+     "pid": "00095",
+     "name": "Foster*, Ruth",
+     "first": 1934,
+     "last": 1935
+    },
+    {
+     "pid": "00099",
+     "name": "Freedom*, Leon",
+     "first": 1928,
+     "last": 1963
+    },
+    {
+     "pid": "00124",
+     "name": "Hartz, Jerome",
+     "first": 1956,
+     "last": 1963
+    },
+    {
+     "pid": "00162",
+     "name": "Kubie, Lawrence",
+     "first": 1959,
+     "last": 1963
+    },
+    {
+     "pid": "00207",
+     "name": "Miller, Sydney",
+     "first": null,
+     "last": null
+    },
+    {
+     "pid": "00242",
+     "name": "Reynolds, Chester",
+     "first": 1935,
+     "last": 1937
+    },
+    {
+     "pid": "00256",
+     "name": "Rubinstein*, Hyman",
+     "first": 1932,
+     "last": 1935
+    },
+    {
+     "pid": "00266",
+     "name": "Schultz, Kathryn",
+     "first": 1945,
+     "last": 1954
+    },
+    {
+     "pid": "00278",
+     "name": "Spear, Irving",
+     "first": 1946,
+     "last": 1951
+    },
+    {
+     "pid": "00301",
+     "name": "Truitt, Ralph",
+     "first": 1927,
+     "last": 1927
+    },
+    {
+     "pid": "00302",
+     "name": "Tuerke, Isadore",
+     "first": 1948,
+     "last": 1963
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00301",
+     "name": "Truitt, Ralph"
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": 39.28776,
+   "lon": -76.62314,
+   "where": "site"
+  },
+  {
+   "name": "Yale University School of Medicine",
+   "place": "New Haven, Connecticut",
+   "posts": 19,
+   "people": [
+    {
+     "pid": "00047",
+     "name": "Cameron, Eugenia",
+     "first": 1953,
+     "last": 1963
+    },
+    {
+     "pid": "00049",
+     "name": "Cameron, Norman",
+     "first": 1953,
+     "last": 1963
+    },
+    {
+     "pid": "00115",
+     "name": "Gross, Martin",
+     "first": 1943,
+     "last": 1947
+    },
+    {
+     "pid": "00123",
+     "name": "Hart, Henry",
+     "first": 1951,
+     "last": 1963
+    },
+    {
+     "pid": "00162",
+     "name": "Kubie, Lawrence",
+     "first": 1947,
+     "last": 1960
+    },
+    {
+     "pid": "00164",
+     "name": "Lachman, Sander",
+     "first": null,
+     "last": null
+    },
+    {
+     "pid": "00183",
+     "name": "Lidz, Theodore",
+     "first": 1951,
+     "last": 1963
+    },
+    {
+     "pid": "00184",
+     "name": "Lion*, Ernest",
+     "first": 1937,
+     "last": 1938
+    },
+    {
+     "pid": "00197",
+     "name": "Mather (Stevenson/Behrendt/Eiden), Vera",
+     "first": 1935,
+     "last": 1941
+    },
+    {
+     "pid": "00224",
+     "name": "Pappenheim, Else",
+     "first": 1947,
+     "last": 1953
+    },
+    {
+     "pid": "00227",
+     "name": "Paton, Stewart",
+     "first": 1926,
+     "last": 1928
+    },
+    {
+     "pid": "00235",
+     "name": "Putnam, Marian",
+     "first": 1930,
+     "last": 1938
+    },
+    {
+     "pid": "00248",
+     "name": "Rogowski, Bernhard",
+     "first": 1928,
+     "last": 1963
+    },
+    {
+     "pid": "00259",
+     "name": "Russell, Ernest",
+     "first": 1927,
+     "last": 1934
+    },
+    {
+     "pid": "00263",
+     "name": "Satterfield, Val",
+     "first": 1930,
+     "last": 1932
+    },
+    {
+     "pid": "00297",
+     "name": "Tiebout, Harry",
+     "first": null,
+     "last": null
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 41.30319,
+   "lon": -72.93375,
+   "where": "site"
+  },
+  {
+   "name": "New York University School of Medicine",
+   "place": "New York City, New York",
+   "posts": 23,
+   "people": [
+    {
+     "pid": "00021",
+     "name": "Bender, Lauretta",
+     "first": 1933,
+     "last": 1958
+    },
+    {
+     "pid": "00026",
+     "name": "Bieber, Irving",
+     "first": 1936,
+     "last": 1950
+    },
+    {
+     "pid": "00037",
+     "name": "Bross, Rachel",
+     "first": 1950,
+     "last": 1950
+    },
+    {
+     "pid": "00125",
+     "name": "Hausman, Louis",
+     "first": 1945,
+     "last": 1963
+    },
+    {
+     "pid": "00142",
+     "name": "Ivimey, Rhoda",
+     "first": 1928,
+     "last": 1936
+    },
+    {
+     "pid": "00222",
+     "name": "Owen, Joseph",
+     "first": 1946,
+     "last": 1954
+    },
+    {
+     "pid": "00271",
+     "name": "Sharp, Lewis",
+     "first": 1949,
+     "last": 1963
+    },
+    {
+     "pid": "00294",
+     "name": "Thompson, Charles",
+     "first": 1935,
+     "last": 1954
+    },
+    {
+     "pid": "00314",
+     "name": "Wertheimer (Wertham), Frederick",
+     "first": 1932,
+     "last": 1940
+    },
+    {
+     "pid": "00326",
+     "name": "Wortis, Joseph",
+     "first": 1941,
+     "last": 1952
+    },
+    {
+     "pid": "00327",
+     "name": "Wortis, S.",
+     "first": 1942,
+     "last": 1963
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00327",
+     "name": "Wortis, S."
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": 40.7393,
+   "lon": -73.978,
+   "where": "site"
+  },
+  {
+   "name": "Duke University School of Medicine",
+   "place": "Durham, North Carolina",
+   "posts": 12,
+   "people": [
+    {
+     "pid": "00033",
+     "name": "Bradley, John",
+     "first": 1946,
+     "last": 1947
+    },
+    {
+     "pid": "00062",
+     "name": "Crispell*, Raymond",
+     "first": 1933,
+     "last": 1946
+    },
+    {
+     "pid": "00064",
+     "name": "Cushing, Jean",
+     "first": 1940,
+     "last": 1942
+    },
+    {
+     "pid": "00134",
+     "name": "Hohman, Leslie",
+     "first": 1943,
+     "last": 1972
+    },
+    {
+     "pid": "00152",
+     "name": "Kemp, Malcolm",
+     "first": 1937,
+     "last": 1941
+    },
+    {
+     "pid": "00185",
+     "name": "Loewenbach, Hans",
+     "first": 1940,
+     "last": 1963
+    },
+    {
+     "pid": "00191",
+     "name": "Lyman, Richard",
+     "first": 1940,
+     "last": 1950
+    },
+    {
+     "pid": "00275",
+     "name": "Smith, Beverley",
+     "first": 1937,
+     "last": 1938
+    },
+    {
+     "pid": "00287",
+     "name": "Suitt, Robert",
+     "first": 1950,
+     "last": 1951
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00185",
+     "name": "Loewenbach, Hans"
+    },
+    {
+     "pid": "00191",
+     "name": "Lyman, Richard"
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": 36.00292,
+   "lon": -78.93695,
+   "where": "site"
+  },
+  {
+   "name": "Harvard Medical School",
+   "place": "Boston, Massachusetts",
+   "posts": 20,
+   "people": [
+    {
+     "pid": "00005",
+     "name": "Anthonisen, Niels",
+     "first": 1936,
+     "last": 1950
+    },
+    {
+     "pid": "00050",
+     "name": "Campbell, Charles",
+     "first": 1920,
+     "last": 1941
+    },
+    {
+     "pid": "00053",
+     "name": "Cobb, Stanley",
+     "first": 1919,
+     "last": 1963
+    },
+    {
+     "pid": "00096",
+     "name": "Fox, Henry",
+     "first": 1946,
+     "last": 1963
+    },
+    {
+     "pid": "00160",
+     "name": "Kozol, Harry",
+     "first": 1939,
+     "last": 1948
+    },
+    {
+     "pid": "00231",
+     "name": "Peck, Martin",
+     "first": 1923,
+     "last": 1937
+    },
+    {
+     "pid": "00283",
+     "name": "Stevenson*, George",
+     "first": 1920,
+     "last": 1928
+    },
+    {
+     "pid": "00320",
+     "name": "Williams, Vernon",
+     "first": 1938,
+     "last": 1941
+    },
+    {
+     "pid": "00329",
+     "name": "Yorshis*, Morris",
+     "first": 1959,
+     "last": 1963
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00053",
+     "name": "Cobb, Stanley"
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": 42.33692,
+   "lon": -71.10389,
+   "where": "site"
+  },
+  {
+   "name": "University of Minnesota Medical School",
+   "place": "Minneapolis, Minnesota",
+   "posts": 8,
+   "people": [
+    {
+     "pid": "00029",
+     "name": "Blanton, Smiley",
+     "first": 1924,
+     "last": 1927
+    },
+    {
+     "pid": "00051",
+     "name": "Challman, S.",
+     "first": 1946,
+     "last": 1946
+    },
+    {
+     "pid": "00145",
+     "name": "Johnson, Adelaide",
+     "first": 1948,
+     "last": 1950
+    },
+    {
+     "pid": "00149",
+     "name": "Kanner, Leo",
+     "first": 1959,
+     "last": 1960
+    },
+    {
+     "pid": "00197",
+     "name": "Mather (Stevenson/Behrendt/Eiden), Vera",
+     "first": 1962,
+     "last": 1963
+    },
+    {
+     "pid": "00284",
+     "name": "Stevenson, George",
+     "first": 1924,
+     "last": 1926
+    },
+    {
+     "pid": "00332",
+     "name": "Ziegler, Lloyd",
+     "first": 1926,
+     "last": 1930
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 44.9714,
+   "lon": -93.2329,
+   "where": "site"
+  },
+  {
+   "name": "George Washington University School of Medicine",
+   "place": "Washington, D.C.",
+   "posts": 7,
+   "people": [
+    {
+     "pid": "00073",
+     "name": "Donley-Dowd, Dorothy",
+     "first": 1947,
+     "last": 1950
+    },
+    {
+     "pid": "00086",
+     "name": "Ewerhardt, Paul",
+     "first": 1930,
+     "last": 1963
+    },
+    {
+     "pid": "00117",
+     "name": "Hall, Roscoe",
+     "first": 1917,
+     "last": 1950
+    },
+    {
+     "pid": "00150",
+     "name": "Katzenelbogen, Solomon",
+     "first": 1939,
+     "last": 1957
+    },
+    {
+     "pid": "00158",
+     "name": "Klein, Elmer",
+     "first": null,
+     "last": null
+    },
+    {
+     "pid": "00180",
+     "name": "Lewis, Nolan",
+     "first": 1920,
+     "last": 1935
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 38.90029,
+   "lon": -77.03082,
+   "where": "site"
+  },
+  {
+   "name": "New York Medical College",
+   "place": "New York City, New York",
+   "posts": 12,
+   "people": [
+    {
+     "pid": "00026",
+     "name": "Bieber, Irving",
+     "first": 1947,
+     "last": 1963
+    },
+    {
+     "pid": "00037",
+     "name": "Bross, Rachel",
+     "first": 1946,
+     "last": 1964
+    },
+    {
+     "pid": "00128",
+     "name": "Helfand*, Max",
+     "first": 1950,
+     "last": 1963
+    },
+    {
+     "pid": "00174",
+     "name": "Levin, Max",
+     "first": 1955,
+     "last": 1963
+    },
+    {
+     "pid": "00187",
+     "name": "Lovell, Harold",
+     "first": 1942,
+     "last": 1963
+    },
+    {
+     "pid": "00245",
+     "name": "Robbins, Bernard",
+     "first": 1940,
+     "last": 1941
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 40.79375,
+   "lon": -73.95094,
+   "where": "site"
+  },
+  {
+   "name": "Catholic University of America",
+   "place": "Washington, D.C.",
+   "posts": 6,
+   "people": [
+    {
+     "pid": "00073",
+     "name": "Donley-Dowd, Dorothy",
+     "first": 1943,
+     "last": 1948
+    },
+    {
+     "pid": "00080",
+     "name": "Dunn, Miriam",
+     "first": 1934,
+     "last": 1942
+    },
+    {
+     "pid": "00136",
+     "name": "Hsü, En-Hsi",
+     "first": 1943,
+     "last": 1947
+    },
+    {
+     "pid": "00143",
+     "name": "Jahrreiss, Walter",
+     "first": 1938,
+     "last": 1952
+    },
+    {
+     "pid": "00247",
+     "name": "Rogerson, Cuthbert",
+     "first": null,
+     "last": null
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 38.93361,
+   "lon": -76.99861,
+   "where": "site"
+  },
+  {
+   "name": "Georgetown University School of Medicine",
+   "place": "Washington, D.C.",
+   "posts": 7,
+   "people": [
+    {
+     "pid": "00017",
+     "name": "Bartemeier*, Leo",
+     "first": 1954,
+     "last": 1963
+    },
+    {
+     "pid": "00073",
+     "name": "Donley-Dowd, Dorothy",
+     "first": 1950,
+     "last": 1962
+    },
+    {
+     "pid": "00251",
+     "name": "Rosenberg, Seymour",
+     "first": 1947,
+     "last": 1950
+    },
+    {
+     "pid": "00275",
+     "name": "Smith, Beverley",
+     "first": 1938,
+     "last": 1950
+    },
+    {
+     "pid": "00285",
+     "name": "Stuart, Daniel",
+     "first": 1935,
+     "last": 1936
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 38.91186,
+   "lon": -77.07694,
+   "where": "site"
+  },
+  {
+   "name": "State University of Iowa College of Medicine",
+   "place": "Iowa City, Iowa",
+   "posts": 9,
+   "people": [
+    {
+     "pid": "00144",
+     "name": "Jenkins, Richard",
+     "first": 1961,
+     "last": 1963
+    },
+    {
+     "pid": "00169",
+     "name": "Larson, John",
+     "first": 1930,
+     "last": 1931
+    },
+    {
+     "pid": "00187",
+     "name": "Lovell, Harold",
+     "first": 1938,
+     "last": 1939
+    },
+    {
+     "pid": "00208",
+     "name": "Miller, Wilbur",
+     "first": 1933,
+     "last": 1946
+    },
+    {
+     "pid": "00273",
+     "name": "Shirley, Hale",
+     "first": 1937,
+     "last": 1939
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00208",
+     "name": "Miller, Wilbur"
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": 41.66258,
+   "lon": -91.54688,
+   "where": "site"
+  },
+  {
+   "name": "University of Colorado School of Medicine",
+   "place": "Denver, Colorado",
+   "posts": 9,
+   "people": [
+    {
+     "pid": "00028",
+     "name": "Billings, Edward",
+     "first": 1934,
+     "last": 1963
+    },
+    {
+     "pid": "00082",
+     "name": "Ebaugh, Franklin",
+     "first": 1924,
+     "last": 1953
+    },
+    {
+     "pid": "00120",
+     "name": "Harms, Herbert",
+     "first": 1939,
+     "last": 1942
+    },
+    {
+     "pid": "00242",
+     "name": "Reynolds, Chester",
+     "first": 1933,
+     "last": 1935
+    },
+    {
+     "pid": "00253",
+     "name": "Ross, Mabel",
+     "first": 1939,
+     "last": 1941
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00028",
+     "name": "Billings, Edward"
+    },
+    {
+     "pid": "00082",
+     "name": "Ebaugh, Franklin"
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": 39.72905,
+   "lon": -104.9379,
+   "where": "site"
+  },
+  {
+   "name": "Albany Medical College",
+   "place": "Albany, New York",
+   "posts": 5,
+   "people": [
+    {
+     "pid": "00046",
+     "name": "Cameron, Donald",
+     "first": 1938,
+     "last": 1943
+    },
+    {
+     "pid": "00228",
+     "name": "Patry, Fred",
+     "first": 1931,
+     "last": 1938
+    },
+    {
+     "pid": "00266",
+     "name": "Schultz, Kathryn",
+     "first": 1939,
+     "last": 1942
+    },
+    {
+     "pid": "00332",
+     "name": "Ziegler, Lloyd",
+     "first": 1930,
+     "last": 1937
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 42.65345,
+   "lon": -73.77543,
+   "where": "site"
+  },
+  {
+   "name": "Baylor University College of Medicine",
+   "place": "Houston, Texas",
+   "posts": 4,
+   "people": [
+    {
+     "pid": "00209",
+     "name": "Molloy Jr., James",
+     "first": 1946,
+     "last": 1948
+    },
+    {
+     "pid": "00261",
+     "name": "Salmond*, Paul",
+     "first": 1942,
+     "last": 1943
+    },
+    {
+     "pid": "00303",
+     "name": "Uhler, Claude",
+     "first": 1923,
+     "last": 1929
+    },
+    {
+     "pid": "00333",
+     "name": "Waterman*, John",
+     "first": 1944,
+     "last": 1948
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 29.76156,
+   "lon": -95.39173,
+   "where": "site"
+  },
+  {
+   "name": "Indiana University School of Medicine",
+   "place": "Indianapolis, Indiana",
+   "posts": 10,
+   "people": [
+    {
+     "pid": "00104",
+     "name": "Gardiner, Sprague",
+     "first": 1950,
+     "last": 1963
+    },
+    {
+     "pid": "00113",
+     "name": "Greist, John",
+     "first": 1935,
+     "last": 1963
+    },
+    {
+     "pid": "00276",
+     "name": "Smith*, E.",
+     "first": 1922,
+     "last": 1947
+    },
+    {
+     "pid": "00313",
+     "name": "Welsch, Exie",
+     "first": 1937,
+     "last": 1940
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 39.7757,
+   "lon": -86.17813,
+   "where": "site"
+  },
+  {
+   "name": "University of Buffalo School of Medicine",
+   "place": "Buffalo, New York",
+   "posts": 9,
+   "people": [
+    {
+     "pid": "00019",
+     "name": "Beck, Gilbert",
+     "first": 1950,
+     "last": 1951
+    },
+    {
+     "pid": "00170",
+     "name": "LaVallee*, Joseph",
+     "first": 1930,
+     "last": 1937
+    },
+    {
+     "pid": "00195",
+     "name": "Masotti, George",
+     "first": 1946,
+     "last": 1963
+    },
+    {
+     "pid": "00304",
+     "name": "Ulrich*, Alfred",
+     "first": 1936,
+     "last": 1950
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 42.90045,
+   "lon": -78.8688,
+   "where": "site"
+  },
+  {
+   "name": "University of Edinburgh Faculty of Medicine",
+   "place": "Edinburgh, Scotland",
+   "posts": 4,
+   "people": [
+    {
+     "pid": "00129",
+     "name": "Henderson, David",
+     "first": 1932,
+     "last": 1954
+    },
+    {
+     "pid": "00154",
+     "name": "Kennedy, Alexander",
+     "first": 1957,
+     "last": 1960
+    },
+    {
+     "pid": "00213",
+     "name": "Munro, Thomas",
+     "first": null,
+     "last": null
+    },
+    {
+     "pid": "00246",
+     "name": "Rodger, Thomas",
+     "first": 1958,
+     "last": 1958
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 55.9274,
+   "lon": -3.2155,
+   "where": "site"
+  },
+  {
+   "name": "University of Illinois College of Medicine",
+   "place": "Chicago, Illinois",
+   "posts": 9,
+   "people": [
+    {
+     "pid": "00144",
+     "name": "Jenkins, Richard",
+     "first": 1943,
+     "last": 1949
+    },
+    {
+     "pid": "00161",
+     "name": "Kraines, Samuel",
+     "first": 1933,
+     "last": 1950
+    },
+    {
+     "pid": "00301",
+     "name": "Truitt, Ralph",
+     "first": 1919,
+     "last": 1923
+    },
+    {
+     "pid": "00332",
+     "name": "Ziegler, Lloyd",
+     "first": 1937,
+     "last": 1938
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00144",
+     "name": "Jenkins, Richard"
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": 41.87105,
+   "lon": -87.67346,
+   "where": "site"
+  },
+  {
+   "name": "University of Wisconsin",
+   "place": "Madison, Wisconsin",
+   "posts": 11,
+   "people": [
+    {
+     "pid": "00029",
+     "name": "Blanton, Smiley",
+     "first": 1917,
+     "last": 1924
+    },
+    {
+     "pid": "00036",
+     "name": "Brogden, Wilfred",
+     "first": 1939,
+     "last": 1973
+    },
+    {
+     "pid": "00047",
+     "name": "Cameron, Eugenia",
+     "first": 1945,
+     "last": 1945
+    },
+    {
+     "pid": "00049",
+     "name": "Cameron, Norman",
+     "first": 1947,
+     "last": 1953
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00036",
+     "name": "Brogden, Wilfred"
+    },
+    {
+     "pid": "00049",
+     "name": "Cameron, Norman"
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": 43.07534,
+   "lon": -89.40408,
+   "where": "site"
+  },
+  {
+   "name": "University of Wisconsin Medical School",
+   "place": "Madison, Wisconsin",
+   "posts": 5,
+   "people": [
+    {
+     "pid": "00047",
+     "name": "Cameron, Eugenia",
+     "first": 1945,
+     "last": 1953
+    },
+    {
+     "pid": "00049",
+     "name": "Cameron, Norman",
+     "first": 1947,
+     "last": 1953
+    },
+    {
+     "pid": "00149",
+     "name": "Kanner, Leo",
+     "first": 1956,
+     "last": 1957
+    },
+    {
+     "pid": "00249",
+     "name": "Rose, Jerzy",
+     "first": 1959,
+     "last": 1980
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 43.07462,
+   "lon": -89.40764,
+   "where": "site"
+  },
+  {
+   "name": "Western Reserve University School of Medicine",
+   "place": "Cleveland, Ohio",
+   "posts": 5,
+   "people": [
+    {
+     "pid": "00155",
+     "name": "Keyser, Tedrow",
+     "first": 1915,
+     "last": 1917
+    },
+    {
+     "pid": "00175",
+     "name": "Levine, Maurice",
+     "first": 1942,
+     "last": 1946
+    },
+    {
+     "pid": "00265",
+     "name": "Schneider, Wilmot",
+     "first": 1936,
+     "last": 1948
+    },
+    {
+     "pid": "00267",
+     "name": "Schumacher*, Henry",
+     "first": 1933,
+     "last": 1947
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 41.50425,
+   "lon": -81.60483,
+   "where": "site"
+  },
+  {
+   "name": "Cornell University",
+   "place": "Ithaca, New York",
+   "posts": 5,
+   "people": [
+    {
+     "pid": "00011",
+     "name": "Ball, Josephine",
+     "first": 1942,
+     "last": 1943
+    },
+    {
+     "pid": "00171",
+     "name": "Leighton, Alexander",
+     "first": 1946,
+     "last": 1963
+    },
+    {
+     "pid": "00172",
+     "name": "Leighton, Dorothea",
+     "first": 1952,
+     "last": 1958
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 42.4492,
+   "lon": -76.4839,
+   "where": "site"
+  },
+  {
+   "name": "National Shanghai Medical College",
+   "place": "Shanghai, China",
+   "posts": 5,
+   "people": [
+    {
+     "pid": "00191",
+     "name": "Lyman, Richard",
+     "first": 1930,
+     "last": 1931
+    },
+    {
+     "pid": "00286",
+     "name": "Suh, Tsung-Hwa",
+     "first": 1938,
+     "last": 1944
+    },
+    {
+     "pid": "00309",
+     "name": "Wang, Robert",
+     "first": 1939,
+     "last": 1940
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 31.21789,
+   "lon": 121.43838,
+   "where": "site"
+  },
+  {
+   "name": "Rush Medical College, University of Chicago",
+   "place": "Chicago, Illinois",
+   "posts": 4,
+   "people": [
+    {
+     "pid": "00169",
+     "name": "Larson, John",
+     "first": 1930,
+     "last": 1930
+    },
+    {
+     "pid": "00176",
+     "name": "Levy, Norman",
+     "first": 1940,
+     "last": 1941
+    },
+    {
+     "pid": "00216",
+     "name": "Neymann, Clarence",
+     "first": 1919,
+     "last": 1923
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 41.8745,
+   "lon": -87.67185,
+   "where": "site"
+  },
+  {
+   "name": "Stanford University School of Medicine",
+   "place": "San Francisco, California",
+   "posts": 5,
+   "people": [
+    {
+     "pid": "00149",
+     "name": "Kanner, Leo",
+     "first": 1961,
+     "last": 1962
+    },
+    {
+     "pid": "00184",
+     "name": "Lion*, Ernest",
+     "first": 1938,
+     "last": 1943
+    },
+    {
+     "pid": "00273",
+     "name": "Shirley, Hale",
+     "first": 1939,
+     "last": 1963
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 37.78998,
+   "lon": -122.4321,
+   "where": "site"
+  },
+  {
+   "name": "University of California Medical School",
+   "place": "San Francisco, California",
+   "posts": 4,
+   "people": [
+    {
+     "pid": "00166",
+     "name": "Lambert, Richard",
+     "first": 1945,
+     "last": 1946
+    },
+    {
+     "pid": "00192",
+     "name": "Macfarlane, Donald",
+     "first": 1932,
+     "last": 1936
+    },
+    {
+     "pid": "00241",
+     "name": "Rew*, Kenneth",
+     "first": 1939,
+     "last": 1947
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 37.76345,
+   "lon": -122.45765,
+   "where": "site"
+  },
+  {
+   "name": "University of Cincinnati College of Medicine",
+   "place": "Cincinnati, Ohio",
+   "posts": 5,
+   "people": [
+    {
+     "pid": "00093",
+     "name": "Foertmeyer*, Adolphus",
+     "first": 1941,
+     "last": 1942
+    },
+    {
+     "pid": "00170",
+     "name": "LaVallee*, Joseph",
+     "first": 1948,
+     "last": 1962
+    },
+    {
+     "pid": "00175",
+     "name": "Levine, Maurice",
+     "first": 1933,
+     "last": 1963
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00175",
+     "name": "Levine, Maurice"
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": 39.13975,
+   "lon": -84.50583,
+   "where": "site"
+  },
+  {
+   "name": "University of Glasgow Faculty of Medicine",
+   "place": "Glasgow, Scotland",
+   "posts": 4,
+   "people": [
+    {
+     "pid": "00129",
+     "name": "Henderson, David",
+     "first": 1921,
+     "last": 1932
+    },
+    {
+     "pid": "00193",
+     "name": "MacNiven, Angus",
+     "first": 1932,
+     "last": 1965
+    },
+    {
+     "pid": "00246",
+     "name": "Rodger, Thomas",
+     "first": 1948,
+     "last": 1963
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00246",
+     "name": "Rodger, Thomas"
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": 55.88314,
+   "lon": -4.31798,
+   "where": "site"
+  },
+  {
+   "name": "University of London Faculty of Medicine",
+   "place": "London, England",
+   "posts": 3,
+   "people": [
+    {
+     "pid": "00178",
+     "name": "Lewis*, Aubrey",
+     "first": 1948,
+     "last": 1963
+    },
+    {
+     "pid": "00225",
+     "name": "Partridge, Maurice",
+     "first": 1949,
+     "last": 1963
+    },
+    {
+     "pid": "00269",
+     "name": "Scott, W.",
+     "first": 1947,
+     "last": 1954
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 51.50853,
+   "lon": -0.12574,
+   "where": "city"
+  },
+  {
+   "name": "University of Oregon School of Medicine",
+   "place": "Portland, Oregon",
+   "posts": 5,
+   "people": [
+    {
+     "pid": "00070",
+     "name": "Dickel, Herman",
+     "first": 1942,
+     "last": 1963
+    },
+    {
+     "pid": "00140",
+     "name": "Hutchens, Wendell",
+     "first": null,
+     "last": null
+    },
+    {
+     "pid": "00333",
+     "name": "Waterman*, John",
+     "first": 1958,
+     "last": 1963
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 45.50002,
+   "lon": -122.6874,
+   "where": "site"
+  },
+  {
+   "name": "University of Rochester School of Medicine",
+   "place": "Rochester, New York",
+   "posts": 3,
+   "people": [
+    {
+     "pid": "00191",
+     "name": "Lyman, Richard",
+     "first": 1925,
+     "last": 1929
+    },
+    {
+     "pid": "00242",
+     "name": "Reynolds, Chester",
+     "first": 1939,
+     "last": 1954
+    },
+    {
+     "pid": "00313",
+     "name": "Welsch, Exie",
+     "first": 1940,
+     "last": 1945
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 43.15478,
+   "lon": -77.61556,
+   "where": "city"
+  },
+  {
+   "name": "University of Tennessee College of Medicine",
+   "place": "Memphis, Tennessee",
+   "posts": 6,
+   "people": [
+    {
+     "pid": "00001",
+     "name": "Adler, Justin",
+     "first": 1937,
+     "last": 1942
+    },
+    {
+     "pid": "00017",
+     "name": "Bartemeier*, Leo",
+     "first": 1959,
+     "last": 1962
+    },
+    {
+     "pid": "00106",
+     "name": "Gay, James",
+     "first": 1974,
+     "last": 1974
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00106",
+     "name": "Gay, James"
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": 35.14083,
+   "lon": -90.03,
+   "where": "site"
+  },
+  {
+   "name": "University of Toronto Faculty of Medicine",
+   "place": "Toronto, Ontario, Canada",
+   "posts": 6,
+   "people": [
+    {
+     "pid": "00016",
+     "name": "Barraclough*, William",
+     "first": null,
+     "last": null
+    },
+    {
+     "pid": "00069",
+     "name": "Dewan*, John",
+     "first": 1946,
+     "last": 1963
+    },
+    {
+     "pid": "00089",
+     "name": "Farrar, Clarence",
+     "first": 1925,
+     "last": 1950
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 43.66113,
+   "lon": -79.38838,
+   "where": "site"
+  },
+  {
+   "name": "Vassar College",
+   "place": "Poughkeepsie, New York",
+   "posts": 3,
+   "people": [
+    {
+     "pid": "00011",
+     "name": "Ball, Josephine",
+     "first": 1943,
+     "last": 1945
+    },
+    {
+     "pid": "00029",
+     "name": "Blanton, Smiley",
+     "first": 1927,
+     "last": 1931
+    },
+    {
+     "pid": "00135",
+     "name": "Hough, Heloise",
+     "first": 1941,
+     "last": 1943
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 41.68668,
+   "lon": -73.89583,
+   "where": "site"
+  },
+  {
+   "name": "Washington University School of Medicine",
+   "place": "St. Louis, Missouri",
+   "posts": 7,
+   "people": [
+    {
+     "pid": "00020",
+     "name": "Beckmann, Joseph",
+     "first": 1930,
+     "last": 1935
+    },
+    {
+     "pid": "00194",
+     "name": "Marshall, Berry",
+     "first": 1920,
+     "last": 1922
+    },
+    {
+     "pid": "00263",
+     "name": "Satterfield, Val",
+     "first": 1932,
+     "last": 1963
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 38.63441,
+   "lon": -90.26277,
+   "where": "site"
+  },
+  {
+   "name": "Boston University School of Medicine",
+   "place": "Boston, Massachusetts",
+   "posts": 2,
+   "people": [
+    {
+     "pid": "00229",
+     "name": "Pavenstedt, Eleanor",
+     "first": 1948,
+     "last": 1963
+    },
+    {
+     "pid": "00329",
+     "name": "Yorshis*, Morris",
+     "first": 1932,
+     "last": 1950
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 42.35843,
+   "lon": -71.05977,
+   "where": "city"
+  },
+  {
+   "name": "Columbia University",
+   "place": "New York City, New York",
+   "posts": 2,
+   "people": [
+    {
+     "pid": "00171",
+     "name": "Leighton, Alexander",
+     "first": 1939,
+     "last": 1940
+    },
+    {
+     "pid": "00172",
+     "name": "Leighton, Dorothea",
+     "first": 1939,
+     "last": 1940
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 40.80822,
+   "lon": -73.96184,
+   "where": "site"
+  },
+  {
+   "name": "Dartmouth College School of Medicine",
+   "place": "Hanover, New Hampshire",
+   "posts": 4,
+   "people": [
+    {
+     "pid": "00006",
+     "name": "Anthonisen (Rioch), Margaret",
+     "first": 1956,
+     "last": 1963
+    },
+    {
+     "pid": "00005",
+     "name": "Anthonisen, Niels",
+     "first": 1947,
+     "last": 1973
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 43.70582,
+   "lon": -72.28634,
+   "where": "site"
+  },
+  {
+   "name": "Emory University School of Medicine",
+   "place": "Atlanta, Georgia",
+   "posts": 3,
+   "people": [
+    {
+     "pid": "00018",
+     "name": "Beall*, Charles",
+     "first": 1930,
+     "last": 1939
+    },
+    {
+     "pid": "00279",
+     "name": "Spiegel*, Herbert",
+     "first": 1960,
+     "last": 1963
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 33.75402,
+   "lon": -84.38081,
+   "where": "site"
+  },
+  {
+   "name": "Harvard University",
+   "place": "Cambridge, Massachusetts",
+   "posts": 2,
+   "people": [
+    {
+     "pid": "00036",
+     "name": "Brogden, Wilfred",
+     "first": 1946,
+     "last": 1947
+    },
+    {
+     "pid": "00053",
+     "name": "Cobb, Stanley",
+     "first": 1960,
+     "last": 1963
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 42.37447,
+   "lon": -71.11719,
+   "where": "site"
+  },
+  {
+   "name": "Indiana University Medical Center",
+   "place": "Indianapolis, Indiana",
+   "posts": 2,
+   "people": [
+    {
+     "pid": "00276",
+     "name": "Smith*, E.",
+     "first": 1947,
+     "last": 1963
+    },
+    {
+     "pid": "00333",
+     "name": "Waterman*, John",
+     "first": 1949,
+     "last": 1951
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 39.76838,
+   "lon": -86.15804,
+   "where": "city"
+  },
+  {
+   "name": "Marquette University School of Medicine",
+   "place": "Milwaukee, Wisconsin",
+   "posts": 3,
+   "people": [
+    {
+     "pid": "00004",
+     "name": "Androp, Serge",
+     "first": null,
+     "last": null
+    },
+    {
+     "pid": "00066",
+     "name": "Danziger, Lewis",
+     "first": 1942,
+     "last": 1963
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 43.0389,
+   "lon": -87.90647,
+   "where": "city"
+  },
+  {
+   "name": "McGill University Faculty of Medicine",
+   "place": "Montreal, Quebec, Canada",
+   "posts": 2,
+   "people": [
+    {
+     "pid": "00046",
+     "name": "Cameron, Donald",
+     "first": 1943,
+     "last": 1963
+    },
+    {
+     "pid": "00269",
+     "name": "Scott, W.",
+     "first": 1954,
+     "last": 1959
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 45.50583,
+   "lon": -73.58222,
+   "where": "site"
+  },
+  {
+   "name": "Northwestern University Medical School",
+   "place": "Chicago, Illinois",
+   "posts": 3,
+   "people": [
+    {
+     "pid": "00196",
+     "name": "Masserman, Jules",
+     "first": 1946,
+     "last": 1963
+    },
+    {
+     "pid": "00216",
+     "name": "Neymann, Clarence",
+     "first": 1923,
+     "last": 1951
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 41.89636,
+   "lon": -87.61971,
+   "where": "site"
+  },
+  {
+   "name": "Peking Union Medical College",
+   "place": "Beijing, China",
+   "posts": 2,
+   "people": [
+    {
+     "pid": "00191",
+     "name": "Lyman, Richard",
+     "first": 1931,
+     "last": 1937
+    },
+    {
+     "pid": "00230",
+     "name": "Pearce, Louise",
+     "first": 1931,
+     "last": 1932
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 39.9075,
+   "lon": 116.39723,
+   "where": "city"
+  },
+  {
+   "name": "Princeton University",
+   "place": "Princeton, New Jersey",
+   "posts": 2,
+   "people": [
+    {
+     "pid": "00089",
+     "name": "Farrar, Clarence",
+     "first": 1913,
+     "last": 1916
+    },
+    {
+     "pid": "00227",
+     "name": "Paton, Stewart",
+     "first": 1909,
+     "last": 1926
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 40.34872,
+   "lon": -74.65905,
+   "where": "city"
+  },
+  {
+   "name": "Sheppard and Enoch Pratt Hospital",
+   "place": "Towson, Maryland",
+   "posts": 2,
+   "people": [
+    {
+     "pid": "00065",
+     "name": "Cushing (McKinnis), Mary",
+     "first": 1942,
+     "last": 1946
+    },
+    {
+     "pid": "00245",
+     "name": "Robbins, Bernard",
+     "first": null,
+     "last": null
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 39.39111,
+   "lon": -76.61917,
+   "where": "site"
+  },
+  {
+   "name": "Tulane University School of Medicine",
+   "place": "New Orleans, Louisiana",
+   "posts": 5,
+   "people": [
+    {
+     "pid": "00120",
+     "name": "Harms, Herbert",
+     "first": 1948,
+     "last": 1952
+    },
+    {
+     "pid": "00312",
+     "name": "Watters, Theodore",
+     "first": 1936,
+     "last": 1963
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00312",
+     "name": "Watters, Theodore"
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": 29.95525,
+   "lon": -90.07675,
+   "where": "site"
+  },
+  {
+   "name": "Universidad de Chile, Facultad de Medicina",
+   "place": "Santiago, Chile",
+   "posts": 4,
+   "people": [
+    {
+     "pid": "00007",
+     "name": "Arcaya, Amparo",
+     "first": 1941,
+     "last": 1944
+    },
+    {
+     "pid": "00199",
+     "name": "Matte, Ignacio",
+     "first": 1949,
+     "last": 1966
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00199",
+     "name": "Matte, Ignacio"
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": -33.42295,
+   "lon": -70.64958,
+   "where": "site"
+  },
+  {
+   "name": "University of Kansas School of Medicine",
+   "place": "Kansas City, Kansas",
+   "posts": 4,
+   "people": [
+    {
+     "pid": "00098",
+     "name": "Frankl, Georg",
+     "first": 1950,
+     "last": 1959
+    },
+    {
+     "pid": "00121",
+     "name": "Harrington*, G.",
+     "first": 1941,
+     "last": 1941
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 39.05711,
+   "lon": -94.60954,
+   "where": "site"
+  },
+  {
+   "name": "University of Leeds School of Medicine",
+   "place": "Leeds, England",
+   "posts": 2,
+   "people": [
+    {
+     "pid": "00246",
+     "name": "Rodger, Thomas",
+     "first": 1958,
+     "last": 1958
+    },
+    {
+     "pid": "00305",
+     "name": "Valentine, James",
+     "first": 1941,
+     "last": 1971
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00305",
+     "name": "Valentine, James"
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": 53.79648,
+   "lon": -1.54785,
+   "where": "city"
+  },
+  {
+   "name": "University of Louisville School of Medicine",
+   "place": "Louisville, Kentucky",
+   "posts": 8,
+   "people": [
+    {
+     "pid": "00151",
+     "name": "Keller, William",
+     "first": 1939,
+     "last": 1963
+    },
+    {
+     "pid": "00300",
+     "name": "Trawick Jr., John",
+     "first": 1946,
+     "last": 1964
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 38.24872,
+   "lon": -85.7532,
+   "where": "site"
+  },
+  {
+   "name": "University of Michigan Medical School",
+   "place": "Ann Arbor, Michigan",
+   "posts": 3,
+   "people": [
+    {
+     "pid": "00017",
+     "name": "Bartemeier*, Leo",
+     "first": 1950,
+     "last": 1954
+    },
+    {
+     "pid": "00237",
+     "name": "Raphael, Theophile",
+     "first": 1962,
+     "last": 1963
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 42.28329,
+   "lon": -83.73117,
+   "where": "site"
+  },
+  {
+   "name": "University of Nebraska College of Medicine",
+   "place": "Omaha, Nebraska",
+   "posts": 6,
+   "people": [
+    {
+     "pid": "00023",
+     "name": "Bennett*, Abram",
+     "first": 1924,
+     "last": 1948
+    },
+    {
+     "pid": "00330",
+     "name": "Young, Richard",
+     "first": 1933,
+     "last": 1937
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00023",
+     "name": "Bennett*, Abram"
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": 41.25577,
+   "lon": -95.97619,
+   "where": "site"
+  },
+  {
+   "name": "University of Pennsylvania School of Medicine",
+   "place": "Philadelphia, Pennsylvania",
+   "posts": 3,
+   "people": [
+    {
+     "pid": "00003",
+     "name": "Allen, Frederick",
+     "first": 1947,
+     "last": 1963
+    },
+    {
+     "pid": "00082",
+     "name": "Ebaugh, Franklin",
+     "first": 1922,
+     "last": 1924
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 39.9616,
+   "lon": -75.21796,
+   "where": "site"
+  },
+  {
+   "name": "University of Pennsylvania, Graduate School of Medicine",
+   "place": "Philadelphia, Pennsylvania",
+   "posts": 2,
+   "people": [
+    {
+     "pid": "00131",
+     "name": "Hershey*, Lynn",
+     "first": 1927,
+     "last": 1928
+    },
+    {
+     "pid": "00267",
+     "name": "Schumacher*, Henry",
+     "first": 1926,
+     "last": 1927
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 39.95238,
+   "lon": -75.16362,
+   "where": "city"
+  },
+  {
+   "name": "University of Pittsburgh School of Medicine",
+   "place": "Pittsburgh, Pennsylvania",
+   "posts": 2,
+   "people": [
+    {
+     "pid": "00052",
+     "name": "Clark, Dean",
+     "first": 1962,
+     "last": 1965
+    },
+    {
+     "pid": "00118",
+     "name": "Hammers, James",
+     "first": 1930,
+     "last": 1935
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 40.44062,
+   "lon": -79.99589,
+   "where": "city"
+  },
+  {
+   "name": "University of Rochester",
+   "place": "Rochester, New York",
+   "posts": 2,
+   "people": [
+    {
+     "pid": "00036",
+     "name": "Brogden, Wilfred",
+     "first": 1942,
+     "last": 1943
+    },
+    {
+     "pid": "00242",
+     "name": "Reynolds, Chester",
+     "first": null,
+     "last": null
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 43.15478,
+   "lon": -77.61556,
+   "where": "city"
+  },
+  {
+   "name": "University of Texas Medical Branch",
+   "place": "Galveston, Texas",
+   "posts": 3,
+   "people": [
+    {
+     "pid": "00333",
+     "name": "Waterman*, John",
+     "first": 1944,
+     "last": 1949
+    },
+    {
+     "pid": "00316",
+     "name": "White, Paul",
+     "first": 1938,
+     "last": 1942
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 29.30135,
+   "lon": -94.7977,
+   "where": "city"
+  },
+  {
+   "name": "University of Virginia School of Medicine",
+   "place": "Charlottesville, Virginia",
+   "posts": 4,
+   "people": [
+    {
+     "pid": "00015",
+     "name": "Barelare Jr., Bruno",
+     "first": null,
+     "last": null
+    },
+    {
+     "pid": "00322",
+     "name": "Wilson*, David",
+     "first": 1929,
+     "last": 1963
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00322",
+     "name": "Wilson*, David"
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": 38.03393,
+   "lon": -78.50092,
+   "where": "site"
+  },
+  {
+   "name": "Vanderbilt University School of Medicine",
+   "place": "Nashville, Tennessee",
+   "posts": 7,
+   "people": [
+    {
+     "pid": "00029",
+     "name": "Blanton, Smiley",
+     "first": 1941,
+     "last": 1963
+    },
+    {
+     "pid": "00189",
+     "name": "Luton, Frank",
+     "first": 1931,
+     "last": 1963
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 36.1438,
+   "lon": -86.80111,
+   "where": "site"
+  },
+  {
+   "name": "Western University School of Medicine",
+   "place": "London, Ontario, Canada",
+   "posts": 4,
+   "people": [
+    {
+     "pid": "00201",
+     "name": "McCausland*, Archibald",
+     "first": 1936,
+     "last": 1939
+    },
+    {
+     "pid": "00283",
+     "name": "Stevenson*, George",
+     "first": 1921,
+     "last": 1952
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 42.97637,
+   "lon": -81.23732,
+   "where": "site"
+  },
+  {
+   "name": "Adelphi College Graduate School",
+   "place": "Garden City, New York",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00021",
+     "name": "Bender, Lauretta",
+     "first": 1957,
+     "last": 1963
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 40.72677,
+   "lon": -73.6343,
+   "where": "city"
+  },
+  {
+   "name": "Albany Hospital",
+   "place": "Albany, New York",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00266",
+     "name": "Schultz, Kathryn",
+     "first": null,
+     "last": null
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 42.65345,
+   "lon": -73.77543,
+   "where": "site"
+  },
+  {
+   "name": "Allentown State Hospital, Nurses Training School",
+   "place": "Allentown, Pennsylvania",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00100",
+     "name": "Friedman (Buchman)*, Ethel",
+     "first": null,
+     "last": null
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 40.60843,
+   "lon": -75.49018,
+   "where": "city"
+  },
+  {
+   "name": "Atlanta College of Medicine",
+   "place": "Atlanta, Georgia",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00291",
+     "name": "Taylor*, Wesley",
+     "first": null,
+     "last": null
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 33.749,
+   "lon": -84.38798,
+   "where": "city"
+  },
+  {
+   "name": "Baptist Memorial Hospital",
+   "place": "Memphis, Tennessee",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00001",
+     "name": "Adler, Justin",
+     "first": 1937,
+     "last": 1963
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 35.14953,
+   "lon": -90.04898,
+   "where": "city"
+  },
+  {
+   "name": "Baylor Medical College",
+   "place": "Dallas, Texas",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00316",
+     "name": "White, Paul",
+     "first": 1935,
+     "last": 1938
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 32.78306,
+   "lon": -96.80667,
+   "where": "city"
+  },
+  {
+   "name": "Boston Psychopathic Hospital",
+   "place": "Boston, Massachusetts",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00266",
+     "name": "Schultz, Kathryn",
+     "first": null,
+     "last": null
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 42.33556,
+   "lon": -71.10861,
+   "where": "site"
+  },
+  {
+   "name": "Bowman Gray School of Medicine",
+   "place": "Winston-Salem, North Carolina",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00098",
+     "name": "Frankl, Georg",
+     "first": 1959,
+     "last": 1963
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 36.09986,
+   "lon": -80.24422,
+   "where": "city"
+  },
+  {
+   "name": "Bryan Memorial Hospital",
+   "place": "Lincoln, Nebraska",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00255",
+     "name": "Royal*, Paul",
+     "first": null,
+     "last": null
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 40.8,
+   "lon": -96.66696,
+   "where": "city"
+  },
+  {
+   "name": "Child Guidance Clinic, Vanderbilt Clinic, Presbyterian Hospital",
+   "place": "New York City, New York",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00123",
+     "name": "Hart, Henry",
+     "first": null,
+     "last": null
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 40.71427,
+   "lon": -74.00597,
+   "where": "city"
+  },
+  {
+   "name": "Christ, Deaconess, and Bethesda Hospitals",
+   "place": "Cincinnati, Ohio",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00093",
+     "name": "Foertmeyer*, Adolphus",
+     "first": 1941,
+     "last": 1942
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 39.12711,
+   "lon": -84.51439,
+   "where": "city"
+  },
+  {
+   "name": "Clara Ford Nursing School",
+   "place": "Detroit, Michigan",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00139",
+     "name": "Hurst*, Daniel",
+     "first": null,
+     "last": null
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 42.33143,
+   "lon": -83.04575,
+   "where": "city"
+  },
+  {
+   "name": "College of Medical Evangelists School of Medicine",
+   "place": "Los Angeles, California",
+   "posts": 3,
+   "people": [
+    {
+     "pid": "00220",
+     "name": "Olsen*, Clarence",
+     "first": 1938,
+     "last": 1963
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00220",
+     "name": "Olsen*, Clarence"
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": 34.04968,
+   "lon": -118.21702,
+   "where": "site"
+  },
+  {
+   "name": "Colorado College",
+   "place": "Colorado Springs, Colorado",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00120",
+     "name": "Harms, Herbert",
+     "first": null,
+     "last": null
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 38.83388,
+   "lon": -104.82136,
+   "where": "city"
+  },
+  {
+   "name": "Columbia Medical School",
+   "place": "New York City, New York",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00026",
+     "name": "Bieber, Irving",
+     "first": 1937,
+     "last": 1938
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 40.71427,
+   "lon": -74.00597,
+   "where": "city"
+  },
+  {
+   "name": "Columbia University Postgraduate Faculty",
+   "place": "New York City, New York",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00128",
+     "name": "Helfand*, Max",
+     "first": 1934,
+     "last": 1950
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 40.71427,
+   "lon": -74.00597,
+   "where": "city"
+  },
+  {
+   "name": "Columbia University, New York School of Social Work",
+   "place": "New York City, New York",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00141",
+     "name": "Ivey*, Evelyn",
+     "first": 1946,
+     "last": 1947
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 40.71427,
+   "lon": -74.00597,
+   "where": "city"
+  },
+  {
+   "name": "Dalhousie University Faculty of Medicine",
+   "place": "Halifax, Nova Scotia, Canada",
+   "posts": 2,
+   "people": [
+    {
+     "pid": "00147",
+     "name": "Jones, Robert",
+     "first": 1947,
+     "last": 1957
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00147",
+     "name": "Jones, Robert"
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": 44.64269,
+   "lon": -63.57688,
+   "where": "city"
+  },
+  {
+   "name": "Detroit College of Medicine",
+   "place": "Detroit, Michigan",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00291",
+     "name": "Taylor*, Wesley",
+     "first": null,
+     "last": null
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 42.33143,
+   "lon": -83.04575,
+   "where": "city"
+  },
+  {
+   "name": "Dr. Benjamin F. Bailey Sanitarium",
+   "place": "Lincoln, Nebraska",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00255",
+     "name": "Royal*, Paul",
+     "first": null,
+     "last": null
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 40.8,
+   "lon": -96.66696,
+   "where": "city"
+  },
+  {
+   "name": "Faculdade Nacional de Medicina, Universidade do Brasil",
+   "place": "Rio de Janeiro, Brazil",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00074",
+     "name": "Doyle, Iracy",
+     "first": 1943,
+     "last": 1956
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": -22.90642,
+   "lon": -43.18223,
+   "where": "city"
+  },
+  {
+   "name": "Far Eastern University Institute of Medicine",
+   "place": "Manila, Philippines",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00109",
+     "name": "Goduco-Aguilar*, Cesarea",
+     "first": 1954,
+     "last": 1963
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00109",
+     "name": "Goduco-Aguilar*, Cesarea"
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": 14.6042,
+   "lon": 120.9822,
+   "where": "city"
+  },
+  {
+   "name": "Goucher College",
+   "place": "Baltimore, Maryland",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00010",
+     "name": "Baker, Grace",
+     "first": 1931,
+     "last": 1948
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 39.29038,
+   "lon": -76.61219,
+   "where": "city"
+  },
+  {
+   "name": "Guy's Hospital Medical School",
+   "place": "London, England",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00108",
+     "name": "Gillespie, Robert",
+     "first": 1926,
+     "last": 1941
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 51.50853,
+   "lon": -0.12574,
+   "where": "city"
+  },
+  {
+   "name": "Harper Hospital",
+   "place": "Detroit, Michigan",
+   "posts": 2,
+   "people": [
+    {
+     "pid": "00017",
+     "name": "Bartemeier*, Leo",
+     "first": 1926,
+     "last": 1962
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 42.35176,
+   "lon": -83.05644,
+   "where": "site"
+  },
+  {
+   "name": "Hartford Junior College",
+   "place": "Hartford, Connecticut",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00011",
+     "name": "Ball, Josephine",
+     "first": 1945,
+     "last": 1947
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 41.76371,
+   "lon": -72.68509,
+   "where": "city"
+  },
+  {
+   "name": "Hastings College",
+   "place": "Hastings, Nebraska",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00333",
+     "name": "Waterman*, John",
+     "first": 1938,
+     "last": 1939
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 40.58612,
+   "lon": -98.38839,
+   "where": "city"
+  },
+  {
+   "name": "Hastings State Hospital",
+   "place": "Ingleside, Nebraska",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00333",
+     "name": "Waterman*, John",
+     "first": 1938,
+     "last": 1939
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 40.58557,
+   "lon": -98.4422,
+   "where": "site"
+  },
+  {
+   "name": "Honolulu Police Department",
+   "place": "Honolulu, Hawaii",
+   "posts": 2,
+   "people": [
+    {
+     "pid": "00169",
+     "name": "Larson, John",
+     "first": 1939,
+     "last": 1940
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 21.30694,
+   "lon": -157.85833,
+   "where": "city"
+  },
+  {
+   "name": "Hood College",
+   "place": "Frederick, Maryland",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00163",
+     "name": "Kundert*, Elizabeth",
+     "first": 1920,
+     "last": 1922
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 39.41427,
+   "lon": -77.41054,
+   "where": "city"
+  },
+  {
+   "name": "Howard University College of Medicine",
+   "place": "Washington, D.C.",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00097",
+     "name": "Frank, Jerome",
+     "first": 1948,
+     "last": 1949
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 38.89511,
+   "lon": -77.03637,
+   "where": "city"
+  },
+  {
+   "name": "Hunter College",
+   "place": "New York City, New York",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00224",
+     "name": "Pappenheim, Else",
+     "first": 1953,
+     "last": 1954
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 40.71427,
+   "lon": -74.00597,
+   "where": "city"
+  },
+  {
+   "name": "Institute for Child Guidance",
+   "place": "New York City, New York",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00157",
+     "name": "King*, S.",
+     "first": 1927,
+     "last": 1933
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 40.76095,
+   "lon": -73.96845,
+   "where": "site"
+  },
+  {
+   "name": "Iona College",
+   "place": "New Rochelle, New York",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00017",
+     "name": "Bartemeier*, Leo",
+     "first": 1962,
+     "last": 1963
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 40.91149,
+   "lon": -73.78235,
+   "where": "city"
+  },
+  {
+   "name": "Jefferson Medical College",
+   "place": "Philadelphia, Pennsylvania",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00180",
+     "name": "Lewis, Nolan",
+     "first": 1954,
+     "last": 1963
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 39.95238,
+   "lon": -75.16362,
+   "where": "city"
+  },
+  {
+   "name": "Jewish Hospital, St. Louis, Nurses Training School",
+   "place": "St. Louis, Missouri",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00263",
+     "name": "Satterfield, Val",
+     "first": 1927,
+     "last": 1928
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 38.62727,
+   "lon": -90.19789,
+   "where": "city"
+  },
+  {
+   "name": "John Gaston Hospital",
+   "place": "Memphis, Tennessee",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00001",
+     "name": "Adler, Justin",
+     "first": 1947,
+     "last": 1963
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 35.14953,
+   "lon": -90.04898,
+   "where": "city"
+  },
+  {
+   "name": "Los Angeles Institute for Psychiatry",
+   "place": "Los Angeles, California",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00176",
+     "name": "Levy, Norman",
+     "first": null,
+     "last": null
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 34.05223,
+   "lon": -118.24368,
+   "where": "city"
+  },
+  {
+   "name": "Louisiana State University",
+   "place": "New Orleans, Louisiana",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00312",
+     "name": "Watters, Theodore",
+     "first": 1935,
+     "last": 1963
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 29.95465,
+   "lon": -90.07507,
+   "where": "city"
+  },
+  {
+   "name": "Louisiana State University School of Medicine",
+   "place": "New Orleans, Louisiana",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00312",
+     "name": "Watters, Theodore",
+     "first": 1935,
+     "last": 1936
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 29.95465,
+   "lon": -90.07507,
+   "where": "city"
+  },
+  {
+   "name": "Loyola University School of Medicine",
+   "place": "Chicago, Illinois",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00209",
+     "name": "Molloy Jr., James",
+     "first": null,
+     "last": null
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 41.85003,
+   "lon": -87.65005,
+   "where": "city"
+  },
+  {
+   "name": "Maternal Health Research Foundation",
+   "place": "New York City, New York",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00222",
+     "name": "Owen, Joseph",
+     "first": 1938,
+     "last": 1939
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 40.71427,
+   "lon": -74.00597,
+   "where": "city"
+  },
+  {
+   "name": "Medfield State Hospital",
+   "place": "Medfield, Massachusetts",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00245",
+     "name": "Robbins, Bernard",
+     "first": null,
+     "last": null
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 42.1876,
+   "lon": -71.30645,
+   "where": "city"
+  },
+  {
+   "name": "Medical College of Chiengmai",
+   "place": "Chiengmai, Thailand",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00310",
+     "name": "Watana*, Arie",
+     "first": null,
+     "last": null
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 18.79038,
+   "lon": 98.98468,
+   "where": "city"
+  },
+  {
+   "name": "Medical College of Virginia",
+   "place": "Richmond, Virginia",
+   "posts": 3,
+   "people": [
+    {
+     "pid": "00075",
+     "name": "Drewry Jr., Patrick",
+     "first": 1940,
+     "last": 1963
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 37.55376,
+   "lon": -77.46026,
+   "where": "city"
+  },
+  {
+   "name": "Methodist Hospital, Memphis",
+   "place": "Memphis, Tennessee",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00001",
+     "name": "Adler, Justin",
+     "first": 1937,
+     "last": 1963
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 35.14953,
+   "lon": -90.04898,
+   "where": "city"
+  },
+  {
+   "name": "Millard Fillmore College",
+   "place": "Buffalo, New York",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00304",
+     "name": "Ulrich*, Alfred",
+     "first": null,
+     "last": null
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 42.88645,
+   "lon": -78.87837,
+   "where": "city"
+  },
+  {
+   "name": "Milledgeville State Hospital Nurses Training School",
+   "place": "Milledgeville, Georgia",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00200",
+     "name": "Mays*, John",
+     "first": 1937,
+     "last": 1940
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 33.08014,
+   "lon": -83.2321,
+   "where": "city"
+  },
+  {
+   "name": "Mills College",
+   "place": "Oakland, California",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00238",
+     "name": "Raynolds (Ott), Evelyn",
+     "first": 1927,
+     "last": 1928
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 37.80437,
+   "lon": -122.2708,
+   "where": "city"
+  },
+  {
+   "name": "Minnesota Pilot Course",
+   "place": "Minneapolis, Minnesota",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00240",
+     "name": "Rennie, Thomas",
+     "first": 1941,
+     "last": 1950
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 44.97997,
+   "lon": -93.26384,
+   "where": "city"
+  },
+  {
+   "name": "Misericordia Hospital",
+   "place": "Winnipeg, Manitoba, Canada",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00198",
+     "name": "Mathers*, Alvin",
+     "first": 1924,
+     "last": 1941
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 49.87966,
+   "lon": -97.16017,
+   "where": "site"
+  },
+  {
+   "name": "Moore County Hospital School of Nursing",
+   "place": "Pinehurst, North Carolina",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00065",
+     "name": "Cushing (McKinnis), Mary",
+     "first": 1940,
+     "last": 1942
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 35.19543,
+   "lon": -79.46948,
+   "where": "city"
+  },
+  {
+   "name": "Mount Holyoke College",
+   "place": "South Hadley, Massachusetts",
+   "posts": 2,
+   "people": [
+    {
+     "pid": "00087",
+     "name": "Fairbank, Ruth",
+     "first": 1938,
+     "last": 1963
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 42.25663,
+   "lon": -72.57571,
+   "where": "site"
+  },
+  {
+   "name": "National Sun Yat-sen University",
+   "place": "Guangzhou, China",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00307",
+     "name": "Wang, Ging-Hsi",
+     "first": 1927,
+     "last": 1930
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00307",
+     "name": "Wang, Ging-Hsi"
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": 23.11667,
+   "lon": 113.25,
+   "where": "city"
+  },
+  {
+   "name": "National University of Mexico",
+   "place": "Mexico City, Mexico",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00216",
+     "name": "Neymann, Clarence",
+     "first": null,
+     "last": null
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 19.42847,
+   "lon": -99.12766,
+   "where": "city"
+  },
+  {
+   "name": "New Hampshire State Hospital",
+   "place": "Concord, New Hampshire",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00232",
+     "name": "Philbrook, Anna",
+     "first": null,
+     "last": null
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 43.19889,
+   "lon": -71.54528,
+   "where": "site"
+  },
+  {
+   "name": "New York University Graduate School of Arts and Science",
+   "place": "New York City, New York",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00289",
+     "name": "Tauber, Edward",
+     "first": 1955,
+     "last": 1963
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 40.71427,
+   "lon": -74.00597,
+   "where": "city"
+  },
+  {
+   "name": "Newcastle University Medical School",
+   "place": "Newcastle upon Tyne, England",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00154",
+     "name": "Kennedy, Alexander",
+     "first": null,
+     "last": null
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 54.97328,
+   "lon": -1.61396,
+   "where": "city"
+  },
+  {
+   "name": "Nursing School, Rockland State Hospital",
+   "place": "Orangeburg, New York",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00282",
+     "name": "Starks, Hamlin",
+     "first": null,
+     "last": null
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 41.04649,
+   "lon": -73.94958,
+   "where": "city"
+  },
+  {
+   "name": "Ohio State University College of Medicine",
+   "place": "Columbus, Ohio",
+   "posts": 2,
+   "people": [
+    {
+     "pid": "00073",
+     "name": "Donley-Dowd, Dorothy",
+     "first": 1939,
+     "last": 1944
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 39.96118,
+   "lon": -82.99879,
+   "where": "city"
+  },
+  {
+   "name": "Parent-teacher associations and educational groups",
+   "place": "Baltimore, Maryland",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00010",
+     "name": "Baker, Grace",
+     "first": null,
+     "last": null
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 39.29038,
+   "lon": -76.61219,
+   "where": "city"
+  },
+  {
+   "name": "Parkland Hospital School of Nursing",
+   "place": "Dallas, Texas",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00261",
+     "name": "Salmond*, Paul",
+     "first": 1942,
+     "last": 1944
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 32.78306,
+   "lon": -96.80667,
+   "where": "city"
+  },
+  {
+   "name": "Payne Whitney Psychiatric Clinic, New York Hospital",
+   "place": "New York City, New York",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00240",
+     "name": "Rennie, Thomas",
+     "first": 1941,
+     "last": 1950
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 40.76389,
+   "lon": -73.95361,
+   "where": "site"
+  },
+  {
+   "name": "Peking University",
+   "place": "Beijing, China",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00307",
+     "name": "Wang, Ging-Hsi",
+     "first": 1930,
+     "last": 1934
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 39.9075,
+   "lon": 116.39723,
+   "where": "city"
+  },
+  {
+   "name": "Pennsylvania School of Social Work",
+   "place": "Philadelphia, Pennsylvania",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00003",
+     "name": "Allen, Frederick",
+     "first": 1925,
+     "last": 1941
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 39.95238,
+   "lon": -75.16362,
+   "where": "city"
+  },
+  {
+   "name": "Philadelphia Child Guidance Clinic",
+   "place": "Philadelphia, Pennsylvania",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00003",
+     "name": "Allen, Frederick",
+     "first": 1925,
+     "last": 1941
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 39.94259,
+   "lon": -75.17147,
+   "where": "site"
+  },
+  {
+   "name": "Philadelphia State Hospital",
+   "place": "Philadelphia, Pennsylvania",
+   "posts": 2,
+   "people": [
+    {
+     "pid": "00277",
+     "name": "Snedeker, Alfred",
+     "first": 1940,
+     "last": 1941
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 40.1193,
+   "lon": -74.987,
+   "where": "site"
+  },
+  {
+   "name": "Portland University College of Nursing",
+   "place": "Portland, Oregon",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00070",
+     "name": "Dickel, Herman",
+     "first": 1943,
+     "last": 1944
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 45.52345,
+   "lon": -122.67621,
+   "where": "city"
+  },
+  {
+   "name": "Provident Hospital School for Nurses",
+   "place": "Baltimore, Maryland",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00116",
+     "name": "Gundry, Rachel",
+     "first": 1938,
+     "last": 1940
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 39.29038,
+   "lon": -76.61219,
+   "where": "city"
+  },
+  {
+   "name": "Psychopathic Hospital, State University of Iowa",
+   "place": "Iowa City, Iowa",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00017",
+     "name": "Bartemeier*, Leo",
+     "first": 1959,
+     "last": 1960
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 41.66258,
+   "lon": -91.54688,
+   "where": "site"
+  },
+  {
+   "name": "Queen's Hospital",
+   "place": "Honolulu, Hawaii",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00084",
+     "name": "Enright*, James",
+     "first": null,
+     "last": null
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 21.30694,
+   "lon": -157.85833,
+   "where": "city"
+  },
+  {
+   "name": "Queen's University",
+   "place": "Kingston, Ontario, Canada",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00201",
+     "name": "McCausland*, Archibald",
+     "first": 1927,
+     "last": 1930
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 44.22976,
+   "lon": -76.48098,
+   "where": "city"
+  },
+  {
+   "name": "Queen's University Faculty of Medicine",
+   "place": "Kingston, Ontario, Canada",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00201",
+     "name": "McCausland*, Archibald",
+     "first": 1927,
+     "last": 1930
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 44.22976,
+   "lon": -76.48098,
+   "where": "city"
+  },
+  {
+   "name": "Rhode Island Hospital",
+   "place": "Providence, Rhode Island",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00319",
+     "name": "Williams*, Harold",
+     "first": null,
+     "last": null
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 41.81107,
+   "lon": -71.409,
+   "where": "site"
+  },
+  {
+   "name": "Rhode Island State Hospital for Mental Diseases",
+   "place": "Howard, Rhode Island",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00266",
+     "name": "Schultz, Kathryn",
+     "first": null,
+     "last": null
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 41.74495,
+   "lon": -71.46578,
+   "where": "site"
+  },
+  {
+   "name": "Rockefeller Institute for Medical Research",
+   "place": "New York City, New York",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00162",
+     "name": "Kubie, Lawrence",
+     "first": 1926,
+     "last": 1928
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 40.7625,
+   "lon": -73.95556,
+   "where": "site"
+  },
+  {
+   "name": "Rockland State Hospital",
+   "place": "Orangeburg, New York",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00282",
+     "name": "Starks, Hamlin",
+     "first": null,
+     "last": null
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 41.04929,
+   "lon": -73.9677,
+   "where": "site"
+  },
+  {
+   "name": "Rutgers University",
+   "place": "Newark, New Jersey",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00141",
+     "name": "Ivey*, Evelyn",
+     "first": 1944,
+     "last": 1945
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 40.73566,
+   "lon": -74.17237,
+   "where": "city"
+  },
+  {
+   "name": "San Francisco Teachers College",
+   "place": "San Francisco, California",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00281",
+     "name": "Stannard*, Amy",
+     "first": 1939,
+     "last": 1940
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 37.77493,
+   "lon": -122.41942,
+   "where": "city"
+  },
+  {
+   "name": "Sarah Lawrence College",
+   "place": "Bronxville, New York",
+   "posts": 3,
+   "people": [
+    {
+     "pid": "00297",
+     "name": "Tiebout, Harry",
+     "first": 1935,
+     "last": 1947
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 40.93815,
+   "lon": -73.83208,
+   "where": "city"
+  },
+  {
+   "name": "Simmons College",
+   "place": "Boston, Massachusetts",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00229",
+     "name": "Pavenstedt, Eleanor",
+     "first": 1936,
+     "last": 1953
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 42.35843,
+   "lon": -71.05977,
+   "where": "city"
+  },
+  {
+   "name": "Sinai Hospital School of Nursing, Baltimore",
+   "place": "Baltimore, Maryland",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00058",
+     "name": "Conn, Jacob",
+     "first": null,
+     "last": null
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 39.29038,
+   "lon": -76.61219,
+   "where": "city"
+  },
+  {
+   "name": "Smith College",
+   "place": "Northampton, Massachusetts",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00031",
+     "name": "Booth, Marion",
+     "first": 1944,
+     "last": 1962
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 42.31782,
+   "lon": -72.63587,
+   "where": "site"
+  },
+  {
+   "name": "Smith College School for Psychiatric Social Work",
+   "place": "Northampton, Massachusetts",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00208",
+     "name": "Miller, Wilbur",
+     "first": 1936,
+     "last": 1936
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 42.32509,
+   "lon": -72.6412,
+   "where": "city"
+  },
+  {
+   "name": "Southern College of Pharmacy",
+   "place": "Atlanta, Georgia",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00291",
+     "name": "Taylor*, Wesley",
+     "first": null,
+     "last": null
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 33.749,
+   "lon": -84.38798,
+   "where": "city"
+  },
+  {
+   "name": "Southwestern Medical College",
+   "place": "Dallas, Texas",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00261",
+     "name": "Salmond*, Paul",
+     "first": 1943,
+     "last": 1944
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 32.78306,
+   "lon": -96.80667,
+   "where": "city"
+  },
+  {
+   "name": "Springfield State Hospital Affiliate Nursing School",
+   "place": "Sykesville, Maryland",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00290",
+     "name": "Taylor*, Charles",
+     "first": 1939,
+     "last": 1940
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 39.37371,
+   "lon": -76.96776,
+   "where": "city"
+  },
+  {
+   "name": "St George's Hospital Medical School, University of London",
+   "place": "London, England",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00063",
+     "name": "Curran, Desmond",
+     "first": 1961,
+     "last": 1961
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00063",
+     "name": "Curran, Desmond"
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": 51.50853,
+   "lon": -0.12574,
+   "where": "city"
+  },
+  {
+   "name": "St. Bernard's Hospital",
+   "place": "Chicago, Illinois",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00209",
+     "name": "Molloy Jr., James",
+     "first": null,
+     "last": null
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 41.85003,
+   "lon": -87.65005,
+   "where": "city"
+  },
+  {
+   "name": "St. John's University, Mental Health Institute",
+   "place": "Collegeville, Minnesota",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00017",
+     "name": "Bartemeier*, Leo",
+     "first": 1959,
+     "last": 1963
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 45.5944,
+   "lon": -94.3633,
+   "where": "city"
+  },
+  {
+   "name": "St. Joseph Hospital, Memphis",
+   "place": "Memphis, Tennessee",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00001",
+     "name": "Adler, Justin",
+     "first": 1937,
+     "last": 1963
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 35.14953,
+   "lon": -90.04898,
+   "where": "city"
+  },
+  {
+   "name": "St. Joseph's Hospital, Houston",
+   "place": "Houston, Texas",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00209",
+     "name": "Molloy Jr., James",
+     "first": null,
+     "last": null
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 29.76328,
+   "lon": -95.36327,
+   "where": "city"
+  },
+  {
+   "name": "State Teachers College",
+   "place": "Towson, Maryland",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00044",
+     "name": "Burdick, Dorothy",
+     "first": 1927,
+     "last": 1929
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 39.4015,
+   "lon": -76.60191,
+   "where": "city"
+  },
+  {
+   "name": "State University of New York Downstate Medical Center",
+   "place": "Brooklyn, New York",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00326",
+     "name": "Wortis, Joseph",
+     "first": 1960,
+     "last": 1963
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 40.6501,
+   "lon": -73.94958,
+   "where": "city"
+  },
+  {
+   "name": "Syracuse University College of Medicine",
+   "place": "Syracuse, New York",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00274",
+     "name": "Siewers, Albert",
+     "first": null,
+     "last": null
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 43.04812,
+   "lon": -76.14742,
+   "where": "city"
+  },
+  {
+   "name": "Syracuse University Graduate School of Sociology",
+   "place": "Syracuse, New York",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00242",
+     "name": "Reynolds, Chester",
+     "first": 1946,
+     "last": 1950
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 43.04812,
+   "lon": -76.14742,
+   "where": "city"
+  },
+  {
+   "name": "The Haven Sanitarium",
+   "place": "Rochester, Michigan",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00139",
+     "name": "Hurst*, Daniel",
+     "first": null,
+     "last": null
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 42.68059,
+   "lon": -83.13382,
+   "where": "city"
+  },
+  {
+   "name": "Toronto Hospital, Weston",
+   "place": "Weston, Ontario, Canada",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00034",
+     "name": "Branscombe*, Grace",
+     "first": null,
+     "last": null
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 43.70359,
+   "lon": -79.51513,
+   "where": "city"
+  },
+  {
+   "name": "Trinity College",
+   "place": "Washington, D.C.",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00073",
+     "name": "Donley-Dowd, Dorothy",
+     "first": 1947,
+     "last": 1962
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 38.89511,
+   "lon": -77.03637,
+   "where": "city"
+  },
+  {
+   "name": "Tufts College Medical School",
+   "place": "Boston, Massachusetts",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00329",
+     "name": "Yorshis*, Morris",
+     "first": 1932,
+     "last": 1950
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 42.35843,
+   "lon": -71.05977,
+   "where": "city"
+  },
+  {
+   "name": "University College Hospital Medical School",
+   "place": "London, England",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00226",
+     "name": "Paterson, Arthur",
+     "first": 1945,
+     "last": 1963
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 51.50853,
+   "lon": -0.12574,
+   "where": "city"
+  },
+  {
+   "name": "University of Aberdeen Faculty of Medicine",
+   "place": "Aberdeen, Scotland",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00108",
+     "name": "Gillespie, Robert",
+     "first": 1935,
+     "last": 1936
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 57.14369,
+   "lon": -2.09814,
+   "where": "city"
+  },
+  {
+   "name": "University of Alabama School of Medicine",
+   "place": "Birmingham, Alabama",
+   "posts": 2,
+   "people": [
+    {
+     "pid": "00015",
+     "name": "Barelare Jr., Bruno",
+     "first": 1946,
+     "last": 1946
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00015",
+     "name": "Barelare Jr., Bruno"
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": 33.52066,
+   "lon": -86.80249,
+   "where": "city"
+  },
+  {
+   "name": "University of Arkansas School of Medicine",
+   "place": "Little Rock, Arkansas",
+   "posts": 2,
+   "people": [
+    {
+     "pid": "00290",
+     "name": "Taylor*, Charles",
+     "first": 1957,
+     "last": 1963
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 34.74648,
+   "lon": -92.28959,
+   "where": "city"
+  },
+  {
+   "name": "University of Arkansas for Medical Sciences",
+   "place": "Little Rock, Arkansas",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00103",
+     "name": "Gantt, William",
+     "first": 1957,
+     "last": 1958
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 34.74648,
+   "lon": -92.28959,
+   "where": "city"
+  },
+  {
+   "name": "University of Bristol",
+   "place": "Bristol, England",
+   "posts": 2,
+   "people": [
+    {
+     "pid": "00013",
+     "name": "Barbour, Robert",
+     "first": null,
+     "last": null
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 51.45523,
+   "lon": -2.59665,
+   "where": "city"
+  },
+  {
+   "name": "University of British Columbia Faculty of Medicine",
+   "place": "Vancouver, British Columbia, Canada",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00283",
+     "name": "Stevenson*, George",
+     "first": 1953,
+     "last": 1956
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 49.24966,
+   "lon": -123.11934,
+   "where": "city"
+  },
+  {
+   "name": "University of Brussels",
+   "place": "Brussels, Belgium",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00216",
+     "name": "Neymann, Clarence",
+     "first": 1935,
+     "last": 1936
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 50.85045,
+   "lon": 4.34878,
+   "where": "city"
+  },
+  {
+   "name": "University of Buffalo School of Dentistry",
+   "place": "Buffalo, New York",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00304",
+     "name": "Ulrich*, Alfred",
+     "first": null,
+     "last": null
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 42.88645,
+   "lon": -78.87837,
+   "where": "city"
+  },
+  {
+   "name": "University of Buffalo School of Nursing",
+   "place": "Buffalo, New York",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00304",
+     "name": "Ulrich*, Alfred",
+     "first": null,
+     "last": null
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 42.88645,
+   "lon": -78.87837,
+   "where": "city"
+  },
+  {
+   "name": "University of California",
+   "place": "Berkeley, California",
+   "posts": 2,
+   "people": [
+    {
+     "pid": "00267",
+     "name": "Schumacher*, Henry",
+     "first": 1948,
+     "last": 1956
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 37.8721,
+   "lon": -122.2594,
+   "where": "site"
+  },
+  {
+   "name": "University of California, Extension Division",
+   "place": "Berkeley, California",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00281",
+     "name": "Stannard*, Amy",
+     "first": 1937,
+     "last": 1938
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 37.87159,
+   "lon": -122.27275,
+   "where": "city"
+  },
+  {
+   "name": "University of California, Los Angeles School of Medicine",
+   "place": "Los Angeles, California",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00127",
+     "name": "Hayman*, Max",
+     "first": 1956,
+     "last": 1963
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 34.05223,
+   "lon": -118.24368,
+   "where": "city"
+  },
+  {
+   "name": "University of California, San Francisco School of Medicine",
+   "place": "San Francisco, California",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00023",
+     "name": "Bennett*, Abram",
+     "first": 1950,
+     "last": 1963
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 37.77493,
+   "lon": -122.41942,
+   "where": "city"
+  },
+  {
+   "name": "University of Chicago",
+   "place": "Chicago, Illinois",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00279",
+     "name": "Spiegel*, Herbert",
+     "first": 1962,
+     "last": 1963
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 41.78848,
+   "lon": -87.60284,
+   "where": "site"
+  },
+  {
+   "name": "University of Chicago School of Medicine",
+   "place": "Chicago, Illinois",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00196",
+     "name": "Masserman, Jules",
+     "first": 1940,
+     "last": 1946
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 41.85003,
+   "lon": -87.65005,
+   "where": "city"
+  },
+  {
+   "name": "University of Cincinnati",
+   "place": "Cincinnati, Ohio",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00175",
+     "name": "Levine, Maurice",
+     "first": 1933,
+     "last": 1933
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 39.12711,
+   "lon": -84.51439,
+   "where": "city"
+  },
+  {
+   "name": "University of Cologne Faculty of Medicine",
+   "place": "Cologne, Germany",
+   "posts": 2,
+   "people": [
+    {
+     "pid": "00143",
+     "name": "Jahrreiss, Walter",
+     "first": 1949,
+     "last": 1963
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 50.93333,
+   "lon": 6.95,
+   "where": "city"
+  },
+  {
+   "name": "University of Florida College of Medicine",
+   "place": "Gainesville, Florida",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00267",
+     "name": "Schumacher*, Henry",
+     "first": 1957,
+     "last": 1962
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 29.65163,
+   "lon": -82.32483,
+   "where": "city"
+  },
+  {
+   "name": "University of Geneva",
+   "place": "Geneva, Switzerland",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00092",
+     "name": "Fleurnoy, Henry",
+     "first": 1920,
+     "last": 1920
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 46.20222,
+   "lon": 6.14569,
+   "where": "city"
+  },
+  {
+   "name": "University of Georgia School of Medicine",
+   "place": "Augusta, Georgia",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00200",
+     "name": "Mays*, John",
+     "first": 1931,
+     "last": 1932
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 33.47097,
+   "lon": -81.97484,
+   "where": "city"
+  },
+  {
+   "name": "University of Ghent",
+   "place": "Ghent, Belgium",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00216",
+     "name": "Neymann, Clarence",
+     "first": 1935,
+     "last": 1936
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 51.05,
+   "lon": 3.71667,
+   "where": "city"
+  },
+  {
+   "name": "University of Houston",
+   "place": "Houston, Texas",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00209",
+     "name": "Molloy Jr., James",
+     "first": null,
+     "last": null
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 29.76328,
+   "lon": -95.36327,
+   "where": "city"
+  },
+  {
+   "name": "University of Illinois, Social Welfare Administration",
+   "place": "Urbana, Illinois",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00144",
+     "name": "Jenkins, Richard",
+     "first": null,
+     "last": null
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 40.11059,
+   "lon": -88.20727,
+   "where": "city"
+  },
+  {
+   "name": "University of Kansas Medical Center",
+   "place": "Kansas City, Kansas",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00121",
+     "name": "Harrington*, G.",
+     "first": null,
+     "last": null
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 39.11417,
+   "lon": -94.62746,
+   "where": "city"
+  },
+  {
+   "name": "University of Kansas, Department of Psychology and Sociology",
+   "place": "Lawrence, Kansas",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00121",
+     "name": "Harrington*, G.",
+     "first": null,
+     "last": null
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 38.97167,
+   "lon": -95.23525,
+   "where": "city"
+  },
+  {
+   "name": "University of Liège",
+   "place": "Liège, Belgium",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00216",
+     "name": "Neymann, Clarence",
+     "first": 1935,
+     "last": 1936
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 50.63373,
+   "lon": 5.56749,
+   "where": "city"
+  },
+  {
+   "name": "University of London",
+   "place": "London, England",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00108",
+     "name": "Gillespie, Robert",
+     "first": 1935,
+     "last": 1941
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 51.50853,
+   "lon": -0.12574,
+   "where": "city"
+  },
+  {
+   "name": "University of Louisville, Raymond A. Kent School of Social Service",
+   "place": "Louisville, Kentucky",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00300",
+     "name": "Trawick Jr., John",
+     "first": null,
+     "last": null
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 38.25424,
+   "lon": -85.75941,
+   "where": "city"
+  },
+  {
+   "name": "University of Louvain",
+   "place": "Louvain, Belgium",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00216",
+     "name": "Neymann, Clarence",
+     "first": 1935,
+     "last": 1936
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 50.87959,
+   "lon": 4.70093,
+   "where": "city"
+  },
+  {
+   "name": "University of Manitoba Faculty of Medicine",
+   "place": "Winnipeg, Manitoba, Canada",
+   "posts": 2,
+   "people": [
+    {
+     "pid": "00198",
+     "name": "Mathers*, Alvin",
+     "first": 1924,
+     "last": 1949
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00198",
+     "name": "Mathers*, Alvin"
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": 49.8844,
+   "lon": -97.14704,
+   "where": "city"
+  },
+  {
+   "name": "University of Minnesota",
+   "place": "Minneapolis, Minnesota",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00284",
+     "name": "Stevenson, George",
+     "first": 1924,
+     "last": 1926
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00284",
+     "name": "Stevenson, George"
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": 44.97997,
+   "lon": -93.26384,
+   "where": "city"
+  },
+  {
+   "name": "University of New Hampshire",
+   "place": "Durham, New Hampshire",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00232",
+     "name": "Philbrook, Anna",
+     "first": null,
+     "last": null
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 43.13397,
+   "lon": -70.92645,
+   "where": "city"
+  },
+  {
+   "name": "University of Oklahoma College of Medicine",
+   "place": "Oklahoma City, Oklahoma",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00321",
+     "name": "Willie, James",
+     "first": 1937,
+     "last": 1946
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 35.46756,
+   "lon": -97.51643,
+   "where": "city"
+  },
+  {
+   "name": "University of Oregon Dental School",
+   "place": "Portland, Oregon",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00070",
+     "name": "Dickel, Herman",
+     "first": 1950,
+     "last": 1963
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 45.52345,
+   "lon": -122.67621,
+   "where": "city"
+  },
+  {
+   "name": "University of Oslo Faculty of Medicine",
+   "place": "Oslo, Norway",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00218",
+     "name": "Oedegaard, Oernulv",
+     "first": 1951,
+     "last": 1972
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 59.91273,
+   "lon": 10.74609,
+   "where": "city"
+  },
+  {
+   "name": "University of Pennsylvania School of Medicine and Graduate School of Medicine",
+   "place": "Philadelphia, Pennsylvania",
+   "posts": 2,
+   "people": [
+    {
+     "pid": "00003",
+     "name": "Allen, Frederick",
+     "first": 1925,
+     "last": 1948
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 39.95238,
+   "lon": -75.16362,
+   "where": "city"
+  },
+  {
+   "name": "University of Puerto Rico",
+   "place": "San Juan, Puerto Rico",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00103",
+     "name": "Gantt, William",
+     "first": 1954,
+     "last": 1955
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 18.46633,
+   "lon": -66.10572,
+   "where": "city"
+  },
+  {
+   "name": "University of Santo Tomas Faculty of Medicine and Surgery",
+   "place": "Manila, Philippines",
+   "posts": 2,
+   "people": [
+    {
+     "pid": "00109",
+     "name": "Goduco-Aguilar*, Cesarea",
+     "first": 1952,
+     "last": 1963
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 14.6042,
+   "lon": 120.9822,
+   "where": "city"
+  },
+  {
+   "name": "University of Southern California School of Medicine",
+   "place": "Los Angeles, California",
+   "posts": 2,
+   "people": [
+    {
+     "pid": "00176",
+     "name": "Levy, Norman",
+     "first": 1949,
+     "last": 1963
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 34.05223,
+   "lon": -118.24368,
+   "where": "city"
+  },
+  {
+   "name": "University of Southern California School of Social Work",
+   "place": "Los Angeles, California",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00091",
+     "name": "Firor*, Marion",
+     "first": 1942,
+     "last": 1944
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 34.05223,
+   "lon": -118.24368,
+   "where": "city"
+  },
+  {
+   "name": "University of Sydney",
+   "place": "Sydney, New South Wales, Australia",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00327",
+     "name": "Wortis, S.",
+     "first": null,
+     "last": null
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": -33.86785,
+   "lon": 151.20732,
+   "where": "city"
+  },
+  {
+   "name": "University of Sydney Faculty of Medicine",
+   "place": "Sydney, New South Wales, Australia",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00068",
+     "name": "Dawson*, William",
+     "first": 1927,
+     "last": 1951
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": -33.86785,
+   "lon": 151.20732,
+   "where": "city"
+  },
+  {
+   "name": "University of Texas",
+   "place": "Austin, Texas",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00316",
+     "name": "White, Paul",
+     "first": null,
+     "last": null
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 30.26715,
+   "lon": -97.74306,
+   "where": "city"
+  },
+  {
+   "name": "University of Texas Medical School",
+   "place": "Galveston, Texas",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00318",
+     "name": "Wilkin, Mabel",
+     "first": 1949,
+     "last": 1952
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 29.30135,
+   "lon": -94.7977,
+   "where": "city"
+  },
+  {
+   "name": "University of Toronto",
+   "place": "Toronto, Ontario, Canada",
+   "posts": 5,
+   "people": [
+    {
+     "pid": "00179",
+     "name": "Lewis*, Edmund",
+     "first": 1925,
+     "last": 1941
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 43.66278,
+   "lon": -79.39556,
+   "where": "site"
+  },
+  {
+   "name": "University of Vermont, College of Medicine",
+   "place": "Burlington, Vermont",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00163",
+     "name": "Kundert*, Elizabeth",
+     "first": 1941,
+     "last": 1955
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 44.47588,
+   "lon": -73.21207,
+   "where": "city"
+  },
+  {
+   "name": "University of Washington",
+   "place": "Seattle, Washington",
+   "posts": 5,
+   "people": [
+    {
+     "pid": "00186",
+     "name": "Loucks, Roger",
+     "first": 1936,
+     "last": 1969
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00186",
+     "name": "Loucks, Roger"
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": 47.6585,
+   "lon": -122.3086,
+   "where": "site"
+  },
+  {
+   "name": "University of Washington School of Medicine",
+   "place": "Seattle, Washington",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00333",
+     "name": "Waterman*, John",
+     "first": 1951,
+     "last": 1953
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 47.60621,
+   "lon": -122.33207,
+   "where": "city"
+  },
+  {
+   "name": "University of Zurich Medical School",
+   "place": "Zürich, Switzerland",
+   "posts": 3,
+   "people": [
+    {
+     "pid": "00190",
+     "name": "Lutz, Jacob",
+     "first": 1937,
+     "last": 1970
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 47.36667,
+   "lon": 8.55,
+   "where": "city"
+  },
+  {
+   "name": "University of the Philippines College of Medicine",
+   "place": "Quezon City, Philippines",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00109",
+     "name": "Goduco-Aguilar*, Cesarea",
+     "first": 1941,
+     "last": 1945
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 14.6488,
+   "lon": 121.0509,
+   "where": "city"
+  },
+  {
+   "name": "Vassar Euthenics Institute",
+   "place": "Poughkeepsie, New York",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00295",
+     "name": "Thompson, Clara",
+     "first": 1928,
+     "last": 1929
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 41.70037,
+   "lon": -73.92097,
+   "where": "city"
+  },
+  {
+   "name": "Veterans Administration",
+   "place": "Philadelphia, Pennsylvania",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00003",
+     "name": "Allen, Frederick",
+     "first": 1950,
+     "last": 1951
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 39.95238,
+   "lon": -75.16362,
+   "where": "city"
+  },
+  {
+   "name": "Veterans Administration Hospital, Palo Alto",
+   "place": "Palo Alto, California",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00281",
+     "name": "Stannard*, Amy",
+     "first": null,
+     "last": null
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 37.44188,
+   "lon": -122.14302,
+   "where": "city"
+  },
+  {
+   "name": "Veterans Administration Hospital, Waco",
+   "place": "Waco, Texas",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00030",
+     "name": "Bolin*, Neatha",
+     "first": 1947,
+     "last": 1950
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00030",
+     "name": "Bolin*, Neatha"
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": 31.54933,
+   "lon": -97.14667,
+   "where": "city"
+  },
+  {
+   "name": "Wayne University School of Medicine",
+   "place": "Detroit, Michigan",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00017",
+     "name": "Bartemeier*, Leo",
+     "first": 1946,
+     "last": 1950
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 42.33143,
+   "lon": -83.04575,
+   "where": "city"
+  },
+  {
+   "name": "Western Reserve University",
+   "place": "Cleveland, Ohio",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00267",
+     "name": "Schumacher*, Henry",
+     "first": 1945,
+     "last": 1947
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 41.4995,
+   "lon": -81.69541,
+   "where": "city"
+  },
+  {
+   "name": "Western Reserve University, School of Social Science",
+   "place": "Cleveland, Ohio",
+   "posts": 2,
+   "people": [
+    {
+     "pid": "00267",
+     "name": "Schumacher*, Henry",
+     "first": 1927,
+     "last": 1942
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 41.4995,
+   "lon": -81.69541,
+   "where": "city"
+  },
+  {
+   "name": "Winnipeg General Hospital",
+   "place": "Winnipeg, Manitoba, Canada",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00198",
+     "name": "Mathers*, Alvin",
+     "first": 1924,
+     "last": 1941
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 49.90327,
+   "lon": -97.15865,
+   "where": "site"
+  },
+  {
+   "name": "Woman's Medical College of Pennsylvania",
+   "place": "Philadelphia, Pennsylvania",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00230",
+     "name": "Pearce, Louise",
+     "first": 1946,
+     "last": 1951
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 39.95238,
+   "lon": -75.16362,
+   "where": "city"
+  },
+  {
+   "name": "Yale University",
+   "place": "New Haven, Connecticut",
+   "posts": 1,
+   "people": [
+    {
+     "pid": "00297",
+     "name": "Tiebout, Harry",
+     "first": null,
+     "last": null
+    }
+   ],
+   "heads": [],
+   "unplaced_posts": 0,
+   "lat": 41.3085,
+   "lon": -72.9285,
+   "where": "site"
+  },
+  {
+   "name": "Zhongzhou University",
+   "place": "Kaifeng, Henan, China",
+   "posts": 2,
+   "people": [
+    {
+     "pid": "00307",
+     "name": "Wang, Ging-Hsi",
+     "first": 1924,
+     "last": 1926
+    }
+   ],
+   "heads": [
+    {
+     "pid": "00307",
+     "name": "Wang, Ging-Hsi"
+    }
+   ],
+   "unplaced_posts": 0,
+   "lat": 34.7986,
+   "lon": 114.30742,
+   "where": "city"
+  }
+ ]
+}
