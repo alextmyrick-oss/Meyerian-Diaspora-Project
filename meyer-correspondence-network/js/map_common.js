@@ -188,8 +188,14 @@
     // never seen, forcing a network fetch through CARTO's keyed path.
     // CARTO's Fastly ignores unknown query params for cacheability, so
     // there's no origin-side cost.
+    // Two CARTO keys (21 Dec 2026): CARTO puts localhost and 127.0.0.1 on a key of their own.
+    // "Local editing" key = localhost/127.0.0.1 only; Key 1 = alextmyrick-oss.github.io only.
+    const _host = (window.location && window.location.hostname) || '';
+    const _cartoKey = (_host === 'localhost' || _host === '127.0.0.1')
+      ? 'cb1_2hce_2_f50bdce294c1ab9ef99c7b4c'
+      : 'cb1_2hce_1_861339ddfe4019feac6cc0fb';
     const layer = L.tileLayer(
-      'https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png?key=cb1_2hce_1_861339ddfe4019feac6cc0fb&v=20260731-part35',
+      'https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png?key=' + _cartoKey + '&v=20261221-twokeys',
       tileOpts
     );
     layer.addTo(map);
